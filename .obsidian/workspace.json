@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "e104629d171b1a1f",
+    "type": "split",
+    "children": [
+      {
+        "id": "121ab20a8b5ff94d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e8cd0931a2aa8556",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "55d7e49310902e02",
+    "type": "split",
+    "children": [
+      {
+        "id": "877eda065b59da3b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6d08ea9bf71b0de9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "26bcd996f74511d0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b00f2802f27c02cd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 246.83334350585938
+  },
+  "right": {
+    "id": "dd612cdb38bf051f",
+    "type": "split",
+    "children": [
+      {
+        "id": "68bf12bc4966dfc3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc9cfe4a3c32f1f6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f6193b64426e01ad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d4335a6d329feb8c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4fe73b8bb3649326",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "cf9a1c9a9d032993",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e8cd0931a2aa8556",
+  "lastOpenFiles": [
+    "TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
+    "Trình tự lắp ráp - sản xuất tự động.md",
+    "AGENTS.md",
+    "Daolyxl.md",
+    "deeflect.md",
+    "Welcome.md",
+    "_system/templates/default.md",
+    "test.md",
+    "Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
+    "I replaced my entire stack with Postgres.md",
+    "_system/templates/New Text Document.txt",
+    "_system/templates",
+    "_system",
+    "AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
+    "The New Context Switching Problem at Work _ HackerNoon.md",
+    "Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
+    "Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
+    "AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
+    "create a link.md"
+  ]
+}
