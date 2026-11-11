@@ -10,6 +10,9 @@ tags:
   - kho
   - inventory
   - machinelearning
+type: source
+domain: manufacturing
+cluster: automation
 ---
 245 lượt đọc
 

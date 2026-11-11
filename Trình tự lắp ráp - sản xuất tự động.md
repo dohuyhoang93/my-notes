@@ -1,12 +1,12 @@
 ---
-title: "Trình tự lắp ráp - Sản xuất tự động"
+title: Trình tự lắp ráp - Sản xuất tự động
 source: internal
 author:
   - "[[hoang]]"
 published: 2026-04-06
 created: 2026-04-06
 updated: 2026-04-06
-description: "Mô hình biên dịch trình tự công đoạn tự động dựa trên tư duy lập trình hàm, dataclass, YAML DSL, tích hợp SQL Database và Visual UI."
+description: Mô hình biên dịch trình tự công đoạn tự động dựa trên tư duy lập trình hàm, dataclass, YAML DSL, tích hợp SQL Database và Visual UI.
 tags:
   - automation
   - manufacturing
@@ -16,14 +16,14 @@ tags:
   - dsl
   - sql
   - low-code
-type: note
+type: argument
 domain: manufacturing
-cluster: automation-assembly
-status: evergreen
+cluster: automation
+status: seed
 aliases:
-  - "Trình tự lắp ráp"
-  - "Sản xuất tự động hóa"
-  - "Biên dịch trình tự công đoạn"
+  - Trình tự lắp ráp
+  - Sản xuất tự động hóa
+  - Biên dịch trình tự công đoạn
 related: "[[Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon]]"
 ---
 

@@ -1,17 +1,17 @@
 ---
-created: <% tp.date.now('YYYY-MM-DD') %>
-updated: <% tp.date.now('YYYY-MM-DD') %>
+created: "{{date:YYYY-MM-DD HH:mm}}"
+updated: "{{date:YYYY-MM-DD HH:mm}}"
 type: note
 domain: inbox
 cluster: unclassified
 status: seed
 tags:
-  - inbox/unclassified
+  - unclassified
 aliases: []
 related: "[[Welcome]]"
 ---
 
-# <% tp.file.title %>
+# {{title}}
 
 ## Overview
 

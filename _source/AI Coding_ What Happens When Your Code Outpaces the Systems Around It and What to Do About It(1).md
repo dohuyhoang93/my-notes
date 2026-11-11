@@ -10,6 +10,9 @@ tags:
   - vibecoding
   - AI
   - programming
+type: source
+domain: programming
+cluster: AI coding
 ---
 New Story
 

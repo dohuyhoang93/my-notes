@@ -10,8 +10,10 @@ tags:
   - vibecoding
   - AI
   - programming
+type: source
+domain: programming
+cluster: AI coding
 ---
-vidCâu chuyện mới
 
 ## Không ai còn nghiêm túc sử dụng một mô hình lập trình AI duy nhất nữa.
 

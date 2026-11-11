@@ -1,14 +1,17 @@
 ---
-title: "I replaced my entire stack with Postgres"
+title: I replaced my entire stack with Postgres
 source:
 author:
 published: 2026-04-20
 created: 2026-04-20
 description: "Thay vì phải chắp vá hàng tá các dịch vụ đám mây đắt đỏ (Redis, Kafka, ElasticSearch, MongoDB...), lập trình viên hoàn toàn có thể sử dụng duy nhất một công cụ mã nguồn mở đã 30 năm tuổi nhưng cực kỳ mạnh mẽ: **PostgreSQL**. Bằng cách tận dụng các tính năng và tiện ích mở rộng (extensions) của PostgreSQL, nó có thể nuốt trọn (cannibalize) toàn bộ tech stack của một ứng dụng."
 tags:
-  - "PostgreSQL"
-  - "software"
-  - "programming"
+  - PostgreSQL
+  - software
+  - programming
+type: source
+domain: programming
+cluster: Database
 ---
 
 ### **1. Tóm tắt nội dung chính (Executive Summary)**

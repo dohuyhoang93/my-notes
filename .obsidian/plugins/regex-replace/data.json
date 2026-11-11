@@ -1,0 +1,19 @@
+{
+  "defaultFlags": "g",
+  "historyLimit": 10,
+  "showPreview": true,
+  "defaultSelectionOnly": false,
+  "vaultExcludeGlobs": "",
+  "vaultMatchTimeoutMs": 2000,
+  "vaultApplyWarnFiles": 1000,
+  "lastVaultReplace": null,
+  "recentPatterns": [
+    {
+      "search": "\\[[^\\]]*\\]\\(https?://ppl-ai-file-upload\\.s3\\.amazonaws\\.com[^\\)]*\\)",
+      "replace": "",
+      "flags": "g",
+      "timestamp": 1794366648337
+    }
+  ],
+  "ruleSets": []
+}

@@ -9,6 +9,9 @@ description: Most AI products have terrible UX - not because the AI is bad, but 
 tags:
   - AI
   - UX
+type: source
+domain: programming
+cluster: ui/ux
 ---
 Most AI products have terrible UX. Not because the AI is bad - because nobody who understands both AI and design is in the room when these things get built.
 

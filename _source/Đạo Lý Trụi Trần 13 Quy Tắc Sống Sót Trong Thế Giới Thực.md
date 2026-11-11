@@ -1,4 +1,19 @@
+---
+created: 2026-11-11 13:20
+updated: 2026-11-11 13:20
+type: source
+domain: philosophical
+cluster: unclassified
+status: seed
+tags:
+aliases: []
+related:
+---
 # Đạo Lý Trụi Trần: 13 Quy Tắc Sống Sót Trong Thế Giới Thực
+
+## Overview
+
+## Content
 
 **Lời Mở Đầu:** *Đây không phải sách dạy làm giàu. Những lời khuyên sáo rỗng về thành công bạn có thể tìm thấy ở bất cứ đâu. Đây là một bản đồ trần trụi về cách thế giới thực sự vận hành, viết cho những ai đã chán ngấy việc bị dắt mũi. Đọc nó, chiêm nghiệm nó, và tự quyết định con đường của mình.*
 

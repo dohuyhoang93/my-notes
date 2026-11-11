@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "121ab20a8b5ff94d",
+        "id": "fad5c7e2de4b7d0c",
         "type": "tabs",
         "children": [
           {
-            "id": "e8cd0931a2aa8556",
+            "id": "07c1a85f83c97fc7",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -113,6 +113,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "_source/gRPC so với REST – Sự khác biệt giữa các thiết kế ứng dụng.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Spec-Driven Development.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -162,8 +164,21 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "7b525438f727184c",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Spec-Driven Development.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -181,26 +196,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "e8cd0931a2aa8556",
+  "active": "07c1a85f83c97fc7",
   "lastOpenFiles": [
-    "TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
-    "Trình tự lắp ráp - sản xuất tự động.md",
-    "AGENTS.md",
-    "Daolyxl.md",
-    "deeflect.md",
-    "Welcome.md",
+    "create a link.md",
     "_system/templates/default.md",
+    "_support/Signature.md",
+    "Welcome.md",
+    "_source/AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
+    "Trình tự lắp ráp - sản xuất tự động.md",
+    "Spec-Driven Development.md",
+    "AGENTS.md",
+    "_source/Đạo Lý Trụi Trần 13 Quy Tắc Sống Sót Trong Thế Giới Thực.md",
+    "[create a link]().md",
+    "Base.base",
+    "_source/AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
+    "_source/Cách ghi chú bằng Obsidian.md",
+    "_source/gRPC so với REST – Sự khác biệt giữa các thiết kế ứng dụng.md",
+    "_source/I replaced my entire stack with Postgres.md",
+    "_source/Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
+    "_source/Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
+    "_source/Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
+    "_source/The New Context Switching Problem at Work _ HackerNoon.md",
+    "_source/TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
+    "Untitled.md",
+    "_support.md",
+    "_support/Obsidian_Note_PhD.txt",
+    "_support",
+    "_source",
+    "deeflect.md",
+    "file:D:/projects/PDF_OCR_TOOL/ARCHITECTURE.md",
     "test.md",
-    "Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
-    "I replaced my entire stack with Postgres.md",
     "_system/templates/New Text Document.txt",
     "_system/templates",
-    "_system",
-    "AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
-    "The New Context Switching Problem at Work _ HackerNoon.md",
-    "Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
-    "Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
-    "AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
-    "create a link.md"
+    "_system"
   ]
 }

@@ -1,0 +1,1431 @@
+[0:00] Five years ago, I decided to start a PhD
+[0:02] in biology. I was 36 at this time and my
+[0:05] knowledge of biology stopped literally
+[0:07] somewhere in high school. But that sent
+[0:09] me on a journey to research everything I
+[0:12] could find about how to learn faster.
+[0:15] I've read the smart notebook, the second
+[0:17] brain book, researched the Zettelkasten
+[0:19] method, tried all the digital tools I
+[0:21] could find and started building this.
+[0:25] That's a digital repository of all my
+[0:27] knowledge over the last four years.
+[0:29] Every paper I've read, every claim I've
+[0:31] highlighted, every question and idea
+[0:34] instantly searchable. So a little bit
+[0:36] like Wikipedia, but for my own research.
+[0:39] The big difference to systems like the
+[0:40] Zettelkasten method or the second brain
+[0:43] is that because every claim is verified
+[0:45] with references, it can be reused
+[0:48] specifically for academic writing, not
+[0:50] just to learn a complex topic. And when
+[0:53] AI came along, I realized that you can
+[0:55] also automate parts of this process with
+[0:57] really good results.
+[0:59] A few months ago, I ended up finishing
+[1:01] my PhD five months ahead of schedule and
+[1:03] with four first author papers written.
+[1:06] In this video, I'll share with you
+[1:08] exactly how I built this system, the
+[1:10] software you will need and the strategy
+[1:12] you can take to scale it over years.
+[1:14] Once we have done this, I will show you
+[1:15] how to combine it with AI.
+[1:18] Now, you might ask yourself, why do I
+[1:19] actually need some sort of complex
+[1:21] information management system?
+[1:23] And I'll ask you this, have you ever
+[1:25] played chess? Who wins at chess? It's
+[1:28] always the person with a strategy. So if
+[1:30] you have ever played against someone who
+[1:32] has even the tiniest bit of strategic
+[1:34] knowledge, they will completely own you
+[1:36] and you have zero chances of winning.
+[1:39] And the PhD is exactly like this, you
+[1:41] need a strategy to win. But our
+[1:42] collective solutions are typically very
+[1:44] different. Check out this nature study
+[1:46] over here. It says that about 78% of
+[1:49] students work more than 40 hours. So in
+[1:52] other words, people grind their way
+[1:54] through a PhD. That's like playing chess
+[1:56] against a grandmaster and losing over
+[1:58] and over and over again. So, in the
+[2:00] words of Sun Tzu's Art of War, tactics
+[2:02] without strategy is the noise before
+[2:04] defeat. And since a PhD is about
+[2:07] knowledge, you need a strategy of
+[2:09] organizing knowledge. So, let's build
+[2:11] one.
+[2:14] Let's keep it as simple as possible and
+[2:16] start with something that everybody is
+[2:18] familiar with, the largest repository of
+[2:20] human knowledge, which is of course
+[2:22] Wikipedia.
+[2:23] Notice something that Wikipedia has
+[2:25] nowhere over here any folders. Nothing
+[2:28] tells you where a page belongs to.
+[2:31] Instead, it's organized around concepts
+[2:33] that are linked to one another. And if I
+[2:35] hover over a single term, then something
+[2:37] will pop up and give me the information
+[2:39] almost immediately, making it very easy
+[2:41] to access.
+[2:43] And additionally, every claim, like over
+[2:46] here, traces back to some sort of paper
+[2:49] or some other source that proves why
+[2:51] this is true. And then at the bottom,
+[2:53] you'll find all of these different
+[2:55] books, journals, websites, and so on
+[2:57] cited that make up the foundation of
+[3:00] this article.
+[3:01] But also notice what you will never find
+[3:04] on Wikipedia, and that is a summary of
+[3:06] any of these papers here at the bottom.
+[3:09] But now ask yourself, when you read a
+[3:11] paper and try to take notes on it, how
+[3:14] do you go about it? The chances are you
+[3:16] probably start by summarizing the paper
+[3:18] by highlighting and by doing something
+[3:21] with the paper.
+[3:23] Wikipedia has none of that. That's
+[3:25] interesting, right? But that's also
+[3:26] intentional because that's the only way
+[3:29] how we can organize a large body of
+[3:31] knowledge.
+[3:33] Instead, Wikipedia is organized around
+[3:35] two main methods. The first one is
+[3:38] links. They connect different concepts
+[3:41] together. What is an evergreen tree?
+[3:43] What are the Myrtaceae family? What
+[3:45] means endemic and so on. And the second
+[3:47] part are of course the references that
+[3:50] separate the speculation from the fact.
+[3:52] Let's take the ideas behind Wikipedia's
+[3:55] organization, but replace the contents
+[3:58] with our own research. So, technically,
+[4:01] each concept on Wikipedia is a website,
+[4:03] right? And you need a browser like
+[4:05] Chrome or Arc to go through these
+[4:07] websites and navigate the different
+[4:09] links. So, for our personal Wikipedia,
+[4:12] we're going to use software called
+[4:14] Obsidian as our browser, and the web
+[4:16] pages are going to be text files on the
+[4:19] hard drive. This keeps everything on
+[4:21] your computer and allows you to add
+[4:23] additional files like the PDFs of the
+[4:25] papers you're reading, connect your
+[4:27] reference manager, and so so much more.
+[4:30] So, here is the plan how we're going to
+[4:32] tackle it. First, I want to show you
+[4:34] briefly how Obsidian works. If you know
+[4:36] that already, feel free to skip ahead.
+[4:38] There's a lot of good Obsidian content
+[4:40] out there already.
+[4:41] Second, I will show you how to organize
+[4:44] your academic reading in Obsidian so
+[4:46] that over time you create something that
+[4:48] resembles this knowledge network of
+[4:50] Wikipedia, including all the PDFs and
+[4:52] consisting of the reusable blocks that
+[4:55] you can then conveniently stitch
+[4:56] together to a new piece of writing. And
+[4:58] then, in the last part, I'll combine the
+[5:00] technology and the system and show you
+[5:02] how it's all organized. Cuz the biggest
+[5:04] challenge in this entire process is not
+[5:07] the technology, Obsidian, and also not
+[5:09] the system, how you organize notes.
+[5:11] That's pretty simple. It's this mindset
+[5:14] shift from taking sequential notes on
+[5:16] papers, highlighting, and all that stuff
+[5:18] to taking topical notes
+[5:20] because without topical notes, we cannot
+[5:22] scale our knowledge repository.
+[5:24] >> [music]
+[5:27] >> Let's open Obsidian over here. It's now
+[5:29] completely empty because I have
+[5:30] absolutely no notes. If you click this
+[5:32] button over here, new note will be
+[5:34] created, and we can call this note
+[5:35] biodiversity.
+[5:37] And just copied something from Wikipedia
+[5:39] so that we have some meat on this note.
+[5:41] Create another note and I'll call it
+[5:43] tropical forests and also paste
+[5:46] something from Wikipedia.
+[5:47] Now we have two notes living in our
+[5:50] Obsidian vault.
+[5:51] So this entire vault of knowledge just
+[5:53] lives on the hard drive and it has these
+[5:55] two notes that I can just open and
+[5:58] preview in another application. If
+[6:00] Obsidian started charging you money
+[6:02] tomorrow to access your information, you
+[6:04] would still have access to it. That's by
+[6:05] the way exactly why I stopped using
+[6:07] Notion and Evernote and all that other
+[6:08] stuff. The first thing you notice when
+[6:10] you look at Obsidian is that there's
+[6:11] absolutely no way to format anything. Of
+[6:14] course, if you double-click something
+[6:15] and then right-click and then say
+[6:17] format, you can bold and italic and
+[6:19] strike through things, which makes it a
+[6:21] little bit cumbersome.
+[6:23] But the main learning here is that
+[6:25] whenever I bold something or I italicize
+[6:28] it,
+[6:29] all I get is a small change in the
+[6:31] actual text. So in that case, two stars
+[6:34] have been added and that is what the
+[6:37] markdown format does. It just adds
+[6:40] specific characters to format. But
+[6:42] honestly, don't bother learning that
+[6:45] format. It's much easier to install a
+[6:47] single plugin that will take care of all
+[6:49] of that. Just click on the settings
+[6:51] button here, then go to community
+[6:54] plugins, and browse community plugins,
+[6:57] and then find one that is called editing
+[6:59] toolbar. It's very, very popular, so a
+[7:02] lot of people use it.
+[7:04] After enabling it, you will get this bar
+[7:06] here at the top that allows you to do
+[7:08] any formatting you want. For example,
+[7:10] you could say this is something I want
+[7:12] to highlight. So you highlight it. Or
+[7:15] for example, this one I want to strike
+[7:17] through or make italic or make bold. And
+[7:20] all of that is just happening for you.
+[7:22] In the background, you will still see
+[7:24] this markdown formatting happening and
+[7:26] changing, but you don't need to
+[7:28] necessarily memorize it all the time or
+[7:31] type these characters. And of course,
+[7:33] the key thing that you would want to
+[7:35] have with your notes is headers. So for
+[7:37] instance, this is a definition. So if I
+[7:39] just write definition and then say it's
+[7:41] a header two, It will add these two
+[7:43] hashtags and create a header out of
+[7:45] that. The same way I could add another
+[7:47] header, risks
+[7:49] of biodiversity decline
+[7:52] and then highlight this whole thing,
+[7:54] make it into an H2 header, and then add
+[7:56] for example a note on that, so
+[7:58] biodiversity is declining because of
+[8:00] climate change. What I have here is a
+[8:02] list. So, lists are very easily done by
+[8:04] just typing in a minus and the space,
+[8:06] which will create this bullet point. Or
+[8:09] again, you can just use the editing
+[8:11] toolbar and for example change that to a
+[8:13] numbered list. So again, you don't
+[8:15] really need to learn all of that.
+[8:17] There is one feature that I think is
+[8:19] super super useful, especially for
+[8:20] academic use. This called callouts. In
+[8:23] the editing toolbar, you would just
+[8:25] click this icon over here and then the
+[8:26] quotation mark. And then for instance,
+[8:29] we could move the definition
+[8:31] into a
+[8:33] callout.
+[8:34] So, I'll just type in three dots so that
+[8:36] we can copy content later. So, see how
+[8:39] it created this nice box here.
+[8:41] And we can just copy that entire thing
+[8:43] and paste it instead of the three dots.
+[8:47] So now the definition is tucked away in
+[8:49] this box, which looks pretty nice.
+[8:51] And a little hack that you can do with
+[8:53] callouts is you can add a minus here
+[8:56] after the square bracket, which will
+[8:58] make it collapse by default and then you
+[9:00] can just click to uncollapse it. So, if
+[9:03] I create these callouts, I can choose
+[9:05] the callout type and there's quite a big
+[9:08] number of callouts. So, for instance, if
+[9:10] it's a warning, I would say "Alerts,
+[9:13] something is happening." then this
+[9:15] callout will
+[9:16] appear in orange.
+[9:19] I know that some people really love
+[9:20] callouts and they even nest them into
+[9:22] one another. So, if you are a person who
+[9:24] really thrives on having different
+[9:26] callouts, then install the callout
+[9:28] manager plugin because this will help
+[9:31] you use callouts much more efficiently
+[9:33] than through the editing toolbar. I
+[9:36] could just briefly show you I use
+[9:38] callouts. For instance, if you go to any
+[9:40] paper that I have,
+[9:42] then typically I have a summary callout
+[9:44] and something called author's
+[9:46] intentions. So, that's for me a way to
+[9:49] tell myself why is this paper written
+[9:51] and then what is important to me. That's
+[9:53] less of a summary and more of something
+[9:56] to jog my own memory when I read that
+[9:58] paper. Another use case would be, for
+[10:00] example, to outsource AI-generated
+[10:03] summaries into a callout so that you can
+[10:05] clearly see what is the AI-generated and
+[10:07] what isn't.
+[10:09] The next thing that you need to know is
+[10:11] how to create links in Obsidian.
+[10:14] I'll remove the callout. For instance,
+[10:15] tropical forest is something that we
+[10:17] already have as a note. So, we can,
+[10:20] instead of just writing the word, create
+[10:22] a link to this note over here, which is
+[10:24] the note on tropical forest, and we can
+[10:26] link these two concepts together.
+[10:28] So, to do this, all you need to do is
+[10:30] type in the two square brackets.
+[10:33] Like this, and then it will bring up
+[10:34] pop-up dialogue, which allows you to
+[10:36] choose which of the notes you want to
+[10:38] use. So, even if I start writing
+[10:40] something like forest,
+[10:42] Obsidian will be smart enough to know
+[10:43] that the name is not starting with
+[10:45] forest, but it's just something that's
+[10:46] contained in the name. That makes it a
+[10:48] lot easier to find the notes that you
+[10:50] want to link to. And if I click that, it
+[10:53] creates a note to tropical forest. And
+[10:55] of course, you can also create links to
+[10:58] outside content. For instance, if I have
+[11:00] this link over here, which is the
+[11:02] Wikipedia article where this definition
+[11:03] is from, I could copy that and say, "Um
+[11:06] source Wikipedia."
+[11:10] And then I could highlight the word
+[11:11] Wikipedia and just paste the link that
+[11:14] I've just copied onto this word. What
+[11:17] Obsidian will do is create a markdown
+[11:19] representation of a link, which is a
+[11:21] single pair of square brackets and some
+[11:22] round brackets. Now, if I click on that,
+[11:24] it will take me to the entry for
+[11:27] biodiversity. This is already 80% of
+[11:30] what you need to know in order to use
+[11:31] Obsidian efficiently. But of course,
+[11:33] sometimes you will need more than text
+[11:35] in your notes. You need images just like
+[11:37] in Wikipedia. So if I just go over here
+[11:39] for instance and take that image, copy
+[11:41] that image,
+[11:42] I just paste it into my note,
+[11:44] Obsidian will edit to the note.
+[11:47] So the very important part here is that
+[11:50] this image has been now copied into the
+[11:52] vault. That means that everything that
+[11:53] you drop into the vault is copied into
+[11:56] it, which will be important once we
+[11:57] start embedding our PDFs in.
+[12:00] This image, if you click on the button
+[12:02] here at the top, is essentially also
+[12:04] just a link. So see there are two square
+[12:06] brackets and then the name of the PNG
+[12:09] file. The only difference is that there
+[12:10] is an exclamation mark in front of it.
+[12:13] So if you remove that exclamation mark,
+[12:14] all you have is a link.
+[12:16] But if you add this exclamation mark,
+[12:18] then this thing is embedded. And that by
+[12:21] the way also works for notes. So if I
+[12:23] have a note on tropical forests and I
+[12:25] put this exclamation mark in front of
+[12:27] it, it will embed the entire content of
+[12:29] the note into this note. So just
+[12:31] remember this exclamation mark is
+[12:33] something that we will need.
+[12:35] And by the way, you can also always make
+[12:38] this smaller or bigger however you need
+[12:40] to, and that too will be reflected in
+[12:43] markdown by this pipe character and then
+[12:46] the number of pixels that goes behind
+[12:48] the PNG file.
+[12:50] But now let me show you a slightly more
+[12:52] academic workflow and let's try to embed
+[12:54] a PDF and create a note on a specific
+[12:58] source.
+[12:59] So for that, I'm going to first create
+[13:01] two folders. One will be our notes
+[13:03] folder, where I'm going to put all of
+[13:06] our notes that we have created. And I'm
+[13:08] going to create a sources folder, which
+[13:11] will be the folder where all the source
+[13:13] notes, so all the PDFs and so on will be
+[13:15] stored. And additionally, I tend to do a
+[13:18] support folder, which contains all the
+[13:21] images, embeds, and so on. So they are
+[13:23] out of the way. Now let's create a a
+[13:25] for a paper. I'm going to call this
+[13:28] paper Van Vic 2020.
+[13:31] And then just drag and drop the PDF for
+[13:34] this paper.
+[13:36] We have a link to the PDF. The PDF sits
+[13:39] here in our vault. We can put it into
+[13:41] the support folder and the Van Vic 2020
+[13:43] into the sources folder, so it's nice
+[13:45] and organized.
+[13:46] I typically don't tend to embed PDFs in
+[13:49] notes because that always messes with
+[13:51] the scrolling. If you're scrolling
+[13:52] through the note, then the scroll is
+[13:53] going to get captured and start
+[13:55] scrolling through the PDF. So, it's not
+[13:57] really useful. Instead, I will remove
+[13:59] that embed and when I read a paper, then
+[14:02] I would for instance just open this PDF
+[14:04] separately.
+[14:06] And you can just pull it over here to
+[14:08] the side, which creates a split view.
+[14:11] So, you can have your source note over
+[14:13] here where you can take notes and here
+[14:15] on the right side you will start reading
+[14:17] the PDF and making annotations and so
+[14:19] on. Now, let's go to the very top of the
+[14:21] file and type in three minuses, one,
+[14:23] two, and three. This will open the
+[14:25] properties dialog and you can start
+[14:28] adding different properties. For
+[14:30] instance, author would be my first
+[14:33] property, Vic this Van Vic. Enter. The
+[14:37] journal
+[14:39] is PNAS.
+[14:41] So, but instead of typing PNAS, which
+[14:44] would be just text, you can add links to
+[14:46] the
+[14:47] properties. So, if I just type in two
+[14:49] square brackets, PNAS, this creates a
+[14:52] link to a note that doesn't exist yet,
+[14:54] but the moment you click it, this note
+[14:56] will appear and will be created here in
+[14:59] your folder.
+[15:00] The main idea of why we would have notes
+[15:03] on journals is that later we can just
+[15:04] pull all the papers that are published
+[15:06] in this journal and put them into this
+[15:08] note, which sometimes can be useful for
+[15:10] understanding where you want to publish
+[15:12] your own work.
+[15:14] Go back to our Van Vic 2020 and you can
+[15:16] do that by the way with authors as well.
+[15:18] So, I could use
+[15:20] two square brackets, type in the name of
+[15:22] this author, type in enter, and that
+[15:24] would add the first author also as a
+[15:27] link. I would maybe add one more
+[15:29] property, which is the title, and then
+[15:31] we're just going to copy this title over
+[15:33] here. Over time, of course, you will
+[15:34] have many more properties that you can
+[15:36] use for your own research, like tags or
+[15:38] categories or whatever else you're
+[15:40] doing. This will eventually even replace
+[15:42] Zotero. But let me show you why I'm
+[15:44] adding these properties by adding
+[15:46] another paper, and then see how we can
+[15:48] pull them together.
+[15:50] So, I'll create a new note,
+[15:51] Urban 2024,
+[15:55] and we're going to pull similarly a
+[15:57] paper over here, another paper on
+[15:59] climate change.
+[16:01] Type in the three dashes.
+[16:03] Author,
+[16:05] Art Urban,
+[16:07] journal,
+[16:08] Science,
+[16:10] title.
+[16:12] So, we have now created basically two
+[16:14] notes on the different sources. They
+[16:17] have some properties, and we might want
+[16:19] to try to bundle all the papers in our
+[16:22] vault. That brings us to one of the most
+[16:25] important and underrated features in
+[16:27] Obsidian, which is bases. A lot of
+[16:30] people consider bases quite complicated
+[16:32] and too technical to be part of a
+[16:35] standard workflow. I think it's the
+[16:37] opposite. Bases are the absolute
+[16:39] foundation of using Obsidian in an
+[16:42] academic or any sort of structured way.
+[16:45] Bases are not that different from an
+[16:47] Excel file. So, in an Excel file, you
+[16:49] have rows and you have columns. Then,
+[16:52] you can add filters, for example, to
+[16:54] filter your rows by the value of the
+[16:56] column. That's exactly what a base does.
+[16:59] But instead of rows, we will have notes,
+[17:01] and instead of columns, we have the
+[17:03] properties that these notes have. So,
+[17:04] let's create a new base by using the
+[17:07] command palette.
+[17:09] Obsidian has this wonderful feature. If
+[17:11] you click command P or control P, or
+[17:13] just press this button over over
+[17:15] you come to a
+[17:17] dialogue that allows you to do anything
+[17:19] Obsidian can do basically.
+[17:22] So, if I type in bases, then it gives me
+[17:25] the ability to create a new base. Let's
+[17:27] create a new base and call it papers.
+[17:30] By default, this base just displays all
+[17:33] the files in our vault. That is just how
+[17:36] bases work. They take all of the files
+[17:38] and then you're going to have to create
+[17:39] filters and structure to display the
+[17:42] files that you want. For instance, in
+[17:44] our case, we just want to display the
+[17:47] files in the sources folder. To see in
+[17:49] which folder for something is, we can
+[17:51] for example go to properties and then
+[17:53] click folder. What we are interested in
+[17:55] is basically everything that's in the
+[17:57] sources folder. So, if I sort on that,
+[17:59] then you can really see where things
+[18:01] are. To filter, you just click filter
+[18:03] and then there's a very convenient drag
+[18:05] and drop dialogue. So, if I say folder
+[18:08] is
+[18:09] and Obsidian is already smart enough to
+[18:11] suggest the folders that exist, for
+[18:13] instance, sources,
+[18:14] then this is what is going to be
+[18:16] displayed.
+[18:17] The folder property itself at this point
+[18:19] we don't really need, so we can take it
+[18:21] out, but we can add the author, the
+[18:23] journal, the title, and so on. So, I can
+[18:26] even rearrange maybe a little bit.
+[18:28] The cool thing about it is that we can
+[18:31] now use this preview feature that
+[18:33] Obsidian has. If you hit command and you
+[18:37] hover over something, it will give you
+[18:39] the preview of this note. And if you
+[18:42] again
+[18:44] hover over links in this note, it will
+[18:45] give you the PDF, for example, in our
+[18:47] case. That's why I always add the PDF
+[18:50] link somewhere to the top so that I can
+[18:52] always drill down to the specific paper.
+[18:57] So, that's of course not very impressive
+[18:58] if you only have two papers. Let me
+[19:00] instead show you how that looks once you
+[19:02] progress a little bit.
+[19:04] Here is a base on the papers that are
+[19:07] related to a specific project that I'm
+[19:10] working on, which is essentially a
+[19:12] paper.
+[19:13] And it creates a base which lists the
+[19:15] papers by their rating and there is a
+[19:18] summary that I have written myself about
+[19:20] that. So, this are the foundational
+[19:22] works. And in the same way, you can also
+[19:24] create papers that you actually want to
+[19:27] read. So, here is a list of papers that
+[19:30] are a reading list. So, that of course
+[19:32] features the title and maybe the intent
+[19:34] why I want to read this.
+[19:36] Here's an example of
+[19:38] a larger base that contains basically
+[19:40] all the papers in my vault sorted or
+[19:43] ranked by different years or properties.
+[19:46] For instance, I can have all the papers
+[19:48] that released in 2025 and then scroll
+[19:51] down and then find all the papers
+[19:53] released in 2024. You can create quite
+[19:56] elaborate formulas so that you have all
+[19:58] these different icons appearing. So,
+[20:00] bases are incredibly flexible when it
+[20:03] comes to organizing your knowledge. And
+[20:06] as you maybe can already feel, like a
+[20:08] base like this can easily replace Zotero
+[20:11] for you because Zotero is just terrible
+[20:13] clunky UI. I don't like Zotero. And here
+[20:16] I have full flexibility. What is in the
+[20:18] rows, what is in the columns, how it is
+[20:20] displayed. I can immediately jump into
+[20:21] the single paper, immediately jump into
+[20:23] the PDF. That's so much faster and more
+[20:26] dignified than using Zotero in my
+[20:28] opinion. Don't shy away from bases and I
+[20:31] have links to two blog posts that I made
+[20:34] about bases and how you can learn to use
+[20:36] them.
+[20:37] So, armed with this first setup, let's
+[20:40] now move on to the second part where
+[20:42] we're going to try to understand how we
+[20:44] are going to structure these notes once
+[20:47] we have hundreds or thousands of notes
+[20:49] because that is where the real challenge
+[20:51] lies is to keep a structure that scales
+[20:54] with you and where you can find your
+[20:55] notes. That's I think where I made the
+[20:57] most mistakes with and I hope that the
+[20:59] next part will be really useful for
+[21:02] that.
+[21:05] Here's where most people go wrong. They
+[21:07] think note-taking means summarizing a
+[21:10] paper or any sort of source.
+[21:13] But summaries aren't that useful. For
+[21:15] papers, you typically have an abstract
+[21:17] where someone who knows the paper far
+[21:19] better than you spend hours and hours
+[21:22] summarizing it. So, summarizing is just
+[21:24] compressing knowledge so it's easily
+[21:26] transportable from one person to
+[21:28] another. Think of it as a suitcase.
+[21:31] Compresses your clothes beautifully, but
+[21:33] try to find any specific item and it
+[21:36] gets really, really difficult because
+[21:38] you have to open the entire thing. You
+[21:39] have to look. You have to rummage
+[21:41] through it. By this time, you've kind of
+[21:42] already forgot what you're looking for
+[21:44] and so on.
+[21:45] So, what you actually want is a
+[21:47] wardrobe.
+[21:48] And that requires a mindset shift in how
+[21:51] you organize your clothing or
+[21:53] information in that case.
+[21:55] So, instead of taking notes on sources
+[21:57] and PDFs, we first understand which
+[22:01] topics these sources deal with and then
+[22:03] we extract the claims a source makes on
+[22:06] these topics into the perspective notes.
+[22:09] After experimenting quite a while, I
+[22:11] think there are only three types of
+[22:13] notes that you need to ensure that this
+[22:15] system works.
+[22:17] First, you need source notes which
+[22:18] contain everything someone else is
+[22:21] saying. They're not really mutable. So,
+[22:23] you just write them and you forget about
+[22:25] them.
+[22:26] And then the topic notes which contain
+[22:28] all the claims you extract from these
+[22:31] papers. They are subject to your
+[22:33] interpretation, but not speculation.
+[22:37] Every claim here in the topic note links
+[22:39] back to the source note.
+[22:41] Number three is the argument or thinking
+[22:45] notes which contain your own thoughts,
+[22:47] your own ideas, your own question.
+[22:50] So, this is a clear separation between
+[22:52] what they said, what you understood they
+[22:54] said, and what you said. So, sources,
+[22:58] topics, and arguments is what enables
+[23:01] rigorous research in my opinion. And we
+[23:04] have already started in our Obsidian
+[23:06] Vaults to have a source folder and a
+[23:08] notes folder. And we have already added
+[23:11] this first paper into our source folder.
+[23:14] Let's try to look at this paper and just
+[23:17] try to read what it's happening so that
+[23:19] we understand how these source notes
+[23:22] link back to the topic notes.
+[23:24] So, for instance, this passage over here
+[23:27] says that evidence of climate change
+[23:29] impacts on biodiversity is accumulating,
+[23:31] but a growing literature also reveals
+[23:34] highly valuable rates and even
+[23:36] directions of these responses.
+[23:39] Well, that is something that relates to
+[23:40] the concept of biodiversity, and we have
+[23:43] already a note on biodiversity. So,
+[23:46] let's go to this note
+[23:48] and basically try to extract that claim
+[23:50] from this paper over here into
+[23:53] biodiversity.
+[23:55] For instance, we could say rates of
+[23:57] biodiversity change are highly variable.
+[24:00] So, it is a compression of that claim.
+[24:03] And to make sure that it's not a claim
+[24:05] that I'm making, but the paper is
+[24:07] making, I'm going to add
+[24:09] a link to Vanvik 2020. So, this ensures
+[24:12] that whenever I read something on
+[24:15] biodiversity and I think, "Oh, that's a
+[24:17] really good point that I want to reuse
+[24:19] somewhere." I know where to
+[24:20] double-check, namely in this Vanvik 2020
+[24:23] paper.
+[24:24] And remember, in Obsidian, you could
+[24:26] always hover something with your command
+[24:29] key, and then it will pop up the
+[24:31] contents of the source note, which at
+[24:33] this time only contains some properties,
+[24:35] but it's essentially empty. And it
+[24:37] contains the link to the PDF, which
+[24:39] helps me open up the PDF. So, right now
+[24:42] the PDF is, of course, open here on the
+[24:43] right, but if you have hundreds of
+[24:45] notes, this becomes really, really
+[24:47] useful way of actually seeing the raw
+[24:50] source immediately in a few steps.
+[24:52] And there's a small hack, I would say,
+[24:54] that I'm using. So, if I copy the title
+[24:57] of the paper and go to this PDF link,
+[25:00] and after the dot PDF, I'm going to type
+[25:02] a pipe character
+[25:04] and paste that title there.
+[25:07] What this does is it will display the
+[25:10] title, but actually link to the PDF
+[25:13] itself in the background. So, this
+[25:15] allows me to hide the PDF behind the
+[25:17] title, and if I just add one hashtag in
+[25:20] front of it, then it gets nicely
+[25:22] formatted as the title. And here I could
+[25:25] say, "Okay, well, summary of the paper."
+[25:27] Or whatever else I want to do. Like
+[25:29] authors' intentions is something that's
+[25:32] I often try to extract.
+[25:35] Core theory, and so on. So, whatever
+[25:37] else you would want to add into your
+[25:39] source note.
+[25:41] Let's do this exercise one more time.
+[25:44] So, here for example, they say, "We
+[25:45] propose that this complexity arises
+[25:47] because biological processes do not
+[25:49] respond to climate in direct and linear
+[25:52] ways."
+[25:53] The statement here might lead us to
+[25:55] create a new note.
+[25:57] So, I'll create a new note and call this
+[25:59] notes biological processes.
+[26:03] I will put it for now manually into the
+[26:05] notes folder
+[26:07] and just write down that
+[26:09] responses
+[26:11] to climate are not linear.
+[26:15] And again, add a link to this Van der
+[26:17] Valk paper.
+[26:19] In addition to that, we can go to our
+[26:21] existing note
+[26:23] and say, "Reason
+[26:26] is that biological processes
+[26:30] have non-linear responses."
+[26:33] So, what we did now in addition is that
+[26:36] we linked this biodiversity concept to
+[26:38] the concept of biological processes,
+[26:40] where we will have all the other
+[26:42] information on that topic of biological
+[26:44] processes. And that's already pretty
+[26:46] much resembling what you have seen in
+[26:49] Wikipedia, plus with a little bit more
+[26:52] rigor when it comes to sourcing these
+[26:54] papers. And because we have added this
+[26:56] title and the PDF link, it gets much
+[26:59] nicer now to look into the PDF.
+[27:02] Obsidian has this wonderful feature
+[27:04] where you can link directly into the
+[27:07] PDF.
+[27:08] So, if I just highlight something, for
+[27:09] instance, this sentence here says, "In
+[27:12] herbaceous plant communities, warmer or
+[27:14] wetter conditions lead to increased
+[27:17] biomass and height."
+[27:19] I can right-click it and copy this link
+[27:21] to selection.
+[27:23] And then, let's say this increased
+[27:25] biomass and height is a biological
+[27:27] process, so it would go into this note
+[27:29] over here. And then I'm going to paste
+[27:30] that link.
+[27:32] So, this link
+[27:34] gives me a link to the PDF directly. So,
+[27:37] if I hover over that, instead of going
+[27:39] to the source note, it takes me directly
+[27:41] to the sentence in the PDF. That's a is
+[27:44] a really great way of double-checking
+[27:46] anything. Because for that particular
+[27:49] highlight, we say, "Wetter or warmer
+[27:51] conditions increase biomass." and we
+[27:53] link to this Van Dijk 2020 paper, but in
+[27:56] reality,
+[27:58] it's not that paper that's making this
+[28:00] claim. It's paper number 24 and 25 in
+[28:03] the reference list to this paper. So, if
+[28:06] I were to cite "Wetter or warmer
+[28:08] conditions increase biomass." and then
+[28:10] say it's Van Dijk 2020 that say this,
+[28:12] somebody would look it up and say, "Hey,
+[28:14] that paper has nothing to do with what
+[28:16] you're saying here. It's just a sentence
+[28:17] in the introduction." So, this is a red
+[28:20] flag. And that's why if you have a link
+[28:22] to the PDF, you can immediately check
+[28:25] whether or not that's true, and then go
+[28:27] to source 24 and 25 and see who actually
+[28:30] has made this claim here. The convention
+[28:32] that I have for myself is the so-called
+[28:34] in link.
+[28:36] So, I replace that anchor text with in,
+[28:39] and then I will add the
+[28:42] link to the source note itself. So, now
+[28:45] I have two links per claim,
+[28:48] one of which goes to the PDF
+[28:51] only to double-check whether the claim
+[28:53] is true, and one of them goes to the
+[28:55] source note itself, which allows it to
+[28:58] connect to all the other notes. Because
+[29:00] see what's happening. If I open this Van
+[29:02] Dijk note, and then I go and click those
+[29:04] three dots over here, and open the
+[29:06] backlinks in the document, I will have
+[29:09] all the linked mentions, so all the
+[29:12] other notes that link back to this
+[29:14] paper. And that tells me to this paper
+[29:17] that it deals with one biodiversity, two
+[29:19] biological processes. And of course, as
+[29:22] you keep taking notes over the entire
+[29:24] paper, you'll have 10 different
+[29:25] concepts, and you will immediately
+[29:28] ground that particular source with the
+[29:30] different concepts it deals with. And it
+[29:33] goes also the other way around. If I go
+[29:35] to biological processes, and you imagine
+[29:37] there is like a hundred more of such
+[29:39] notes, it will give me a list of papers
+[29:41] that deal with this topic. Over time,
+[29:43] the topic notes become like a mini
+[29:45] literature review on that particular
+[29:48] narrow topic, while the source notes
+[29:50] become gateways to all the different
+[29:52] topics that they deal with.
+[29:54] Of course, it's a little bit cumbersome
+[29:56] to always have an in and a link, and
+[29:59] have to set it up manually basically
+[30:01] every time. So, this can be automated by
+[30:03] using a plugin called PDF Plus Plus.
+[30:06] It will also add highlights directly to
+[30:08] the PDFs, so you can see where something
+[30:11] is linked and what is important, and go
+[30:13] back and forth between PDF and notes.
+[30:15] It's a little bit of a thing to set up
+[30:17] PDF Plus Plus, and I have added a
+[30:20] tutorial blog post so that you can read
+[30:22] it up and just set it up for yourself.
+[30:25] Once you are starting with this system.
+[30:28] There's maybe one addition, and when we
+[30:30] go to our source note over here, what
+[30:33] would you add to this source note?
+[30:35] Right? It essentially is just acting as
+[30:38] an anchor.
+[30:39] Well, I use source notes primarily to
+[30:41] contain the primary source material,
+[30:44] which for papers is the PDF itself. But
+[30:47] sometimes you would want to extract
+[30:49] specific figures because it really is
+[30:52] tightly connected with your source note
+[30:54] and not really related to everything
+[30:56] else. It just emphasizes the result or
+[30:58] the ideas that this paper presents. So,
+[31:00] it belongs into the source note. It's
+[31:03] command shift four on a Mac
+[31:05] and highlight that. Then it creates an
+[31:08] image. You can just drag and drop that
+[31:10] image over here
+[31:12] and you have that figure screenshot in
+[31:14] here and can start writing your notes
+[31:16] and say, "Okay, well, this is the main
+[31:17] idea of the paper is to present
+[31:20] something that's like this." Cuz this
+[31:22] has the benefit that if you are looking
+[31:25] at your topic note and you open the
+[31:27] source note, you immediately get to see
+[31:30] the figure and some interpretation that
+[31:33] might be important in the context of
+[31:35] this topic note.
+[31:37] But there's of course the case where you
+[31:39] don't have a PDF where you're taking
+[31:41] notes on, let's say, a website.
+[31:44] Here is an example. It's also a
+[31:46] biodiversity article and that's probably
+[31:49] something that might contribute to
+[31:52] whatever I'm learning or writing. And
+[31:54] Obsidian has a really great way of
+[31:56] importing such sources that are not PDFs
+[31:59] using an extension called Web Clipper to
+[32:02] create templates and each template
+[32:04] imports the source somehow differently.
+[32:07] You select the vault you want to have,
+[32:10] the folder where you want to import it,
+[32:11] and then just add it to Obsidian. This
+[32:13] imported now the entire page with all
+[32:16] the images and with all the text and all
+[32:18] the links that it included. So, the
+[32:20] source note now is not linking to the
+[32:23] PDF, but is containing all the
+[32:25] information itself. In any way possible,
+[32:28] you should always aim to have your
+[32:30] source note links to either the PDF or
+[32:32] the text or whatever the raw material is
+[32:34] because that's the only way how you can
+[32:36] double-check whatever claims you have
+[32:38] extracted in your topic notes. And trust
+[32:41] me, you will make mistakes when you
+[32:43] extract these claims, and over time
+[32:45] you're just like, "What was I thinking?"
+[32:48] Cuz your thinking develops, and you get
+[32:50] better as a scientist, and so you see
+[32:53] other things in the same words.
+[32:55] Before we continue, let me just show you
+[32:58] how this looks once you have done this
+[33:01] for a couple months or years.
+[33:03] Here's one of the first topic notes that
+[33:06] I have taken in my vault. It works
+[33:08] exactly how I've shown you. There's one
+[33:10] thing that I think it's very important
+[33:12] to see, and that is that all of these
+[33:14] notes are pretty short. So, I call them
+[33:17] atomic sentences, because they're
+[33:19] sentences that are basically
+[33:20] minimalistic and that you don't need to
+[33:22] add anything else to.
+[33:24] And what you can do now is you can treat
+[33:26] them as little jigsaw puzzle pieces that
+[33:28] you can use to form an entire paragraph
+[33:31] of knowledge. You can do it manually by
+[33:33] just thinking, "Well, how could I
+[33:34] combine all these 25 bullet points into
+[33:37] a paragraph?" Or you can ask AI to do
+[33:39] that. With a little bit of extra
+[33:41] prompting, you get a paragraph that
+[33:43] looks pretty much exactly like you would
+[33:46] want an academic paragraph to start off.
+[33:49] The results will never be perfect, but
+[33:51] they will be a really good first draft
+[33:53] for a paragraph on forests, let's say
+[33:55] for your introduction section, and it
+[33:57] will already contain all of the links to
+[34:01] the right references.
+[34:03] The power of these atomic sentences is
+[34:05] that over time, they write the papers
+[34:09] for you. That's why the system makes
+[34:11] writing papers so much easier and
+[34:13] faster, and double-checking what you're
+[34:16] actually writing also becomes easier
+[34:18] because you have the notes to the
+[34:20] source notes, and in the source notes
+[34:22] you have the PDFs, and in the PDFs you
+[34:24] can always double-check all the claims
+[34:25] and see all your highlights and so on.
+[34:27] There is, of course, one thing that we
+[34:29] have to ask, and that is is this type of
+[34:32] writing ethical? Well, I have a story
+[34:35] about that and I created a post where I
+[34:38] describe the system like this and that
+[34:40] almost got me expelled from the
+[34:42] university. It was a huge shitstorm to
+[34:45] say the least.
+[34:46] And here's a video of how that whole
+[34:49] thing went. Watch the video and make up
+[34:51] your own opinion.
+[34:53] There's one last thing that we need for
+[34:55] our note-taking system and these are
+[34:57] argument notes.
+[34:58] Because so far we have sources made by
+[35:01] someone else. We have topic notes which
+[35:03] contain our interpretation of the
+[35:05] sources. But where do we store our
+[35:07] actual ideas, our thoughts, opinions,
+[35:09] questions and so on? So that's what
+[35:11] argument notes are for. You can also
+[35:13] call them thinking notes. They are
+[35:15] separate from all the other notes and
+[35:18] they contain pure speculation so to
+[35:21] speak. Purely you, nobody else. And this
+[35:24] separation is essential for this
+[35:27] academic note-taking system because you
+[35:29] need to understand what claims others
+[35:30] have made and what your speculation is.
+[35:33] Here are a few examples that I have in
+[35:35] my own vault. For instance, this note
+[35:37] over here is asking the question does
+[35:39] grazing have an effect on rain sheets?
+[35:41] And what I did is I added an email
+[35:44] thread that I had with somebody from the
+[35:47] scientific community on that. They had
+[35:49] really good points and led me to good
+[35:51] papers and so on and so on. Cuz here at
+[35:53] the bottom, again with the linked
+[35:55] mentions, I can see where it was used.
+[35:57] And if I wanted to explore that question
+[35:59] further, I would already to start
+[36:02] because this paper linked to this
+[36:03] question and then over time that
+[36:05] question note grew by the email exchange
+[36:08] with John Campbell.
+[36:09] Another way of having an argument note
+[36:11] is over here. I have just written up
+[36:13] something. I have added the sources. I
+[36:16] have added bullet point introductions
+[36:18] and my thesis aims, the chapter outlines
+[36:20] and all the things. So it's completely
+[36:22] me, that's why it is an argument note.
+[36:25] The note-taking system in its simplest
+[36:26] format consists basically of three types
+[36:29] of notes. The source notes that are
+[36:30] immutable and written by others, the
+[36:32] topic notes which are claims we extract
+[36:35] and then interpret, and the arguments
+[36:38] notes which contain our own thinking,
+[36:40] our questions, our struggles, ideas, and
+[36:42] so on. Technically, we can have them
+[36:44] live in separate folders, and this
+[36:47] allows us to use a variety of plugins to
+[36:49] style them differently, have different
+[36:51] colors, and so on. And of course, there
+[36:53] are billion uh upgrades that you can add
+[36:56] to this system, and you might have
+[36:58] noticed already in my vault that there's
+[37:00] a lot of stuff going on that is not
+[37:02] standard Obsidian. And the main purpose
+[37:04] of that is to make this system more
+[37:07] frictionless. Cuz effectively, what I've
+[37:09] outlined so far in this video is the
+[37:12] concept of how to build a wheel. You
+[37:14] know, but wheels built a thousand years
+[37:16] ago are very different from wheels built
+[37:18] today with all the ball bearings, the
+[37:20] rubber coating, the suspension, and so
+[37:22] on.
+[37:23] So, these are improvements that you will
+[37:25] over time absolutely discover by
+[37:27] yourself if you play around with
+[37:29] Obsidian. You can check out my blog for
+[37:32] more tutorials. I've been writing about
+[37:34] it for many years. You can of course
+[37:35] subscribe to the newsletter and get a
+[37:37] weekly tutorial. Or, if you want a
+[37:39] really deep dive, I have an entire
+[37:41] course recorded on how to build every
+[37:43] single aspect of my vault, and contains
+[37:46] about eight hours of video in small
+[37:47] chunks and adds you to the community
+[37:50] where you can ask questions.
+[37:51] But that's all just a shortcut because
+[37:54] you'll figure all of these things out on
+[37:56] your own. Don't stress about it. Don't
+[37:58] try to learn everything at once. This
+[38:00] will just overwhelm you. Obsidian is
+[38:02] complicated as hell if you start out
+[38:05] with it for the first time. To avoid
+[38:06] this overwhelm, let me show you now in
+[38:09] part three exactly how I take notes with
+[38:11] the simple system that we have built so
+[38:13] far without any of this extra coloring
+[38:16] and plugins, and so on.
+[38:20] For this demo, I'm going to use the
+[38:21] article that we clipped because you
+[38:23] don't need any domain knowledge to
+[38:25] understand it.
+[38:26] Let's first clean up Obsidian. Let's
+[38:28] close all the other tabs.
+[38:31] Close everything in here, but I'll just
+[38:33] leave a note open here on biodiversity.
+[38:36] The way that I usually do it is I have
+[38:38] my reading on the left and I have my
+[38:39] notes on the right. And we can for now
+[38:41] completely forget about the sidebar.
+[38:43] Let's start reading. A small boy holds
+[38:45] enthusiastically on his fishing rod. The
+[38:47] line flies up and the needle spin fish
+[38:49] strikes the man in the
+[38:50] Desperate to stay outdoors da da da da
+[38:52] da da dum.
+[38:53] So, at this point I might already start
+[38:55] thinking, "Okay, maybe that's all just
+[38:56] fluff." So, we can just skim through it
+[38:59] and see, "Okay, well, the father of
+[39:01] biodiversity is being introduced here."
+[39:04] And the man is E. O. Wilson, the eminent
+[39:06] American biologist. I can just reformat
+[39:10] it a little bit so that I can highlight
+[39:13] that single sentence. In the next
+[39:15] sentence we have, "In his book, The
+[39:16] Diversity of Life, described
+[39:18] biodiversity in an essay listed that has
+[39:20] eaten the storms, folded them into
+[39:22] genes, created a world that created us."
+[39:25] So, we could go ahead and say, "Okay,
+[39:27] well, that guy is somebody who defined
+[39:30] biodiversity." So, we could definitely
+[39:32] write that down. Maybe we would say,
+[39:35] "Defined by E. O.
+[39:38] Wilson."
+[39:40] And E. O. Wilson, because it's a person,
+[39:42] he might write books. We might later
+[39:44] read that book, The Diversity of Life.
+[39:47] So, I will create a link out of that.
+[39:50] Just by placing the two square brackets.
+[39:53] And maybe I would add in his book,
+[39:55] The Diversity of Life.
+[39:57] The Diversity of Life itself will be a
+[39:59] source node eventually. So, I would also
+[40:02] make that into a link.
+[40:03] So, let's first click on The Diversity
+[40:06] of Life
+[40:07] and check that this node is sitting in
+[40:10] our sources folder cuz The Diversity of
+[40:12] Life will eventually be a book.
+[40:14] We can introduce a few properties.
+[40:17] For instance, I could say the type of
+[40:19] this is book. I would then
+[40:21] add maybe another property, which is
+[40:23] authors, and you see how Obsidian
+[40:25] already suggests the two authors that we
+[40:28] have used in this wall. One is Elizabeth
+[40:31] Boggs, who is the author of this
+[40:33] article, and the other one is this
+[40:35] Vandrick paper that we've been working
+[40:37] on. So, now we will add a third author,
+[40:41] which will be E.O. Wilson. And as you
+[40:43] see, Obsidian already knows of the E.O.
+[40:47] Wilson note, even though I haven't
+[40:48] created it yet.
+[40:50] So, I will just link it, and because
+[40:53] that is something that I want maybe to
+[40:56] read in the future, I could add to
+[40:57] myself, "Read it to understand the
+[41:00] origins of the biodiversity subject."
+[41:03] And of course, biodiversity itself is a
+[41:05] topic that we already have, so I can
+[41:07] place it in square brackets to have the
+[41:09] link to biodiversity over here.
+[41:13] So, the next thing is in his book The
+[41:14] Diversity of Life, and we could actually
+[41:17] immediately add a link to this book
+[41:20] because we already have that note.
+[41:22] He describes the biodiversity and so on
+[41:25] and so on.
+[41:26] We tend to think of biodiversity as a
+[41:28] landscape teeming jungles and coral
+[41:30] reefs. It's destruction manifesting as
+[41:33] forest clearance and species extinction.
+[41:36] However, these images don't capture the
+[41:38] full significance of the equilibrium
+[41:40] that Wilson described. Biodiversity is
+[41:43] not just the abundance of life on Earth,
+[41:45] rather it is what maintains the
+[41:47] resiliency and flexibility of the
+[41:49] environment as a whole.
+[41:50] That's an important passage to me as a
+[41:52] researcher. Maybe if I'm studying the
+[41:55] concept of biodiversity, all the rest is
+[41:57] maybe not so important. So, again, I'm
+[41:59] just going to highlight that part
+[42:02] and try to create a note somewhere in my
+[42:05] topic note collection. Here under
+[42:07] biodiversity, we could start collecting
+[42:09] this idea, but even at this point the
+[42:13] note for biodiversity becomes kind of a
+[42:16] of a dump because there is on the one
+[42:18] hand there is a risks of biodiversity
+[42:19] decline, on the other hand there's a
+[42:22] definition, then there's kind of some
+[42:23] sort of effects of biodiversity. So,
+[42:26] instead I'm going to create a new node
+[42:28] impacts of biodiversity
+[42:32] decline and we are just going to copy
+[42:36] all of that stuff that we had here
+[42:37] previously. Let me remove that old
+[42:39] stuff. So, I'm going to copy that into
+[42:41] this new node.
+[42:43] Add link to biodiversity so that we
+[42:46] create this knowledge network.
+[42:48] And we can now finally add this claim.
+[42:52] So, decline
+[42:54] leads to diminished
+[42:56] resilience
+[42:58] and flexibility.
+[43:00] Notice that I'm adding my interpretation
+[43:03] of this because here I'm speaking about
+[43:04] biodiversity decline, while this source
+[43:07] just speaks of biodiversity itself.
+[43:10] That's what I mean by claims that are
+[43:12] interpreted by you into the context of
+[43:15] your knowledge.
+[43:16] From here we of course need a backlink
+[43:19] to all of this stuff. Add a link to this
+[43:23] source.
+[43:25] But instead of just linking to the
+[43:26] entire note, which again will be very
+[43:28] hard to verify, I want to link to that
+[43:30] particular block. Obsidian has that
+[43:33] feature by pressing this carrots key.
+[43:36] And here I can select any single block
+[43:39] that I want from all the blocks that are
+[43:41] in the article. So, I will just add a
+[43:44] link to this block. This adds
+[43:46] descriptive character combination, which
+[43:48] also appears after the block.
+[43:50] But that makes it easy for me to
+[43:53] command hover this and only see the
+[43:55] block and the highlight itself makes it
+[43:57] clear what I'm referring to when I'm
+[44:00] linking to this block. So, it's the same
+[44:02] principle as with the PDF, but now
+[44:04] twisted slightly differently.
+[44:06] And because I don't want the link to
+[44:08] look so ugly, I could just type in the
+[44:11] pipe character and say it's Box 2018.
+[44:15] So, Box 2018 is the name of the author
+[44:19] and Obsidian was smart enough to suggest
+[44:22] this to me because Box 2018 is stored as
+[44:26] an alias for this note. And that's
+[44:28] another cool feature that you can use to
+[44:30] just find things is aliases cuz aliases
+[44:33] help you link here a little bit easier.
+[44:37] Let's continue our reading. The Global
+[44:38] Convention on Biological Diversity
+[44:40] defines its subject as the variability
+[44:42] among living organisms at three
+[44:44] different levels, within species,
+[44:46] between species, and of ecosystems. So,
+[44:49] we already have a note on this. I'm just
+[44:50] going to open this over here
+[44:53] and put it
+[44:54] and say defines
+[44:56] biodiversity
+[44:58] as we can even copy this part over here,
+[45:02] add a quote,
+[45:04] and then put it in
+[45:06] and say
+[45:08] source Box 2018, which will link it over
+[45:12] here.
+[45:13] In recent history, many species have
+[45:15] been reduced to far smaller numbers.
+[45:17] Pre-Columbus, 25 million bison roamed in
+[45:20] the plains of North America, but by the
+[45:22] late 1800s, fewer than 100 remained in
+[45:25] the wild. That's definitely a fact that
+[45:28] might be worth saving. So, let's
+[45:29] highlight this
+[45:31] and see, now we have all these four
+[45:33] links here.
+[45:35] It would be really nice to be able to
+[45:36] switch between them a little bit faster.
+[45:39] So, Obsidian offers the possibility to
+[45:41] stack those tabs. You just click this
+[45:43] icon here and you stack the tabs.
+[45:45] Then, you can just scroll through them
+[45:47] horizontally. Yeah, if you're using a
+[45:49] trackpad or a laptop, that's extremely
+[45:52] convenient because this allows you now
+[45:54] to have one source and like all these
+[45:56] different topic notes stacked on the
+[45:58] side as you take these notes.
+[46:00] Because where would this fact go? It
+[46:04] could go to general biodiversity, it
+[46:05] could go to impacts of biodiversity
+[46:07] decline, to but it kind of needs its own
+[46:11] note. So, maybe examples of biodiversity
+[46:14] declines. So, let's make a new note,
+[46:16] examples of
+[46:18] biodiversity decline.
+[46:20] And then we could say
+[46:23] American bison 25 million goes to 100 in
+[46:29] 1880.
+[46:31] And again, we can
+[46:33] go to Box 2018
+[46:36] and link to this block with the bison.
+[46:39] If I just type in bison, it will give me
+[46:41] all the blocks that contain the word
+[46:42] bison and it's only this one.
+[46:44] So, we'll just add bison.
+[46:46] And now we can always double-check that
+[46:48] particular fact. And so on. So, I think
+[46:50] you get the point that we are slowly
+[46:53] building a network of ideas and that
+[46:55] we're always reading in the same way.
+[46:57] We're highlighting something on the left
+[46:59] and we're adding those notes on the
+[47:00] right.
+[47:01] And by the end of this process, what
+[47:03] you're having is a knowledge network.
+[47:05] So, if you open the graph view here in
+[47:07] Obsidian,
+[47:10] it will show you all the different notes
+[47:12] that we have. Here's our central note of
+[47:14] biodiversity and then all the connected
+[47:16] other notes over here. Now that you have
+[47:19] that, you could add a few groups and one
+[47:21] group could be that the path matches
+[47:24] sources, then it wants to be in red.
+[47:27] And another group could be that the path
+[47:30] matches notes, then we want this to be
+[47:33] in
+[47:34] blue.
+[47:36] So, that helps us distinguish what is a
+[47:39] source and what is a topic note and
+[47:41] helps us show this knowledge network
+[47:43] over time.
+[47:44] That just took us, I don't know, a
+[47:46] couple minutes.
+[47:47] So, let me show you how that looks after
+[47:49] 5 years. Here is my vault again. And if
+[47:52] we just open the graph view, there's
+[47:54] thousands of notes. Maybe not thousands,
+[47:56] but hundreds of notes for sure.
+[47:58] And they're also coded. The green ones
+[47:59] are topics and the blue ones are
+[48:01] sources. So, very similar. And we can
+[48:04] jump into each individual note. We can
+[48:06] see all of the different connections.
+[48:08] So, the graph view in itself is just
+[48:11] purely visually impressive.
+[48:14] But, it's not very useful to navigate
+[48:16] around. It just visualize what you have
+[48:19] actually created as you went and then
+[48:22] you created all these links. Over time,
+[48:24] this knowledge network becomes an
+[48:25] extension of your mind because every
+[48:28] time you take notes, you meditate on the
+[48:30] thinking process and you document what
+[48:33] you have been thinking as you have been
+[48:34] reading all the sources and the
+[48:36] connections you have made. And the
+[48:38] knowledge network is a reflection of
+[48:40] this.
+[48:40] And moreover, jumping into any of these
+[48:42] notes allows you to immediately discover
+[48:45] tons and tons of different other
+[48:47] relevant connections, be it to other
+[48:48] topics or be it to sources.
+[48:51] So, I hope this demo makes sense to you
+[48:53] and you see how powerful over time that
+[48:56] simple note-taking system is and the
+[48:58] severe mindset shift that we need, which
+[49:00] is to take notes on topics.
+[49:05] We set out to create a personal
+[49:07] Wikipedia for our research that would
+[49:10] allow us to write papers faster, find
+[49:12] everything that we have ever read, and
+[49:15] also to generate new research ideas. The
+[49:17] key to achieving this was to create
+[49:19] so-called topic notes consisting of
+[49:22] atomic sentences
+[49:24] which naturally over time became narrow
+[49:27] literature review clusters which are
+[49:29] super easy to find and which you can
+[49:32] update as your knowledge grows on the
+[49:34] topic. And because we took those notes
+[49:37] as claims from other papers using these
+[49:40] small atomic sentences, we could use
+[49:43] them or reuse them to draft our paper
+[49:45] much faster and even have AI help us in
+[49:49] this process. And the last part were
+[49:51] argument notes, where we just put our
+[49:54] own understanding of the subject matter,
+[49:56] our speculation, and so on. This trinity
+[49:58] of source, topic, and argument is what
+[50:01] creates a system that tracks every claim
+[50:04] to its source, allows you to express
+[50:07] yourself, and at the same time grows
+[50:09] with you over years and years and maybe
+[50:11] even decades to come.
+[50:13] In the beginning, I also said that
+[50:14] generating ideas is a side effect of
+[50:17] using that system. So, let me explain
+[50:20] this to you. We start here and explore a
+[50:22] note on fossil fuels, for example. It
+[50:25] links to another concept, which is maybe
+[50:28] climate change. Just reading this and
+[50:30] navigating this climate change notes, we
+[50:32] might be finding that one of the impacts
+[50:35] of climate change on the planet is
+[50:37] melting ice sheets. That's another topic
+[50:40] note. And this note is then again maybe
+[50:42] linked to your favorite subject,
+[50:44] penguins. So, a penguin note in itself
+[50:46] might contain even a reference to a
+[50:48] paper that you read just for fun a
+[50:50] couple of years back about declining
+[50:52] penguin populations in Antarctica.
+[50:55] What you did here is actually not
+[50:56] trivial because you synthesized a
+[50:59] connection between declining penguin
+[51:01] populations and the newest fossil fuel
+[51:04] emission reports. You can now consider
+[51:06] creating a new idea or question note and
+[51:09] ask yourself, "How are penguin
+[51:12] populations impacted by the new fossil
+[51:15] fuel emission projections?" Or something
+[51:17] like that.
+[51:18] There are a myriad of tools that can
+[51:21] help you find related papers to these
+[51:23] two and get you started on the
+[51:24] literature review.
+[51:26] So, the idea itself was generated
+[51:28] actually by just walking this knowledge
+[51:30] graph. We didn't do some sort of idea
+[51:33] generation ritual or brainstorming. It
+[51:35] just happened by navigating the network.
+[51:39] And that is why the idea generation in
+[51:42] this note-taking system is a side
+[51:44] product of a well-organized
+[51:47] structure. I see it a little bit like a
+[51:49] garden. Your notes are plants. You sow
+[51:52] them, you create the soil for them, you
+[51:55] link them, you curate them in a certain
+[51:57] way. But from there, you just have to
+[51:59] wait. Yeah, and let your knowledge
+[52:01] network grow over time.
+[52:04] If you did everything right, then the
+[52:06] harvesting part, the idea generation,
+[52:09] the paper writing, that's actually the
+[52:10] fun part. For most people, it's actually
+[52:13] exactly the opposite because they are,
+[52:15] so to speak, hunters of information.
+[52:17] Whenever they get hungry and they have
+[52:19] to write a paper, then they go hunt for
+[52:22] new ideas, they go hunt for how to write
+[52:24] all of that, and that takes a lot of
+[52:26] effort because you have to find all the
+[52:28] papers again, try to upload all of that
+[52:30] into your mind, and then get to the
+[52:32] writing part. We are farmers of
+[52:35] knowledge. We planted this knowledge
+[52:37] maybe years ago into the soil of the
+[52:40] knowledge network. And when the time
+[52:42] came to write a paper, all we needed to
+[52:44] do is pluck different notes and create a
+[52:48] paper out of it.
+[52:49] So, the apple was growing there on the
+[52:51] tree. All we had to do is grab and bite
+[52:54] it. But keep in mind that once you have
+[52:56] eaten your first apple, you're never
+[52:58] going back to this pen and paper notes
+[53:00] and PDF highlights. Digital note-taking
+[53:02] is literally a one-way street.
+[53:05] So, guys, this video got astonishingly
+[53:08] long. I'm really glad you stuck around
+[53:09] for all of the duration. So, please post
+[53:12] your questions and comments below, and
+[53:14] I'm really glad that to answer them or
+[53:16] guide you to one of the blog posts that
+[53:18] I've written in the last couple years.
+[53:21] And if you want to learn more, then
+[53:22] please sign up to the effortless
+[53:24] academic newsletter. I will send you a
+[53:26] free 21-day course to walk you through
+[53:29] setting up the system with all its many
+[53:31] components and also add a few more
+[53:33] things I didn't have time to talk about,
+[53:36] like project management, mind mapping,
+[53:38] the different plugins, and so on.
+[53:40] So, thank you so much for watching, and
+[53:42] I hope you make your notes work for you.
