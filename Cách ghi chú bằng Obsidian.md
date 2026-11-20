@@ -1,14 +1,13 @@
 ---
 created: 2026-11-11 09:34
 updated: 2026-11-11 09:34
-type: source
+type: note
 domain: manual
 cluster: obsidian
 status: seed
 tags:
-  - unclassified
 aliases: []
-related: "[[Welcome]]"
+related:
 ---
 
 # Cách ghi chú bằng Obsidian

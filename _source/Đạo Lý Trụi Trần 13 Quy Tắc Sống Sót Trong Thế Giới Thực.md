@@ -3,9 +3,11 @@ created: 2026-11-11 13:20
 updated: 2026-11-11 13:20
 type: source
 domain: philosophical
-cluster: unclassified
+cluster: finance
 status: seed
 tags:
+  - philosophical
+  - finance
 aliases: []
 related:
 ---

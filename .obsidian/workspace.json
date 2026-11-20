@@ -4,17 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "fad5c7e2de4b7d0c",
+        "id": "237d23f4d8621c8c",
         "type": "tabs",
         "children": [
           {
-            "id": "07c1a85f83c97fc7",
+            "id": "5df978f94a510ff8",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Spec-Driven Development Guide.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Spec-Driven Development Guide"
+            }
+          },
+          {
+            "id": "2d804686e6760adf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spec-Driven Development Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spec-Driven Development Guide"
             }
           }
         ]
@@ -79,7 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 246.83334350585938
+    "width": 316.8333435058594
   },
   "right": {
     "id": "dd612cdb38bf051f",
@@ -196,38 +214,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "07c1a85f83c97fc7",
+  "active": "5df978f94a510ff8",
   "lastOpenFiles": [
-    "create a link.md",
-    "_system/templates/default.md",
-    "_support/Signature.md",
-    "Welcome.md",
-    "_source/AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
-    "Trình tự lắp ráp - sản xuất tự động.md",
+    "Spec-Driven Development Guide v2.md",
     "Spec-Driven Development.md",
+    "_source/Spec-Driven Development Guide v2.md",
+    "_source/Không được xác nhận 364326.crdownload",
+    "Spec-Driven Development Guide.md",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/myrag/docs/tests/UT-DESIGN-EMAIL-SEARCH-001.md",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/myrag/docs/tests/IT-DESIGN-EMAIL-SEARCH-001.md",
     "AGENTS.md",
+    "Trình tự lắp ráp - sản xuất tự động.md",
+    "Cách ghi chú bằng Obsidian.md",
+    "create a link.md",
+    "deeflect.md",
+    "_source/IndexedDB-Toan-Tap.md",
+    "_source/Structured-Clone-Algorithm.md",
+    "Structured-Clone-Algorithm.md",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/thema/Documents/REQ/REQ-MASTER-SPECIFICATION.md",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/thema/Documents/ADR/ADR-MASTER-UNIFIED-ARCHITECTURE.md",
+    "Thuật toán Structured Clone.md",
+    "_source/Không được xác nhận 721157.crdownload",
+    "_source/Không được xác nhận 471751.crdownload",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/myrag/docs/user-manual.md",
+    "file://wsl.localhost/Ubuntu/home/hoang/Demo/thema/Documents/REQ/REQ-Index.md",
+    "_source/Khoảng tin cậy của tỷ lệ nhị thức – Wikipedia --- Binomial proportion confidence interval - Wikipedia.pdf",
+    "_source/Binomial proportion confidence interval.md",
+    "_support/Signature.md",
     "_source/Đạo Lý Trụi Trần 13 Quy Tắc Sống Sót Trong Thế Giới Thực.md",
-    "[create a link]().md",
-    "Base.base",
-    "_source/AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
-    "_source/Cách ghi chú bằng Obsidian.md",
     "_source/gRPC so với REST – Sự khác biệt giữa các thiết kế ứng dụng.md",
-    "_source/I replaced my entire stack with Postgres.md",
-    "_source/Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
-    "_source/Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
-    "_source/Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
-    "_source/The New Context Switching Problem at Work _ HackerNoon.md",
     "_source/TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
-    "Untitled.md",
-    "_support.md",
+    "_source/The New Context Switching Problem at Work _ HackerNoon.md",
+    "_source/Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
+    "_support/signature.html",
+    "Base.base",
     "_support/Obsidian_Note_PhD.txt",
     "_support",
     "_source",
-    "deeflect.md",
-    "file:D:/projects/PDF_OCR_TOOL/ARCHITECTURE.md",
-    "test.md",
-    "_system/templates/New Text Document.txt",
-    "_system/templates",
-    "_system"
+    "_system/templates/New Text Document.txt"
   ]
 }

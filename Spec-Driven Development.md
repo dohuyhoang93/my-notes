@@ -2,8 +2,8 @@
 created: 2026-11-09
 updated: 2026-11-09
 type: argument
-domain: code
-cluster: unclassified
+domain: programming
+cluster: PM
 status: seed
 tags:
   - AI
@@ -36,21 +36,22 @@ Từ bài học trong dự án Theus. Tác nhân Gemini/Claude tự xây dựng 
 
 -> Tham khảo: Tôi đề xuất cấu trúc mỗi Test Case như sau:
 
-| Trường         | Nội dung bắt buộc                              |
-| -------------- | ---------------------------------------------- |
-| Test ID        | Mã định danh duy nhất                          |
-| Requirement ID | Yêu cầu nguồn                                  |
-| ADR ID         | Quyết định thiết kế liên quan                  |
-| Feature ID     | Tính năng được kiểm thử                        |
-| Scenario Class | Happy / Related / Edge / Conflict              |
-| Preconditions  | Điều kiện trước khi kiểm thử                   |
-| Input          | Dữ liệu đầu vào cụ thể                         |
-| Target         | Hàm, module hoặc API thực sự được kiểm tra     |
-| Expected       | Kết quả mong đợi có thể đo lường               |
-| Actual         | Kết quả thực tế                                |
-| Assertion      | Điều kiện so sánh Expected và Actual           |
-| Evidence       | Log, giá trị, trạng thái hoặc kết quả thực thi |
-| Test Status    | Pass / Fail / Blocked / Invalid                |
+| Trường             | Nội dung bắt buộc                               |
+| ------------------ | ----------------------------------------------- |
+| Test ID            | Mã định danh duy nhất                           |
+| Requirement ID     | Yêu cầu nguồn                                   |
+| ADR ID             | Quyết định thiết kế liên quan                   |
+| Feature ID         | Tính năng được kiểm thử                         |
+| Scenario Class     | Happy / Related / Edge / Conflict               |
+| Preconditions      | Điều kiện trước khi kiểm thử                    |
+| Input              | Dữ liệu đầu vào cụ thể                          |
+| Target             | Hàm, module hoặc API thực sự được kiểm tra      |
+| Expected           | Kết quả mong đợi có thể đo lường                |
+| Actual             | Kết quả thực tế                                 |
+| Assertion          | Điều kiện so sánh Expected và Actual            |
+| Evidence           | Log, giá trị, trạng thái hoặc kết quả thực thi  |
+| Test Status        | Pass / Fail / Blocked / Invalid                 |
+| Implemetation File | Trỏ đến file mã nguồn chứa case test + hàm test |
 ```yaml
 test_id: TX-ROLLBACK-EDGE-003
 
