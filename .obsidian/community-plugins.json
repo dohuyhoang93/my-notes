@@ -1,4 +1,6 @@
 [
   "editing-toolbar",
-  "regex-replace"
+  "regex-replace",
+  "templater-obsidian",
+  "dataview"
 ]

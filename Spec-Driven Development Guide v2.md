@@ -12,6 +12,7 @@ tags:
   - vibecoding
 aliases: []
 related:
+  - "[[Spec-Driven Development]]"
 ---
 
 # Spec-Driven Development Guide
