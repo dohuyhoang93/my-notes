@@ -1,17 +1,19 @@
 ---
-created: 2026-11-04
-updated: 2026-11-04
-type:
-domain: code
-cluster: personal
-status: seed
-tags:
-  - signature
-  - html
-aliases:
-  - chữ ký email
-related: "[[Welcome]]"
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type": "schema:schema:ScholarlyArticle"
+identifier: "20261209$(converted.toString().padStart(6, '0'))"
+name: "_support/Signature"
+description: ["YELLOW ``` <table cellpadding=\"0" cellspacing="0" border="0" style="font-family: 'Segoe UI', Calibri, Arial, sans-serif; background: #0a2f1f; color: #d1d5db; border-radius: 10px; border-left: 5px solid #00ff88; box-shadow: 0 0 15px rgba(0, 255, 136, 0.25); max-width: 520px; border-collapse: separate"]  
+genre: "Corporate Governance"
+inLanguage: "vi"
+status: "growing"
+dateCreated: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-09T00:00:00+07:00"
+inScheme: "Corporate Governance"
 ---
+
 
 # Chữ ký email cá nhân dạng html
 

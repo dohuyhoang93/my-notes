@@ -10,9 +10,15 @@ aliases:
   - Sanderson Laws of Magic & Gödel
   - Phép thuật Sanderson và Bất toàn Gödel
 created: 2026-12-07
+updated: 2026-12-09
+status: archived
 related:
   - "[[Định lý bất toàn - Godel]]"
+  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
 ---
+
+> [!warning] Bản rút gọn — đã được mở rộng
+> Đây là bản tóm tắt đầu tiên của luận điểm "hệ thống phép thuật là hệ hình thức". Bản **đầy đủ và chuẩn** là [[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]] (10 mục, có phần phản biện giới hạn của phép liên hệ). Giữ file này như bản tóm tắt nhanh; **không mở rộng thêm ở đây**.
 
 # Brandon Sanderson & Luật Phép thuật dưới góc nhìn Định lý Bất toàn của Gödel
 

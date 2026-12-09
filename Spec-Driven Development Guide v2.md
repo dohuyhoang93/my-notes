@@ -1,19 +1,36 @@
 ---
-created: 2026-11-09
-updated: 2026-11-09
-type: argument
-domain: programming
-cluster: PM
-status: seed
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261209000001"
+name: "Spec-Driven Development Guide v2"
+skos:prefLabel: "Spec-Driven Development Guide v2"
+skos:definition: "Spec-Driven Development Guide v2 - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
+skos:inScheme: "Artificial Intelligence & LLM"
+canonical: true
+status: "evergreen"
+dateCreated: "2026-11-09T00:00:00+07:00"
+dateModified: "2026-12-09T14:00:00+07:00"
 tags:
   - AI
   - LLM
   - programming
-  - vibecoding
-aliases: []
+  - software
+  - SDD
+aliases:
+  - Spec-Driven Development v3
 related:
   - "[[Spec-Driven Development]]"
+  - "[[Spec-Driven Development Guide v2]]"
+  - "[[Spec-Driven Development RFC]]"
 ---
+
+
+> [!warning] Phiên bản 2 — đã được thay thế
+> Bản này là quy chuẩn lấy **tài liệu làm trung tâm** (REQ → ADR → SFMECA → SPEC → Implement → Test → Verify, có gate phê duyệt). Nó đã được thay thế bởi **[[Spec-Driven Development Guide v3]]**, bản chuyển trọng tâm sang **process có kiểm soát + review độc lập + bằng chứng truy nguyên**. Giữ file để đối chiếu sự tiến hóa của quy trình; **không cập nhật thêm**.
 
 # Spec-Driven Development Guide
 

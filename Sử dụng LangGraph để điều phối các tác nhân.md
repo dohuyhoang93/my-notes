@@ -1,32 +1,19 @@
 ---
-created: 2026-12-03
-updated: 2026-12-03
-type: argument
-domain: ai-engineering
-cluster: multi-agent-orchestration
-status: seed
-tags:
-  - langgraph
-  - langchain
-  - multi-agent
-  - agent-orchestration
-  - human-in-the-loop
-  - cli-agents
-  - opencode
-  - antigravity
-  - commandcode
-  - n8n
-  - paul-elder
-  - critical-thinking
-  - project-state
-  - handoff
-aliases:
-  - LangGraph cho điều phối 16 tác nhân CLI
-  - Báo cáo đánh giá LangGraph trong kiến trúc 7 reviewer - 1 scribe - 8 executor
-  - Multi-agent orchestration with LangGraph
-related:
-  - "[[Spec-Driven Development Guide v3]]"
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type": "schema:TechArticle"
+identifier: "20261209$(converted.toString().padStart(6, '0'))"
+name: "Sử dụng LangGraph để điều phối các tác nhân"
+description: ["Báo cáo này phân tích tính phù hợp của **LangGraph** — thành phần điều phối agent thuộc hệ sinh thái LangChain — cho một kiến trúc gồm 16 tác nhân CLI: - 7 tác nhân **OpenCode CLI** đóng vai trò reviewer độc lập. - 1 tác nhân **CommandCode CLI** đóng vai trò user-gate scribe, tiếp nhận, trình bày và"]  
+genre: "Artificial Intelligence & LLM"
+inLanguage: "vi"
+status: "growing"
+dateCreated: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-09T00:00:00+07:00"
+inScheme: "Artificial Intelligence & LLM"
 ---
+
 
 # Sử dụng LangGraph để điều phối các tác nhân theo mô hình 7 reviewer, 1 user-gate scribe và 8 executor
 

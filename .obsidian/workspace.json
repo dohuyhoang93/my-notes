@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2a217366f949c079",
+        "id": "cf256b2c2445dfae",
         "type": "tabs",
         "children": [
           {
-            "id": "4cd447e1b1500bc7",
+            "id": "1f33d119b613e601",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rủi ro ảo giác AI.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Rủi ro ảo giác AI"
+              "title": "New tab"
             }
           }
         ]
@@ -199,43 +195,43 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "4cd447e1b1500bc7",
+  "active": "1f33d119b613e601",
   "lastOpenFiles": [
-    "Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder.md",
-    "00 - Knowledge Dashboard.md",
-    "Spec-Driven Development Guide v2.md",
-    "Spec-Driven Development.md",
-    "Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa.md",
-    "PFMECA - RPN - APN.md",
-    "Why Agentic Systems Need Ontologies.md",
-    "_source/Why Agentic Systems Need Ontologies.md",
-    "_support/why AI need ontology.txt",
-    "Clippings/Why Agentic Systems Need Ontologies.md",
-    "Why Agentic Systems Need Ontologies.md.crdownload",
-    "Clippings/Why Agentic Systems Need Ontologies 1.md",
-    "Clippings/Why Agentic Systems Need Ontologies 2.md",
-    "Clippings",
-    "So sánh tư duy hệ thống.md",
-    "Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS.md",
     "Đồ thị tri thức.md",
-    "Mô hình ngôn ngữ lớn.md",
-    "Trình tự lắp ráp - sản xuất tự động.md",
-    "Trí tuệ nhân tạo.md",
-    "Triết học.md",
-    "Sử dụng LangGraph để điều phối các tác nhân.md",
-    "Spec-Driven Development RFC.md",
-    "Spec-Driven Development Guide v3.md",
-    "Rủi ro ảo giác AI.md",
-    "Định lý bất toàn - Godel.md",
-    "Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa.md",
-    "Cách khai thác bộ từ vựng Schema.org hiệu quả.md",
-    "Cách ghi chú bằng Obsidian.md",
+    "PFMECA.md",
+    "PFMECA - RPN - APN.md",
+    "Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel.md",
+    "Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS.md",
+    "GraphRAG.md",
+    "Động lực học hệ thống.md",
+    "_source/AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
+    "_source/AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
+    "_source/TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
+    "_source/The New Context Switching Problem at Work _ HackerNoon.md",
+    "_source/Structured-Clone-Algorithm.md",
+    "_source/Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
+    "_source/Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
+    "_source/Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
+    "_source/Khoảng tin cậy của tỷ lệ nhị thức – Wikipedia --- Binomial proportion confidence interval - Wikipedia.pdf",
+    "_source/IndexedDB-Toan-Tap.md",
+    "_source/I replaced my entire stack with Postgres.md",
+    "_source/Đạo Lý Trụi Trần 13 Quy Tắc Sống Sót Trong Thế Giới Thực.md",
+    "_system/templates/Schema-SKOS-Templater.md",
+    "_system/templates/default.md",
+    "_system/templates/schema-skos-concept.md",
+    "_system/templates/schema-skos-note.md",
+    "_system/templates/SchemaOrg-Templater.md",
+    "Clippings/Why Agentic Systems Need Ontologies.md",
+    "12 điểm đòn bẩy của Donella Meadows.md",
+    "00 - Knowledge Dashboard.md",
+    "_tmp_33568_0a6e5b54",
+    "_support/why AI need ontology.txt",
+    "Why Agentic Systems Need Ontologies.md.crdownload",
+    "Clippings",
     "Tư duy hệ thống",
     "dinh-ly-bat-toan-godel.md.crdownload",
     "Spec-Driven Development Guide v3.md.crdownload",
     "Untitled",
-    "_source/Không được xác nhận 364326.crdownload",
-    "_source/Không được xác nhận 721157.crdownload",
-    "_source/Không được xác nhận 471751.crdownload"
+    "_source/Không được xác nhận 364326.crdownload"
   ]
 }

@@ -1,0 +1,45 @@
+---
+"@context":
+  schema: https://schema.org
+  skos: http://w3.org
+"@type":
+  - schema:DefinedTerm
+  - skos:Concept
+identifier: "2026120915005"
+name: Lean
+skos:prefLabel: Lean
+skos:altLabel:
+  - The Lean Movement
+skos:definition: Definition of Lean in the context of knowledge management and Industrial Automation & Lean.
+skos:inScheme: Industrial Automation & Lean
+skos:broader:
+  - "[[Tư duy hệ thống]]"
+skos:related:
+  - "[[12 điểm đòn bẩy của Donella Meadows]]"
+  - "[[PFMECA]]"
+  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động화]]"
+dateCreated: 2026-12-09T14:52:38+07:00
+dateModified: 2026-12-09T14:52:38+07:00
+inLanguage: vi
+keywords:
+  - lean
+  - manufacturing
+  - waste-reduction
+  - continuous-improvement
+source: https://vi.wikipedia.org/wiki/Lean_manufacturing
+creativeWorkStatus: growing
+---
+
+# Lean
+
+## Ghi nguồn
+
+- **Wikipedia:** [Lean manufacturing](https://vi.wikipedia.org/wiki/Lean_manufacturing) – Tổng quan phương pháp tinh gọn.
+- **Nguồn chính:** Lean.org – [What is Lean?](https://lean.org/what-is-lean/) – Nguyên tác từ Toyota Production System.
+- **Kết nối trong vault:** [[Tư duy hệ thống]] (khung lý luận), [[PFMECA]] (phân tích rủi ro), Quy trình tối ưu hóa dây chuyền (ứng dụng thực tế).
+
+## Tổng quan
+
+Lean là phương pháp quản trị sản xuất tập trung vào việc **tinh gọn lãng phí** (muda) và tạo giá trị tối đa cho khách hàng. Nguyên lý cốt lõi bao gồm: xóa bỏ lãng phí, tạo giá trị từ góc nhìn khách hàng, cải tiến liên tục (Kaizen), và tôn trọng con người.
+
+<!-- Tự động trích từ Wikipedia và Lean.org -->

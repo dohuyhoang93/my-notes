@@ -1,17 +1,36 @@
 ---
-created: 2026-12-01 23:37
-updated: 2026-12-01 23:37
-type: argument
-domain: programming
-cluster: PM
-status: seed
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261209000002"
+name: "Spec-Driven Development RFC"
+skos:prefLabel: "Spec-Driven Development RFC"
+skos:definition: "Spec-Driven Development RFC - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
+skos:inScheme: "Artificial Intelligence & LLM"
+canonical: true
+status: "evergreen"
+dateCreated: "2026-11-09T00:00:00+07:00"
+dateModified: "2026-12-09T14:00:00+07:00"
 tags:
   - AI
+  - LLM
   - programming
   - software
-aliases: []
-related: "[[Spec-Driven Development Guide v2]]"
+  - SDD
+aliases:
+  - Spec-Driven Development v3
+related:
+  - "[[Spec-Driven Development]]"
+  - "[[Spec-Driven Development Guide v2]]"
+  - "[[Spec-Driven Development RFC]]"
 ---
+
+
+> [!warning] RFC — đã được hợp nhất
+> Đây là bản đề xuất cải tiến SDD v2 theo hướng **công đoạn hóa thành process** (lấy cảm hứng từ dây chuyền sản xuất): process → review độc lập → gate. Toàn bộ nội dung đã được hợp nhất vào **[[Spec-Driven Development Guide v3]]** (xem mục 0–2 của v3). Giữ file để truy vết nguồn gốc đề xuất; **không cập nhật thêm**.
 
 # Spec-Driven Development RFC
 

@@ -1,21 +1,26 @@
 ---
-created: 2026-11-11 09:34
-updated: 2026-11-11 09:34
-type: note
-domain: manual
-cluster: obsidian
-status: seed
-tags:
-aliases: []
-related:
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type": "schema:HowTo"
+identifier: "20261209$(converted.toString().padStart(6, '0'))"
+name: "Cách ghi chú bằng Obsidian"
+description: ["Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2pRdpt7kpXP Transcript: [[_support/Obsidian_Note_PhD.txt]]  Video trình bày một hệ thống ghi chú nghiên cứu trong Obsidian, được xây dựng theo mô hình “Wikipedia cá nhân”: tổ chức tri thức theo **chủ đề**, liên kết các ý tưởng với nhau và "]  
+genre: "Cognitive Science & Thinking"
+inLanguage: "vi"
+status: "growing"
+dateCreated: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-09T00:00:00+07:00"
+inScheme: "Cognitive Science & Thinking"
 ---
+
 
 # Cách ghi chú bằng Obsidian
 
 ## Overview
 
 Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2pRdpt7kpXP
-Transcript: [[Obsidian_Note_PhD.txt]]
+Transcript: [[_support/Obsidian_Note_PhD.txt]]
 ## Content
 Video trình bày một hệ thống ghi chú nghiên cứu trong Obsidian, được xây dựng theo mô hình “Wikipedia cá nhân”: tổ chức tri thức theo **chủ đề**, liên kết các ý tưởng với nhau và truy vết mọi tuyên bố về nguồn gốc. Mục tiêu không phải ghi chú từng bài báo, mà tạo một kho tri thức có thể tái sử dụng để viết bài, tổng quan tài liệu và sinh ý tưởng nghiên cứu. 
 

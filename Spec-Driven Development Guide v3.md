@@ -1,11 +1,19 @@
 ---
-created: 2026-11-09
-updated: 2026-12-02
-type: argument
-domain: programming
-cluster: PM
-status: seed
-version: 3.0.0
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261209000000"
+name: "Spec-Driven Development Guide v3"
+skos:prefLabel: "Spec-Driven Development Guide v3"
+skos:definition: "Spec-Driven Development Guide v3 - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
+skos:inScheme: "Artificial Intelligence & LLM"
+canonical: true
+status: "evergreen"
+dateCreated: "2026-11-09T00:00:00+07:00"
+dateModified: "2026-12-09T14:00:00+07:00"
 tags:
   - AI
   - LLM
@@ -15,9 +23,14 @@ tags:
 aliases:
   - Spec-Driven Development v3
 related:
-  - "[[Spec-Driven Development RFC]]"
+  - "[[Spec-Driven Development]]"
   - "[[Spec-Driven Development Guide v2]]"
+  - "[[Spec-Driven Development RFC]]"
 ---
+
+
+> [!success] BẢN CHUẨN HIỆN HÀNH (canonical)
+> SDD v3 là phiên bản duy nhất còn hiệu lực. Nó hợp nhất nội dung của **[[Spec-Driven Development]]** (v1), **[[Spec-Driven Development Guide v2]]** và **[[Spec-Driven Development RFC]]**; cả ba bản trước đã chuyển sang `status: archived`. Mọi thay đổi quy trình mới phải sửa tại đây, không sửa ở bản cũ.
 
 # Spec-Driven Development Guide v3
 

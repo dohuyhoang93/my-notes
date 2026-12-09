@@ -1,29 +1,41 @@
 ---
-created: 2026-12-07
-updated: 2026-12-07
-type: concept
-domain: mathematics
-cluster: mathematical-logic
-status: seed
-tags:
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261207120000"
+name: "Định lý bất toàn Gödel"
+skos:prefLabel: "Định lý bất toàn Gödel"
+skos:altLabel:
+  - "Định lý bất toàn - Godel"
+  - "Định lý Gödel"
+  - "Gödel's Incompleteness Theorems"
+skos:definition: "Hai định lý của Kurt Gödel (1931): (1) mọi hệ hình thức nhất quán, tiên đề hóa hiệu quả và đủ mạnh để biểu diễn số học cơ bản đều chứa mệnh đề đúng nhưng không chứng minh được cũng không bác bỏ được bên trong hệ; (2) hệ như vậy không thể chứng minh tính nhất quán của chính nó bằng phương tiện hình thức hóa trong hệ."
+skos:inScheme: "Mathematics"
+skos:broader:
+  - "[[Logic toán học]]"
+skos:narrower: []
+skos:related:
+  - "[[Hệ tiên đề hình thức]]"
+  - "[[Hệ thống hình thức]]"
+  - "[[Số học Peano]]"
+  - "[[Nhận thức luận]]"
+  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
+dateCreated: "2026-12-07T00:00:00+07:00"
+dateModified: "2026-12-09T15:10:00+07:00"
+inLanguage: "vi"
+keywords:
   - mathematics
   - logic
-  - mathematical-logic
-  - foundations-of-mathematics
   - incompleteness
   - kurt-godel
 aliases:
   - Định lý Gödel
   - Định lý bất toàn Gödel
   - Gödel's incompleteness theorems
-related:
-  - "[[Logic toán học]]"
-  - "[[Số học Peano]]"
-  - "[[Lý thuyết chứng minh]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Bài toán Entscheidungsproblem]]"
-  - "[[Định lý bất định Turing]]"
-  - "[[Định lý Tarski về tính bất khả định nghĩa của chân lý]]"
+creativeWorkStatus: "growing"
 ---
 
 # Định lý bất toàn Gödel (Gödel's Incompleteness Theorems)
@@ -408,4 +420,6 @@ Khi sử dụng định lý trong toán học, khoa học máy tính hoặc tri�
 ## Ghi chú biên tập
 
 - Ghi chú này trình bày định lý theo hướng khái niệm và cấu trúc chứng minh, không thay thế một chứng minh hình thức đầy đủ trong PA hoặc một hệ tiên đề cụ thể.
-- Khi phát triển ghi chú thành tài liệu chuyên sâu, nên tách riêng các trang về `[[Số Gödel]]`, `[[Bổ đề đường chéo]]`, `[[Số học Robinson]]`, `[[Nhất quán omega]]`, `[[Định lý Rosser]]` và `[[Điều kiện suy diễn Hilbert–Bernays–Löb]]`.
+- Khi phát triển ghi chú thành tài liệu chuyên sâu, nên tách riêng các trang về `Số Gödel`, `Bổ đề đường chéo`, `Số học Robinson`, `Nhất quán omega`, `Định lý Rosser` và `Điều kiện suy diễn Hilbert–Bernays–Löb`.
+- Các khái niệm nền nên có note Lớp 1 riêng khi cần dùng lại: **Lý thuyết chứng minh**, **Bài toán Entscheidungsproblem**, **Định lý bất định Turing**, **Định lý Tarski về tính bất khả định nghĩa của chân lý** (hiện chưa có note; theo dõi ở `AGENTS.md §12`).
+- Bốn khái niệm nền tảng đã có note: [[Logic toán học]], [[Hệ tiên đề hình thức]], [[Hệ thống hình thức]], [[Số học Peano]].

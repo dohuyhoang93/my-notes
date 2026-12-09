@@ -1,17 +1,21 @@
 ---
-created: 2026-12-04 13:59
-updated: 2026-12-04 13:59
-type: note
-domain: manufacturing
-cluster: analytic
-status: seed
-tags:
-  - PFMECA
-  - manufacturing
-  - analytic
-aliases: []
-related:
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type": "schema:HowTo"
+identifier: "20261209000011"
+name: "PFMECA - RPN - APN"
+description: "Hướng dẫn phân biệt AP với RPN Cách dễ hiểu nhất"
+genre: "Industrial Automation & Lean"
+inLanguage: "vi"
+status: "growing"
+dateCreated: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-09T00:00:00+07:00"
+inScheme: "Industrial Automation & Lean"
+
+source: "https://vi.wikipedia.org/wiki/PFMEA"
 ---
+
 
 # PFMECA - RPN - APN
 

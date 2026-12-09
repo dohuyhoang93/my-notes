@@ -4,27 +4,36 @@
   skos: http://w3.org
 "@type": schema:HowTo
 identifier: "20261208145401"
-name: Untitled
-alternateName: []
+name: "Cách khai thác bộ từ vựng Schema.org hiệu quả"
+alternateName:
+  - "Schema.org vocabulary workflow"
 genre: Data Analytics & Thinking Tools
 about:
-  - Cách hiệu quả để sử dụng bộ từng vựng của Schema.org
+  - "Schema.org"
+  - "Quản trị từ vựng cho Obsidian"
 isPartOf: []
-mentions: []
+mentions:
+  - "[[Bản thể học]]"
+  - "[[Mô hình ngôn ngữ lớn]]"
+  - "[[Đồ thị tri thức]]"
 dateCreated: 2026-12-08T14:54:01+07:00
-dateModified: 2026-12-08T14:54:01+07:00
+dateModified: 2026-12-09T14:30:00+07:00
 inLanguage: vi
 keywords:
+  - schema.org
+  - vocabulary
+  - knowledge graph
+  - ontology
   - data-tools
 creativeWorkStatus: seed
 related:
   - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
 ---
 
-# Untitled
+# Cách khai thác bộ từ vựng Schema.org hiệu quả
 
 ## Overview
-
+Ghi chú thực hành trả lời hai câu hỏi: **tra cứu `@type`/`properties` của Schema.org nhanh nhất bằng cách nào khi làm việc với LLM**, và **chọn từ vựng thế nào để vault Obsidian không phình to mà vẫn đủ ngữ nghĩa**. Kết luận: nạp file `schemaorg-current-https.jsonld` vào ngữ cảnh thay vì tra thủ công, ưu tiên lớp tổng quát, và dùng `about`/`mentions`/`isPartOf` làm xương sống của đồ thị tri thức.
 
 ## Content
 #### Khai thác file JSON-LD toàn bộ từ vựng để tự động hóa
@@ -53,10 +62,10 @@ Nếu bạn chia sẻ **2–3 chủ đề hoặc luồng công việc cụ thể
 >   "@context": "https://schema.org",
 >   "@type": "HowTo",
 >   "@id": "urn:obsidian:note:20261208145401",
->   "name": "Untitled",
+>   "name": "Cách khai thác bộ từ vựng Schema.org hiệu quả",
 >   "genre": "Data Analytics & Thinking Tools",
->   "about": "Cách hiệu quả để sử dụng bộ từng vựng của Schema.org",
+>   "about": ["Schema.org", "Quản trị từ vựng cho Obsidian"],
 >   "dateCreated": "2026-12-08T14:54:01+07:00",
->   "dateModified": "2026-12-08T14:54:01+07:00"
+>   "dateModified": "2026-12-09T14:30:00+07:00"
 > }
 > ```

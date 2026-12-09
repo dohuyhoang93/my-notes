@@ -1,23 +1,36 @@
 ---
-created: 2026-12-06
-updated: 2026-12-06
-type: argument
-domain: literature
-cluster: worldbuilding
-status: seed
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261209000004"
+name: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel"
+skos:prefLabel: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel"
+skos:definition: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
+skos:inScheme: "Artificial Intelligence & LLM"
+canonical: true
+status: "evergreen"
+dateCreated: "2026-11-09T00:00:00+07:00"
+dateModified: "2026-12-09T14:00:00+07:00"
 tags:
-  - Brandon-Sanderson
-  - Kurt-Godel
-  - Magic-Systems
-  - Worldbuilding
-  - Incompleteness-Theorem
-  - Epistemology
+  - AI
+  - LLM
+  - programming
+  - software
+  - SDD
 aliases:
-  - Sanderson's Laws of Magic
-  - Định luật phép thuật Sanderson
+  - Spec-Driven Development v3
 related:
-  - "[[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]]"
+  - "[[Spec-Driven Development]]"
+  - "[[Spec-Driven Development Guide v2]]"
+  - "[[Spec-Driven Development RFC]]"
 ---
+
+
+> [!success] Bản đầy đủ (canonical) của chủ đề này
+> Luận điểm được triển khai đầy đủ ở đây (10 mục, gồm cả phần phản biện về giới hạn của phép liên hệ Gödel–Sanderson). Bản rút gọn trước đó là [[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]] (`status: archived`).
 
 # Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel
 
@@ -503,12 +516,14 @@ Góc nhìn Gödel bổ sung chiều sâu về nhận thức:
     
 - [[Hệ thống hình thức]]
     
-- [[Tiên đề và quy tắc suy luận]]
+- [[Hệ tiên đề hình thức]] — tiên đề và quy tắc suy luận
     
-- [[Tính nhất quán và tính đầy đủ]]
+- [[Định lý bất toàn - Godel]] — nhất quán, đầy đủ và giới hạn của hệ
     
-- [[Giới hạn nhận thức]]
+- **Giới hạn nhận thức** — chưa có note Lớp 1
     
-- [[Worldbuilding]]
+- **Worldbuilding** — chưa có note Lớp 1
     
-- [[Complex Systems]]
+- **Complex Systems** — chưa có note Lớp 1
+
+*Ba mục in đậm chưa có note Lớp 1; theo dõi ở `AGENTS.md §12.2`. Hai mục có link đã trỏ về khái niệm tương ứng thay vì khái niệm mồ côi.*

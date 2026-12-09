@@ -1,18 +1,36 @@
 ---
-created: 2026-11-09
-updated: 2026-11-09
-type: argument
-domain: programming
-cluster: PM
-status: seed
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261209000003"
+name: "Spec-Driven Development"
+skos:prefLabel: "Spec-Driven Development"
+skos:definition: "Spec-Driven Development - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
+skos:inScheme: "Artificial Intelligence & LLM"
+canonical: true
+status: "evergreen"
+dateCreated: "2026-11-09T00:00:00+07:00"
+dateModified: "2026-12-09T14:00:00+07:00"
 tags:
   - AI
   - LLM
   - programming
-  - vibecoding
-aliases: []
+  - software
+  - SDD
+aliases:
+  - Spec-Driven Development v3
 related:
+  - "[[Spec-Driven Development]]"
+  - "[[Spec-Driven Development Guide v2]]"
+  - "[[Spec-Driven Development RFC]]"
 ---
+
+
+> [!warning] Tài liệu gốc (v1) — đã được kế thừa
+> Đây là bản khởi đầu, nơi 5 câu hỏi vấn đề của dự án Theus được đặt ra (AI gian lận test, mất ngữ cảnh giữa phiên, truy nguyên triển khai, vai trò AGENTS.md/HANDOFF, kỹ thuật ngừng sớm phiên). Nội dung đã được hệ thống hóa và thay thế bởi **[[Spec-Driven Development Guide v3]]** — bản chuẩn hiện hành. Giữ file để truy vết nguồn gốc lập luận; **không cập nhật thêm nội dung mới ở đây**.
 
 ## Overview
 Phương pháp phát triển phần mềm với AI. Từ kinh nghiệm phát triển Theus. Đặt ra các câu hỏi thách thức và đề xuất các phương án đối phó.
