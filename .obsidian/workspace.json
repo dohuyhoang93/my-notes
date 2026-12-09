@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "cf256b2c2445dfae",
+        "id": "2166839b84b2f7c0",
         "type": "tabs",
         "children": [
           {
-            "id": "1f33d119b613e601",
+            "id": "80bf692522e6bf47",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -195,8 +195,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "1f33d119b613e601",
+  "active": "80bf692522e6bf47",
   "lastOpenFiles": [
+    "Clippings/giá trị nội suy là gì.md",
     "Đồ thị tri thức.md",
     "PFMECA.md",
     "PFMECA - RPN - APN.md",
@@ -223,7 +224,6 @@
     "_system/templates/SchemaOrg-Templater.md",
     "Clippings/Why Agentic Systems Need Ontologies.md",
     "12 điểm đòn bẩy của Donella Meadows.md",
-    "00 - Knowledge Dashboard.md",
     "_tmp_33568_0a6e5b54",
     "_support/why AI need ontology.txt",
     "Why Agentic Systems Need Ontologies.md.crdownload",
