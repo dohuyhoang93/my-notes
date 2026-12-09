@@ -11,22 +11,36 @@ about:
   - "Mô hình ngôn ngữ lớn"
   - "Bản thể học"
   - "Đồ thị tri thức"
-  - "AI Agents"
+  - "AI Agent"
+  - "Neurosymbolic AI"
+  - "RDF"
+  - "RDFS"
+  - "OWL"
+  - "SHACL"
 hasPart:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Bản thể học]]"
   - "[[Đồ thị tri thức]]"
+  - "[[RDF]]"
+  - "[[RDFS]]"
+  - "[[OWL]]"
+  - "[[SHACL]]"
+  - "[[Giả định thế giới đóng]]"
+  - "[[Máy trạng thái hữu hạn]]"
+  - "[[AI-Agent]]"
+  - "[[Neurosymbolic-AI]]"
   - "[[Rủi ro ảo giác AI]]"
   - "[[Nhận thức luận]]"
   - "[[Sinh học thần kinh]]"
   - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
   - "[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]"
+  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
   - "[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-09T14:02:01+07:00"
+dateModified: "2026-12-09T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -51,12 +65,26 @@ creativeWorkStatus: "evergreen"
 | [[Đồ thị tri thức]] | Con của bản thể học: nút–cạnh để suy luận | evergreen |
 | [[Nhận thức luận]] | Lăng kính đánh giá bằng chứng, giải thích vì sao ảo giác nguy hiểm | growing |
 | [[Sinh học thần kinh]] | Nguồn cảm hứng của mạng nơ-ron (không phải mô phỏng) | growing |
+| [[AI-Agent]] | Tác nhân tự trị: vòng lặp Perceive–Decide–Act | growing |
+| [[Neurosymbolic-AI]] | Hợp nhất động cơ xác suất với hàng rào biểu tượng | growing |
+
+### 1b. Chuẩn & công cụ kiểm chứng ngữ nghĩa (Lớp 1)
+
+| Khái niệm | Vai trò | Trạng thái |
+|---|---|---|
+| [[RDF]] | Mô hình dữ liệu bộ ba — nền của mọi tầng dưới | growing |
+| [[RDFS]] | Từ vựng + suy diễn kiểu (domain/range) | growing |
+| [[OWL]] | Tiên đề hình thức, kiểm tra nhất quán | growing |
+| [[SHACL]] | Kiểm tra dữ liệu theo shape (closed-world) | growing |
+| [[Giả định thế giới đóng]] | Nền lý thuyết: "không khai báo = sai" | growing |
+| [[Máy trạng thái hữu hạn]] | Kiểm tra thứ tự hành động theo trạng thái | growing |
 
 ## 2. Tài liệu trụ cột (Lớp 2)
 | Tài liệu | Nội dung cốt lõi | Trạng thái |
 |---|---|---|
 | [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]] | Kiến trúc hai lớp, JSON-LD, vì sao Vector RAG thất bại trước suy luận đa bước | evergreen |
 | [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] | Giải phẫu lập luận Frank P. Coyle: Neurosymbolic AI, guardrail RDFS/OWL + Pydantic | growing |
+| [[Triển khai guardrail ontology cho agent - từ slide tới code]] | Ba tầng kiểm tra, SHACL/OWL, FSM + event log, vòng repair/reject | growing |
 | [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] | Quy trình chọn `@type`/`properties`, nạp JSON-LD vào ngữ cảnh LLM | seed |
 | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] | Điểm nghẽn và sai số khi đưa LLM vào dây chuyền quyết định | seed |
 
@@ -73,49 +101,46 @@ creativeWorkStatus: "evergreen"
 ## 4. Đường đọc gợi ý
 1. **Nhập môn khái niệm:** [[Trí tuệ nhân tạo]] → [[Mô hình ngôn ngữ lớn]] → [[Rủi ro ảo giác AI]].
 2. **Vì sao cần ngữ nghĩa:** [[Bản thể học]] → [[Đồ thị tri thức]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
-3. **Lập luận chuyên sâu:** [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] → nguồn [[Clippings/Why Agentic Systems Need Ontologies]].
-4. **Áp dụng vào vận hành:** [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] → [[MOC - Tự động hóa và Lean]].
-5. **Chuẩn hóa ghi chú:** [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
+3. **Chuẩn nền:** [[RDF]] → [[RDFS]] → [[OWL]].
+4. **Kiểm chứng dữ liệu:** [[SHACL]] → [[Giả định thế giới đóng]].
+5. **Lập luận chuyên sâu:** [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] → nguồn [[Clippings/Why Agentic Systems Need Ontologies]].
+6. **Triển khai thực tế:** [[Triển khai guardrail ontology cho agent - từ slide tới code]] → [[Máy trạng thái hữu hạn]] → [[AI-Agent]].
+7. **Áp dụng vào vận hành:** [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] → [[MOC - Tự động hóa và Lean]].
+8. **Chuẩn hóa ghi chú:** [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
 
 ## 5. Khoảng trống cần lấp
-- [ ] Chưa có khái niệm Lớp 1 cho **AI Agent / Tác nhân tự trị**, **Neurosymbolic AI**, **GraphRAG / Vector RAG**, **Prompt Engineering**, **Vòng lặp Perceive–Decide–Act**.
+- [ ] Chưa có khái niệm Lớp 1 riêng cho **TBox/ABox**, **Event Sourcing**, **Human-in-the-loop**, **Vòng lặp Perceive–Decide–Act** (hiện chỉ giải thích trong note Lớp 2).
 - [ ] 8 note trong `_source/` chưa được "chưng cất" thành topic note — hiện chỉ là bản gốc, chưa có tri thức ứng dụng.
-- [ ] `Rủi ro ảo giác AI` vẫn `seed` dù được trích dẫn nhiều (4 lần) — cần nâng lên `growing`.
+- [ ] `Rủi ro ảo giác AI` vẫn `seed` dù được trích dẫn nhiều — cần nâng lên `growing`.
+- [ ] Chưa có note benchmark so sánh **OWL reasoner vs SHACL validator** (độ trễ, độ phủ, tool support) để chọn cho production.
 
 ## Ghi nguồn tham khảo
 
+- **Đặc tả W3C:**
+  - [RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/)
+  - [RDF Schema 1.1](https://www.w3.org/TR/rdf-schema/)
+  - [OWL 2 Overview](https://www.w3.org/TR/owl2-overview/)
+  - [SHACL](https://www.w3.org/TR/shacl/)
+
 - **Wikipedia cơ sở:**
-  - [Trí tuệ nhân tạo](https://vi.wikipedia.org/wiki/Triệ̣̂c_Nhân_Tạo)
-  - [Bản thể học](https://vi.wikipedia.org/wiki/Triết_học_cấu_trúc) – Phân hệ học về cấu trúc và mối quan hệ giữa các thực thể.
-  - [Mô hình ngôn ngữ lớn](https://vi.wikipedia.org/wiki/Mô_hình_ngôn_ngữ_lớn) – Tổng quan về LLM và Transformer.
-  - [Đồ thị tri thức](https://vi.wikipedia.org/wiki/Thể_tri_quy) – Hệ thống kiến thức được biểu diễn dưới dạng đồ thị.
-  - [Tác nhân tự trị](https://vi.wikipedia.org/wiki/Tin_tức_ về_Trí_tư_Nhân_Tạo) – Khái niệm AI Agent trong nghiên cứu AI.
+  - [Trí tuệ nhân tạo](https://vi.wikipedia.org/wiki/Trí_tuệ_nhân_tạo)
+  - [Bản thể học](https://vi.wikipedia.org/wiki/Bản_thể_học)
+  - [Mô hình ngôn ngữ lớn](https://vi.wikipedia.org/wiki/Mô_hình_ngôn_ngữ_lớn)
+  - [Đồ thị tri thức](https://vi.wikipedia.org/wiki/Đồ_thị_tri_thức)
+  - [Tác nhân tự trị](https://en.wikipedia.org/wiki/Intelligent_agent)
+  - [Closed-world assumption](https://en.wikipedia.org/wiki/Closed-world_assumption)
 
 - **Nguồn bài nghiên cứu / article:**
   - [OpenAI – "Understanding Large Language Models"](https://openai.com/research/understanding-large-language-models)
-  - [Stanford HAI – "Agentic Systems Need Ontologies"](https://hai.stanford.edu/)
-  - [Clippings/Why Agentic Systems Need Ontologies] – Clipping song ngữ có block-ID (^blk-...)
+  - [Stanford HAI – Agentic Systems](https://hai.stanford.edu/)
+  - [[Clippings/Why Agentic Systems Need Ontologies]] – Clipping song ngữ có block-ID (`^blk-...`).
 
 - **Nguồn tài liệu trong vault:**
-  - _source/ – 8 bài HackerNoon/AWS chưa được "chưng cất" thành topic note.
-  - Clippings/ – Clipping song ngữ có block-ID (^blk-...) để trích dẫn chính xác.
-  - _support/why AI need ontology.txt – Transcript gốc.
+  - `_source/` – 8 bài HackerNoon/AWS chưa được "chưng cất" thành topic note.
+  - `Clippings/` – Clipping song ngữ có block-ID để trích dẫn chính xác.
+  - `_support/why AI need ontology.txt` – Transcript gốc.
 
-## Đường đọc gợi ý (detailed)
-
-1. **Nhập môn khái niệm:** [[Trí tuệ nhân tạo]] → [[Mô hình ngôn ngữ lớn]] → [[Rủi ro ảo giác AI]].
-2. **Vì sao cần ngữ nghĩa:** [[Bản thể học]] → [[Đồ thị tri thức]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
-3. **Lập luận chuyên sâu:** [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] → nguồn [[Clippings/Why Agentic Systems Need Ontologies]].
-4. **Áp dụng vào vận hành:** [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] → [[MOC - Tự động hóa và Lean]].
-5. **Chuẩn hóa ghi chú:** [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
-
-## Khoảng trống cần lấp
-
-- [ ] Chưa có khái niệm Lớp 1 cho **AI Agent / Tác nhân tự trị**, **Neurosymbolic AI**, **GraphRAG / Vector RAG**, **Prompt Engineering**, **Vòng lặp Perceive–Decide–Act**.
-- [ ] 8 note trong _source/ chưa được "chưng cất" thành topic note – hiện chỉ là bản gốc, chưa có tri thức ứng dụng.
-- [ ] `Rủi ro ảo giác AI` vẫn `seed` dù được trích dẫn nhiều (4 lần) – cần nâng lên `growing`.
-
-## Related
 ## Related
 * [[MOC - SDD và Điều phối tác nhân]] — nơi các khái niệm trên được dùng để kiểm soát quy trình phát triển phần mềm.
+* [[MOC - Tự động hóa và Lean]] — cùng tư duy "cổng kiểm tra" áp cho dây chuyền sản xuất.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

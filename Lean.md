@@ -5,7 +5,7 @@
 "@type":
   - schema:DefinedTerm
   - skos:Concept
-identifier: "2026120915005"
+identifier: "20261209150005"
 name: Lean
 skos:prefLabel: Lean
 skos:altLabel:
@@ -17,9 +17,9 @@ skos:broader:
 skos:related:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[PFMECA]]"
-  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động화]]"
+  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
 dateCreated: 2026-12-09T14:52:38+07:00
-dateModified: 2026-12-09T14:52:38+07:00
+dateModified: "2026-12-09T16:20:00+07:00"
 inLanguage: vi
 keywords:
   - lean

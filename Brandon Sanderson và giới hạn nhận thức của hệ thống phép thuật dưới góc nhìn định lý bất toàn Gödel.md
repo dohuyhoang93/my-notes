@@ -2,30 +2,34 @@
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
+"@type": "schema:TechArticle"
 identifier: "20261209000004"
 name: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel"
-skos:prefLabel: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel"
-skos:definition: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
-skos:inScheme: "Artificial Intelligence & LLM"
+alternateName:
+  - "Brandon Sanderson - giới hạn nhận thức"
+genre: "Philosophy"
+about:
+  - "Định lý bất toàn - Godel"
+  - "Hệ tiên đề hình thức"
+mentions:
+  - "[[Định lý bất toàn - Godel]]"
+  - "[[Hệ tiên đề hình thức]]"
+isPartOf: []
 canonical: true
-status: "evergreen"
+status: "growing"
+creativeWorkStatus: "growing"
 dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-09T14:00:00+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 tags:
-  - AI
-  - LLM
-  - programming
-  - software
-  - SDD
+  - philosophy
+  - worldbuilding
+  - godel
 aliases:
-  - Spec-Driven Development v3
+  - Brandon Sanderson - giới hạn nhận thức
 related:
-  - "[[Spec-Driven Development]]"
-  - "[[Spec-Driven Development Guide v2]]"
-  - "[[Spec-Driven Development RFC]]"
+  - "[[Định lý bất toàn - Godel]]"
+  - "[[Hệ tiên đề hình thức]]"
+  - "[[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]]"
 ---
 
 

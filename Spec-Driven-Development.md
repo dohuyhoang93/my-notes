@@ -5,28 +5,29 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915004"
+identifier: "20261209150004"
 name: "Spec-Driven Development"
 skos:prefLabel: "Spec-Driven Development"
 skos:altLabel:
   - "SDD"
-skos:definition: "Definition of Spec-Driven Development in the context of knowledge management and Artificial Intelligence & LLM."
-skos:inScheme: "Artificial Intelligence & LLM"
-skos:broader:
-  - "[[Logic toán học]]"
+skos:definition: "Phương pháp phát triển phần mềm lấy đặc tả (specification) làm nguồn sự thật: yêu cầu, quyết định kiến trúc và tiêu chí kiểm thử được viết trước, dùng để điều khiển cả người và tác nhân AI trong suốt vòng đời phát triển."
+skos:inScheme: "Programming & Software Engineering"
+skos:broader: []
+skos:narrower: []
 skos:related:
   - "[[Hệ tiên đề hình thức]]"
+  - "[[Lean]]"
   - "[[Spec-Driven Development Guide v3]]"
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
 dateCreated: "2026-12-09T14:52:37+07:00"
-dateModified: "2026-12-09T14:52:37+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - sdd
   - spec-driven
   - software-process
   - methodology
-source: "https://en.wikipedia.org/wiki/Spec-driven_development" || "https://martinfowler.com/articles/spec-driven.html" || ""
+source: "https://en.wikipedia.org/wiki/Spec-driven_development"
 creativeWorkStatus: "evergreen"
 ---
 
@@ -36,7 +37,7 @@ creativeWorkStatus: "evergreen"
 
 - **Wikipedia:** [Spec-driven development](https://en.wikipedia.org/wiki/Spec-driven_development) – Định nghĩa tổng quan và lịch sử.
 - **Article chính:** Martin Fowler – [Spec-Driven Development](https://martinfowler.com/articles/spec-driven.html) – Phân tích so sánh với Test-Driven Development.
-- **Kết nối trong vault:** [[Hệ tiên đề hình thức]] (cơ sở lý luận), [[Spec-Driven Development Guide v3]] (bản chuẩn hiện hành), [[Quy trình tối ưu hóa dây chuyền sản xuất]] (áp dụng cho manufacturing).
+- **Kết nối trong vault:** [[Hệ tiên đề hình thức]] (cơ sở lý luận), [[Spec-Driven Development Guide v3]] (bản chuẩn hiện hành), [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa|quy trình tối ưu hóa dây chuyền]] (áp dụng cho manufacturing).
 
 ## Tổng quan
 

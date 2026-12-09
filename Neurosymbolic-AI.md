@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915001"
+identifier: "20261209150001"
 name: "Neurosymbolic AI"
 skos:prefLabel: "Neurosymbolic AI"
 skos:altLabel:
@@ -18,8 +18,10 @@ skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Hệ tiên đề hình thức]]"
   - "[[Logic toán học]]"
+  - "[[OWL]]"
+  - "[[SHACL]]"
 dateCreated: "2026-12-09T14:52:34+07:00"
-dateModified: "2026-12-09T14:52:34+07:00"
+dateModified: "2026-12-09T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - neurosymbolic

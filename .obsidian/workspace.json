@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "2166839b84b2f7c0",
+        "id": "ba02bb17fb775492",
         "type": "tabs",
         "children": [
           {
-            "id": "80bf692522e6bf47",
+            "id": "3f5df769d58b0286",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "OWL.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OWL"
             }
           }
         ]
@@ -37,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "OWL.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,13 +176,14 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Spec-Driven Development.md"
+                "file": "OWL.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -195,35 +201,35 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "80bf692522e6bf47",
+  "active": "3f5df769d58b0286",
   "lastOpenFiles": [
+    "00 - Knowledge Dashboard.md",
+    "Triển khai guardrail ontology cho agent - từ slide tới code.md",
+    "RDFS.md",
+    "RDF.md",
+    "RPN-AP.md",
+    "AI-Agent.md",
+    "AGENTS.md",
+    "OWL.md",
+    "Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder.md",
+    "Hệ thống hình thức.md",
+    "SHACL.md",
+    "Máy trạng thái hữu hạn.md",
+    "Giả định thế giới đóng.md",
+    "PFMECA - RPN - APN.md",
+    "MOC - SDD và Điều phối tác nhân.md",
+    "MOC - AI và Bản thể học.md",
+    "Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa.md",
+    "PFMECA.md",
+    "Trí tuệ nhân tạo.md",
+    "Tư duy hệ thống.md",
+    "Động lực học hệ thống.md",
+    "_system/templates/Schema-SKOS-Templater.md",
     "Clippings/giá trị nội suy là gì.md",
     "Đồ thị tri thức.md",
-    "PFMECA.md",
-    "PFMECA - RPN - APN.md",
     "Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel.md",
     "Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS.md",
-    "GraphRAG.md",
-    "Động lực học hệ thống.md",
-    "_source/AI Products Have Terrible UX_ Here_s Why _ HackerNoon.md",
-    "_source/AI Coding_ What Happens When Your Code Outpaces the Systems Around It and What to Do About It(1).md",
-    "_source/TinyBrain++_ A Compact, Interpretable Alternative to Black-Box AI.md",
-    "_source/The New Context Switching Problem at Work _ HackerNoon.md",
-    "_source/Structured-Clone-Algorithm.md",
-    "_source/Reducing Excess Inventory Through Data-Driven Optimization Frameworks _ HackerNoon.md",
-    "_source/Pretext Does What CSS Can_t — Measuring Text Before the DOM Even Exists.md",
-    "_source/Nobody Serious Uses One AI Coding Model Anymore _ HackerNoon.md",
     "_source/Khoảng tin cậy của tỷ lệ nhị thức – Wikipedia --- Binomial proportion confidence interval - Wikipedia.pdf",
-    "_source/IndexedDB-Toan-Tap.md",
-    "_source/I replaced my entire stack with Postgres.md",
-    "_source/Đạo Lý Trụi Trần 13 Quy Tắc Sống Sót Trong Thế Giới Thực.md",
-    "_system/templates/Schema-SKOS-Templater.md",
-    "_system/templates/default.md",
-    "_system/templates/schema-skos-concept.md",
-    "_system/templates/schema-skos-note.md",
-    "_system/templates/SchemaOrg-Templater.md",
-    "Clippings/Why Agentic Systems Need Ontologies.md",
-    "12 điểm đòn bẩy của Donella Meadows.md",
     "_tmp_33568_0a6e5b54",
     "_support/why AI need ontology.txt",
     "Why Agentic Systems Need Ontologies.md.crdownload",

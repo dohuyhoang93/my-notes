@@ -15,11 +15,13 @@ skos:definition: "Cơ sở tri thức sử dụng mô hình dữ liệu dạng �
 skos:inScheme: "Computer Science"
 skos:broader:
   - "[[Bản thể học]]"
-skos:narrower: []
+skos:narrower:
+  - "[[RDF]]"
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
+  - "[[SHACL]]"
 dateCreated: "2026-12-08T13:44:03+07:00"
-dateModified: "2026-12-08T13:44:03+07:00"
+dateModified: "2026-12-09T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs

@@ -14,13 +14,14 @@ skos:altLabel:
 skos:definition: "Cấu trúc gồm một ngôn ngữ hình thức (bảng ký hiệu và quy tắc tạo công thức), một tập tiên đề và các quy tắc suy luận, cho phép sinh định lý một cách cơ học mà không cần viện đến ý nghĩa."
 skos:inScheme: "Mathematics"
 skos:broader: []
-skos:narrower: []
+skos:narrower:
+  - "[[Máy trạng thái hữu hạn]]"
 skos:related:
   - "[[Hệ tiên đề hình thức]]"
   - "[[Logic toán học]]"
   - "[[Định lý bất toàn - Godel]]"
 dateCreated: "2026-12-09T14:00:04+07:00"
-dateModified: "2026-12-09T14:00:04+07:00"
+dateModified: "2026-12-09T16:50:00+07:00"
 inLanguage: "vi"
 keywords:
   - math

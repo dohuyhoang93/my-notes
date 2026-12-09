@@ -17,8 +17,9 @@ hasPart:
   - "[[Spec-Driven Development RFC]]"
   - "[[Spec-Driven Development]]"
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
+  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:02:02+07:00"
-dateModified: "2026-12-09T14:02:02+07:00"
+dateModified: "2026-12-09T16:45:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -45,6 +46,7 @@ creativeWorkStatus: "evergreen"
 
 ## 2. Điều phối đa tác nhân
 * [[Sử dụng LangGraph để điều phối các tác nhân]] — báo cáo đánh giá LangGraph cho kiến trúc **7 reviewer (OpenCode CLI) + 1 user-gate scribe (CommandCode CLI) + 8 executor (Antigravity CLI)**. Kết luận: phù hợp cao nhờ state machine, vòng revise, fan-out, interrupt/checkpoint, resume sau lỗi.
+* [[Triển khai guardrail ontology cho agent - từ slide tới code]] — lớp kiểm tra tất định (cú pháp → trạng thái → ngữ nghĩa) để biến "review độc lập" từ quy ước thành cổng máy chặn được.
 * Liên kết nghiệp vụ: [[Rủi ro ảo giác AI]] — lý do phải có reviewer độc lập và bằng chứng thay vì tin báo cáo của tác nhân thực thi.
 
 ## 3. Các trục lập luận xuyên suốt
@@ -57,12 +59,14 @@ creativeWorkStatus: "evergreen"
 1. **Hiểu vấn đề gốc:** [[Spec-Driven Development]] (5 câu hỏi) → [[Spec-Driven Development Guide v2]] (quy chuẩn đầu tiên).
 2. **Hiểu bước nhảy:** [[Spec-Driven Development RFC]] (vì sao tài liệu là chưa đủ) → [[Spec-Driven Development Guide v3]].
 3. **Hiểu hạ tầng thực thi:** [[Sử dụng LangGraph để điều phối các tác nhân]].
-4. **Liên hệ với tư duy hệ thống:** [[12 điểm đòn bẩy của Donella Meadows]] (cấp 5–6: quy tắc và luồng thông tin) — SDD thực chất là can thiệp vào cấu trúc thông tin của tổ chức.
+4. **Hiểu lớp cưỡng chế:** [[Triển khai guardrail ontology cho agent - từ slide tới code]] (cú pháp → trạng thái → ngữ nghĩa).
+5. **Liên hệ với tư duy hệ thống:** [[12 điểm đòn bẩy của Donella Meadows]] (cấp 5–6: quy tắc và luồng thông tin) — SDD thực chất là can thiệp vào cấu trúc thông tin của tổ chức.
 
 ## 5. Khoảng trống cần lấp
-- [ ] Chưa có khái niệm Lớp 1 cho **Spec-Driven Development**, **Independent Review**, **Human-in-the-loop**, **Gate/Approval**, **Implementation Manifest**.
+- [ ] Chưa có khái niệm Lớp 1 riêng cho **Independent Review**, **Human-in-the-loop**, **Gate/Approval**, **Implementation Manifest**.
 - [ ] [[Spec-Driven Development Guide v3]] dài ~103 KB — nên tách thành các note con (mỗi phần một note) và biến v3 thành MOC kỹ thuật; khi đó `hasPart` mới phản ánh đúng cấu trúc.
 - [ ] Chưa có note ghi lại **kết quả áp dụng thực tế** v3 (incident, bài học) — hiện chỉ có đề xuất, chưa có bằng chứng vận hành.
+- [ ] Chưa nối **review độc lập** của SDD với **guardrail tự động** của agent loop — hiện là hai quy ước song song, chưa thành một cổng thống nhất.
 
 ## Ghi nguồn tham khảo
 
@@ -82,24 +86,7 @@ creativeWorkStatus: "evergreen"
   - Spec-Driven Development RFC.md – Đề xuất cải tiến
   - _source/ – Bài viết liên quan đến SDD
 
-## Đường đọc gợi ý (detailed)
-
-1. **Hiểu vấn đề gốc:** [[Spec-Driven Development]] (5 câu hỏi) → [[Spec-Driven Development Guide v2]] (quy chuẩn đầu tiên).
-2. **Hiểu bước nhảy:** [[Spec-Driven Development RFC]] (vì sao tài liệu là chưa đủ) → [[Spec-Driven Development Guide v3]].
-3. **Hiểu hạ tầng thực thi:** [[Sử dụng LangGraph để điều phối các tác nhân]].
-4. **Liên hệ với tư duy hệ thống:** [[12 điểm đòn bẩy của Donella Meadows]] (cấp 5–6: quy tắc và luồng thông tin) – SDD thực chất là can thiệp vào cấu trúc thông tin của tổ chức.
-
-## Khoảng trống cần lấp
-
-- [ ] Chưa có khái niệm Lớp 1 cho **Spec-Driven Development**, **Independent Review**, **Human-in-the-loop**, **Gate/Approval**, **Implementation Manifest**.
-- [ ] [[Spec-Driven Development Guide v3]] dài ~103 KB – nên tách thành các note con (mỗi phần một note) và biến v3 thành MOC kỹ thuật; khi đó `hasPart` mới phản ánh đúng cấu trúc.
-- [ ] Chưa có note ghi lại **kết quả áp dụng thực tế** v3 (incident, bài học) – hiện chỉ có đề xuất, chưa có bằng chứng vận hành.
-
-## Related
-* [[MOC - AI và Bản thể học]] – nền khái niệm (LLM, agent, hallucination) mà SDD cố gắng kiểm soát.
-* [[MOC - Tự động hóa và Lean]] – cùng tư duy "công đoạn hóa dây chuyền", nhưng áp cho sản xuất vật lý.
-* [[00 - Knowledge Dashboard]]
 ## Related
 * [[MOC - AI và Bản thể học]] — nền khái niệm (LLM, agent, hallucination) mà SDD cố gắng kiểm soát.
 * [[MOC - Tự động hóa và Lean]] — cùng tư duy "công đoạn hóa dây chuyền", nhưng áp cho sản xuất vật lý.
-* [[00 - Knowledge Dashboard]]
+* [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

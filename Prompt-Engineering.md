@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915003"
+identifier: "20261209150003"
 name: "Prompt Engineering"
 skos:prefLabel: "Prompt Engineering"
 skos:altLabel:
@@ -15,11 +15,11 @@ skos:inScheme: "Artificial Intelligence & LLM"
 skos:broader:
   - "[[Mô hình ngôn ngữ lớn]]"
 skos:related:
-  - "[[Neurosymbolic AI]]"
+  - "[[Neurosymbolic-AI]]"
   - "[[Hệ tiên đề hình thức]]"
   - "[[Spec-Driven Development]]"
 dateCreated: "2026-12-09T14:52:36+07:00"
-dateModified: "2026-12-09T14:52:36+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - prompt-engineering
@@ -36,7 +36,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [Prompt Engineering](https://vi.wikipedia.org/wiki/Prompt_Engineering) – Phương pháp thiết kế và tối ưu hóa prompt cho LLM.
 - **Article chính:** OpenAI – [Best practices for prompt engineering](https://openai.com/best-practices-for-prompt-engineering) – Các hướng dẫn chính thức từ OpenAI.
-- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (đối tượng làm việc), [[Neurosymbolic AI]] (kết hợp logic), [[Spec-Driven Development]] (áp dụng vào quy trình phát triển).
+- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (đối tượng làm việc), [[Neurosymbolic-AI|Neurosymbolic AI]] (kết hợp logic), [[Spec-Driven Development]] (áp dụng vào quy trình phát triển).
 
 ## Tổng quan
 

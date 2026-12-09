@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915002"
+identifier: "20261209150002"
 name: "GraphRAG"
 skos:prefLabel: "GraphRAG"
 skos:altLabel:

@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-09 (bản 2.1 — đổi tên note Tư duy hệ thống, chuyển `Định lý bất toàn - Godel` sang Lớp 1)
+> **Cập nhật lần cuối:** 2026-12-09 (bản 2.2 — thêm 6 khái niệm chuẩn ngữ nghĩa, 1 tài liệu triển khai guardrail, dọn 0 wikilink gãy)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại:** 56 file `.md`, chia thành: 15 note khái niệm, 7 tài liệu Lớp 2, 3 MOC, 1 dashboard, 11 note legacy (chờ chuyển đổi), 12 bản gốc trong `_source/`, 1 clipping, 5 template, 1 note trong `_support/`.
+**Quy mô hiện tại:** 73 file `.md`, chia thành: 29 note khái niệm Lớp 1, 17 tài liệu Lớp 2, 3 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
 
 ---
 
@@ -41,25 +41,36 @@ Khi AI làm việc với vault này, nó phải:
 
 Nút neo của đồ thị. Mỗi khái niệm là một file ở root, frontmatter theo `_system/templates/schema-skos-concept.md`.
 
-**15 khái niệm hiện có và quan hệ cha–con:**
+**29 khái niệm hiện có và quan hệ cha–con (rút gọn):**
 
 ```
 PHILOSOPHY
 └── Triết học
     ├── Bản thể học
     │   └── Đồ thị tri thức        [inScheme: Computer Science]
+    │       └── RDF                [inScheme: Computer Science]
+    │           └── RDFS
+    │           └── OWL            (related: Hệ tiên đề hình thức, SHACL)
+    │           └── SHACL          (related: Giả định thế giới đóng)
     └── Nhận thức luận
 
 MATHEMATICS
 ├── Logic toán học
 │   ├── Hệ tiên đề hình thức
 │   │   └── Số học Peano
-│   └── Định lý bất toàn - Godel   (name: Định lý bất toàn Gödel)
+│   ├── Định lý bất toàn - Godel   (name: Định lý bất toàn Gödel)
+│   └── Giả định thế giới đóng     [inScheme: Computer Science]
 └── Hệ thống hình thức
+    └── Máy trạng thái hữu hạn     [inScheme: Computer Science]
 
 ARTIFICIAL INTELLIGENCE & LLM
 └── Trí tuệ nhân tạo
-    └── Mô hình ngôn ngữ lớn
+    ├── Mô hình ngôn ngữ lớn
+    ├── AI Agent
+    ├── Neurosymbolic AI
+    ├── GraphRAG
+    ├── Prompt Engineering
+    └── Spec-Driven Development
 Rủi ro ảo giác AI                  [inScheme: Risk Management]
     ⇢ Mô hình ngôn ngữ lớn
 
@@ -71,6 +82,11 @@ DATA ANALYTICS & THINKING TOOLS
 └── Tư duy hệ thống
     └── Động lực học hệ thống
         ⇢ 12 điểm đòn bẩy của Donella Meadows
+
+INDUSTRIAL AUTOMATION & LEAN
+├── Lean
+├── PFMECA
+└── RPN-AP
 ```
 `⇢` = `skos:related`.
 
@@ -85,21 +101,23 @@ DATA ANALYTICS & THINKING TOOLS
 | Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa | HowTo | Industrial Automation & Lean | seed |
 | Tư duy hệ thống và Động lực học hệ thống | TechArticle | Data Analytics & Thinking Tools | growing |
 | 12 điểm đòn bẩy của Donella Meadows | TechArticle | Data Analytics & Thinking Tools | growing |
+| Triển khai guardrail ontology cho agent - từ slide tới code | TechArticle | Artificial Intelligence & LLM | growing |
+| Spec-Driven Development Guide v3 | TechArticle | Artificial Intelligence & LLM | evergreen |
 
 ### 3.3. Lớp điều hướng — MOC (`schema:CollectionPage`)
 
 | MOC | Phủ cụm | `hasPart` |
 |---|---|---|
-| `MOC - AI và Bản thể học.md` | AI, LLM, agent, ontology, knowledge graph, GraphRAG | 12 note |
-| `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản) + LangGraph | 5 note |
-| `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 5 note |
+| `MOC - AI và Bản thể học.md` | AI, LLM, agent, ontology, knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | 21 note |
+| `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản) + LangGraph + guardrail ontology | 6 note |
+| `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 8 note |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
 
-### 3.4. Note legacy (chưa chuyển đổi)
+### 3.4. Note legacy (đã chuyển đổi)
 
-Frontmatter cũ dạng `type` / `domain` / `cluster` / `status` / `tags`, **không** có `@type`/`skos:*`. Gồm: `Cách ghi chú bằng Obsidian`, `PFMECA - RPN - APN`, `Trình tự lắp ráp - sản xuất tự động`, 2 note Brandon Sanderson, 4 file SDD, `Sử dụng LangGraph để điều phối các tác nhân`, `_support/Signature`.
+Tính đến 2026-12-09, **không còn note legacy thuần** ở root: 11 note cũ đã được chuyển sang frontmatter Schema.org/SKOS. Tuy nhiên một số note vẫn còn dấu vết chuyển đổi chưa trọn vẹn (dùng `status` thay vì `creativeWorkStatus`, còn `tags`/`aliases`, `description` dạng chuỗi tự do). Khi sửa các note đó, chuẩn hóa luôn theo mục 4 thay vì để lai.
 
 > **Quy tắc:** đọc được bình thường; **không** chuyển đổi hàng loạt khi chưa được yêu cầu. Khi chuyển thì chuyển trọn vẹn (bỏ hẳn key legacy, không để frontmatter lai).
 
@@ -340,21 +358,31 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 
 ### 12.1. Wikilink gãy (kiểm tra bằng script audit)
 
-Các đích còn thiếu, xếp theo giá trị:
+**Trạng thái 2026-12-09: 0 wikilink gãy** trên vùng nội dung sống (root + `Clippings/`), sau khi audit bỏ qua code block/inline code và tính cả file không phải `.md` (`.txt`, `.png`) làm đích hợp lệ. Script audit mẫu nằm ngoài vault (thư mục temp), có thể yêu cầu AI tạo lại.
 
-| Nhóm | Đích thiếu | Cách xử lý đề xuất |
-|---|---|---|
-| Mạng Gödel | `Số Gödel`, `Bổ đề đường chéo`, `Số học Robinson`, `Nhất quán omega`, `Định lý Rosser`, `Điều kiện Hilbert–Bernays–Löb`, `Bài toán Entscheidungsproblem`, `Định lý bất định Turing`, `Định lý Tarski…`, `Lý thuyết chứng minh` | Đã hạ các liên kết này xuống **chữ thường / inline code** trong `Định lý bất toàn - Godel.md` (chỉ giữ link tới các khái niệm đã có note). Chỉ tạo note Lớp 1 khi thực sự cần dùng lại |
-| Brandon Sanderson | `Giới hạn nhận thức`, `Tính nhất quán và tính đầy đủ`, `Tiên đề và quy tắc suy luận`, `Worldbuilding`, `Complex Systems` | **Đã xử lý:** 2 mục trỏ về note có thật (`Hệ tiên đề hình thức`, `Định lý bất toàn - Godel`), 3 mục còn lại hạ xuống chữ đậm và ghi vào mục 12.2 |
-| Tác giả | `deeflect`, `Joachim Zeelmaekers`, `Pushpanjali`, `Typesetting`, `abhishek thakur`, `hoang` | Tạo note tác giả (Lớp 1 `schema:Person`) nếu muốn truy vết theo tác giả |
-| Tài nguyên | `Obsidian_Note_PhD.txt`, `why AI need ontology.txt`, `image.png`, `Amazon Web Services` | Trỏ đúng đường dẫn `_support/…`, hoặc bỏ link |
+Các nhóm từng gãy đã xử lý:
+
+| Nhóm | Cách xử lý |
+|---|---|
+| Link do note mới tạo (`Prompt Engineering`, `Neurosymbolic AI`, `RPN/AP`, `Quy trình tối ưu hóa dây chuyền`) | Trỏ đúng tên file (`Prompt-Engineering`, `Neurosymbolic-AI`, `RPN-AP`) hoặc dùng alias `[[Tên đầy đủ\|nhãn ngắn]]` |
+| Link ví dụ cú pháp (`Tên note`, `file`, `image.png`, `...`, `<% cleanInput %>`) | Nằm trong code block/inline code — không phải link sống, audit bỏ qua |
+| Link tới nguồn (`_support/*.txt`, `_source/*`) | Là file thật, không phải link gãy |
+
+Còn lại **không phải link gãy** nhưng cần biết:
+- `_support/Signature.md` có frontmatter YAML lỗi (`description: ["...` chứa nháy kép không escape). Vùng `_support/` chỉ đọc — **không sửa**; nếu cần mở note này thì báo người dùng.
+- 5 template trong `_system/templates/` chứa cú pháp Templater `<% tp.date.now("...") %>` — YAML thô không parse được, nhưng Templater render trước khi Obsidian đọc frontmatter, nên không phải lỗi runtime.
+- Note tác giả (`schema:Person`) vẫn có thể tạo nếu muốn truy vết theo tác giả; hiện không còn link gãy nào trỏ tới họ.
 
 ### 12.2. Khoảng trống khái niệm ưu tiên
-`AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Spec-Driven Development`, `Independent Review`, `Lean`, `PFMECA`, `RPN/AP`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`.
+**Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`.
+
+**Còn thiếu:** `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`.
 
 ### 12.3. Việc chuyển đổi còn treo
-- 11 note legacy chưa có frontmatter Schema.org (xem 3.4). Ưu tiên tiếp theo: `Sử dụng LangGraph để điều phối các tác nhân` (47 KB, được SDD v3 trích dẫn) và `PFMECA - RPN - APN`.
+- 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
 - `_source/` có 8 bài HackerNoon/AWS chưa được "chưng cất" thành topic note.
+- `Prompt Engineering.md` là file rỗng (0 byte) tạo ra do trùng tên với `Prompt-Engineering.md`; cần người dùng xác nhận trước khi xoá.
+- `_support/Signature.md` có YAML lỗi — vùng chỉ đọc, không tự sửa.
 
 ### 12.4. Sai lệch chuẩn đã biết (chấp nhận, không sửa hàng loạt)
 - `skos` trong `@context` đang là `http://w3.org` (đúng chuẩn phải là `http://www.w3.org/2004/02/skos/core#`). Giữ nguyên để tương thích dữ liệu cũ; nếu chuẩn hoá thì làm một lần, toàn vault.
@@ -382,6 +410,7 @@ Các đích còn thiếu, xếp theo giá trị:
 | 2026-12-07 | Bản 1.0 — mô tả 11 ghi chú gốc theo template `default.md` |
 | 2026-12-09 | **Bản 2.0** — viết lại theo hiện trạng: 56 file, kiến trúc 2 lớp + MOC, 17 genre, quy ước `archived`/`canonical`, nợ kỹ thuật, bảo trì. Loại bỏ phần mô tả sai (11 note, `domain`/`cluster` là chuẩn chính). |
 | 2026-12-09 | **Bản 2.1** — đổi tên `So sánh tư duy hệ thống.md` → `Tư duy hệ thống và Động lực học hệ thống.md` (7 wikilink đã cập nhật ở 3 file); chuyển `Định lý bất toàn - Godel` sang Lớp 1 (15 khái niệm, 11 note legacy còn lại). |
+| 2026-12-09 | **Bản 2.2** — thêm 6 khái niệm Lớp 1 (`RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`); thêm tài liệu Lớp 2 `Triển khai guardrail ontology cho agent - từ slide tới code`; cập nhật MOC AI và MOC SDD; sửa frontmatter hàng loạt của 4 note SDD/Brandon (canonical/alias/status sai) và identifier lỗi ở 3 note legacy; audit còn **0 wikilink gãy**. |
 
 ---
 

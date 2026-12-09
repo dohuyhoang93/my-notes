@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915007"
+identifier: "20261209150007"
 name: "RPN/AP"
 skos:prefLabel: "RPN/AP"
 skos:altLabel:
@@ -18,7 +18,7 @@ skos:related:
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
   - "[[PFMECA]]"
 dateCreated: "2026-12-09T14:52:40+07:00"
-dateModified: "2026-12-09T14:52:40+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - rpn
@@ -35,7 +35,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [Risk Priority Number](https://vi.wikipedia.org/wiki/Risk_Priority_Number) – Tổng quan về con số ưu tiên rủi ro.
 - **Nguồn chính:** ASQ – [Understanding RPN](https://asq.org/quality-resources/rpn) – Hướng dẫn sử dụng trong PFMECA.
-- **Kết nối trong vault:** [[PFMECA]] (nguồn dữ liệu), [[Quy trình tối ưu hóa dây chuyền]] (ứng dụng trong sản xuất).
+- **Kết nối trong vault:** [[PFMECA]] (nguồn dữ liệu), [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa|quy trình tối ưu hóa dây chuyền]] (ứng dụng trong sản xuất).
 
 ## Tổng quan
 

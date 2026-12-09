@@ -24,10 +24,13 @@ mentions:
   - "[[Rủi ro ảo giác AI]]"
   - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
+  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
+  - "[[SHACL]]"
+  - "[[OWL]]"
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
   - "[[_support/why AI need ontology.txt]]"
 dateCreated: "2026-12-09T13:41:00+07:00"
-dateModified: "2026-12-09T13:41:00+07:00"
+dateModified: "2026-12-09T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - ontology
@@ -134,6 +137,8 @@ Những tiền đề ngầm mà lập luận của tác giả đang dựa vào:
 ## Related Notes & Concepts
 - Tài liệu nguồn chính: [[Clippings/Why Agentic Systems Need Ontologies]] | [[_support/why AI need ontology.txt]]
 - Khái niệm nền tảng trong Vault: [[Bản thể học]] | [[Đồ thị tri thức]] | [[Trí tuệ nhân tạo]] | [[Mô hình ngôn ngữ lớn]] | [[Rủi ro ảo giác AI]]
+- Chuẩn kiểm chứng: [[RDF]] | [[RDFS]] | [[OWL]] | [[SHACL]] | [[Giả định thế giới đóng]]
+- Triển khai chi tiết: [[Triển khai guardrail ontology cho agent - từ slide tới code]] — ba tầng kiểm tra, SHACL, FSM + event log.
 - Ghi chú liên quan: [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]] | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]
 
 > [!info]- Đặc tả JSON-LD của Tài liệu này

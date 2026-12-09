@@ -3,14 +3,14 @@
   schema: "https://schema.org"
   skos: "http://w3.org"
 "@type": "schema:TechArticle"
-identifier: "20261209$(converted.toString().padStart(6, '0'))"
+identifier: "20261209000014"
 name: "Sử dụng LangGraph để điều phối các tác nhân"
 description: ["Báo cáo này phân tích tính phù hợp của **LangGraph** — thành phần điều phối agent thuộc hệ sinh thái LangChain — cho một kiến trúc gồm 16 tác nhân CLI: - 7 tác nhân **OpenCode CLI** đóng vai trò reviewer độc lập. - 1 tác nhân **CommandCode CLI** đóng vai trò user-gate scribe, tiếp nhận, trình bày và"]  
 genre: "Artificial Intelligence & LLM"
 inLanguage: "vi"
 status: "growing"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 inScheme: "Artificial Intelligence & LLM"
 ---
 

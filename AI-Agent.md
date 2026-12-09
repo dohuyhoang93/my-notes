@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915000"
+identifier: "20261209150000"
 name: "AI Agent"
 skos:prefLabel: "AI Agent"
 skos:altLabel:
@@ -17,8 +17,10 @@ skos:broader:
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Bản thể học]]"
+  - "[[Máy trạng thái hữu hạn]]"
+  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-09T14:52:33+07:00"
+dateModified: "2026-12-09T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-agent

@@ -7,18 +7,22 @@ identifier: "20261209140203"
 name: "MOC - Tự động hóa và Lean"
 description: "Bản đồ nội dung cho cụm sản xuất công nghiệp: tinh gọn dây chuyền trước khi tự động hóa, phân tích rủi ro PFMECA, mô hình hóa trình tự lắp ráp và điểm can thiệp hệ thống."
 about:
-  - "Sản xuất tinh gọn (Lean)"
+  - "Lean"
   - "Tự động hóa công nghiệp"
   - "PFMECA"
+  - "RPN-AP"
   - "Trình tự lắp ráp"
 hasPart:
+  - "[[Lean]]"
+  - "[[PFMECA]]"
+  - "[[RPN-AP]]"
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
   - "[[PFMECA - RPN - APN]]"
   - "[[Trình tự lắp ráp - sản xuất tự động]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
 dateCreated: "2026-12-09T14:02:03+07:00"
-dateModified: "2026-12-09T14:02:03+07:00"
+dateModified: "2026-12-09T16:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -41,6 +45,13 @@ creativeWorkStatus: "evergreen"
 | [[PFMECA - RPN - APN]] | RPN đo *rủi ro lớn bao nhiêu*; AP trả lời *có phải hành động ngay không* | seed |
 | [[Trình tự lắp ráp - sản xuất tự động]] | Biên dịch trình tự công đoạn bằng DSL + dataclass + SQL + UI (tư duy hàm) | seed |
 
+### 1b. Khái niệm nền (Lớp 1)
+| Khái niệm | Vai trò | Trạng thái |
+|---|---|---|
+| [[Lean]] | Triết lý loại bỏ lãng phí trước khi tự động hóa | growing |
+| [[PFMECA]] | Phân tích rủi ro theo chức năng và chế độ hỏng | growing |
+| [[RPN-AP]] | Hai cách ưu tiên hành động: điểm rủi ro vs hành động phòng ngừa | growing |
+
 ## 2. Cầu nối sang cụm tư duy hệ thống
 * [[12 điểm đòn bẩy của Donella Meadows]] — cấp 10 (cấu trúc tồn lượng/dòng) và cấp 5 (quy tắc hệ thống) là nơi Lean/PFMECA thực chất đang can thiệp.
 * [[Tư duy hệ thống]] và [[Động lực học hệ thống]] — khung để hiểu vì sao sửa một công đoạn có thể làm hỏng cả dây chuyền.
@@ -58,7 +69,7 @@ creativeWorkStatus: "evergreen"
 
 ## 5. Khoảng trống cần lấp
 - [ ] Ba note cốt lõi đều `seed` — đây là tri thức đã dùng thật nhưng chưa được đúc kết; nên nâng lên `growing` và bổ sung ví dụ/bằng chứng.
-- [ ] Thiếu khái niệm Lớp 1: **Lean**, **Lãng phí (Muda)**, **PFMECA**, **RPN/AP**, **OEE**, **Năng lực dây chuyền**.
+- [ ] Thiếu khái niệm Lớp 1: **Lãng phí (Muda)**, **OEE**, **Năng lực dây chuyền** (Lean, PFMECA, RPN/AP đã có note).
 - [ ] Thiếu note về **an toàn máy** (interlock, emergency stop) dù đã xuất hiện trong ví dụ PFMECA.
 
 ## Ghi nguồn tham khảo
@@ -78,24 +89,7 @@ creativeWorkStatus: "evergreen"
   - _support/ – Transcript và tài liệu hỗ trợ
   - Clippings/ – Clipping song ngữ
 
-## Đường đọc gợi ý (detailed)
-
-1. **Trước khi mua robot:** [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]].
-2. **Trước khi phê duyệt thiết bị:** [[PFMECA - RPN - APN]] (dùng AP, đừng chỉ dùng RPN).
-3. **Khi cần số hóa trình tự:** [[Trình tự lắp ráp - sản xuất tự động]].
-4. **Khi cần biện luận với quản lý:** [[12 điểm đòn bẩy của Donella Meadows]] – chọn đúng tầng can thiệp.
-
-## Khoảng trống cần lấp
-
-- [ ] Ba note cốt lõi đều `seed` – nên nâng lên `growing` và bổ sung ví dụ/bằng chứng.
-- [ ] Thiếu khái niệm Lớp 1: **Lean**, **Lãng phí (Muda)**, **PFMECA**, **RPN/AP**, **OEE**, **Năng lực dây chuyền**.
-- [ ] Thiếu note về **an toàn máy** (interlock, emergency stop) dù đã xuất hiện trong ví dụ PFMECA.
-
-## Related
-* [[MOC - AI và Bản thể học]] – nếu tự động hóa dùng LLM/agent.
-* [[MOC - SDD và Điều phối tác nhân]] – cùng triết lý process/gate nhưng cho phần mềm.
-* [[00 - Knowledge Dashboard]]
 ## Related
 * [[MOC - AI và Bản thể học]] — nếu tự động hóa dùng LLM/agent.
 * [[MOC - SDD và Điều phối tác nhân]] — cùng triết lý process/gate nhưng cho phần mềm.
-* [[00 - Knowledge Dashboard]]
+* [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

@@ -17,11 +17,12 @@ skos:broader: []
 skos:narrower:
   - "[[Hệ tiên đề hình thức]]"
   - "[[Định lý bất toàn - Godel]]"
+  - "[[Giả định thế giới đóng]]"
 skos:related:
   - "[[Triết học]]"
   - "[[Hệ thống hình thức]]"
 dateCreated: "2026-12-09T14:00:02+07:00"
-dateModified: "2026-12-09T14:00:02+07:00"
+dateModified: "2026-12-09T16:50:00+07:00"
 inLanguage: "vi"
 keywords:
   - math

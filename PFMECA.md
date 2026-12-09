@@ -5,7 +5,7 @@
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
-identifier: "2026120915006"
+identifier: "20261209150006"
 name: "PFMECA"
 skos:prefLabel: "PFMECA"
 skos:altLabel:
@@ -16,9 +16,9 @@ skos:broader:
   - "[[Lean]]"
 skos:related:
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
-  - "[[RPN/AP]]"
+  - "[[RPN-AP]]"
 dateCreated: "2026-12-09T14:52:39+07:00"
-dateModified: "2026-12-09T14:52:39+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - pfmeca
@@ -35,7 +35,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [PFMEA](https://vi.wikipedia.org/wiki/PFMEA) – Phân tích rủi bộFailure Mode and Effects Analysis cho quy trình.
 - **Nguồn chính:** ASQ – [PFMEA Quality Resources](https://asq.org/quality-resources/pfmea) – Hướng dẫn chi tiết từ Hiệp hội Chuẩn hóa Chất lượng.
-- **Kết nối trong vault:** [[Lean]] (nguyên lý nền tảng), [[RPN/AP]] (đánh giá rủi ro), [[Quy trình tối ưu hóa dây chuyền]] (ứng dụng).
+- **Kết nối trong vault:** [[Lean]] (nguyên lý nền tảng), [[RPN-AP]] (đánh giá rủi ro), [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa|quy trình tối ưu hóa dây chuyền]] (ứng dụng).
 
 ## Tổng quan
 

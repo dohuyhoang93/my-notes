@@ -2,18 +2,23 @@
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
+"@type": "schema:TechArticle"
 identifier: "20261209000001"
 name: "Spec-Driven Development Guide v2"
-skos:prefLabel: "Spec-Driven Development Guide v2"
-skos:definition: "Spec-Driven Development Guide v2 - tài liệu về quy trình phát triển phần mềm dựa trên speficiations}"
-skos:inScheme: "Artificial Intelligence & LLM"
-canonical: true
-status: "evergreen"
+alternateName:
+  - "SDD Guide v2"
+genre: "Artificial Intelligence & LLM"
+about:
+  - "Spec-Driven Development"
+mentions:
+  - "[[Spec-Driven Development Guide v3]]"
+isPartOf:
+  - "[[MOC - SDD và Điều phối tác nhân]]"
+canonical: false
+status: "archived"
+creativeWorkStatus: "archived"
 dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-09T14:00:00+07:00"
+dateModified: "2026-12-09T16:20:00+07:00"
 tags:
   - AI
   - LLM
@@ -21,10 +26,9 @@ tags:
   - software
   - SDD
 aliases:
-  - Spec-Driven Development v3
+  - Spec-Driven Development Guide v2
 related:
   - "[[Spec-Driven Development]]"
-  - "[[Spec-Driven Development Guide v2]]"
   - "[[Spec-Driven Development RFC]]"
 ---
 
