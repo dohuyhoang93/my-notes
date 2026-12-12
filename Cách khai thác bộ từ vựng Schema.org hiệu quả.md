@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: https://schema.org
-  skos: http://w3.org
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": schema:HowTo
 identifier: "20261208145401"
 name: "Cách khai thác bộ từ vựng Schema.org hiệu quả"

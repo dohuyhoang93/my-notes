@@ -146,7 +146,7 @@ Tính đến 2026-12-09, **không còn note legacy thuần** ở root: 11 note c
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type":
   - "schema:DefinedTerm"
   - "skos:Concept"
@@ -175,7 +175,7 @@ creativeWorkStatus: "growing"    # seed | growing | evergreen | archived
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:TechArticle"    # TechArticle | ScholarlyArticle | HowTo | AnalysisNewsArticle | Report | Article
 identifier: "YYYYMMDDHHmmss"
 name: "Tiêu đề"
@@ -401,7 +401,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - `_support/Signature.md` có YAML lỗi — vùng chỉ đọc, không tự sửa.
 
 ### 12.4. Sai lệch chuẩn đã biết (chấp nhận, không sửa hàng loạt)
-- `skos` trong `@context` đang là `http://w3.org` (đúng chuẩn phải là `http://www.w3.org/2004/02/skos/core#`). Giữ nguyên để tương thích dữ liệu cũ; nếu chuẩn hoá thì làm một lần, toàn vault.
+- `skos` trong `@context`: **đã chuẩn hoá 2026-12-13** toàn vault (77 note) về `http://www.w3.org/2004/02/skos/core#` bằng `--migrate-context --apply`. Note mới phải dùng IRI chuẩn này; `--migrate-context` idempotent nếu cần chạy lại.
 - Nhiều note legacy trộn tiếng Việt/Anh trong cùng frontmatter — không sao, miễn `inLanguage` đúng với thân bài chính.
 
 ---

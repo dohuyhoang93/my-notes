@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:TechArticle"
 identifier: "20261212000022"
 name: "Đặc tả kỹ thuật: SKOS–Schema.org Concept Pipeline cho Obsidian"

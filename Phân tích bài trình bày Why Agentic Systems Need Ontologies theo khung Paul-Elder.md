@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:AnalysisNewsArticle"
 identifier: "20261209134100"
 name: "Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder"

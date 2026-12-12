@@ -2,7 +2,7 @@
 
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:TechArticle"
 identifier: "20261209000000"
 name: "Spec-Driven Development Guide v3"

@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:ScholarlyArticle"
 identifier: "20261208141900"
 name: "Ứng dụng Schema.org và SKOS trong Quản trị Tri thức Cá nhân hướng tới Tác nhân AI"

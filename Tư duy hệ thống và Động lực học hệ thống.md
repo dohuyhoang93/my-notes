@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:TechArticle"
 identifier: "20261208151500"
 name: "Tư duy hệ thống và Động lực học hệ thống"

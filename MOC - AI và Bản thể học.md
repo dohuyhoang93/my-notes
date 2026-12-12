@@ -1,7 +1,7 @@
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 "@type": "schema:CollectionPage"
 identifier: "20261209140201"
 name: "MOC - AI và Bản thể học"

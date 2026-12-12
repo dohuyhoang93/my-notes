@@ -72,7 +72,7 @@ Vault check thật: V-21 = 77 note cần migrate `@context`; V-26 = 4 (trường
 | AC | Kết quả |
 |---|---|
 | AC-01 adapter 53 concept / 0 nhầm L2 | **PASS** |
-| AC-02 sau migrate `@context` chuẩn | Logic PASS (test temp copy; **chưa apply lên vault thật**) |
+| AC-02 sau migrate `@context` chuẩn | **PASS** — đã áp 77 note gốc ngày 2026-12-13 |
 | AC-03 export rdflib, object broader là IRI | **PASS** (`verify_export`) |
 | AC-04 19 scheme + 4 collection | **PASS** |
 | AC-05 export không chứa `_source`/`Clippings`/`_support` | PASS (mặc định chỉ note gốc; `--include-sources` mới nạp `_source`/`Clippings`, `_support` luôn cấm) |
@@ -105,9 +105,10 @@ python skos_pipeline.py --vault "$VAULT"
 python skos_pipeline.py --vault "$VAULT" --migrate-context
 ```
 
+**Đã làm sau handoff ban đầu:** migration `@context` đã áp lên **77 note gốc** ngày 2026-12-13 (mỗi note đổi đúng 1 dòng `skos:`; chạy lại = 0 note, idempotent). Export/classify/pytest vẫn OK sau migrate.
+
 **Chưa làm (cần quyết định của con người):**
-- Áp `--migrate-context --apply` lên 77 note thật (thay `skos: "http://w3.org"` → `http://www.w3.org/2004/02/skos/core#`).
-- Commit các file thay đổi (xem §6).
+- Commit đợt migration 77 note (đang uncommitted).
 - `_support/signature.html` hỏng YAML — vùng chỉ đọc, không sửa.
 
 ---
