@@ -13,8 +13,11 @@ DEFAULTS = {
     "lang": "en", "depth": 1, "limit": 50, "source": ["wikidata"], "broader_props": ["P279"],
     "out": "_generated/skos", "cache": ".skos-cache", "cache_ttl_days": 30, "fail_on": "never",
     "log_level": "INFO", "exclude": [], "allowed_schema_types": [],
+    "iri_base": "urn:hoangvault", "scheme_registry": None, "check_export": None, "top_concepts_max": 20,
 }
-BOOL_KEYS = ("refresh", "offline", "non_interactive", "turtle", "apply", "report_only", "check_gitignore", "dry_run")
+BOOL_KEYS = ("refresh", "offline", "non_interactive", "turtle", "apply", "report_only", "check_gitignore",
+             "dry_run", "export_vault", "include_sources", "documents", "migrate_context", "align",
+             "align_strict", "approve_all", "yes")
 
 
 @dataclass
@@ -51,6 +54,18 @@ class Settings:
     exclude: list = field(default_factory=list)
     allowed_schema_types: list = field(default_factory=list)
     config: str | None = None
+    export_vault: bool = False
+    iri_base: str = "urn:hoangvault"
+    scheme_registry: str | None = None
+    include_sources: bool = False
+    documents: bool = False
+    check_export: str | None = None
+    migrate_context: bool = False
+    align: bool = False
+    align_strict: bool = False
+    approve_all: bool = False
+    yes: bool = False
+    top_concepts_max: int = 20
 
 
 def load_config_file(path: Path) -> dict:
@@ -130,6 +145,12 @@ def validate(s: Settings) -> None:
         raise UsageError("Nguồn `local` cần --local-file (hoặc `file:` trong cấu hình)")
     if s.approve and not s.apply:
         pass  # chỉ có tác dụng khi --apply; cli sẽ cảnh báo
+    if s.approve_all and not s.yes:
+        raise UsageError("--approve-all bắt buộc đi kèm --yes")
+    if s.approve_all and not s.apply:
+        raise UsageError("--approve-all chỉ dùng cùng --apply")
+    if (s.export_vault or s.migrate_context or s.check_export) and not s.vault:
+        raise UsageError("--export-vault / --migrate-context / --check-export cần --vault")
     for p in s.broader_props:
         import re
         if not re.fullmatch(r"P[1-9]\d*", p):

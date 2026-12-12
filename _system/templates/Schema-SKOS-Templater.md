@@ -13,7 +13,7 @@ const selectedMode = await tp.system.suggester(
 );
 const isConcept = selectedMode && selectedMode.mode === "concept";
 
-// 2. Danh sách 17 lĩnh vực của bạn
+// 2. Danh sách 18 lĩnh vực của bạn
 const domains = [
   { label: "1. Khoa học máy tính", genre: "Computer Science", docType: "TechArticle", tag: "cs" },
   { label: "2. Lập trình", genre: "Programming & Software Engineering", docType: "TechArticle", tag: "programming" },

@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-09 (bản 2.2 — thêm 6 khái niệm chuẩn ngữ nghĩa, 1 tài liệu triển khai guardrail, dọn 0 wikilink gãy)
+> **Cập nhật lần cuối:** 2026-12-13 (bản 2.7 — sửa 17→18 lĩnh vực, 18→20 Lớp 2; triển khai subsystem vault-native: scheme registry, adapter, exporter, aligner, 28 quy tắc V-xx)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại:** 100 file `.md`, chia thành: 53 note khái niệm Lớp 1, 18 tài liệu Lớp 2, 4 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
+**Quy mô hiện tại:** 100 file `.md`, chia thành: 53 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 4 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
 
 ---
 
@@ -156,7 +156,7 @@ skos:prefLabel: "Tên khái niệm"
 skos:altLabel:
   - "Tên tiếng Anh"
 skos:definition: "Định nghĩa 1–2 câu, chính xác, không lan man."
-skos:inScheme: "Philosophy"      # một trong 17 lĩnh vực (mục 5)
+skos:inScheme: "Philosophy"      # một trong 18 lĩnh vực (mục 5)
 skos:broader: []                 # khái niệm cha
 skos:narrower: []                # khái niệm con
 skos:related: []                 # liên kết ngang
@@ -218,7 +218,7 @@ creativeWorkStatus: "growing"
 
 ---
 
-## 5. 17 lĩnh vực chuẩn (`genre` / `skos:inScheme`)
+## 5. 18 lĩnh vực chuẩn (`genre` / `skos:inScheme`)
 
 1. Computer Science — `cs`
 2. Programming & Software Engineering — `programming`
@@ -362,7 +362,7 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 3. **Mọi note mới phải có frontmatter** theo mục 4 (Templater: `Schema-SKOS-Templater.md`).
 4. **Wikilink phải khớp tên file chính xác** (không có `.md`). Link tới file chưa tồn tại → tạo stub Lớp 1 *hoặc* ghi vào "Khoảng trống cần lấp" của MOC, không để mồ côi.
 5. **`dateModified` phải cập nhật** mỗi lần sửa; `dateCreated` giữ nguyên.
-6. **`keywords` chữ thường, không dấu cách.** `genre` và `skos:inScheme` phải lấy từ danh sách 17 lĩnh vực.
+6. **`keywords` chữ thường, không dấu cách.** `genre` và `skos:inScheme` phải lấy từ danh sách 18 lĩnh vực.
 7. **Không trùng lặp**: nếu hai note nói cùng một thứ → hợp nhất hoặc `archived` + `related`, tuyệt đối không copy-paste nội dung.
 8. **Không đổi tên file** trừ khi tên sai/không còn phản ánh nội dung, và phải cập nhật toàn bộ link trỏ tới.
 9. **Không tự commit/push git**, không tự chạy lệnh phá huỷ (`rm`, `git reset --hard`).
@@ -431,6 +431,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-12 | **Bản 2.4** — thêm lĩnh vực `18. Art & Aesthetics — arts` vào 3 nơi cứng (AGENTS.md, template, Dashboard); đổi tên `Dong_chay_lich_su_nghe_thuat_the_gioi.md` → `Dòng chảy lịch sử nghệ thuật thế giới.md`; viết lại frontmatter theo chuẩn Schema.org + SKOS của vault (`@type` mảng, `skos:broader/narrower/related` wikilink, `skos:inScheme`, `identifier`, `creativeWorkStatus`, `dateModified` ISO 8601); neo vào `Triết học` qua `skos:broader` và `[[Bản thể học]]` qua `skos:related`; **0 wikilink gãy**. |
 | 2026-12-12 | **Bản 2.5** — tạo 9 note L1 cho các thời kỳ nghệ thuật (`Nghệ thuật tiền sử và Cổ đại`, `Nghệ thuật Trung đại`, `Phục hưng`, `Baroque`, `Rococo và Tân cổ điển`, `Lãng mạn và Hiện thực`, `Ấn tượng và Hậu ấn tượng`, `Hiện đại`, `Đương đại`); tạo `MOC - Nghệ thuật và Văn hóa` (4 MOC tổng cộng); chuyển HTML (``, `<a>`, `<div>`, `<figure>`) sang Markdown trong note chính; thêm `## Related Notes & Concepts` + dataview; neo 10 note vào MOC qua `isPartOf`; quy mô vault: 98 file, 52 L1, 18 L2, 4 MOC; **0 wikilink gãy**. |
 | 2026-12-12 | **Bản 2.6** — tạo note `Thiết kế công nghiệp` (giao điểm Nghệ thuật & Kỹ thuật); thêm vào `MOC - Nghệ thuật và Văn hóa` (`hasPart` 11 note) và liên kết ngang với `MOC - Tự động hóa và Lean` qua `Related`; cập nhật cây phân cấp `ART & AESTHETICS`; quy mô vault: 100 file, 53 L1, 18 L2, 4 MOC; **0 wikilink gãy**. |
+| 2026-12-13 | **Bản 2.7** — sửa nợ tài liệu: §2 "18 → 20 tài liệu Lớp 2", "17 → 18 lĩnh vực" (kèm template + Dashboard). Triển khai subsystem vault-native theo `03_spec.md`: `schemes.yaml` (18 + Inbox), module `iri`, `vault_model`, `adapter`, `vault_exporter`, `aligner`; op `set_mapping_value` (migrate `@context`); deny list cứng khi `--apply`; 28 quy tắc V-xx; cờ CLI `--export-vault/--check-export/--migrate-context/--align/--approve-all/--yes`; mã thoát §15. Pipeline: **227 test pass**. |
 
 ---
 

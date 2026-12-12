@@ -9,6 +9,9 @@ from pathlib import Path
 from .frontmatter import PatchError, apply_ops_text
 from .util import atomic_write_bytes, is_within, sha256_bytes
 
+# Vùng chỉ đọc bị chặn cứng khi --apply, không phụ thuộc cấu hình (SPEC §11, CON-01).
+READONLY_DIRS = {"_source", "clippings", "_support", ".obsidian", ".git", ".trash"}
+
 
 @dataclass
 class ApplyResult:
@@ -65,6 +68,9 @@ def apply_patches(root: Path, patches, approved) -> ApplyResult:
             res.skipped.append((pid, "Mã bản vá không tồn tại ở lần quét này"))
     for rel, plist in sorted(_group(chosen).items()):
         path = root / rel
+        if any(part.casefold() in READONLY_DIRS for part in Path(rel).parts[:-1]):
+            res.skipped += [(p.id, "Bản vá vào vùng chỉ đọc bị chặn") for p in plist]
+            continue
         if path.is_symlink() or not is_within(path, root):
             res.skipped += [(p.id, "Đường dẫn ngoài vault hoặc là symlink") for p in plist]
             continue

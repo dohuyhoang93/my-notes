@@ -54,6 +54,19 @@ def build_parser() -> argparse.ArgumentParser:
     a("--non-interactive", dest="non_interactive", action="store_true", default=None)
     a("--check-gitignore", dest="check_gitignore", action="store_true", default=None)
     a("--log-level", dest="log_level", choices=["DEBUG", "INFO", "WARNING", "ERROR"])
+    # Cờ vault-native (SPEC §13)
+    a("--export-vault", dest="export_vault", action="store_true", default=None)
+    a("--iri-base", dest="iri_base")
+    a("--scheme-registry", dest="scheme_registry")
+    a("--include-sources", dest="include_sources", action="store_true", default=None)
+    a("--documents", action="store_true", default=None)
+    a("--check-export", dest="check_export")
+    a("--migrate-context", dest="migrate_context", action="store_true", default=None)
+    a("--align", action="store_true", default=None)
+    a("--align-strict", dest="align_strict", action="store_true", default=None)
+    a("--approve-all", dest="approve_all", action="store_true", default=None)
+    a("--yes", action="store_true", default=None)
+    a("--top-concepts-max", dest="top_concepts_max", type=int)
     a("--version", action="version", version=f"skospipe {__version__}")
     return p
 
@@ -98,6 +111,122 @@ def _index_info(index_file: Path, graph_path: Path) -> dict:
     return {}
 
 
+CORRECT_SKOS = "http://www.w3.org/2004/02/skos/core#"
+CORRECT_SCHEMA = "https://schema.org/"
+
+
+def _iter_vault_notes(vault: Path, include_sources: bool):
+    yield from sorted(Path(vault).glob("*.md"))
+    if include_sources:
+        for d in ("_source", "Clippings"):
+            sub = Path(vault) / d
+            if sub.is_dir():
+                yield from sorted(sub.glob("*.md"))
+
+
+def _scan_classified(vault: Path, include_sources: bool):
+    from .adapter import classify
+    from .frontmatter import FrontmatterError, parse_head, split_text
+
+    out = []
+    for p in _iter_vault_notes(vault, include_sources):
+        try:
+            text = p.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        sp = split_text(text)
+        fm = None
+        if sp.has_fm:
+            try:
+                fm = parse_head(sp.head_lines)
+            except FrontmatterError:
+                fm = None
+        out.append(classify(fm, p.stem, sp.body))
+    return out
+
+
+def _resolve_registry(vault: Path, s: Settings):
+    from .iri import load_scheme_registry
+
+    if s.scheme_registry:
+        p = resolve_path(s.scheme_registry, Path(vault))
+    else:
+        p = Path(vault) / "_system" / "skos-pipeline" / "schemes.yaml"
+    return load_scheme_registry(p)
+
+
+def _run_export_vault(vault: Path, s: Settings, jsonld_dir: Path) -> int:
+    from .vault_exporter import build_export, verify_export
+
+    reg = _resolve_registry(vault, s)
+    classified = _scan_classified(vault, s.include_sources)
+    doc, stats = build_export(classified, reg, s.iri_base, s.documents, s.top_concepts_max)
+    verify_export(doc, stats["concepts"], stats["schemes"], stats["collections"])
+    out_path = Path(jsonld_dir) / "vault.jsonld"
+    atomic_write_text(out_path, dumps_json(doc))
+    print(f"Export vault: {stats['concepts']} concept, {stats['schemes']} scheme, "
+          f"{stats['collections']} collection, {stats['documents']} document -> {out_path}")
+    if stats["top_warnings"]:
+        log.info("%d scheme có 0 hoặc >%d top concept", len(stats["top_warnings"]), s.top_concepts_max)
+    if stats["unresolved"]:
+        log.info("Bỏ %d cạnh không phân giải (trỏ tới tài liệu/không tồn tại)", len(stats["unresolved"]))
+    return 0
+
+
+def _run_check_export(vault: Path, s: Settings, target: Path) -> int:
+    from .vault_exporter import build_export
+
+    reg = _resolve_registry(vault, s)
+    classified = _scan_classified(vault, s.include_sources)
+    doc, _stats = build_export(classified, reg, s.iri_base, s.documents, s.top_concepts_max)
+    new_text = dumps_json(doc)
+    if not Path(target).is_file():
+        print(f"CHƯA CÓ EXPORT: {target}")
+        return 1
+    if Path(target).read_text(encoding="utf-8") == new_text:
+        print("OK: export khớp với vault hiện tại")
+        return 0
+    print("DRIFT: vault đã thay đổi so với export (tái sinh bằng --export-vault)")
+    return 1
+
+
+def _run_migrate_context(vault: Path, s: Settings, report_dir: Path, patch_dir: Path) -> int:
+    from .vault_checker import CheckConfig, Patch, _patch_id, scan_vault
+
+    scan = scan_vault(vault, CheckConfig())
+    patches = []
+    for rel in sorted(scan.notes):
+        n = scan.notes[rel]
+        fm = n.fm
+        if not fm:
+            continue
+        ctx = fm.get("@context")
+        if not isinstance(ctx, dict):
+            continue
+        ops = []
+        if str(ctx.get("skos", "")).strip() != CORRECT_SKOS:
+            ops.append({"op": "set_mapping_value", "field": "@context", "key": "skos", "value": CORRECT_SKOS})
+        schema_val = str(ctx.get("schema", "")).strip().rstrip("#/")
+        if "schema" in ctx and schema_val != CORRECT_SCHEMA.rstrip("#/"):
+            ops.append({"op": "set_mapping_value", "field": "@context", "key": "schema", "value": CORRECT_SCHEMA})
+        if ops:
+            patches.append(Patch(_patch_id(rel, ops), rel, "MIGRATE-CONTEXT", n.sha,
+                                 "Chuẩn hoá @context", ops))
+    from .patcher import apply_patches, build_diff
+
+    diff, _errors = build_diff(vault, patches)
+    atomic_write_text(Path(patch_dir) / "migrate_context.diff", diff)
+    msg = f"Migrate @context: {len(patches)} note cần vá"
+    if s.apply:
+        approved = "all" if (s.approve_all or s.approve == "all") else set(s.approve or [])
+        applied = apply_patches(vault, patches, approved)
+        for pid, reason in applied.skipped:
+            log.warning("Bỏ qua %s: %s", pid, reason)
+        msg += f", đã áp {len(applied.applied)}"
+    print(msg)
+    return 0
+
+
 def run(argv: list[str], http_factory=None) -> int:
     ns = build_parser().parse_args(argv)
     cli = {k: v for k, v in vars(ns).items() if v is not None and k != "config"}
@@ -122,10 +251,18 @@ def run(argv: list[str], http_factory=None) -> int:
     cache_dir = resolve_path(s.cache, cwd)
     for d in (jsonld_dir, report_dir, patch_dir, index_file.parent):
         check_output_path(d)
-    if s.apply and s.approve == []:
+    if s.apply and s.approve == [] and not s.approve_all:
         log.warning("--apply không có --approve: không bản vá nào được áp dụng")
     if s.approve and not s.apply:
         log.warning("--approve chỉ có tác dụng khi dùng cùng --apply")
+
+    # ---------- lệnh vault-native (SPEC §13) ----------
+    if s.migrate_context:
+        return _run_migrate_context(vault, s, report_dir, patch_dir)
+    if s.check_export:
+        return _run_check_export(vault, s, Path(resolve_path(s.check_export, cwd)))
+    if s.export_vault:
+        return _run_export_vault(vault, s, jsonld_dir)
 
     langs = []
     for x in [s.lang, "en", "vi"]:
@@ -202,9 +339,14 @@ def run(argv: list[str], http_factory=None) -> int:
             allowed = load_vocab(resolve_path(s.schema_vocab, cwd))
         elif s.allowed_schema_types:
             allowed = frozenset(s.allowed_schema_types)
+        try:
+            _registry = _resolve_registry(vault, s)
+        except SkosError:
+            _registry = None
         ccfg = CheckConfig(allowed_schema=allowed, langs=tuple(langs), exclude=tuple(s.exclude),
                            exclude_paths=(str(out_root), str(jsonld_dir), str(report_dir), str(patch_dir),
-                                          str(index_file.parent)))
+                                          str(index_file.parent)),
+                           registry=_registry, top_max=s.top_concepts_max)
         scan = scan_vault(vault, ccfg)
         check = check_vault(scan, ccfg, graph_data, graph_truncated=truncated)
         patches = [check.patches[k] for k in sorted(check.patches)]

@@ -261,6 +261,30 @@ def op_apply(lines: list, op: dict) -> list:
         # list_set hoặc khối rỗng
         lines[s:e] = ([f"{key}:"] + [f"{indent}- {_q(v)}" for v in target]) if target else [f"{key}: []"]
         return lines
+    if kind == "set_mapping_value":
+        head_re = re.compile(rf'^(\s*)"?{re.escape(key)}"?\s*:\s*$')
+        idx = next((i for i, l in enumerate(lines) if head_re.match(l)), None)
+        if idx is None:
+            return lines + [f'"{key}":', f'  {op["key"]}: {_q(op["value"])}']
+        base_indent = re.match(r"^(\s*)", lines[idx]).group(1)
+        child_indent = base_indent + "  "
+        j = idx + 1
+        while j < len(lines):
+            l = lines[j]
+            if l.strip() == "":
+                j += 1
+                continue
+            cur_indent = re.match(r"^(\s*)", l).group(1)
+            if len(cur_indent) <= len(base_indent):
+                break
+            child_indent = cur_indent
+            m = re.match(rf'^(\s*)"?{re.escape(op["key"])}"?\s*:.*$', l)
+            if m:
+                lines[j] = f'{m.group(1)}{op["key"]}: {_q(op["value"])}'
+                return lines
+            j += 1
+        lines.insert(j, f'{child_indent}{op["key"]}: {_q(op["value"])}')
+        return lines
     raise PatchError(f"Thao tác không hỗ trợ: {kind}")
 
 

@@ -1,0 +1,21 @@
+version: 1
+schemes:
+  - {id: computer-science, label: "Computer Science", prefLabel: {en: "Computer Science", vi: "Khoa học máy tính"}}
+  - {id: programming,      label: "Programming & Software Engineering", prefLabel: {en: "Programming & Software Engineering", vi: "Lập trình & Kỹ nghệ phần mềm"}}
+  - {id: ai-llm,           label: "Artificial Intelligence & LLM", prefLabel: {en: "Artificial Intelligence & LLM", vi: "Trí tuệ nhân tạo & LLM"}}
+  - {id: data-tools,       label: "Data Analytics & Thinking Tools", prefLabel: {en: "Data Analytics & Thinking Tools", vi: "Phân tích dữ liệu & Công cụ tư duy"}}
+  - {id: automation,       label: "Industrial Automation & Lean", prefLabel: {en: "Industrial Automation & Lean", vi: "Tự động hóa công nghiệp & Lean"}}
+  - {id: philosophy,       label: "Philosophy", prefLabel: {en: "Philosophy", vi: "Triết học"}}
+  - {id: ontology,         label: "Ontology", prefLabel: {en: "Ontology", vi: "Bản thể học"}}
+  - {id: mathematics,      label: "Mathematics", prefLabel: {en: "Mathematics", vi: "Toán học"}}
+  - {id: linguistics,      label: "Linguistics", prefLabel: {en: "Linguistics", vi: "Ngôn ngữ học"}}
+  - {id: thinking,         label: "Cognitive Science & Thinking", prefLabel: {en: "Cognitive Science & Thinking", vi: "Khoa học nhận thức & Tư duy"}}
+  - {id: neurobiology,     label: "Neurobiology", prefLabel: {en: "Neurobiology", vi: "Sinh học thần kinh"}}
+  - {id: operations,       label: "Operations & Organization", prefLabel: {en: "Operations & Organization", vi: "Vận hành & Tổ chức"}}
+  - {id: governance,       label: "Corporate Governance", prefLabel: {en: "Corporate Governance", vi: "Quản trị doanh nghiệp"}}
+  - {id: risk,             label: "Risk Management", prefLabel: {en: "Risk Management", vi: "Quản lý rủi ro"}}
+  - {id: economics,        label: "Economics", prefLabel: {en: "Economics", vi: "Kinh tế học"}}
+  - {id: marketing,        label: "Marketing", prefLabel: {en: "Marketing", vi: "Marketing"}}
+  - {id: investing,        label: "Finance & Investing", prefLabel: {en: "Finance & Investing", vi: "Tài chính & Đầu tư"}}
+  - {id: arts,             label: "Art & Aesthetics", prefLabel: {en: "Art & Aesthetics", vi: "Nghệ thuật & Thẩm mỹ"}}
+  - {id: inbox,            label: "Inbox", prefLabel: {en: "Inbox", vi: "Chưa phân loại"}}

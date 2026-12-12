@@ -18,6 +18,25 @@ from .util import fold_key, is_within, natural_key, sha256_bytes
 SEV_ORDER = {"Error": 0, "Warning": 1, "Info": 2}
 CONCEPT_KEYS = ("prefLabel", "altLabel", "broader", "narrower", "related", "concept_id", "schema_type")
 REL_FIELDS = ("broader", "narrower", "related")
+CORRECT_SKOS = "http://www.w3.org/2004/02/skos/core#"
+CORRECT_SCHEMA = "https://schema.org/"
+NATIVE_KNOWN = {
+    "@context", "@type", "identifier", "name", "prefLabel", "altLabel", "definition", "inScheme",
+    "broader", "narrower", "related", "creativeWorkStatus", "canonical", "dateCreated", "dateModified",
+    "inLanguage", "keywords", "tags", "source", "aliases", "genre", "about", "mentions", "isPartOf",
+    "hasPart", "description", "alternateName", "version",
+    "skos:prefLabel", "skos:altLabel", "skos:definition", "skos:inScheme", "skos:broader",
+    "skos:narrower", "skos:related",
+}
+
+
+def _at_types(fm: dict) -> list[str]:
+    v = fm.get("@type")
+    if isinstance(v, str):
+        return [v]
+    if isinstance(v, list):
+        return [str(x) for x in v]
+    return []
 
 
 @dataclass
@@ -73,6 +92,8 @@ class CheckConfig:
     langs: tuple = ("en", "vi")
     exclude: tuple = ()
     exclude_paths: tuple = ()     # đường dẫn tuyệt đối của thư mục đầu ra
+    registry: object | None = None   # SchemeRegistry (SPEC §5) — None thì bỏ qua V-23/V-30
+    top_max: int = 20
 
 
 @dataclass
@@ -147,7 +168,20 @@ def _types(fm: dict) -> list[str]:
 
 
 def _is_concept(fm: dict | None) -> bool:
-    return bool(fm) and "concept" in _types(fm)
+    """Check if note is a concept using either @type (native) or type (legacy)."""
+    if not fm:
+        return False
+    # Native: @type contains skos:Concept or schema:DefinedTerm
+    at = fm.get("@type")
+    if at:
+        at_list = at if isinstance(at, list) else [at]
+        for t in at_list:
+            if "skos:Concept" in t or "schema:DefinedTerm" in t:
+                return True
+    # Legacy: type == "concept"
+    if fm.get("type") == "concept":
+        return True
+    return False
 
 
 def _is_candidate(fm: dict | None) -> bool:
@@ -529,6 +563,94 @@ def check_vault(scan: Scan, cfg: CheckConfig, graph: dict | None = None, graph_t
                 lbl = nodes_g[nid]["labels"]
                 res.missing_in_vault.append({"id": nid, "label": next(iter(sorted(lbl.values())), nid)})
         res.not_in_graph = sorted(r for r in concept_rels if r not in res.matched)
+
+    # ---- V-20..V-30 (SPEC §10) — chỉ áp cho note native để không nhiễu note legacy ----
+    id_seen = defaultdict(list)
+    for rel in sorted(notes):
+        n = notes[rel]
+        fm = n.fm
+        if not fm:
+            continue
+        ats = _at_types(fm)
+        is_native = bool(ats)
+        if any(str(k).startswith("skos:") for k in fm) and not any(t.strip().casefold() == "skos:concept" for t in ats):
+            add("V-20", "Warning", rel, "Có trường `skos:*` nhưng `@type` thiếu `skos:Concept`",
+                "Thêm `\"skos:Concept\"` vào `@type`")
+        ctx = fm.get("@context")
+        if isinstance(ctx, dict):
+            ops = []
+            if str(ctx.get("skos", "")).strip() != CORRECT_SKOS:
+                ops.append({"op": "set_mapping_value", "field": "@context", "key": "skos", "value": CORRECT_SKOS})
+            sv = str(ctx.get("schema", "")).strip().rstrip("#/")
+            if "schema" in ctx and sv != CORRECT_SCHEMA.rstrip("#/"):
+                ops.append({"op": "set_mapping_value", "field": "@context", "key": "schema", "value": CORRECT_SCHEMA})
+            if ops:
+                add("V-21", "Warning", rel, "`@context` khai báo prefix sai (note-level)",
+                    "Chuẩn hoá `@context` bằng `--migrate-context`",
+                    {"note": rel, "desc": "Chuẩn hoá @context", "ops": ops})
+        is_concept_native = _is_concept(fm) and is_native
+        is_coll_native = any("collectionpage" in t.lower() for t in ats)
+        is_doc_native = any(("article" in t.lower() or "howto" in t.lower() or "report" in t.lower()) for t in ats)
+        if is_native and (is_concept_native or is_coll_native or is_doc_native):
+            ident = fm.get("identifier")
+            if not (isinstance(ident, str) and ident.strip()):
+                add("V-22", "Error", rel, "Thiếu `identifier` (bắt buộc cho note native)",
+                    "Thêm `identifier` 14 chữ số hoặc slug")
+            else:
+                kind = "concept" if is_concept_native else ("collection" if is_coll_native else "document")
+                id_seen[(kind, ident.strip())].append(rel)
+            extra = sorted(k for k in fm if k not in NATIVE_KNOWN)
+            if extra:
+                add("V-26", "Info", rel, "Trường frontmatter chưa được ánh xạ: " + ", ".join(extra),
+                    "Bỏ hoặc bổ sung vào schema")
+        if cfg.registry is not None and _is_concept(fm) and fm.get("skos:inScheme"):
+            sid = str(fm["skos:inScheme"]).strip()
+            if cfg.registry.resolve(sid) is None:
+                inbox = cfg.registry.inbox()
+                lbl = inbox.label if inbox else "Inbox"
+                add("V-23", "Warning", rel, f"`skos:inScheme` không có trong registry: {sid}",
+                    f"Map về `{lbl}`",
+                    {"note": rel, "desc": "Map inScheme về inbox",
+                     "ops": [{"op": "set_scalar", "field": "skos:inScheme", "value": lbl}]})
+        if is_concept_native:
+            status = str(fm.get("creativeWorkStatus", "")).strip().casefold()
+            if status in ("growing", "evergreen") and not (fm.get("skos:definition") or fm.get("definition")):
+                add("V-24", "Warning", rel, "Thiếu `skos:definition` cho note `growing`/`evergreen`",
+                    "Thêm định nghĩa 1–2 câu")
+            if status == "archived" and not (fm.get("related") or fm.get("skos:related")):
+                add("V-25", "Warning", rel, "Note `archived` không có bản thay thế",
+                    "Trỏ `related` tới bản thay thế hoặc thêm callout")
+            alt = fm.get("skos:altLabel", fm.get("altLabel"))
+            vals, _ = as_links(alt) if alt is not None else ([], False)
+            for v in vals:
+                if isinstance(v, str) and (v.startswith("en:") or v.startswith("vi:")):
+                    add("V-28", "Info", rel, f"Nhãn `altLabel` có tiền tố ngôn ngữ thủ công: {v}",
+                        "Bỏ tiền tố; ngôn ngữ suy ra tự động")
+                    break
+        if is_coll_native:
+            raws, _ = as_links(fm.get("hasPart"))
+            for raw in raws:
+                t = link_target(raw)
+                if t and idx.resolve(t) is None:
+                    add("V-27", "Info", rel, f"Thành viên MOC không phân giải: {raw!r}", "Sửa liên kết hoặc tạo note")
+    for (kind, ident), rels in sorted(id_seen.items()):
+        if len(rels) > 1:
+            for rel in rels:
+                add("V-29", "Error", rel, f"Trùng identifier `{ident}` trong loại {kind}", "Đổi identifier cho duy nhất")
+    if cfg.registry is not None:
+        tops = defaultdict(int)
+        for rel in sorted(notes):
+            fm = notes[rel].fm
+            if fm and _is_concept(fm) and _at_types(fm):
+                status = str(fm.get("creativeWorkStatus", "")).strip().casefold()
+                s = cfg.registry.resolve(str(fm.get("skos:inScheme", "")).strip())
+                if status != "archived" and not fm.get("skos:broader"):
+                    tops[s.id if s else cfg.registry.inbox_id] += 1
+        for sid in cfg.registry.ids():
+            c = tops.get(sid, 0)
+            if c == 0 or c > cfg.top_max:
+                add("V-30", "Warning", f"(scheme){sid}", f"Scheme `{sid}` có {c} top concept",
+                    "Kiểm tra phân cấp `broader`")
 
     res.findings.sort(key=lambda f: (SEV_ORDER[f.severity], f.note, f.rule, f.message))
     return res
