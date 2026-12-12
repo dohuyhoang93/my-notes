@@ -58,7 +58,7 @@ Thiết kế công nghiệp là khảm phá và phát triển sản phẩm đáp
 
 ## Liên hệ với các cụm trong vault
 
-- **Với Nghệ thuật và Văn hóa:** thiết kế công nghiệp kế thừa truyền thống từ Phong cách Bauhaus, Hiện đại, và các运动 thiết kế trong thế kỷ 20.
+- **Với Nghệ thuật và Văn hóa:** thiết kế công nghiệp kế thừa truyền thống từ Phong cách Bauhaus, Hiện đại, và các trường phái thiết kế trong thế kỷ 20.
 - **Với Tự động hóa và Lean:** thiết kế sản phẩm phải đáp ứng khả năng sản xuất (design for manufacturing), giảm lãng phí (design for lean), và tích hợp với hệ thống điều khiển tự động.
 
 ## Liên kết tham khảo

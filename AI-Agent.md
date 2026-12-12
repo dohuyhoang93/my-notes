@@ -20,7 +20,7 @@ skos:related:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-09T16:10:00+07:00"
+dateModified: "2026-12-12T00:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-agent
@@ -41,6 +41,6 @@ creativeWorkStatus: "growing"
 
 ## Tổng quan
 
-AI Agent là chương trình phần trí tuệ nhân tạo có khả năng tự lập nhận biết môi trường,制定策略 (thiết lập kế hoạch), thực hiện tác vụ và phản hồi về kết quả.
+AI Agent là chương trình phần mềm trí tuệ nhân tạo có khả năng tự lập nhận biết môi trường, thiết lập kế hoạch, thực hiện tác vụ và phản hồi về kết quả.
 
 <!-- Tự động trích từ Wikipedia và Stanford HAI -->
