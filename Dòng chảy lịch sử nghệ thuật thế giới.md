@@ -1,66 +1,39 @@
 ---
-title: "Dòng chảy lịch sử nghệ thuật thế giới"
-aliases:
-  - Lịch sử nghệ thuật thế giới
-  - World Art History
-  - Dòng chảy nghệ thuật
-tags:
-  - art-history
-  - visual-arts
-  - music
-  - architecture
-  - SKOS
-  - Schema.org
-type: "skos:Concept"
-skos:
-  prefLabel: "Lịch sử nghệ thuật thế giới"
-  altLabel:
-    - "Dòng chảy lịch sử nghệ thuật"
-    - "World art history"
-  definition: "Tổng thể các thời kỳ, trào lưu và truyền thống nghệ thuật trên thế giới, được trình bày qua ba lĩnh vực âm nhạc, hội họa và kiến trúc."
-  broader: "http://vocab.getty.edu/page/aat/300054138"
-  narrower:
-    - "Nghệ thuật tiền sử"
-    - "Nghệ thuật cổ đại"
-    - "Nghệ thuật trung đại"
-    - "Phục hưng"
-    - "Baroque"
-    - "Tân cổ điển"
-    - "Lãng mạn"
-    - "Hiện đại"
-    - "Đương đại"
-  related:
-    - "https://www.metmuseum.org/toah/"
-    - "https://www.britannica.com/explore/art-movements-styles"
-  scopeNote: "Ghi chú ưu tiên mạch nghệ thuật Âu - Mỹ và các điểm giao thoa toàn cầu; thời gian chỉ mang tính tương đối vì các thời kỳ thường chồng lấn."
-  notation: "AH-WORLD"
-  inScheme: "https://www.getty.edu/research/tools/vocabularies/aat/"
-schemaOrg:
-  "@context": "https://schema.org"
-  "@type": "CreativeWork"
-  name: "Dòng chảy lịch sử nghệ thuật thế giới"
-  description: "Bài ghi chú về các thời kỳ lớn của lịch sử nghệ thuật thế giới trong âm nhạc, hội họa và kiến trúc, kèm nghệ sĩ, tác phẩm và liên kết tham khảo chính thống."
-  inLanguage: "vi"
-  keywords:
-    - lịch sử nghệ thuật
-    - âm nhạc
-    - hội họa
-    - kiến trúc
-    - thời kỳ nghệ thuật
-  about:
-    "@type": "Thing"
-    name: "Lịch sử nghệ thuật"
-  temporalCoverage: "40000 BCE/2026"
-  genre: "Art history"
-  audience:
-    "@type": "Audience"
-    audienceType: "Học sinh, sinh viên, người yêu nghệ thuật"
-  license: "CC BY-SA 4.0"
-  creator:
-    "@type": "Person"
-    name: "Perplexity"
-  dateCreated: "2026-12-12"
-  dateModified: "2026-12-12"
+"@context":
+  schema: "https://schema.org"
+  skos: "http://w3.org"
+"@type":
+  - "schema:DefinedTerm"
+  - "skos:Concept"
+identifier: "20261212000010"
+name: "Dòng chảy lịch sử nghệ thuật thế giới"
+skos:prefLabel: "Dòng chảy lịch sử nghệ thuật thế giới"
+skos:altLabel:
+  - "Lịch sử nghệ thuật thế giới"
+  - "World Art History"
+skos:definition: "Tổng thể các thời kỳ, trào lưu và truyền thống nghệ thuật trên thế giới, trình bày qua âm nhạc, hội họa và kiến trúc từ tiền sử đến đương đại."
+skos:inScheme: "Art & Aesthetics"
+skos:broader:
+  - "[[Triết học]]"
+skos:narrower: []
+skos:related:
+  - "[[Bản thể học]]"
+dateCreated: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-12T00:00:00+07:00"
+inLanguage: "vi"
+keywords:
+  - lich-su-nghe-thuat
+  - am-nhac
+  - hoi-hoa
+  - kien-truc
+genre: "Art & Aesthetics"
+about:
+  - "Triết học"
+mentions:
+  - "[[Triết học]]"
+isPartOf: []
+source: "https://www.metmuseum.org/toah/"
+creativeWorkStatus: "growing"
 ---
 
 # Dòng chảy lịch sử nghệ thuật thế giới

@@ -231,7 +231,7 @@ SORT file.frontmatter["skos:inScheme"] ASC, file.name ASC
 
 ---
 
-## 📚 4. Thống kê Tài liệu theo 17 Lĩnh vực (`schema:genre`)
+## 📚 4. Thống kê Tài liệu theo 18 Lĩnh vực (`schema:genre`)
 *Gom nhóm toàn bộ bài viết kỹ thuật, nghiên cứu, phân tích và quy trình theo từng chuyên ngành.*
 
 ```dataview

@@ -223,6 +223,7 @@ creativeWorkStatus: "growing"
 15. Economics — `economics`
 16. Marketing — `marketing`
 17. Finance & Investing — `investing`
+18. Art & Aesthetics — `arts`
 
 Ngoại lệ hợp lệ: `Inbox` (chưa phân loại). Danh sách này được định nghĩa cứng trong `_system/templates/Schema-SKOS-Templater.md` — nếu đổi, phải đổi ở cả 3 nơi: template, mục này, và `00 - Knowledge Dashboard.md` (tiêu đề mục 4).
 
@@ -413,6 +414,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-09 | **Bản 2.1** — đổi tên `So sánh tư duy hệ thống.md` → `Tư duy hệ thống và Động lực học hệ thống.md` (7 wikilink đã cập nhật ở 3 file); chuyển `Định lý bất toàn - Godel` sang Lớp 1 (15 khái niệm, 11 note legacy còn lại). |
 | 2026-12-09 | **Bản 2.2** — thêm 6 khái niệm Lớp 1 (`RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`); thêm tài liệu Lớp 2 `Triển khai guardrail ontology cho agent - từ slide tới code`; cập nhật MOC AI và MOC SDD; sửa frontmatter hàng loạt của 4 note SDD/Brandon (canonical/alias/status sai) và identifier lỗi ở 3 note legacy; audit còn **0 wikilink gãy**. |
 | 2026-12-12 | **Bản 2.3** — thêm note `PID_controller` + 8 khái niệm điều khiển Lớp 1 stub (`Lý thuyết điều khiển cổ điển`, `Điều khiển phản hồi`, `Hàm truyền`, `Biến đổi Laplace`, `Tiêu chuẩn ổn định Nyquist`, `Smith predictor`, `Integral windup`, `Feed forward`, `Gain scheduling`, `Điều khiển tầng (cascade control)`, `Phương pháp Ziegler–Nichols`, `PLC`, `DCS`); chuẩn hóa UTF-8 ký tự trong `PID_controller.md`; cập nhật quy mô vault: 89 file, 43 L1, 18 L2; **0 wikilink gãy**. |
+| 2026-12-12 | **Bản 2.4** — thêm lĩnh vực `18. Art & Aesthetics — arts` vào 3 nơi cứng (AGENTS.md, template, Dashboard); đổi tên `Dong_chay_lich_su_nghe_thuat_the_gioi.md` → `Dòng chảy lịch sử nghệ thuật thế giới.md`; viết lại frontmatter theo chuẩn Schema.org + SKOS của vault (`@type` mảng, `skos:broader/narrower/related` wikilink, `skos:inScheme`, `identifier`, `creativeWorkStatus`, `dateModified` ISO 8601); neo vào `Triết học` qua `skos:broader` và `[[Bản thể học]]` qua `skos:related`; **0 wikilink gãy**. |
 
 ---
 

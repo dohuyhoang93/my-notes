@@ -31,7 +31,8 @@ const domains = [
   { label: "14. Quản trị Rủi ro", genre: "Risk Management", docType: "AnalysisNewsArticle", tag: "risk" },
   { label: "15. Kinh tế học", genre: "Economics", docType: "AnalysisNewsArticle", tag: "economics" },
   { label: "16. Marketing", genre: "Marketing", docType: "Article", tag: "marketing" },
-  { label: "17. Cổ phiếu, Chứng khoán, Đầu tư", genre: "Finance & Investing", docType: "AnalysisNewsArticle", tag: "investing" }
+  { label: "17. Cổ phiếu, Chứng khoán, Đầu tư", genre: "Finance & Investing", docType: "AnalysisNewsArticle", tag: "investing" },
+  { label: "18. Nghệ thuật & Thẩm mỹ", genre: "Art & Aesthetics", docType: "ScholarlyArticle", tag: "arts" }
 ];
 
 const selectedDomain = await tp.system.suggester(
