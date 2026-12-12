@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại:** 73 file `.md`, chia thành: 29 note khái niệm Lớp 1, 17 tài liệu Lớp 2, 3 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
+**Quy mô hiện tại:** 89 file `.md`, chia thành: 43 note khái niệm Lớp 1, 18 tài liệu Lớp 2, 3 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
 
 ---
 
@@ -102,6 +102,7 @@ INDUSTRIAL AUTOMATION & LEAN
 | Tư duy hệ thống và Động lực học hệ thống | TechArticle | Data Analytics & Thinking Tools | growing |
 | 12 điểm đòn bẩy của Donella Meadows | TechArticle | Data Analytics & Thinking Tools | growing |
 | Triển khai guardrail ontology cho agent - từ slide tới code | TechArticle | Artificial Intelligence & LLM | growing |
+| PID_controller | TechArticle | Industrial Automation & Lean | growing |
 | Spec-Driven Development Guide v3 | TechArticle | Artificial Intelligence & LLM | evergreen |
 
 ### 3.3. Lớp điều hướng — MOC (`schema:CollectionPage`)
@@ -411,6 +412,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-09 | **Bản 2.0** — viết lại theo hiện trạng: 56 file, kiến trúc 2 lớp + MOC, 17 genre, quy ước `archived`/`canonical`, nợ kỹ thuật, bảo trì. Loại bỏ phần mô tả sai (11 note, `domain`/`cluster` là chuẩn chính). |
 | 2026-12-09 | **Bản 2.1** — đổi tên `So sánh tư duy hệ thống.md` → `Tư duy hệ thống và Động lực học hệ thống.md` (7 wikilink đã cập nhật ở 3 file); chuyển `Định lý bất toàn - Godel` sang Lớp 1 (15 khái niệm, 11 note legacy còn lại). |
 | 2026-12-09 | **Bản 2.2** — thêm 6 khái niệm Lớp 1 (`RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`); thêm tài liệu Lớp 2 `Triển khai guardrail ontology cho agent - từ slide tới code`; cập nhật MOC AI và MOC SDD; sửa frontmatter hàng loạt của 4 note SDD/Brandon (canonical/alias/status sai) và identifier lỗi ở 3 note legacy; audit còn **0 wikilink gãy**. |
+| 2026-12-12 | **Bản 2.3** — thêm note `PID_controller` + 8 khái niệm điều khiển Lớp 1 stub (`Lý thuyết điều khiển cổ điển`, `Điều khiển phản hồi`, `Hàm truyền`, `Biến đổi Laplace`, `Tiêu chuẩn ổn định Nyquist`, `Smith predictor`, `Integral windup`, `Feed forward`, `Gain scheduling`, `Điều khiển tầng (cascade control)`, `Phương pháp Ziegler–Nichols`, `PLC`, `DCS`); chuẩn hóa UTF-8 ký tự trong `PID_controller.md`; cập nhật quy mô vault: 89 file, 43 L1, 18 L2; **0 wikilink gãy**. |
 
 ---
 
