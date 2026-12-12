@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b22d7ca514222b81",
+        "id": "67ed34a9471bfe96",
         "type": "tabs",
         "children": [
           {
-            "id": "f3984c3a0626c4cc",
+            "id": "98bf6acea7a1c51d",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -194,8 +194,21 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "f3984c3a0626c4cc",
+  "active": "98bf6acea7a1c51d",
   "lastOpenFiles": [
+    "MOC - Tự động hóa và Lean.md",
+    "00 - Knowledge Dashboard.md",
+    "MOC - Nghệ thuật và Văn hóa.md",
+    "Bản thể học.md",
+    "Hiện đại.md",
+    "Đương đại.md",
+    "Lãng mạn và Hiện thực.md",
+    "Ấn tượng và Hậu ấn tượng.md",
+    "Baroque.md",
+    "Rococo và Tân cổ điển.md",
+    "Phục hưng.md",
+    "Nghệ thuật Trung đại.md",
+    "Nghệ thuật tiền sử và Cổ đại.md",
     "Dòng chảy lịch sử nghệ thuật thế giới.md",
     "Dong_chay_lich_su_nghe_thuat_the_gioi.md",
     "DCS.md",
@@ -209,20 +222,7 @@
     "Clippings/Why Agentic Systems Need Ontologies.md",
     "Clippings/giá trị nội suy là gì.md",
     "AI-Agent.md",
-    "AGENTS.md",
     "Dong_chay_lich_su_nghe_thuat_the_gioi.md.crdownload",
-    "RDF.md",
-    "Tiêu chuẩn ổn định Nyquist.md",
-    "Trình tự lắp ráp - sản xuất tự động.md",
-    "Tư duy hệ thống và Động lực học hệ thống.md",
-    "Động lực học hệ thống.md",
-    "12 điểm đòn bẩy của Donella Meadows.md",
-    "Bản thể học.md",
-    "Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS.md",
-    "Mô hình ngôn ngữ lớn.md",
-    "00 - Knowledge Dashboard.md",
-    "Lý thuyết điều khiển cổ điển.md",
-    "PID_controller.md",
     "Qwen_markdown_20261211_fjhtkqyx3.md.crdownload",
     "_source/Khoảng tin cậy của tỷ lệ nhị thức – Wikipedia --- Binomial proportion confidence interval - Wikipedia.pdf",
     "_tmp_33568_0a6e5b54",

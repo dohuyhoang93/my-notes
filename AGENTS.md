@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại:** 89 file `.md`, chia thành: 43 note khái niệm Lớp 1, 18 tài liệu Lớp 2, 3 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
+**Quy mô hiện tại:** 98 file `.md`, chia thành: 52 note khái niệm Lớp 1, 18 tài liệu Lớp 2, 4 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 5 template, 1 note trong `_support/`.
 
 ---
 
@@ -87,6 +87,18 @@ INDUSTRIAL AUTOMATION & LEAN
 ├── Lean
 ├── PFMECA
 └── RPN-AP
+
+ART & AESTHETICS
+└── Dòng chảy lịch sử nghệ thuật thế giới
+    ├── Nghệ thuật tiền sử và Cổ đại
+    ├── Nghệ thuật Trung đại
+    ├── Phục hưng
+    ├── Baroque
+    ├── Rococo và Tân cổ điển
+    ├── Lãng mạn và Hiện thực
+    ├── Ấn tượng và Hậu ấn tượng
+    ├── Hiện đại
+    └── Đương đại
 ```
 `⇢` = `skos:related`.
 
@@ -112,6 +124,7 @@ INDUSTRIAL AUTOMATION & LEAN
 | `MOC - AI và Bản thể học.md` | AI, LLM, agent, ontology, knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | 21 note |
 | `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản) + LangGraph + guardrail ontology | 6 note |
 | `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 8 note |
+| `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc | 10 note |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -415,6 +428,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-09 | **Bản 2.2** — thêm 6 khái niệm Lớp 1 (`RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`); thêm tài liệu Lớp 2 `Triển khai guardrail ontology cho agent - từ slide tới code`; cập nhật MOC AI và MOC SDD; sửa frontmatter hàng loạt của 4 note SDD/Brandon (canonical/alias/status sai) và identifier lỗi ở 3 note legacy; audit còn **0 wikilink gãy**. |
 | 2026-12-12 | **Bản 2.3** — thêm note `PID_controller` + 8 khái niệm điều khiển Lớp 1 stub (`Lý thuyết điều khiển cổ điển`, `Điều khiển phản hồi`, `Hàm truyền`, `Biến đổi Laplace`, `Tiêu chuẩn ổn định Nyquist`, `Smith predictor`, `Integral windup`, `Feed forward`, `Gain scheduling`, `Điều khiển tầng (cascade control)`, `Phương pháp Ziegler–Nichols`, `PLC`, `DCS`); chuẩn hóa UTF-8 ký tự trong `PID_controller.md`; cập nhật quy mô vault: 89 file, 43 L1, 18 L2; **0 wikilink gãy**. |
 | 2026-12-12 | **Bản 2.4** — thêm lĩnh vực `18. Art & Aesthetics — arts` vào 3 nơi cứng (AGENTS.md, template, Dashboard); đổi tên `Dong_chay_lich_su_nghe_thuat_the_gioi.md` → `Dòng chảy lịch sử nghệ thuật thế giới.md`; viết lại frontmatter theo chuẩn Schema.org + SKOS của vault (`@type` mảng, `skos:broader/narrower/related` wikilink, `skos:inScheme`, `identifier`, `creativeWorkStatus`, `dateModified` ISO 8601); neo vào `Triết học` qua `skos:broader` và `[[Bản thể học]]` qua `skos:related`; **0 wikilink gãy**. |
+| 2026-12-12 | **Bản 2.5** — tạo 9 note L1 cho các thời kỳ nghệ thuật (`Nghệ thuật tiền sử và Cổ đại`, `Nghệ thuật Trung đại`, `Phục hưng`, `Baroque`, `Rococo và Tân cổ điển`, `Lãng mạn và Hiện thực`, `Ấn tượng và Hậu ấn tượng`, `Hiện đại`, `Đương đại`); tạo `MOC - Nghệ thuật và Văn hóa` (4 MOC tổng cộng); chuyển HTML (``, `<a>`, `<div>`, `<figure>`) sang Markdown trong note chính; thêm `## Related Notes & Concepts` + dataview; neo 10 note vào MOC qua `isPartOf`; quy mô vault: 98 file, 52 L1, 18 L2, 4 MOC; **0 wikilink gãy**. |
 
 ---
 
