@@ -19,9 +19,13 @@ skos:narrower: []
 skos:related:
   - "[[PID_controller]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - ziegler-nichols
+  - pid-tuning
+  - loop-tuning
+tags:
   - ziegler-nichols
   - pid-tuning
   - loop-tuning

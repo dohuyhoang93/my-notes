@@ -22,9 +22,13 @@ skos:narrower:
 skos:related:
   - "[[Hệ thống hình thức]]"
 dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-11T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - control-theory
+  - lti
+  - stability
+tags:
   - control-theory
   - lti
   - stability

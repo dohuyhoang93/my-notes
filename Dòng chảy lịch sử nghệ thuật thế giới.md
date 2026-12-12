@@ -28,9 +28,14 @@ skos:narrower:
 skos:related:
   - "[[Bản thể học]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - lich-su-nghe-thuat
+  - am-nhac
+  - hoi-hoa
+  - kien-truc
+tags:
   - lich-su-nghe-thuat
   - am-nhac
   - hoi-hoa

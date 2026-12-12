@@ -16,9 +16,16 @@ related:
   - "[[Định lý bất toàn - Godel]]"
   - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - worldbuilding
+  - magic-systems
+  - brandon-sanderson
+  - godel
+  - philosophy
+  - fantasy-writing
+tags:
   - worldbuilding
   - magic-systems
   - brandon-sanderson

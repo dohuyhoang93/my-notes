@@ -40,9 +40,14 @@ hasPart:
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-09T16:10:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - moc
+  - ai-llm
+  - ontology
+  - agentic-ai
+tags:
   - moc
   - ai-llm
   - ontology

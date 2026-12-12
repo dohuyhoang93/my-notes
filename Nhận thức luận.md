@@ -20,9 +20,12 @@ skos:related:
   - "[[Rủi ro ảo giác AI]]"
   - "[[Bản thể học]]"
 dateCreated: "2026-12-09T14:00:06+07:00"
-dateModified: "2026-12-09T14:00:06+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - philosophy
+  - epistemology
+tags:
   - philosophy
   - epistemology
 creativeWorkStatus: "growing"

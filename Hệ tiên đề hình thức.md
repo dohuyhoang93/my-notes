@@ -21,9 +21,13 @@ skos:related:
   - "[[Hệ thống hình thức]]"
   - "[[Định lý bất toàn - Godel]]"
 dateCreated: "2026-12-09T14:00:03+07:00"
-dateModified: "2026-12-09T14:00:03+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - math
+  - logic
+  - axiom
+tags:
   - math
   - logic
   - axiom

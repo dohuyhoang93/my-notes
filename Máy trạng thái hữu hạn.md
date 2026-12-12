@@ -22,9 +22,14 @@ skos:related:
   - "[[Logic toán học]]"
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
 dateCreated: "2026-12-09T16:05:00+07:00"
-dateModified: "2026-12-09T16:05:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - fsm
+  - state-machine
+  - workflow
+  - agent-loop
+tags:
   - fsm
   - state-machine
   - workflow

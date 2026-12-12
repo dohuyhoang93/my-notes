@@ -20,9 +20,14 @@ mentions:
   - "[[Động lực học hệ thống]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
 dateCreated: "2026-12-08T15:15:00+07:00"
-dateModified: "2026-12-09T15:05:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - data-tools
+  - systems-thinking
+  - system-dynamics
+  - feedback-loop
+tags:
   - data-tools
   - systems-thinking
   - system-dynamics

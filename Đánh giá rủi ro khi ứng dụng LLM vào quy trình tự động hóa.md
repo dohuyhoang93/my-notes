@@ -16,9 +16,12 @@ mentions:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T13:38:04+07:00"
-dateModified: "2026-12-08T13:38:04+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - risk
+  - ai-llm
+tags:
   - risk
   - ai-llm
 creativeWorkStatus: "seed"

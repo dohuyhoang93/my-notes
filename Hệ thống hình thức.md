@@ -21,9 +21,13 @@ skos:related:
   - "[[Logic toán học]]"
   - "[[Định lý bất toàn - Godel]]"
 dateCreated: "2026-12-09T14:00:04+07:00"
-dateModified: "2026-12-09T16:50:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - math
+  - logic
+  - formal-system
+tags:
   - math
   - logic
   - formal-system

@@ -18,9 +18,13 @@ skos:narrower: []
 skos:related:
   - "[[Hàm truyền]]"
 dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-11T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - laplace
+  - transform
+  - math
+tags:
   - laplace
   - transform
   - math

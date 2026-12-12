@@ -19,9 +19,13 @@ skos:related:
   - "[[Điều khiển phản hồi]]"
   - "[[PLC]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - dcs
+  - distributed-control-system
+  - industrial-automation
+tags:
   - dcs
   - distributed-control-system
   - industrial-automation

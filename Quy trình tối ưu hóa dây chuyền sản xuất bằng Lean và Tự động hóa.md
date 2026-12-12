@@ -15,9 +15,11 @@ mentions:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Đồ thị tri thức]]"
 dateCreated: "2026-12-08T13:44:04+07:00"
-dateModified: "2026-12-08T13:44:04+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - automation
+tags:
   - automation
 creativeWorkStatus: "seed"
 ---

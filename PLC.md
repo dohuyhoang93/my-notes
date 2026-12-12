@@ -19,9 +19,13 @@ skos:related:
   - "[[Điều khiển phản hồi]]"
   - "[[DCS]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - plc
+  - programmable-logic-controller
+  - industrial-automation
+tags:
   - plc
   - programmable-logic-controller
   - industrial-automation

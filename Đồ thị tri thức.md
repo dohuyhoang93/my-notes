@@ -21,9 +21,12 @@ skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[SHACL]]"
 dateCreated: "2026-12-08T13:44:03+07:00"
-dateModified: "2026-12-09T16:10:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - cs
+  - ontology
+tags:
   - cs
   - ontology
 creativeWorkStatus: "evergreen"

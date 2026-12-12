@@ -19,9 +19,14 @@ hasPart:
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:02:02+07:00"
-dateModified: "2026-12-09T16:45:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - moc
+  - sdd
+  - agent-orchestration
+  - process-engineering
+tags:
   - moc
   - sdd
   - agent-orchestration

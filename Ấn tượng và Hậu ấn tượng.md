@@ -17,9 +17,16 @@ skos:broader:
 skos:narrower: []
 skos:related: []
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - an-tuong
+  - hau-an-tuong
+  - impressionism
+  - post-impressionism
+  - monet
+  - van-gogh
+tags:
   - an-tuong
   - hau-an-tuong
   - impressionism

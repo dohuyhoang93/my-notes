@@ -19,9 +19,14 @@ skos:related:
   - "[[Bản thể học]]"
   - "[[Prompt Engineering]]"
 dateCreated: "2026-12-09T14:52:35+07:00"
-dateModified: "2026-12-09T14:52:35+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - graph-rag
+  - vector-rag
+  - knowledge-graph
+  - retrieval-augmented
+tags:
   - graph-rag
   - vector-rag
   - knowledge-graph

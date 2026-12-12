@@ -18,9 +18,14 @@ skos:related:
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
   - "[[RPN-AP]]"
 dateCreated: "2026-12-09T14:52:39+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - pfmeca
+  - failure-mode
+  - risk-analysis
+  - manufacturing
+tags:
   - pfmeca
   - failure-mode
   - risk-analysis

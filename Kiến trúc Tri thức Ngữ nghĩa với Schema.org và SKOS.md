@@ -24,9 +24,14 @@ mentions:
   - "[[Đồ thị tri thức]]"
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T14:19:00+07:00"
-dateModified: "2026-12-08T14:19:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - ai-llm
+  - ontology
+  - semantic-web
+  - knowledge-engineering
+tags:
   - ai-llm
   - ontology
   - semantic-web

@@ -33,9 +33,16 @@ mentions:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]"
 dateCreated: "2026-12-09T16:10:00+07:00"
-dateModified: "2026-12-11T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - guardrail
+  - ontology-validation
+  - shacl
+  - owl
+  - agent-loop
+  - deterministic-validation
+tags:
   - guardrail
   - ontology-validation
   - shacl

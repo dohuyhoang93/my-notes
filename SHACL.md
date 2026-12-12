@@ -22,9 +22,14 @@ skos:related:
   - "[[Giả định thế giới đóng]]"
   - "[[Bản thể học]]"
 dateCreated: "2026-12-09T16:03:00+07:00"
-dateModified: "2026-12-09T16:03:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - shacl
+  - validation
+  - constraint
+  - closed-world
+tags:
   - shacl
   - validation
   - constraint

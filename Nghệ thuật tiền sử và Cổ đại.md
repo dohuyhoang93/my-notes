@@ -18,9 +18,15 @@ skos:narrower: []
 skos:related:
   - "[[Hệ tiên đề hình thức]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - nghe-thuat-tien-su
+  - nghe-thuat-co-dai
+  - am-nhac-nghi-le
+  - hoi-hoa-hang-dong
+  - kien-truc-kim-tu-thap
+tags:
   - nghe-thuat-tien-su
   - nghe-thuat-co-dai
   - am-nhac-nghi-le

@@ -20,9 +20,13 @@ skos:related:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
 dateCreated: "2026-12-09T14:00:09+07:00"
-dateModified: "2026-12-09T14:00:09+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - data-tools
+  - system-dynamics
+  - feedback-loop
+tags:
   - data-tools
   - system-dynamics
   - feedback-loop

@@ -19,9 +19,14 @@ mentions:
   - "[[Động lực học hệ thống]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
 dateCreated: "2026-12-09T14:01:01+07:00"
-dateModified: "2026-12-09T14:01:01+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - data-tools
+  - system-dynamics
+  - leverage-points
+  - donella-meadows
+tags:
   - data-tools
   - system-dynamics
   - leverage-points

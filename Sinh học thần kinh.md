@@ -20,9 +20,12 @@ skos:related:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
 dateCreated: "2026-12-09T14:00:07+07:00"
-dateModified: "2026-12-09T14:00:07+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - neurobiology
+  - neuroscience
+tags:
   - neurobiology
   - neuroscience
 creativeWorkStatus: "growing"

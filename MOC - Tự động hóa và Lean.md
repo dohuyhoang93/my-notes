@@ -22,9 +22,15 @@ hasPart:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
 dateCreated: "2026-12-09T14:02:03+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - moc
+  - automation
+  - lean
+  - manufacturing
+  - risk
+tags:
   - moc
   - automation
   - lean

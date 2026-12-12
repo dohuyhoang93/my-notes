@@ -20,9 +20,12 @@ skos:narrower:
 skos:related:
   - "[[Trí tuệ nhân tạo]]"
 dateCreated: "2026-12-08T13:44:02+07:00"
-dateModified: "2026-12-08T13:44:02+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - ontology
+  - philosophy
+tags:
   - ontology
   - philosophy
 creativeWorkStatus: "evergreen"

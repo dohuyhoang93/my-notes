@@ -17,9 +17,16 @@ skos:broader:
 skos:narrower: []
 skos:related: []
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - lang-man
+  - hien-thuc
+  - romanticism
+  - realism
+  - beethoven
+  - goya
+tags:
   - lang-man
   - hien-thuc
   - romanticism

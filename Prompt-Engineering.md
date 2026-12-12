@@ -19,9 +19,14 @@ skos:related:
   - "[[Hệ tiên đề hình thức]]"
   - "[[Spec-Driven Development]]"
 dateCreated: "2026-12-09T14:52:36+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - prompt-engineering
+  - llm-prompt
+  - prompt-design
+  - token-management
+tags:
   - prompt-engineering
   - llm-prompt
   - prompt-design

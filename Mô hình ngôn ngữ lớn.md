@@ -19,9 +19,11 @@ skos:narrower: []
 skos:related:
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T13:38:02+07:00"
-dateModified: "2026-12-08T13:38:02+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - ai-llm
+tags:
   - ai-llm
 creativeWorkStatus: "evergreen"
 ---

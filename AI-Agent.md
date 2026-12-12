@@ -20,9 +20,14 @@ skos:related:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - ai-agent
+  - autonomous-agent
+  - llm-agent
+  - knowledge-graph
+tags:
   - ai-agent
   - autonomous-agent
   - llm-agent

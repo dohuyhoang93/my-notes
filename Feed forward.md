@@ -19,9 +19,13 @@ skos:related:
   - "[[Hàm truyền]]"
   - "[[PID_controller]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-12T00:00:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - feed-forward
+  - open-loop
+  - pid
+tags:
   - feed-forward
   - open-loop
   - pid

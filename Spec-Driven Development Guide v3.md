@@ -20,8 +20,13 @@ isPartOf:
 canonical: true
 creativeWorkStatus: "evergreen"
 dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-09T16:55:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 keywords:
+  - sdd
+  - spec-driven-development
+  - process
+  - review
+tags:
   - sdd
   - spec-driven-development
   - process

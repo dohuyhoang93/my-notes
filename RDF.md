@@ -24,9 +24,14 @@ skos:related:
   - "[[SHACL]]"
   - "[[Bản thể học]]"
 dateCreated: "2026-12-09T16:00:00+07:00"
-dateModified: "2026-12-09T16:50:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - rdf
+  - triple
+  - semantic-web
+  - knowledge-graph
+tags:
   - rdf
   - triple
   - semantic-web

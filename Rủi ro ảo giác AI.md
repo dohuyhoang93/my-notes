@@ -17,9 +17,11 @@ skos:narrower: []
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
 dateCreated: "2026-12-08T13:38:03+07:00"
-dateModified: "2026-12-08T13:38:03+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - risk
+tags:
   - risk
 creativeWorkStatus: "seed"
 ---

@@ -21,9 +21,14 @@ skos:related:
   - "[[SHACL]]"
   - "[[Bản thể học]]"
 dateCreated: "2026-12-09T16:01:00+07:00"
-dateModified: "2026-12-09T16:01:00+07:00"
+dateModified: "2026-12-13T01:27:33+07:00"
 inLanguage: "vi"
 keywords:
+  - rdfs
+  - schema
+  - inference
+  - domain-range
+tags:
   - rdfs
   - schema
   - inference
