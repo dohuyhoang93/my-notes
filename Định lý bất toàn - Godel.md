@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -31,7 +32,6 @@ keywords:
   - logic
   - incompleteness
   - kurt-godel
-aliases:
   - Định lý Gödel
   - Định lý bất toàn Gödel
   - Gödel's incompleteness theorems

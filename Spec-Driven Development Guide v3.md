@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -25,6 +26,7 @@ keywords:
   - spec-driven-development
   - process
   - review
+inLanguage: "vi"
 ---
 
 

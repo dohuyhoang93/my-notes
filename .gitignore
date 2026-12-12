@@ -1,0 +1,20 @@
+# ===== Obsidian =====
+# AGENTS.md: .obsidian/ là cấu hình ứng dụng — không commit.
+.obsidian/
+.trash/
+
+# ===== Hệ điều hành =====
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ===== Python (skos-pipeline và script phụ) =====
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.skos-cache/
+_generated/
+
+# ===== Artifact nén / bản phát hành (bỏ comment nếu muốn ignore) =====
+# *.zip

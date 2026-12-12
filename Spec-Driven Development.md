@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -15,21 +16,21 @@ mentions:
 isPartOf:
   - "[[MOC - SDD và Điều phối tác nhân]]"
 canonical: false
-status: "archived"
 creativeWorkStatus: "archived"
 dateCreated: "2026-11-09T00:00:00+07:00"
 dateModified: "2026-12-09T16:20:00+07:00"
-tags:
+tag:
   - AI
   - LLM
   - programming
   - software
   - SDD
-aliases:
   - Spec-Driven Development v1
 related:
   - "[[Spec-Driven Development Guide v2]]"
   - "[[Spec-Driven Development RFC]]"
+keywords: []
+inLanguage: "vi"
 ---
 
 

@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -16,20 +17,18 @@ mentions:
   - "[[Hệ tiên đề hình thức]]"
 isPartOf: []
 canonical: true
-status: "growing"
 creativeWorkStatus: "growing"
 dateCreated: "2026-11-09T00:00:00+07:00"
 dateModified: "2026-12-09T16:20:00+07:00"
-tags:
-  - philosophy
-  - worldbuilding
-  - godel
-aliases:
-  - Brandon Sanderson - giới hạn nhận thức
 related:
   - "[[Định lý bất toàn - Godel]]"
   - "[[Hệ tiên đề hình thức]]"
   - "[[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]]"
+keywords:
+  - philosophy
+  - worldbuilding
+  - godel
+inLanguage: "vi"
 ---
 
 

@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -8,12 +9,15 @@ name: "PFMECA - RPN - APN"
 description: "Hướng dẫn phân biệt AP với RPN Cách dễ hiểu nhất"
 genre: "Industrial Automation & Lean"
 inLanguage: "vi"
-status: "growing"
 dateCreated: "2026-12-09T00:00:00+07:00"
 dateModified: "2026-12-09T00:00:00+07:00"
-inScheme: "Industrial Automation & Lean"
 
 source: "https://vi.wikipedia.org/wiki/PFMEA"
+creativeWorkStatus: "growing"
+keywords: []
+isPartOf: []
+mentions: []
+about: []
 ---
 
 

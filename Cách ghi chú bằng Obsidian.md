@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -8,10 +9,13 @@ name: "Cách ghi chú bằng Obsidian"
 description: ["Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2pRdpt7kpXP Transcript: [[_support/Obsidian_Note_PhD.txt]]  Video trình bày một hệ thống ghi chú nghiên cứu trong Obsidian, được xây dựng theo mô hình “Wikipedia cá nhân”: tổ chức tri thức theo **chủ đề**, liên kết các ý tưởng với nhau và "]  
 genre: "Cognitive Science & Thinking"
 inLanguage: "vi"
-status: "growing"
 dateCreated: "2026-12-09T00:00:00+07:00"
 dateModified: "2026-12-09T16:20:00+07:00"
-inScheme: "Cognitive Science & Thinking"
+creativeWorkStatus: "growing"
+keywords: []
+isPartOf: []
+mentions: []
+about: []
 ---
 
 

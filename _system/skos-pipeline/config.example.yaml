@@ -1,0 +1,23 @@
+# Ví dụ file cấu hình. Dùng: python skos_pipeline.py --config config.example.yaml --term "..."
+# Cờ dòng lệnh luôn thắng file này.
+
+sources:                      # thứ tự trong danh sách là ưu tiên
+  - name: local
+    file: ./ontology/my-skos.ttl
+  - name: wikidata
+  - name: dbpedia
+
+output:
+  out: _generated/skos        # có thể đổi sang đường dẫn tuyệt đối ngoài vault
+  # jsonld_dir: ../skos-graphs
+
+limits:
+  depth: 1
+  limit: 50
+
+lang: vi
+broader_props: [P279]         # thêm P31 nếu muốn lấy cả quan hệ "là một thể hiện của"
+exclude: [Templates, Archive] # thư mục bỏ qua khi quét vault
+allowed_schema_types: []      # rỗng = dùng danh sách có sẵn
+cache: .skos-cache
+cache_ttl_days: 30

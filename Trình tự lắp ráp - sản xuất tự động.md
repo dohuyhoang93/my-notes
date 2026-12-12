@@ -1,4 +1,5 @@
 ---
+
 "@context":
   schema: "https://schema.org"
   skos: "http://w3.org"
@@ -8,10 +9,13 @@ name: "Trình tự lắp ráp - sản xuất tự động"
 description: ["Thay vì viết văn bản mô tả thủ công, quy trình sản xuất được tiếp cận như một hệ thống phần mềm: *   **Lập trình hàm (Functional Programming):** Các thao tác lặp đi lặp lại được đóng gói thành các *Function Block* (hàm thuần túy). Cùng một đầu vào (linh kiện, thông số) luôn cho ra quy trình và tiêu "]  
 genre: "Industrial Automation & Lean"
 inLanguage: "vi"
-status: "growing"
 dateCreated: "2026-12-09T00:00:00+07:00"
 dateModified: "2026-12-09T16:20:00+07:00"
-inScheme: "Industrial Automation & Lean"
+creativeWorkStatus: "growing"
+keywords: []
+isPartOf: []
+mentions: []
+about: []
 ---
 
 
