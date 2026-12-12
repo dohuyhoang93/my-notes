@@ -23,6 +23,7 @@ hasPart:
   - "[[Ấn tượng và Hậu ấn tượng]]"
   - "[[Hiện đại]]"
   - "[[Đương đại]]"
+  - "[[Thiết kế công nghiệp]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
 dateModified: "2026-12-12T00:00:00+07:00"
 inLanguage: "vi"
@@ -70,5 +71,5 @@ creativeWorkStatus: "growing"
 ## Related
 
 * [[MOC - AI và Bản thể học]] – nếu cần liên hệ nghệ thuật với trí tuệ nhân tạo.
-* [[MOC - Tự động hóa và Lean]] – nếu liên hệ nghệ thuật với thiết kế công nghiệp.
+* [[Thiết kế công nghiệp]] – giao điểm giữa nghệ thuật, kỹ thuật và sản xuất hàng loạt; nối específicos với MOC - Tự động hóa và Lean.
 * [[00 - Knowledge Dashboard]] – bảng điều khiển toàn vault.
