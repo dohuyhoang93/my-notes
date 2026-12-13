@@ -23,7 +23,7 @@ from .schema_mapper import DEFAULT_ALLOWED, load_vocab, map_types
 from .sources import SourceConfig, make_sources
 from .util import (AmbiguousError, DataError, NetworkError, NotFoundError, SkosError, UsageError, atomic_write_text,
                    check_output_path, dumps_json, graph_filename, safe_id_part, slugify)
-from .vault_checker import CheckConfig, check_vault, scan_vault
+from .vault_checker import SEV_ORDER, CheckConfig, Finding, check_vault, scan_vault
 
 log = logging.getLogger("skospipe")
 
@@ -227,6 +227,46 @@ def _run_migrate_context(vault: Path, s: Settings, report_dir: Path, patch_dir: 
     return 0
 
 
+def _add_align_findings(check, scan, s: Settings, langs, cache_dir) -> None:
+    """Chạy aligner (SPEC §12) và chèn đề xuất Info/Warning vào kết quả kiểm tra."""
+    from .adapter import classify
+    from .aligner import align_concepts
+
+    concepts, rel_of = [], {}
+    for rel, n in scan.notes.items():
+        if not n.fm:
+            continue
+        c = classify(n.fm, n.name)
+        if c.role == "concept":
+            c.model.rel = rel
+            concepts.append(c.model)
+            rel_of.setdefault(c.model.name, rel)
+    if not concepts:
+        return
+    try:
+        cache = Cache(cache_dir, ttl_days=s.cache_ttl_days, refresh=bool(s.refresh))
+        http = HttpClient(cache=cache, offline=bool(s.offline))
+        scfg = SourceConfig(http=http, langs=tuple(langs), broader_props=s.broader_props,
+                            local_file=None, offline=bool(s.offline))
+        sources = make_sources(s.source, scfg)
+    except Exception as exc:  # noqa: BLE001 - nguồn lỗi thì bỏ align, không chặn kiểm tra
+        log.warning("Align: không dựng được nguồn (%s)", exc)
+        return
+    try:
+        align = align_concepts(concepts, sources, s.lang, strict=bool(s.align_strict))
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Align lỗi: %s", exc)
+        return
+    for f in align:
+        ev = f.get("evidence") or {}
+        sugg = "evidence: source=%s id=%s confidence=%s url=%s" % (
+            ev.get("source"), ev.get("id"), ev.get("confidence"), ev.get("url"))
+        check.findings.append(Finding(f["rule"], f["severity"], rel_of.get(f["note"], f["note"]),
+                                      f["message"], sugg))
+    check.findings.sort(key=lambda x: (SEV_ORDER[x.severity], x.note, x.rule, x.message))
+    log.info("Align: %d đề xuất", len(align))
+
+
 def run(argv: list[str], http_factory=None) -> int:
     ns = build_parser().parse_args(argv)
     cli = {k: v for k, v in vars(ns).items() if v is not None and k != "config"}
@@ -349,6 +389,8 @@ def run(argv: list[str], http_factory=None) -> int:
                            registry=_registry, top_max=s.top_concepts_max)
         scan = scan_vault(vault, ccfg)
         check = check_vault(scan, ccfg, graph_data, graph_truncated=truncated)
+        if s.align:
+            _add_align_findings(check, scan, s, langs, cache_dir)
         patches = [check.patches[k] for k in sorted(check.patches)]
         diff, diff_errors = build_diff(vault, patches)
         apply_result = None

@@ -1,7 +1,7 @@
 # Handoff Note — Obsidian Vault `hoang's vault`
 
 **Cập nhật:** 2026-12-13 (sau khi triển khai subsystem vault-native)
-**Trạng thái:** Đã validate + sửa handoff cũ; triển khai xong SPEC §4–§15 (scheme registry, adapter, exporter, aligner, CLI, V-20..V-30, migrate-context). Test pipeline: **227 passed**.
+**Trạng thái:** Đã validate + sửa handoff cũ; triển khai xong SPEC §4–§15 (scheme registry, adapter, exporter, aligner, CLI, V-20..V-30, migrate-context). Test pipeline: **230 passed**.
 
 ---
 
@@ -38,13 +38,15 @@ Các sai lệch factual đã xác minh và sửa:
 - `frontmatter.py`: thêm op `set_mapping_value` (migration `@context`).
 - `patcher.py`: deny list cứng `_source/`, `Clippings/`, `_support/`, `.obsidian/`, `.git/`, `.trash/` (AC-07).
 - `vault_checker.py`: thêm **V-20..V-30** (đủ 28 quy tắc V-xx). Native-only để không nhiễu note legacy; V-23/V-30 bỏ qua khi không có registry.
+- `vault_checker.py`: **V-01 đọc cả `skos:prefLabel`** (native) — hết 53 false-positive trên vault.
+- `cli.py`: `--align`/`--align-strict` đã nối vào `run()` — chạy aligner, chèn Info/Warning + evidence.
 - `config.py`: field mới + `validate` (`--approve-all` bắt buộc `--yes` — AC-11).
 - `cli.py`: cờ `--export-vault`, `--iri-base`, `--scheme-registry`, `--include-sources`, `--documents`, `--check-export`, `--migrate-context`, `--align`, `--align-strict`, `--approve-all`, `--yes`, `--top-concepts-max`; routing 3 lệnh vault-native.
 - Mã thoát (§15): export lỗi = **6** (`VaultExportError`); sai tham số = 64; dữ liệu sai = 65; fail-on = 1; apply bỏ vá = 5.
 
 ### Test
-- `tests/test_vault_native.py` — 12 test (iri, adapter, exporter idempotent+verify, migrate, deny list, approve-all, V-22/V-23, aligner).
-- Tổng: **227 passed** (215 cũ + 12 mới) trên venv có `rdflib`, `pytest`, `requests`.
+- `tests/test_vault_native.py` — 15 test (iri, adapter, exporter idempotent+verify, migrate, deny list, approve-all, V-22/V-23, aligner, align wiring, V-01 native).
+- Tổng: **230 passed** (215 cũ + 15 mới) trên venv có `rdflib`, `pytest`, `requests`.
 
 ---
 
@@ -80,7 +82,7 @@ Vault check thật: V-21 = 77 note cần migrate `@context`; V-26 = 4 (trường
 | AC-07 apply từ chối vùng chỉ đọc | **PASS** (deny list + test) |
 | AC-08 export 2 lần giống byte | **PASS** |
 | AC-09 `--check-export` fail khi drift | **PASS** (so byte) |
-| AC-10 28 chế độ lỗi có test | 28 rule hiện diện; test phủ đại diện + 227 pass |
+| AC-10 28 chế độ lỗi có test | 28 rule hiện diện; test phủ đại diện + 230 pass |
 | AC-11 `--approve-all` thiếu `--yes` bị từ chối | **PASS** (exit 64) |
 | AC-12 0 wikilink gãy | PASS (audit cũ; không đổi link) |
 | AC-13 1000 note < 10s | Chưa đo (vault 80 gốc) |

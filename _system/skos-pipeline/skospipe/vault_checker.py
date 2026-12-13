@@ -239,7 +239,7 @@ class _LinkIndex:
 
 
 def _label_pairs(fm: dict) -> list[tuple[str, str]]:
-    v = fm.get("prefLabel")
+    v = fm.get("skos:prefLabel", fm.get("prefLabel"))
     out = []
     if isinstance(v, str) and v.strip():
         out.append(("und", fold_key(v)))
@@ -251,7 +251,7 @@ def _label_pairs(fm: dict) -> list[tuple[str, str]]:
 
 
 def _pref_strings(fm: dict) -> list[str]:
-    v = fm.get("prefLabel")
+    v = fm.get("skos:prefLabel", fm.get("prefLabel"))
     if isinstance(v, str):
         return [v]
     if isinstance(v, dict):
@@ -306,24 +306,25 @@ def check_vault(scan: Scan, cfg: CheckConfig, graph: dict | None = None, graph_t
     for rel in concept_rels:
         n = notes[rel]
         fm = n.fm
-        # prefLabel
-        if "prefLabel" not in fm:
-            label = None
-            add_op = {"op": "set_scalar", "field": "prefLabel", "value": n.name}
-            add("V-01", "Error", rel, "Thiếu `prefLabel`", f"Thêm `prefLabel: \"{n.name}\"` (lấy từ tên file)",
-                {"note": rel, "desc": f"Thêm prefLabel từ tên file", "ops": [add_op]})
+        # prefLabel: native dùng `skos:prefLabel`, legacy dùng `prefLabel`
+        pkey = "skos:prefLabel" if "skos:prefLabel" in fm else ("prefLabel" if "prefLabel" in fm else None)
+        if pkey is None:
+            target = "skos:prefLabel" if _at_types(fm) else "prefLabel"
+            add("V-01", "Error", rel, "Thiếu `skos:prefLabel`", f"Thêm `{target}: \"{n.name}\"` (lấy từ tên file)",
+                {"note": rel, "desc": "Thêm prefLabel từ tên file",
+                 "ops": [{"op": "set_scalar", "field": target, "value": n.name}]})
         else:
-            v = fm["prefLabel"]
+            v = fm[pkey]
             if v is None or (isinstance(v, str) and not v.strip()) or (isinstance(v, dict) and (not v or all(
                     (x is None or (isinstance(x, str) and not x.strip())) for x in v.values()))):
-                add("V-02", "Error", rel, "`prefLabel` rỗng", f"Điền `prefLabel` (gợi ý: \"{n.name}\")",
-                    {"note": rel, "desc": "Điền prefLabel từ tên file",
-                     "ops": [{"op": "set_scalar", "field": "prefLabel", "value": n.name}]} if not isinstance(v, dict) else None)
+                add("V-02", "Error", rel, f"`{pkey}` rỗng", f"Điền `{pkey}` (gợi ý: \"{n.name}\")",
+                    {"note": rel, "desc": f"Điền {pkey} từ tên file",
+                     "ops": [{"op": "set_scalar", "field": pkey, "value": n.name}]} if not isinstance(v, dict) else None)
             elif not isinstance(v, (str, dict)):
-                add("V-16", "Error", rel, f"`prefLabel` sai kiểu ({type(v).__name__}); YAML hiểu No/Yes/On/số thành kiểu khác chuỗi",
+                add("V-16", "Error", rel, f"`{pkey}` sai kiểu ({type(v).__name__}); YAML hiểu No/Yes/On/số thành kiểu khác chuỗi",
                     "Đặt giá trị trong dấu nháy kép")
             elif isinstance(v, dict) and any(not isinstance(x, str) for x in v.values() if x is not None):
-                add("V-16", "Error", rel, "`prefLabel` dạng ánh xạ có giá trị không phải chuỗi", "Đặt từng giá trị trong dấu nháy kép")
+                add("V-16", "Error", rel, f"`{pkey}` dạng ánh xạ có giá trị không phải chuỗi", "Đặt từng giá trị trong dấu nháy kép")
         # altLabel
         if "altLabel" in fm and not isinstance(fm["altLabel"], (str, list, type(None))):
             add("V-16", "Error", rel, f"`altLabel` sai kiểu ({type(fm['altLabel']).__name__})", "Dùng danh sách chuỗi")

@@ -172,3 +172,31 @@ def test_aligner_proposes_exactmatch():
     assert any(f["rule"] == "ALIGN-EXACT" for f in findings)
     assert all(f["severity"] == "Info" for f in findings)
     assert all("evidence" in f for f in findings)
+
+
+def test_align_wiring_adds_findings(tmp_path, monkeypatch):
+    from skospipe import cli
+    (tmp_path / "RDF.md").write_text(
+        '---\n"@type": ["schema:DefinedTerm", "skos:Concept"]\nidentifier: "20261209160001"\n'
+        'name: "RDF"\nskos:prefLabel: "RDF"\nskos:inScheme: "Computer Science"\n'
+        'skos:definition: "x"\ncreativeWorkStatus: "growing"\n---\nx\n', encoding="utf-8")
+    scan = scan_vault(tmp_path, CheckConfig())
+    check = check_vault(scan, CheckConfig())
+    monkeypatch.setattr(cli, "make_sources", lambda names, cfg: [_FakeSource()])
+    cli._add_align_findings(check, scan, Settings(vault=str(tmp_path)), ("vi", "en"), tmp_path)
+    assert any(f.rule.startswith("ALIGN") for f in check.findings)
+    assert any("evidence:" in f.suggestion for f in check.findings if f.rule.startswith("ALIGN"))
+
+
+def test_v01_no_false_positive_on_native(tmp_path):
+    (tmp_path / "RDF.md").write_text(
+        '---\n"@type": ["schema:DefinedTerm", "skos:Concept"]\nidentifier: "20261209160001"\n'
+        'name: "RDF"\nskos:prefLabel: "RDF"\n---\nx\n', encoding="utf-8")
+    res = check_vault(scan_vault(tmp_path, CheckConfig()), CheckConfig())
+    assert not [f for f in res.findings if f.rule == "V-01"]
+
+
+def test_v01_still_fires_for_missing_legacy_prefLabel(tmp_path):
+    (tmp_path / "A.md").write_text("---\ntype: concept\n---\nx\n", encoding="utf-8")
+    res = check_vault(scan_vault(tmp_path, CheckConfig()), CheckConfig())
+    assert [f for f in res.findings if f.rule == "V-01"]
