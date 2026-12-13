@@ -1,5 +1,5 @@
 <%*
-// 1. Chọn bản chất ghi chú: Khái niệm (SKOS + Schema.org) hay Tài liệu/Bài phân tích (Schema.org)
+// 1. Chọn bản chất ghi chú: Khái niệm (SKOS + Schema.org) hay Tài liệu (Schema.org)
 const noteModes = [
   { label: "💡 Khái niệm / Thuật ngữ cốt lõi (Schema.org DefinedTerm + SKOS Concept)", mode: "concept" },
   { label: "📄 Tài liệu / Bài phân tích / Quy trình (Schema.org Article/HowTo/Report)", mode: "document" }
@@ -13,7 +13,7 @@ const selectedMode = await tp.system.suggester(
 );
 const isConcept = selectedMode && selectedMode.mode === "concept";
 
-// 2. Danh sách 18 lĩnh vực của bạn
+// 2. Danh sách 18 lĩnh vực (khớp schemes.yaml và Dashboard §4)
 const domains = [
   { label: "1. Khoa học máy tính", genre: "Computer Science", docType: "TechArticle", tag: "cs" },
   { label: "2. Lập trình", genre: "Programming & Software Engineering", docType: "TechArticle", tag: "programming" },
@@ -44,8 +44,8 @@ const selectedDomain = await tp.system.suggester(
 const chosen = selectedDomain || { genre: "Inbox", docType: "DigitalDocument", tag: "unclassified" };
 
 // 3. Nhập thông tin bổ sung tùy theo chế độ
-let promptLabel = isConcept 
-  ? "3/3. Khái niệm cha bao trùm (skos:broader - nhập tên file hoặc Enter để bỏ qua):" 
+let promptLabel = isConcept
+  ? "3/3. Khái niệm cha bao trùm (skos:broader - nhập tên file hoặc Enter để bỏ qua):"
   : "3/3. Chủ đề trọng tâm (schema:about):";
 const userInput = await tp.system.prompt(promptLabel, "");
 const cleanInput = userInput ? userInput.trim() : "";
@@ -58,7 +58,7 @@ const isoNow = tp.date.now("YYYY-MM-DDTHH:mm:ssZ");
 ---
 "@context":
   schema: "https://schema.org"
-  skos: "http://w3.org"
+  skos: "http://www.w3.org/2004/02/skos/core#"
 <%* if (isConcept) { -%>
 "@type":
   - "schema:DefinedTerm"
@@ -115,22 +115,6 @@ creativeWorkStatus: "seed"
 LIST
 WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
 ```
-
-> [!info]- Dữ liệu JSON-LD (Schema.org + SKOS)
-> ```json-ld
-> {
->   "@context": {
->     "schema": "https://schema.org",
->     "skos": "http://w3.org"
->   },
->   "@type": ["schema:DefinedTerm", "skos:Concept"],
->   "@id": "urn:obsidian:concept:<% noteId %>",
->   "skos:prefLabel": "<% noteTitle %>",
->   "skos:inScheme": "<% chosen.genre %>",
->   "skos:broader": "<% cleanInput %>",
->   "schema:dateCreated": "<% isoNow %>"
-> }
-> ```
 <%* } else { -%>
 ## Overview
 
@@ -140,18 +124,4 @@ WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
 
 ## Related Notes & Concepts
 
-
-> [!info]- Dữ liệu JSON-LD (Schema.org)
-> ```json-ld
-> {
->   "@context": "https://schema.org",
->   "@type": "<% chosen.docType %>",
->   "@id": "urn:obsidian:note:<% noteId %>",
->   "name": "<% noteTitle %>",
->   "genre": "<% chosen.genre %>",
->   "about": "<% cleanInput || 'unclassified' %>",
->   "dateCreated": "<% isoNow %>",
->   "dateModified": "<% isoNow %>"
-> }
-> ```
 <%* } -%>
