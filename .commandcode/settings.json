@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(ls -la \"_system/skos-pipeline/docs/hop-nhat/\" 2>&1; echo \"---LINE COUNTS---\"; wc -l \"_system/skos-pipeline/docs/hop-nhat/\"*.md 2>&1)",
+      "Shell(echo \"=== .md at root ===\"; ls -1 *.md 2>/dev/null | wc -l; echo \"=== total .md (all) ===\"; find . -name '*.md' -not -path './.git/*' -not -path './.obsidian/*' 2>/dev/null | wc -l; echo \"=== .gitignore content ===\"; cat .gitignore 2>&1; echo \"=== fix-frontmatter2.js exists? ===\"; ls -la fix-frontmatter2.js 2>&1)",
+      "Shell(echo \"=== .md per top-level dir ===\"; for d in _source Clippings _support _system .commandcode; do n=$(find \"$d\" -name '*.md' 2>/dev/null | wc -l); echo \"$d: $n\"; done; echo \"=== root .md list ===\"; ls -1 *.md 2>/dev/null; echo \"=== total ===\"; find . -name '*.md' -not -path './.git/*' -not -path './.obsidian/*' | wc -l)",
+      "Shell(echo \"=== ROOT-only counts (exclude handoff.md/AGENTS.md? show both) ===\"; echo \"root total: $(ls -1 *.md | wc -l)\"; echo \"root with tags: $(grep -l '^tags:' *.md 2>/dev/null | wc -l)\"; echo \"root with keywords: $(grep -l '^keywords:' *.md 2>/dev/null | wc -l)\"; echo \"root dateModified 01:27:33: $(grep -l '2026-12-13T01:27:33' *.md 2>/dev/null | wc -l)\"; echo \"root skos:definition: $(grep -l '^skos:definition:' *.md 2>/dev/null | wc -l)\"; echo \"root skos:broader or inScheme: $(grep -lE '^skos:(broader|inScheme):' *.md 2>/dev/null | wc -l)\")",
+      "Shell(echo \"=== .md in _system breakdown ===\"; find _system -name '*.md' | sort; echo \"=== git status short ===\"; git status --short | head -100; echo \"...\"; echo \"total changed lines: $(git status --short | wc -l)\")",
+      "Shell(echo \"=== files WITH keywords but NO tags ===\"; for f in *.md; do kw=$(grep -c '^keywords:' \"$f\"); tg=$(grep -c '^tags:' \"$f\"); if [ \"$kw\" -gt 0 ] && [ \"$tg\" -eq 0 ]; then echo \"$f\"; fi; done; echo; echo \"=== files NO keywords ===\"; for f in *.md; do kw=$(grep -c '^keywords:' \"$f\"); if [ \"$kw\" -eq 0 ]; then echo \"$f\"; fi; done)",
+      "Shell(echo \"=== @type distribution (root) ===\"; echo \"skos:Concept concept: $(grep -lE 'skos:Concept' *.md 2>/dev/null | wc -l)\"; echo \"schema:DefinedTerm: $(grep -lE 'schema:DefinedTerm' *.md 2>/dev/null | wc -l)\"; echo \"CollectionPage: $(grep -lE 'schema:CollectionPage' *.md 2>/dev/null | wc -l)\"; echo \"=== files with NO frontmatter (@type) ===\"; for f in *.md; do if ! grep -q '^\"@type\"\\|^@type' \"$f\"; then echo \"$f\"; fi; done)",
+      "Shell(for:*)",
+      "Shell(do:*)",
+      "Shell(grep:*)",
+      "Shell(done:*)",
+      "Shell(echo \"=== CollectionPage files ===\"; grep -lE 'schema:CollectionPage' *.md 2>/dev/null; echo; echo \"=== skos:Concept files count vs DefinedTerm ===\"; echo \"has skos:Concept: $(grep -lE 'skos:Concept' *.md 2>/dev/null | wc -l)\"; echo \"has schema:DefinedTerm: $(grep -lE 'schema:DefinedTerm' *.md 2>/dev/null | wc -l)\"; echo \"--- files with skos:Concept but NOT DefinedTerm ---\"; for f in *.md; do if grep -qE 'skos:Concept' \"$f\" && ! grep -qE 'schema:DefinedTerm' \"$f\"; then echo \"$f\"; fi; done)",
+      "Shell(then:*)",
+      "Shell(fi:*)",
+      "Shell(tee:*)",
+      "Shell(python3 /tmp/commandcode-1000/-mnt-d-Vault-hoang-s-vault/f47344f6-696d-4bb1-afd7-14ae38be7fff/scratchpad/validate.py 2>&1)",
+      "Shell(echo \"=== git log -1 stat (recent commit) ===\"; git log -1 --stat --oneline | head -40; echo; echo \"=== .obsidian tracked? ===\"; git ls-files .obsidian | head; echo \"(count tracked .obsidian: $(git ls-files .obsidian | wc -l))\"; echo \"=== full git status ===\"; git status --short)",
+      "Shell(echo \"=== root frontmatter skos:broader OR skos:inScheme ===\"; for f in *.md; do if grep -qE '^skos:(broader|inScheme):' \"$f\"; then echo \"$f\"; fi; done | wc -l; echo \"=== among the 53 concepts how many have skos:broader or inScheme ===\"; count=0; for f in $(cat /tmp/defs.txt); do [ -f \"$f\" ] || continue; if grep -qE '^skos:(broader|inScheme):|^\"?skos:(broader|inScheme)\":' \"$f\"; then count=$((count+1)); fi; done; echo \"concepts with broader/inScheme: $count (of $(wc -l </tmp/defs.txt) incl AGENTS.md false-pos)\")",
+      "Shell(python3 /tmp/commandcode-1000/-mnt-d-Vault-hoang-s-vault/f47344f6-696d-4bb1-afd7-14ae38be7fff/scratchpad/validate2.py 2>&1)",
+      "Shell(echo:*)",
+      "Shell(python3 -m pytest -q 2 >& 1)",
+      "Shell(ls:*)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
