@@ -16,12 +16,13 @@ skos:inScheme: "Mathematics"
 skos:broader: []
 skos:narrower:
   - "[[Máy trạng thái hữu hạn]]"
+  - "[[Datalog]]"
 skos:related:
   - "[[Hệ tiên đề hình thức]]"
   - "[[Logic toán học]]"
   - "[[Định lý bất toàn - Godel]]"
 dateCreated: "2026-12-09T14:00:04+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T11:47:00+07:00"
 inLanguage: "vi"
 keywords:
   - math
@@ -43,7 +44,7 @@ Trong vault này, khái niệm này là cầu nối giữa toán học và phầ
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** (gốc của hệ thống Mathematics)
-* **Khái niệm hẹp hơn (Narrower):**
+* **Khái niệm hẹp hơn (Narrower):** [[Máy trạng thái hữu hạn]], [[Datalog]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Hệ tiên đề hình thức]], [[Logic toán học]], [[Định lý bất toàn - Godel]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-13 (bản 2.7 — sửa 17→18 lĩnh vực, 18→20 Lớp 2; triển khai subsystem vault-native: scheme registry, adapter, exporter, aligner, 28 quy tắc V-xx)
+> **Cập nhật lần cuối:** 2026-12-15 (bản 2.9 — thêm 5 khái niệm Lớp 1: Lý thuyết tập hợp, Lý thuyết phạm trù, Datalog, CFG, Polonius; tạo MOC thứ 5 cho cụm nền tảng hình thức)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại:** 100 file `.md`, chia thành: 53 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 4 MOC, 1 dashboard, 12 bản gốc trong `_source/`, 2 clipping, 1 template, 1 note trong `_support/`.
+**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **112 file `.md`**. Vùng nội dung sống: **58 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 5 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
 
 ---
 
@@ -41,7 +41,7 @@ Khi AI làm việc với vault này, nó phải:
 
 Nút neo của đồ thị. Mỗi khái niệm là một file ở root, frontmatter theo `_system/templates/Schema-SKOS-Templater.md`.
 
-**29 khái niệm hiện có và quan hệ cha–con (rút gọn):**
+**34 khái niệm hiện có và quan hệ cha–con (rút gọn):**
 
 ```
 PHILOSOPHY
@@ -60,8 +60,19 @@ MATHEMATICS
 │   │   └── Số học Peano
 │   ├── Định lý bất toàn - Godel   (name: Định lý bất toàn Gödel)
 │   └── Giả định thế giới đóng     [inScheme: Computer Science]
-└── Hệ thống hình thức
-    └── Máy trạng thái hữu hạn     [inScheme: Computer Science]
+├── Hệ thống hình thức
+│   ├── Máy trạng thái hữu hạn     [inScheme: Computer Science]
+│   └── Datalog                    [inScheme: Computer Science]
+│       └── Polonius của Rust Borrow checker
+├── Lý thuyết tập hợp
+│   ⇢ Lý thuyết phạm trù, Logic toán học, Datalog
+└── Lý thuyết phạm trù
+    ⇢ Lý thuyết tập hợp, CFG (Control Flow Graph), Datalog
+
+COMPUTER SCIENCE (phân tích chương trình)
+├── CFG (Control Flow Graph)
+│   ⇢ Polonius của Rust Borrow checker, Datalog, Máy trạng thái hữu hạn
+└── Đồ thị tri thức (broader: Bản thể học)
 
 ARTIFICIAL INTELLIGENCE & LLM
 └── Trí tuệ nhân tạo
@@ -126,6 +137,7 @@ ART & AESTHETICS
 | `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản) + LangGraph + guardrail ontology | 6 note |
 | `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 8 note |
 | `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp | 11 note |
+| `MOC - Nền tảng hình thức và Phân tích chương trình.md` | Tập hợp, phạm trù, logic/hệ hình thức, bất toàn; CFG, Datalog, Polonius, FSM, closed-world | 12 note |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -433,6 +445,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-12 | **Bản 2.6** — tạo note `Thiết kế công nghiệp` (giao điểm Nghệ thuật & Kỹ thuật); thêm vào `MOC - Nghệ thuật và Văn hóa` (`hasPart` 11 note) và liên kết ngang với `MOC - Tự động hóa và Lean` qua `Related`; cập nhật cây phân cấp `ART & AESTHETICS`; quy mô vault: 100 file, 53 L1, 18 L2, 4 MOC; **0 wikilink gãy**. |
 | 2026-12-13 | **Bản 2.7** — sửa nợ tài liệu: §2 "18 → 20 tài liệu Lớp 2", "17 → 18 lĩnh vực" (kèm template + Dashboard). Triển khai subsystem vault-native theo `03_spec.md`: `schemes.yaml` (18 + Inbox), module `iri`, `vault_model`, `adapter`, `vault_exporter`, `aligner`; op `set_mapping_value` (migrate `@context`); deny list cứng khi `--apply`; 28 quy tắc V-xx; cờ CLI `--export-vault/--check-export/--migrate-context/--align/--approve-all/--yes`; mã thoát §15. Pipeline: **227 test pass**. |
 | 2026-12-13 | **Bản 2.8** — dọn hệ thống template: **chỉ giữ `Schema-SKOS-Templater.md`**, xoá 4 template lỗi thời (`schema-skos-concept.md`, `schema-skos-note.md`, `SchemaOrg-Templater.md`, `default.md`). Sửa `@context.skos` → `http://www.w3.org/2004/02/skos/core#` (khớp migration); bỏ khối JSON-LD nhúng trùng-lặp trong template để frontmatter là nguồn duy nhất. |
+| 2026-12-15 | **Bản 2.9** — thêm 5 khái niệm Lớp 1 liên kết thành một chuỗi lập luận: `Lý thuyết tập hợp`, `Lý thuyết phạm trù` (Mathematics); `Datalog` (broader: Hệ thống hình thức), `CFG (Control Flow Graph)`, `Polonius của Rust Borrow checker` (broader: Datalog) — ba note sau `inScheme: Computer Science`. Tạo MOC thứ 5 `MOC - Nền tảng hình thức và Phân tích chương trình` (12 note) gom cụm toán học nền + phân tích chương trình trước đây không có MOC; thêm `Datalog` vào `MOC - AI và Bản thể học` (bảng 1b, `hasPart`, `about`, đường đọc) và liên kết ngang hai MOC. Quy mô: 112 file `.md`, 58 L1, 20 L2, 5 MOC; **0 wikilink gãy** trong 6 file mới. |
 
 ---
 

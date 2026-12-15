@@ -17,6 +17,7 @@ about:
   - "RDFS"
   - "OWL"
   - "SHACL"
+  - "Datalog"
 hasPart:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
@@ -26,6 +27,7 @@ hasPart:
   - "[[RDFS]]"
   - "[[OWL]]"
   - "[[SHACL]]"
+  - "[[Datalog]]"
   - "[[Giả định thế giới đóng]]"
   - "[[Máy trạng thái hữu hạn]]"
   - "[[AI-Agent]]"
@@ -40,7 +42,7 @@ hasPart:
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T11:41:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -81,6 +83,7 @@ creativeWorkStatus: "evergreen"
 | [[RDFS]] | Từ vựng + suy diễn kiểu (domain/range) | growing |
 | [[OWL]] | Tiên đề hình thức, kiểm tra nhất quán | growing |
 | [[SHACL]] | Kiểm tra dữ liệu theo shape (closed-world) | growing |
+| [[Datalog]] | Suy diễn sự kiện mới bằng luật Horn, luôn dừng, giải thích được | growing |
 | [[Giả định thế giới đóng]] | Nền lý thuyết: "không khai báo = sai" | growing |
 | [[Máy trạng thái hữu hạn]] | Kiểm tra thứ tự hành động theo trạng thái | growing |
 
@@ -107,7 +110,7 @@ creativeWorkStatus: "evergreen"
 1. **Nhập môn khái niệm:** [[Trí tuệ nhân tạo]] → [[Mô hình ngôn ngữ lớn]] → [[Rủi ro ảo giác AI]].
 2. **Vì sao cần ngữ nghĩa:** [[Bản thể học]] → [[Đồ thị tri thức]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
 3. **Chuẩn nền:** [[RDF]] → [[RDFS]] → [[OWL]].
-4. **Kiểm chứng dữ liệu:** [[SHACL]] → [[Giả định thế giới đóng]].
+4. **Kiểm chứng dữ liệu:** [[SHACL]] → [[Giả định thế giới đóng]] → [[Datalog]] (kiểm tra vs suy diễn).
 5. **Lập luận chuyên sâu:** [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] → nguồn [[Clippings/Why Agentic Systems Need Ontologies]].
 6. **Triển khai thực tế:** [[Triển khai guardrail ontology cho agent - từ slide tới code]] → [[Máy trạng thái hữu hạn]] → [[AI-Agent]].
 7. **Áp dụng vào vận hành:** [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] → [[MOC - Tự động hóa và Lean]].
@@ -147,5 +150,6 @@ creativeWorkStatus: "evergreen"
 
 ## Related
 * [[MOC - SDD và Điều phối tác nhân]] — nơi các khái niệm trên được dùng để kiểm soát quy trình phát triển phần mềm.
+* [[MOC - Nền tảng hình thức và Phân tích chương trình]] — nền toán học của Datalog, CFG và SHACL: tập hợp, logic, hệ hình thức, điểm bất động.
 * [[MOC - Tự động hóa và Lean]] — cùng tư duy "cổng kiểm tra" áp cho dây chuyền sản xuất.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.
