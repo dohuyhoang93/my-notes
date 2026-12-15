@@ -15,11 +15,12 @@ about:
 mentions:
   - "[[Định lý bất toàn - Godel]]"
   - "[[Hệ tiên đề hình thức]]"
-isPartOf: []
+isPartOf:
+  - "[[MOC - Triết học và Nhận thức luận]]"
 canonical: true
 creativeWorkStatus: "growing"
 dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 related:
   - "[[Định lý bất toàn - Godel]]"
   - "[[Hệ tiên đề hình thức]]"

@@ -28,7 +28,7 @@ hasPart:
   - "[[Datalog]]"
   - "[[Polonius của Rust Borrow checker]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-15T11:37:45+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -108,5 +108,6 @@ creativeWorkStatus: "growing"
 ## Related
 
 * [[MOC - AI và Bản thể học]] — Datalog và SHACL xuất hiện ở đó với vai trò lớp kiểm chứng ngữ nghĩa cho agent.
+* [[MOC - Triết học và Nhận thức luận]] — giới hạn của hệ hình thức (Gödel) nhìn từ phía triết học.
 * [[MOC - SDD và Điều phối tác nhân]] — nơi "cổng kiểm tra tất định" trở thành quy trình phát triển phần mềm.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

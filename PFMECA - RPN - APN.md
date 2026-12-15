@@ -10,14 +10,23 @@ description: "Hướng dẫn phân biệt AP với RPN Cách dễ hiểu nhất"
 genre: "Industrial Automation & Lean"
 inLanguage: "vi"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-09T00:00:00+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 
 source: "https://vi.wikipedia.org/wiki/PFMEA"
 creativeWorkStatus: "growing"
-keywords: []
-isPartOf: []
-mentions: []
-about: []
+keywords:
+  - pfmeca
+  - rpn
+  - ap
+  - risk-priority
+isPartOf:
+  - "[[MOC - Tự động hóa và Lean]]"
+mentions:
+  - "[[PFMECA]]"
+  - "[[RPN-AP]]"
+about:
+  - "PFMECA"
+  - "RPN/AP"
 ---
 
 

@@ -10,10 +10,15 @@ description: ["Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2p
 genre: "Cognitive Science & Thinking"
 inLanguage: "vi"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 creativeWorkStatus: "growing"
-keywords: []
-isPartOf: []
+keywords:
+  - pkm
+  - note-taking
+  - obsidian
+  - zettelkasten
+isPartOf:
+  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
 mentions: []
 about: []
 ---

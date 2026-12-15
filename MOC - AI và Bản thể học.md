@@ -18,6 +18,8 @@ about:
   - "OWL"
   - "SHACL"
   - "Datalog"
+  - "Prompt Engineering"
+  - "GraphRAG"
 hasPart:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
@@ -32,6 +34,8 @@ hasPart:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[AI-Agent]]"
   - "[[Neurosymbolic-AI]]"
+  - "[[Prompt-Engineering]]"
+  - "[[GraphRAG]]"
   - "[[Rủi ro ảo giác AI]]"
   - "[[Nhận thức luận]]"
   - "[[Sinh học thần kinh]]"
@@ -40,9 +44,9 @@ hasPart:
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
   - "[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
-  - "[[Clippings/Why Agentic Systems Need Ontologies]]"
+  - "[[spec_skos_schema_pipeline]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-15T11:41:00+07:00"
+dateModified: "2026-12-15T14:09:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -74,6 +78,8 @@ creativeWorkStatus: "evergreen"
 | [[Sinh học thần kinh]] | Nguồn cảm hứng của mạng nơ-ron (không phải mô phỏng) | growing |
 | [[AI-Agent]] | Tác nhân tự trị: vòng lặp Perceive–Decide–Act | growing |
 | [[Neurosymbolic-AI]] | Hợp nhất động cơ xác suất với hàng rào biểu tượng | growing |
+| [[Prompt-Engineering]] | Thiết kế chỉ dẫn, quản lý ngữ cảnh và token cho LLM | growing |
+| [[GraphRAG]] | Truy xuất theo đồ thị + suy luận nhiều bước, thay cho chỉ mục vector thuần | growing |
 
 ### 1b. Chuẩn & công cụ kiểm chứng ngữ nghĩa (Lớp 1)
 
@@ -95,6 +101,7 @@ creativeWorkStatus: "evergreen"
 | [[Triển khai guardrail ontology cho agent - từ slide tới code]] | Ba tầng kiểm tra, SHACL/OWL, FSM + event log, vòng repair/reject | growing |
 | [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] | Quy trình chọn `@type`/`properties`, nạp JSON-LD vào ngữ cảnh LLM | seed |
 | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] | Điểm nghẽn và sai số khi đưa LLM vào dây chuyền quyết định | seed |
+| [[spec_skos_schema_pipeline]] | Đặc tả pipeline SKOS–Schema.org: Wikidata → frontmatter → JSON-LD → kiểm tra | growing |
 
 ## 3. Nguồn gốc (không sửa, chỉ trích dẫn)
 * [[Clippings/Why Agentic Systems Need Ontologies]] — clipping song ngữ có block-ID (`^blk-...`) để trích dẫn chính xác.
@@ -151,5 +158,7 @@ creativeWorkStatus: "evergreen"
 ## Related
 * [[MOC - SDD và Điều phối tác nhân]] — nơi các khái niệm trên được dùng để kiểm soát quy trình phát triển phần mềm.
 * [[MOC - Nền tảng hình thức và Phân tích chương trình]] — nền toán học của Datalog, CFG và SHACL: tập hợp, logic, hệ hình thức, điểm bất động.
+* [[MOC - Triết học và Nhận thức luận]] — đường đọc triết học của Bản thể học và Nhận thức luận (cùng nút, khác đường).
+* [[MOC - Tư duy hệ thống và Công cụ tư duy]] — cùng câu hỏi về cấu trúc sinh hành vi, áp cho tổ chức thay vì tri thức.
 * [[MOC - Tự động hóa và Lean]] — cùng tư duy "cổng kiểm tra" áp cho dây chuyền sản xuất.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

@@ -22,7 +22,7 @@ hasPart:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
 dateCreated: "2026-12-09T14:02:03+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -97,6 +97,8 @@ creativeWorkStatus: "evergreen"
 
 ## Related
 * [[MOC - AI và Bản thể học]] — nếu tự động hóa dùng LLM/agent.
+* [[MOC - Điều khiển học và Tự động hoá]] — tầng điều khiển bên dưới: PID, PLC/DCS, chỉnh định vòng.
+* [[MOC - Tư duy hệ thống và Công cụ tư duy]] — khung đọc "sửa một công đoạn có thể hỏng cả dây chuyền".
 * [[MOC - SDD và Điều phối tác nhân]] — cùng triết lý process/gate nhưng cho phần mềm.
 * [[Thiết kế công nghiệp]] — giao điểm giữa thiết kế sản phẩm và tự động hóa công nghiệp.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.

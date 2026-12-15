@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-15 (bản 2.9 — thêm 5 khái niệm Lớp 1: Lý thuyết tập hợp, Lý thuyết phạm trù, Datalog, CFG, Polonius; tạo MOC thứ 5 cho cụm nền tảng hình thức)
+> **Cập nhật lần cuối:** 2026-12-15 (bản 3.0 — audit toàn vault: thêm 3 MOC cho các cụm chưa gom, sửa chuỗi lỗi dữ liệu liên kết/isPartOf, phủ MOC toàn bộ note nội dung)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **112 file `.md`**. Vùng nội dung sống: **58 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 5 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
+**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **115 file `.md`**. Vùng nội dung sống: **58 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
 
 ---
 
@@ -138,6 +138,9 @@ ART & AESTHETICS
 | `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 8 note |
 | `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp | 11 note |
 | `MOC - Nền tảng hình thức và Phân tích chương trình.md` | Tập hợp, phạm trù, logic/hệ hình thức, bất toàn; CFG, Datalog, Polonius, FSM, closed-world | 12 note |
+| `MOC - Điều khiển học và Tự động hoá.md` | Vòng phản hồi, hàm truyền/Laplace/Nyquist, PID, chỉnh định, PLC/DCS | 14 note |
+| `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống, 12 điểm đòn bẩy, phương pháp ghi chú | 5 note |
+| `MOC - Triết học và Nhận thức luận.md` | Triết học, bản thể học, nhận thức luận, ứng dụng Gödel | 4 note |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -386,7 +389,7 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 
 ### 12.1. Wikilink gãy (kiểm tra bằng script audit)
 
-**Trạng thái 2026-12-09: 0 wikilink gãy** trên vùng nội dung sống (root + `Clippings/`), sau khi audit bỏ qua code block/inline code và tính cả file không phải `.md` (`.txt`, `.png`) làm đích hợp lệ. Script audit mẫu nằm ngoài vault (thư mục temp), có thể yêu cầu AI tạo lại.
+**Trạng thái 2026-12-15: 0 wikilink gãy** trên vùng nội dung sống (root + `Clippings/`), sau khi audit bỏ qua code block/inline code và tính cả file không phải `.md` (`.txt`, `.png`) làm đích hợp lệ. Script audit mẫu nằm ngoài vault (thư mục temp), có thể yêu cầu AI tạo lại. Lần audit này đã sửa `GraphRAG → [[Prompt Engineering]]` (file 0 byte đã bị xóa, đích đúng là `[[Prompt-Engineering]]`).
 
 Các nhóm từng gãy đã xử lý:
 
@@ -404,12 +407,12 @@ Còn lại **không phải link gãy** nhưng cần biết:
 ### 12.2. Khoảng trống khái niệm ưu tiên
 **Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`.
 
-**Còn thiếu:** `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`.
+**Còn thiếu** (cập nhật sau audit 2026-12-15): `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`, `Lý thuyết đồ thị`, `Lý thuyết dàn (lattice)`, `Phân tích tĩnh (static analysis)`, `Lý thuyết kiểu`, `Vòng phản hồi (feedback loop)`, `Tồn lượng và dòng (stock and flow)`, `Quản lý tri thức cá nhân (PKM)`, `SCADA/HMI`, `Luân lý học`, `Ontology (tin học)`.
 
 ### 12.3. Việc chuyển đổi còn treo
 - 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
 - `_source/` có 8 bài HackerNoon/AWS chưa được "chưng cất" thành topic note.
-- `Prompt Engineering.md` là file rỗng (0 byte) tạo ra do trùng tên với `Prompt-Engineering.md`; cần người dùng xác nhận trước khi xoá.
+- `Prompt Engineering.md` (0 byte, trùng tên với `Prompt-Engineering.md`) **đã không còn tồn tại** tại thời điểm audit 2026-12-15; link `[[Prompt Engineering]]` đã được trỏ về `[[Prompt-Engineering]]`.
 - `_support/Signature.md` có YAML lỗi — vùng chỉ đọc, không tự sửa.
 
 ### 12.4. Sai lệch chuẩn đã biết (chấp nhận, không sửa hàng loạt)
@@ -446,6 +449,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-13 | **Bản 2.7** — sửa nợ tài liệu: §2 "18 → 20 tài liệu Lớp 2", "17 → 18 lĩnh vực" (kèm template + Dashboard). Triển khai subsystem vault-native theo `03_spec.md`: `schemes.yaml` (18 + Inbox), module `iri`, `vault_model`, `adapter`, `vault_exporter`, `aligner`; op `set_mapping_value` (migrate `@context`); deny list cứng khi `--apply`; 28 quy tắc V-xx; cờ CLI `--export-vault/--check-export/--migrate-context/--align/--approve-all/--yes`; mã thoát §15. Pipeline: **227 test pass**. |
 | 2026-12-13 | **Bản 2.8** — dọn hệ thống template: **chỉ giữ `Schema-SKOS-Templater.md`**, xoá 4 template lỗi thời (`schema-skos-concept.md`, `schema-skos-note.md`, `SchemaOrg-Templater.md`, `default.md`). Sửa `@context.skos` → `http://www.w3.org/2004/02/skos/core#` (khớp migration); bỏ khối JSON-LD nhúng trùng-lặp trong template để frontmatter là nguồn duy nhất. |
 | 2026-12-15 | **Bản 2.9** — thêm 5 khái niệm Lớp 1 liên kết thành một chuỗi lập luận: `Lý thuyết tập hợp`, `Lý thuyết phạm trù` (Mathematics); `Datalog` (broader: Hệ thống hình thức), `CFG (Control Flow Graph)`, `Polonius của Rust Borrow checker` (broader: Datalog) — ba note sau `inScheme: Computer Science`. Tạo MOC thứ 5 `MOC - Nền tảng hình thức và Phân tích chương trình` (12 note) gom cụm toán học nền + phân tích chương trình trước đây không có MOC; thêm `Datalog` vào `MOC - AI và Bản thể học` (bảng 1b, `hasPart`, `about`, đường đọc) và liên kết ngang hai MOC. Quy mô: 112 file `.md`, 58 L1, 20 L2, 5 MOC; **0 wikilink gãy** trong 6 file mới. |
+| 2026-12-15 | **Bản 3.0** — audit toàn vault + lấp khoảng trống MOC: (1) tạo 3 MOC cho các cụm trước đây không có MOC — `MOC - Điều khiển học và Tự động hoá` (14 note), `MOC - Tư duy hệ thống và Công cụ tư duy` (5 note), `MOC - Triết học và Nhận thức luận` (4 note); (2) nối `MOC - AI và Bản thể học` với `Prompt-Engineering`, `GraphRAG`, `spec_skos_schema_pipeline`, bỏ link nguồn `Clippings/` khỏi `hasPart`; (3) thêm `Spec-Driven-Development` (khái niệm) vào MOC SDD để hết mồ côi; (4) điền `isPartOf` cho 13 tài liệu Lớp 2 trước đây để trống, `about`/`mentions`/`keywords` cho 3 tài liệu legacy; (5) sửa link gãy `GraphRAG → Prompt-Engineering`, viết lại `skos:definition` placeholder và đổi `skos:inScheme` của GraphRAG sang AI & LLM; (6) `archived` bản Brandon Sanderson rút gọn (canonical là bản dài). Kết quả: **77/78 note nội dung thuộc ít nhất một MOC** — ngoại lệ duy nhất là note đã `archived`; 0 wikilink gãy; `vault_checker` không còn V-14/V-27. Quy mô: 115 file `.md`, 58 L1, 20 L2, 8 MOC. Tồn đọng ghi ở §12.2 (27 note `seed`, 7 lĩnh vực chưa dùng, `Ontology` chưa có note). |
 
 ---
 

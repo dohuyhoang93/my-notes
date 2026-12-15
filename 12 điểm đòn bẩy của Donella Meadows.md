@@ -13,13 +13,15 @@ about:
   - "Điểm đòn bẩy"
   - "Động lực học hệ thống"
   - "Tư duy hệ thống"
-isPartOf: []
+isPartOf:
+  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
+  - "[[MOC - Tự động hóa và Lean]]"
 mentions:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
 dateCreated: "2026-12-09T14:01:01+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools

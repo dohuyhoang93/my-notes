@@ -16,10 +16,11 @@ hasPart:
   - "[[Spec-Driven Development Guide v2]]"
   - "[[Spec-Driven Development RFC]]"
   - "[[Spec-Driven Development]]"
+  - "[[Spec-Driven-Development]]"
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:02:02+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -48,6 +49,9 @@ creativeWorkStatus: "evergreen"
 | [[Spec-Driven Development]] | Bản gốc: 5 câu hỏi vấn đề từ dự án Theus | `archived` | Truy vết nguồn gốc lập luận |
 
 **Quy ước:** sửa quy trình → sửa ở v3. Ba bản cũ chỉ đọc để hiểu *vì sao* v3 có các quy định đó.
+
+> [!note] Khái niệm và tài liệu
+> [[Spec-Driven-Development]] là **khái niệm chung** (định nghĩa phương pháp, `evergreen`); [[Spec-Driven Development]] là **bản ghi gốc v1** đã `archived`. Hai tên chỉ khác dấu gạch nối — đây là di sản chuyển đổi, không phải hai phương pháp khác nhau.
 
 ## 2. Điều phối đa tác nhân
 * [[Sử dụng LangGraph để điều phối các tác nhân]] — báo cáo đánh giá LangGraph cho kiến trúc **7 reviewer (OpenCode CLI) + 1 user-gate scribe (CommandCode CLI) + 8 executor (Antigravity CLI)**. Kết luận: phù hợp cao nhờ state machine, vòng revise, fan-out, interrupt/checkpoint, resume sau lỗi.

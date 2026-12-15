@@ -29,9 +29,9 @@ mentions:
   - "[[PLC]]"
   - "[[DCS]]"
 isPartOf:
-  - "[[MOC - Tự động hóa và Lean]]"
+  - "[[MOC - Điều khiển học và Tự động hoá]]"
 dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - pid

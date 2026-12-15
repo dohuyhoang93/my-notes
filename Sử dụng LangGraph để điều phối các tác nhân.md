@@ -10,12 +10,20 @@ description: ["Báo cáo này phân tích tính phù hợp của **LangGraph** �
 genre: "Artificial Intelligence & LLM"
 inLanguage: "vi"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 creativeWorkStatus: "growing"
-keywords: []
-isPartOf: []
-mentions: []
-about: []
+keywords:
+  - langgraph
+  - agent-orchestration
+  - multi-agent
+isPartOf:
+  - "[[MOC - SDD và Điều phối tác nhân]]"
+mentions:
+  - "[[AI-Agent]]"
+  - "[[Máy trạng thái hữu hạn]]"
+  - "[[Spec-Driven Development Guide v3]]"
+about:
+  - "AI Agent"
 ---
 
 

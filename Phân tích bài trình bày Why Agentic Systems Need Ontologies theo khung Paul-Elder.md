@@ -15,7 +15,8 @@ about:
   - "AI Agents"
   - "Neurosymbolic AI"
   - "Tư duy phản biện Paul-Elder"
-isPartOf: []
+isPartOf:
+  - "[[MOC - AI và Bản thể học]]"
 mentions:
   - "[[Bản thể học]]"
   - "[[Đồ thị tri thức]]"
@@ -30,7 +31,7 @@ mentions:
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
   - "[[_support/why AI need ontology.txt]]"
 dateCreated: "2026-12-09T13:41:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - ontology

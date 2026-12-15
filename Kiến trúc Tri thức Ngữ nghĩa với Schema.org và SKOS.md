@@ -16,7 +16,8 @@ about:
   - "Knowledge Graph"
   - "AI Agents"
   - "GraphRAG"
-isPartOf: []
+isPartOf:
+  - "[[MOC - AI và Bản thể học]]"
 mentions:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
@@ -24,7 +25,7 @@ mentions:
   - "[[Đồ thị tri thức]]"
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T14:19:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-llm

@@ -10,13 +10,15 @@ genre: "Risk Management"
 about:
   - "Mô hình ngôn ngữ lớn"
   - "Rủi ro ảo giác AI"
-isPartOf: []
+isPartOf:
+  - "[[MOC - AI và Bản thể học]]"
+  - "[[MOC - Tự động hóa và Lean]]"
 mentions:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T13:38:04+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - risk

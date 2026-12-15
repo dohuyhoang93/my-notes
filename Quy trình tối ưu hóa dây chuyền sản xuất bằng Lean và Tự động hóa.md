@@ -10,12 +10,13 @@ genre: "Industrial Automation & Lean"
 about:
   - "Sản xuất tinh gọn (Lean)"
   - "Tự động hóa công nghiệp"
-isPartOf: []
+isPartOf:
+  - "[[MOC - Tự động hóa và Lean]]"
 mentions:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Đồ thị tri thức]]"
 dateCreated: "2026-12-08T13:44:04+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - automation

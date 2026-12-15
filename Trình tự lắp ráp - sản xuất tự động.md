@@ -10,12 +10,19 @@ description: ["Thay vì viết văn bản mô tả thủ công, quy trình sản
 genre: "Industrial Automation & Lean"
 inLanguage: "vi"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 creativeWorkStatus: "growing"
-keywords: []
-isPartOf: []
-mentions: []
-about: []
+keywords:
+  - assembly-sequence
+  - dsl
+  - lean
+isPartOf:
+  - "[[MOC - Tự động hóa và Lean]]"
+mentions:
+  - "[[Lean]]"
+  - "[[PFMECA]]"
+about:
+  - "Lean"
 ---
 
 

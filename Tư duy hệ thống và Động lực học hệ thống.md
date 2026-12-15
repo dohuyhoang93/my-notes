@@ -14,13 +14,14 @@ about:
   - "Động lực học hệ thống"
   - "Vòng phản hồi"
   - "Tồn lượng và dòng"
-isPartOf: []
+isPartOf:
+  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
 mentions:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
 dateCreated: "2026-12-08T15:15:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T14:13:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools
