@@ -28,7 +28,7 @@ skos:narrower:
 skos:related:
   - "[[Bản thể học]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T01:11:59+07:00"
 inLanguage: "vi"
 keywords:
   - lich-su-nghe-thuat
@@ -56,7 +56,7 @@ creativeWorkStatus: "growing"
 > Ghi chú này trình bày lịch sử nghệ thuật như một dòng chảy: các thời kỳ không thay thế nhau hoàn toàn mà thường chồng lấn, giao thoa và cùng tồn tại ở những vùng địa lý khác nhau. Trọng tâm là ba lĩnh vực **âm nhạc, hội họa và kiến trúc**, từ nghệ thuật tiền sử đến đương đại.
 
 > [!tip] Hình ảnh trong ghi chú
-> Các ảnh minh họa bên dưới được nhúng trực tiếp bằng thẻ `<img>`, nên Obsidian sẽ hiển thị ngay trong ghi chú thay vì chỉ hiện liên kết. Lần đầu mở cần có Internet để tải ảnh. Muốn dùng hoàn toàn ngoại tuyến, hãy tải ảnh vào thư mục `attachments` của vault rồi thay đường dẫn bằng cú pháp `![[ten-anh.jpg]]`.
+> Ảnh minh họa nhúng bằng cú pháp Markdown `![mô tả](đường-dẫn)`, tải từ Wikimedia Commons; sáu tác phẩm còn bản quyền (Guernica, Sự dai dẳng của ký ức, Hai chị em nhà Kahlo, No. 61 của Rothko, Campbell's Soup Cans, Whaam!) dùng bản fair-use trên Wikipedia tiếng Anh. Phần hội họa, kiến trúc và âm nhạc dùng bảng hai cột: chân dung nghệ sĩ cỡ nhỏ bên trái; bên phải là ảnh tác phẩm/công trình cỡ lớn, hoặc tác phẩm tiêu biểu kèm link nghe với âm nhạc. Lần đầu mở cần Internet; muốn dùng ngoại tuyến, tải ảnh vào `attachments/` rồi đổi sang `![[ten-anh.jpg]]`.
 
 ## Sơ đồ dòng chảy dọc
 
@@ -130,10 +130,13 @@ Pop · Sắp đặt · Kỹ thuật số"]
 
 ### Âm nhạc
 
-- **Thời tiền sử:** sáo xương từ hang Hohle Fels (Đức), khoảng 40.000 năm trước, là một trong những nhạc cụ lâu đời nhất còn lại.
-- **Hy Lạp cổ đại:** lý thuyết âm nhạc gắn với Pythagoras, hệ thức quãng tám và các điệu thức; nhạc cụ tiêu biểu là aulos và kithara.
-- **Bia mộ Seikilos** (khoảng thế kỷ 1-2 CN) là bản nhạc hoàn chỉnh cổ nhất còn lại, ghi lại giai điệu và lời ca.
 - Tham khảo: [Ancient Greek music - Britannica](https://www.britannica.com/art/ancient-Greek-music), [Seikilos epitaph - UNESCO Memory of the World](https://www.unesco.org/en/memory-world).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Thời tiền sử](https://commons.wikimedia.org/wiki/Special:FilePath/Fl%C3%B6te_aus_der_Steinzeit.jpg?width=160)<br>**Thời tiền sử** | sáo xương từ hang Hohle Fels (Đức), khoảng 40.000 năm trước, là một trong những nhạc cụ lâu đời nhất còn lại. |
+| ![Hy Lạp cổ đại](https://commons.wikimedia.org/wiki/Special:FilePath/Banquet_Euaion_Louvre_G467_n2_cropped.jpg?width=160)<br>**Hy Lạp cổ đại** | lý thuyết âm nhạc gắn với Pythagoras, hệ thức quãng tám và các điệu thức; nhạc cụ tiêu biểu là aulos và kithara. |
+| ![Bia mộ Seikilos](https://commons.wikimedia.org/wiki/Special:FilePath/Seikilos_epitaph_04.jpg?width=160)<br>**Bia mộ Seikilos** | (khoảng thế kỷ 1-2 CN) là bản nhạc hoàn chỉnh cổ nhất còn lại, ghi lại giai điệu và lời ca. |
 
 ### Hội họa
 
@@ -163,20 +166,15 @@ Nghệ thuật trung đại chịu ảnh hưởng sâu sắc của tôn giáo. B
 
 [Guillaume de Machaut - Messe de Nostre Dame](https://www.youtube.com/results?search_query=Machaut%20Messe%20de%20Nostre%20Dame)
 
-![Giotto di Bondone](https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone.jpg?width=500)
-Giotto di Bondone
-Scrovegni Chapel
-
-![Duccio di Buoninsegna](https://commons.wikimedia.org/wiki/Special:FilePath/Duccio_di_Buoninsegna.jpg?width=500)
-Duccio di Buoninsegna
-Maestà
-
 ### Âm nhạc
 
-- **Gregorian chant** là nền tảng phụng vụ, giai điệu đơn âm, nhịp tự do.
-- **Hildegard von Bingen** (1098-1179) sáng tác thánh ca và vở nhạc kịch đạo đức *Ordo Virtutum*. — [▶ YouTube](https://www.youtube.com/results?search_query=Hildegard%20von%20Bingen%20Ordo%20Virtutum)
-- **Ars Nova** thế kỷ 14 đưa nhịp điệu và ký âm phức tạp hơn; **Guillaume de Machaut** với *Messe de Nostre Dame*. — [▶ YouTube](https://www.youtube.com/results?search_query=Machaut%20Messe%20de%20Nostre%20Dame)
 - Tham khảo: [Medieval music - Britannica](https://www.britannica.com/art/medieval-music), [Hildegard - Bảo tàng Âm nhạc](https://www.metmuseum.org/toah/hd/hild/hd_hild.htm).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Gregorian chant](https://commons.wikimedia.org/wiki/Special:FilePath/Graduale_Aboense_2.jpg?width=160)<br>**Gregorian chant** | là nền tảng phụng vụ, giai điệu đơn âm, nhịp tự do. |
+| ![Chân dung Hildegard von Bingen](https://commons.wikimedia.org/wiki/Special:FilePath/Hildegard_von_Bingen.jpg?width=160)<br>**Hildegard von Bingen** | (1098-1179) sáng tác thánh ca và vở nhạc kịch đạo đức *Ordo Virtutum*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Hildegard%20von%20Bingen%20Ordo%20Virtutum) |
+| ![Chân dung Guillaume de Machaut](https://commons.wikimedia.org/wiki/Special:FilePath/Machaut.jpg?width=160)<br>**Ars Nova** | thế kỷ 14 đưa nhịp điệu và ký âm phức tạp hơn; **Guillaume de Machaut** với *Messe de Nostre Dame*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Machaut%20Messe%20de%20Nostre%20Dame) |
 
 ### Hội họa
 
@@ -184,6 +182,11 @@ Maestà
 - **Giotto di Bondone:** phá vỡ tính cách điệu, tạo khối và cảm xúc trong *Scrovegni Chapel*.
 - **Duccio di Buoninsegna:** *Maestà* kết hợp truyền thống Byzantine với quan sát hiện thực.
 - Tác phẩm trực tiếp: [Giotto - Nhà nguyện Scrovegni](https://www.giottoagliscrovegni.it/en/), [Duccio Maestà - Opera del Duomo Siena](https://www.operaduomo.siena.it/en/), [Ravenna mosaics - UNESCO](https://whc.unesco.org/en/list/788/).
+
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Giotto di Bondone](https://commons.wikimedia.org/wiki/Special:FilePath/Uffizi_Giotto.jpg?width=160)<br>**Giotto di Bondone** | ![Scrovegni Chapel](https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone.jpg?width=800)<br>Scrovegni Chapel |
+| ![Chân dung Duccio di Buoninsegna](https://commons.wikimedia.org/wiki/Special:FilePath/Vite_de_pi%C3%B9_eccellenti_pittori_scultori_ed_architetti_%281767%29_%2814781159891%29.jpg?width=160)<br>**Duccio di Buoninsegna** | ![Maestà](https://commons.wikimedia.org/wiki/Special:FilePath/Duccio_maesta1021.jpg?width=800)<br>Maestà |
 
 ### Kiến trúc
 
@@ -208,48 +211,15 @@ Phục hưng đặt con người vào trung tâm, phục hồi mẫu mực cổ 
 
 [Monteverdi - L'Orfeo](https://www.youtube.com/results?search_query=Monteverdi%20L%27Orfeo%20full%20opera)
 
-![Sandro Botticelli](https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=500)
-Sandro Botticelli
-The Birth of Venus
-
-![Leonardo da Vinci](https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=500)
-Leonardo da Vinci
-Mona Lisa
-
-![Michelangelo](https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=500)
-Michelangelo
-Creation of Adam
-
-![Raphael](https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_Sanzio_-_The_School_of_Athens_-_Google_Art_Project.jpg?width=500)
-Raphael
-The School of Athens
-
-![Titian](https://commons.wikimedia.org/wiki/Special:FilePath/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?width=500)
-Titian
-Venus of Urbino
-
-![Filippo Brunelleschi](https://commons.wikimedia.org/wiki/Special:FilePath/Filippo_Brunelleschi.jpg?width=500)
-Filippo Brunelleschi
-Mái vòm Duomo Florence
-
-![Leon Battista Alberti](https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Battista_Alberti.jpg?width=500)
-Leon Battista Alberti
-Sant&#x27;Andrea, Mantua
-
-![Donato Bramante](https://commons.wikimedia.org/wiki/Special:FilePath/Donato_Bramante.jpg?width=500)
-Donato Bramante
-Tempietto
-
-![Andrea Palladio](https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Palladio.jpg?width=500)
-Andrea Palladio
-Villa Rotonda
-
 ### Âm nhạc
 
-- **Josquin des Prez** đưa kỹ thuật mô phỏng và cân bằng giọng hát lên đỉnh cao trong các motet và mass. — [▶ YouTube](https://www.youtube.com/results?search_query=Josquin%20Ave%20Maria)
-- **Giovanni Pierluigi da Palestrina** chuẩn hóa phong cách đa bè phụng vụ, trong sáng và cân đối. — [▶ YouTube](https://www.youtube.com/results?search_query=Palestrina%20Sicut%20cervus)
-- **Madrigal** phát triển ở Ý, gắn âm nhạc với thơ; **Claudio Monteverdi** là cầu nối sang Baroque. — [▶ YouTube](https://www.youtube.com/results?search_query=Monteverdi%20L%27Orfeo)
 - Tham khảo: [Renaissance music - Britannica](https://www.britannica.com/art/Renaissance-music), [Josquin - Bảo tàng Met](https://www.metmuseum.org/toah/hd/josq/hd_josq.htm).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Josquin des Prez](https://commons.wikimedia.org/wiki/Special:FilePath/Josquin_des_Prez.jpg?width=160)<br>**Josquin des Prez** | đưa kỹ thuật mô phỏng và cân bằng giọng hát lên đỉnh cao trong các motet và mass.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Josquin%20Ave%20Maria) |
+| ![Chân dung Giovanni Pierluigi da Palestrina](https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Pierluigi_da_Palestrina.jpg?width=160)<br>**Giovanni Pierluigi da Palestrina** | chuẩn hóa phong cách đa bè phụng vụ, trong sáng và cân đối.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Palestrina%20Sicut%20cervus) |
+| ![Chân dung Claudio Monteverdi](https://commons.wikimedia.org/wiki/Special:FilePath/Bernardo_Strozzi_-_Claudio_Monteverdi_%28c.1630%29.jpg?width=160)<br>**Madrigal** | phát triển ở Ý, gắn âm nhạc với thơ; **Claudio Monteverdi** là cầu nối sang Baroque.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Monteverdi%20L%27Orfeo) |
 
 ### Hội họa
 
@@ -260,6 +230,14 @@ Villa Rotonda
 - **Titian:** màu sắc phong phú, chất liệu sơn dầu; *Venus of Urbino*.
 - Tác phẩm trực tiếp: [Botticelli - Uffizi](https://www.uffizi.it/en/artworks/birth-of-venus), [Mona Lisa - Louvre](https://collections.louvre.fr/en/ark:/53355/cl010062370), [Sistine Chapel - Vatican Museums](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html), [School of Athens - Vatican Museums](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html), [Titian - Uffizi](https://www.uffizi.it/en/artworks/venus-urbino-titian).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Sandro Botticelli](https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_Self-portrait_ca_1475.jpg?width=160)<br>**Sandro Botticelli** | ![The Birth of Venus](https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=800)<br>The Birth of Venus |
+| ![Chân dung Leonardo da Vinci](https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Melzi_-_Portrait_of_Leonardo.png?width=160)<br>**Leonardo da Vinci** | ![Mona Lisa](https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=800)<br>Mona Lisa |
+| ![Chân dung Michelangelo](https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?width=160)<br>**Michelangelo** | ![Creation of Adam](https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=800)<br>Creation of Adam |
+| ![Chân dung Raphael](https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_Sanzio.jpg?width=160)<br>**Raphael** | ![The School of Athens](https://commons.wikimedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=800)<br>The School of Athens |
+| ![Chân dung Titian](https://commons.wikimedia.org/wiki/Special:FilePath/Vecellio_di_Gregorio_Tiziano_-_autoritratto.jpg?width=160)<br>**Titian** | ![Venus of Urbino](https://commons.wikimedia.org/wiki/Special:FilePath/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?width=800)<br>Venus of Urbino |
+
 ### Kiến trúc
 
 - **Filippo Brunelleschi:** mái vòm Duomo Florence, giải pháp kỹ thuật và tỉ lệ cổ điển.
@@ -267,6 +245,13 @@ Villa Rotonda
 - **Donato Bramante:** Tempietto, thiết kế ban đầu cho Vương cung thánh đường St. Peter.
 - **Andrea Palladio:** biệt thựVeneto, Villa Rotonda; ảnh hưởng đến kiến trúc tân cổ điển toàn cầu.
 - Link trực tiếp: [Duomo Florence](https://www.operaduomo.firenze.it/en/dome), [Villa Rotonda - UNESCO](https://whc.unesco.org/en/list/712/), [St. Peter's Basilica - Vatican](https://www.vatican.va/various/basiliche/san_pietro/index_en.htm).
+
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Filippo Brunelleschi](https://commons.wikimedia.org/wiki/Special:FilePath/Filippo_Brunelleschi.jpg?width=160)<br>**Filippo Brunelleschi** | ![Mái vòm Duomo Florence](https://commons.wikimedia.org/wiki/Special:FilePath/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?width=800)<br>Mái vòm Duomo Florence |
+| ![Chân dung Leon Battista Alberti](https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Battista_Alberti.jpg?width=160)<br>**Leon Battista Alberti** | ![Sant&#x27;Andrea, Mantua](https://commons.wikimedia.org/wiki/Special:FilePath/Mantoue_basilique_saint_andre_bis.jpg?width=800)<br>Sant&#x27;Andrea, Mantua |
+| ![Chân dung Donato Bramante](https://commons.wikimedia.org/wiki/Special:FilePath/Donato_Bramante.jpg?width=160)<br>**Donato Bramante** | ![Tempietto](https://commons.wikimedia.org/wiki/Special:FilePath/Tempietto.jpg?width=800)<br>Tempietto |
+| ![Chân dung Andrea Palladio](https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Palladio.jpg?width=160)<br>**Andrea Palladio** | ![Villa Rotonda](https://commons.wikimedia.org/wiki/Special:FilePath/Larotonda2009.JPG?width=800)<br>Villa Rotonda |
 
 ## 4. Baroque (khoảng 1600 - 1750)
 
@@ -284,41 +269,16 @@ Baroque tìm kiếm cảm xúc mãnh liệt, tương phản sáng tối, chuyể
 
 [Vivaldi - The Four Seasons](https://www.youtube.com/results?search_query=Vivaldi%20Four%20Seasons%20complete)
 
-![Caravaggio](https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_The_Calling_of_St_Matthew.jpg?width=500)
-Caravaggio
-The Calling of Saint Matthew
-
-![Artemisia Gentileschi](https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia_Gentileschi_-_Judith_Beheading_Holofernes_-_WGA08564.jpg?width=500)
-Artemisia Gentileschi
-Judith Beheading Holofernes
-
-![Peter Paul Rubens](https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Paul_Rubens_-_The_Three_Graces%2C_1639.jpg?width=500)
-Peter Paul Rubens
-The Three Graces
-
-![Rembrandt van Rijn](https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=500)
-Rembrandt van Rijn
-The Night Watch
-
-![Johannes Vermeer](https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=500)
-Johannes Vermeer
-Girl with a Pearl Earring
-
-![Gian Lorenzo Bernini](https://commons.wikimedia.org/wiki/Special:FilePath/Gian_Lorenzo_Bernini.jpg?width=500)
-Gian Lorenzo Bernini
-Quảng trường St. Peter
-
-![Francesco Borromini](https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Borromini.jpg?width=500)
-Francesco Borromini
-San Carlo alle Quattro Fontane
-
 ### Âm nhạc
 
-- **Claudio Monteverdi:** *L'Orfeo* đặt nền móng opera; ngôn ngữ âm nhạc gắn với cảm xúc.
-- **Johann Sebastian Bach:** đỉnh cao đa âm, *Brandenburg Concertos*, *Mass in B minor*. — [▶ YouTube](https://www.youtube.com/results?search_query=Bach%20Brandenburg%20Concerto%20No%203)
-- **George Frideric Handel:** *Messiah*, opera seria, âm nhạc nghi lễ. — [▶ YouTube](https://www.youtube.com/results?search_query=Handel%20Messiah%20Hallelujah)
-- **Antonio Vivaldi:** *The Four Seasons*, concerto cho violin. — [▶ YouTube](https://www.youtube.com/results?search_query=Vivaldi%20Four%20Seasons%20complete)
 - Tham khảo: [Baroque music - Britannica](https://www.britannica.com/art/Baroque-music), [Bach - Bach Archiv Leipzig](https://www.bacharchivleipzig.de/).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Claudio Monteverdi](https://commons.wikimedia.org/wiki/Special:FilePath/Bernardo_Strozzi_-_Claudio_Monteverdi_%28c.1630%29.jpg?width=160)<br>**Claudio Monteverdi** | *L'Orfeo* đặt nền móng opera; ngôn ngữ âm nhạc gắn với cảm xúc. |
+| ![Chân dung Johann Sebastian Bach](https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.png?width=160)<br>**Johann Sebastian Bach** | đỉnh cao đa âm, *Brandenburg Concertos*, *Mass in B minor*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Bach%20Brandenburg%20Concerto%20No%203) |
+| ![Chân dung George Frideric Handel](https://commons.wikimedia.org/wiki/Special:FilePath/George_Frideric_Handel_by_Balthasar_Denner.jpg?width=160)<br>**George Frideric Handel** | *Messiah*, opera seria, âm nhạc nghi lễ.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Handel%20Messiah%20Hallelujah) |
+| ![Chân dung Antonio Vivaldi](https://commons.wikimedia.org/wiki/Special:FilePath/Onbekend_-_Antonio_Vivaldi_-_Bologna_Museo_Internationale_e_biblioteca_della_musica_di_bologna_28-04-2012_9-21-050.jpg?width=160)<br>**Antonio Vivaldi** | *The Four Seasons*, concerto cho violin.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Vivaldi%20Four%20Seasons%20complete) |
 
 ### Hội họa
 
@@ -329,6 +289,14 @@ San Carlo alle Quattro Fontane
 - **Johannes Vermeer:** *Girl with a Pearl Earring*, ánh sáng tĩnh lặng, đời sống thường nhật.
 - Tác phẩm trực tiếp: [Caravaggio - San Luigi dei Francesi](https://www.sanluigideifrancesi.it/), [Artemisia - Uffizi](https://www.uffizi.it/en/artworks/judith-beheading-holofernes), [Rembrandt - Rijksmuseum](https://www.rijksmuseum.nl/en/collection/SK-C-5), [Vermeer - Mauritshuis](https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Caravaggio](https://commons.wikimedia.org/wiki/Special:FilePath/Bild-Ottavio_Leoni,_Caravaggio.jpg?width=160)<br>**Caravaggio** | ![The Calling of Saint Matthew](https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg?width=800)<br>The Calling of Saint Matthew |
+| ![Chân dung Artemisia Gentileschi](https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia_Gentileschi_Selfportrait_Martyr.jpg?width=160)<br>**Artemisia Gentileschi** | ![Judith Beheading Holofernes](https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia_Gentileschi_-_Judith_Beheading_Holofernes_-_WGA8563.jpg?width=800)<br>Judith Beheading Holofernes |
+| ![Chân dung Peter Paul Rubens](https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Peter_Paul_Rubens_-_Portrait_of_the_Artist_-_Google_Art_Project.jpg?width=160)<br>**Peter Paul Rubens** | ![The Three Graces](https://commons.wikimedia.org/wiki/Special:FilePath/Rubens,_Sir_Peter_Paul_-_The_Three_Graces_-_Google_Art_Project.jpg?width=800)<br>The Three Graces |
+| ![Chân dung Rembrandt van Rijn](https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?width=160)<br>**Rembrandt van Rijn** | ![The Night Watch](https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=800)<br>The Night Watch |
+| ![Chân dung Johannes Vermeer](https://commons.wikimedia.org/wiki/Special:FilePath/Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg?width=160)<br>**Johannes Vermeer** | ![Girl with a Pearl Earring](https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=800)<br>Girl with a Pearl Earring |
+
 ### Kiến trúc
 
 - **Gian Lorenzo Bernini:** colonnade St. Peter's, *Apollo and Daphne*, kiến trúc và điêu khắc giao hòa.
@@ -336,11 +304,16 @@ San Carlo alle Quattro Fontane
 - **Versailles:** cung điện và vườn cảnh biểu trưng quyền lực tuyệt đối.
 - Link trực tiếp: [St. Peter's Square - Vatican](https://www.vatican.va/various/basiliche/san_pietro/index_en.htm), [San Carlo alle Quattro Fontane](https://www.borromini.it/), [Versailles](https://en.chateauversailles.fr/).
 
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Gian Lorenzo Bernini](https://commons.wikimedia.org/wiki/Special:FilePath/Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg?width=160)<br>**Gian Lorenzo Bernini** | ![Quảng trường St. Peter](https://commons.wikimedia.org/wiki/Special:FilePath/St_Peter's_Square,_Vatican_City_-_April_2007.jpg?width=800)<br>Quảng trường St. Peter |
+| ![Chân dung Francesco Borromini](https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Borromini.jpg?width=160)<br>**Francesco Borromini** | ![San Carlo alle Quattro Fontane](https://commons.wikimedia.org/wiki/Special:FilePath/San_Carlo_alle_Quattro_Fontane_-_Front.jpg?width=800)<br>San Carlo alle Quattro Fontane |
+
 ## 5. Rococo và Tân cổ điển (khoảng 1700 - 1800)
 
 Rococo đề cao duyên dáng, trang trí, niềm vui thị giác; Tân cổ điển quay lại sự nghiêm cẩn, đạo đức và mẫu mực cổ điển. Âm nhạc chuyển sang Classical với hình thức sonata, giao hưởng.
 
-![Jean-Honoré Fragonard, The Swing](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing.jpg?width=1000)
+![Jean-Honoré Fragonard, The Swing](https://commons.wikimedia.org/wiki/Special:FilePath/The_Swing_%28P430%29.jpg?width=1000)
 
 *Jean-Honoré Fragonard, The Swing. [Xem tại nguồn chính thức](https://www.nationalgallery.org.uk/paintings/jean-honore-fragonard-the-swing).*
 
@@ -350,44 +323,15 @@ Rococo đề cao duyên dáng, trang trí, niềm vui thị giác; Tân cổ đi
 
 [Haydn - Symphony No. 94 Surprise](https://www.youtube.com/results?search_query=Haydn%20Symphony%2094%20Surprise)
 
-![Antoine Watteau](https://commons.wikimedia.org/wiki/Special:FilePath/Rosalba_Carriera_Portrait_Antoine_Watteau.jpg?width=500)
-Antoine Watteau
-Chân dung Watteau
-
-![Jean-Honoré Fragonard](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_-_The_Swing.jpg?width=500)
-Jean-Honoré Fragonard
-The Swing
-
-![Jacques-Louis David](https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis_David%2C_Le_Serment_des_Horaces.jpg?width=500)
-Jacques-Louis David
-Oath of the Horatii
-
-![Jean-Auguste-Dominique Ingres](https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg?width=500)
-Jean-Auguste-Dominique Ingres
-Grande Odalisque
-
-![Balthasar Neumann](https://commons.wikimedia.org/wiki/Special:FilePath/Balthasar_Neumann.jpg?width=500)
-Balthasar Neumann
-Würzburg Residence
-
-![Robert Adam](https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Adam.jpg?width=500)
-Robert Adam
-Phong cách Adam
-
-![Jacques-Germain Soufflot](https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Germain_Soufflot.jpg?width=500)
-Jacques-Germain Soufflot
-Panthéon Paris
-
-![Claude-Nicolas Ledoux](https://commons.wikimedia.org/wiki/Special:FilePath/Claude-Nicolas_Ledoux.jpg?width=500)
-Claude-Nicolas Ledoux
-Kiến trúc lý tưởng
-
 ### Âm nhạc
 
-- **Jean-Philippe Rameau:** lý thuyết hòa âm và opera-ballet. — [▶ YouTube](https://www.youtube.com/results?search_query=Rameau%20opera%20ballet)
-- **Joseph Haydn:** cha đẻ giao hưởng và tứ tấu dây. — [▶ YouTube](https://www.youtube.com/results?search_query=Haydn%20Symphony%2094%20Surprise)
-- **Wolfgang Amadeus Mozart:** *The Marriage of Figaro*, *Don Giovanni*, *Requiem*; cân bằng hoàn hảo giữa hình thức và cảm xúc. — [▶ YouTube](https://www.youtube.com/results?search_query=Mozart%20Marriage%20of%20Figaro)
 - Tham khảo: [Classical music - Britannica](https://www.britannica.com/art/Classical-music), [Mozart - Mozarteum](https://www.mozarteum.at/en/).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Jean-Philippe Rameau](https://commons.wikimedia.org/wiki/Special:FilePath/Attribu%C3%A9_%C3%A0_Joseph_Aved,_Portrait_de_Jean-Philippe_Rameau_%28vers_1728%29_-_001.jpg?width=160)<br>**Jean-Philippe Rameau** | lý thuyết hòa âm và opera-ballet.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Rameau%20opera%20ballet) |
+| ![Chân dung Joseph Haydn](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Haydn,_m%C3%A5lning_av_Thomas_Hardy_fr%C3%A5n_1792.jpg?width=160)<br>**Joseph Haydn** | cha đẻ giao hưởng và tứ tấu dây.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Haydn%20Symphony%2094%20Surprise) |
+| ![Chân dung Wolfgang Amadeus Mozart](https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang-amadeus-mozart_1.jpg?width=160)<br>**Wolfgang Amadeus Mozart** | *The Marriage of Figaro*, *Don Giovanni*, *Requiem*; cân bằng hoàn hảo giữa hình thức và cảm xúc.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Mozart%20Marriage%20of%20Figaro) |
 
 ### Hội họa
 
@@ -397,6 +341,13 @@ Kiến trúc lý tưởng
 - **Jean-Auguste-Dominique Ingres:** *Grande Odalisque*, đường nét lý tưởng hóa.
 - Tác phẩm trực tiếp: [Watteau - Louvre](https://www.louvre.fr/en/explore/the-palace/a-pilgrimage-to-cythera), [Fragonard - National Gallery](https://www.nationalgallery.org.uk/paintings/jean-honore-fragonard-the-swing), [David - Louvre](https://www.louvre.fr/en/explore/the-palace/oath-of-the-horatii), [Ingres - Louvre](https://www.louvre.fr/en/explore/the-palace/grande-odalisque).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Antoine Watteau](https://commons.wikimedia.org/wiki/Special:FilePath/Rosalba_Carriera_Portrait_Antoine_Watteau.jpg?width=160)<br>**Antoine Watteau** | ![Pilgrimage to Cythera](https://commons.wikimedia.org/wiki/Special:FilePath/L'Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg?width=800)<br>Pilgrimage to Cythera |
+| ![Chân dung Jean-Honoré Fragonard](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9_Fragonard_self-portrait.jpg?width=160)<br>**Jean-Honoré Fragonard** | ![The Swing](https://commons.wikimedia.org/wiki/Special:FilePath/The_Swing_%28P430%29.jpg?width=800)<br>The Swing |
+| ![Chân dung Jacques-Louis David](https://commons.wikimedia.org/wiki/Special:FilePath/David_Self_Portrait.jpg?width=160)<br>**Jacques-Louis David** | ![Oath of the Horatii](https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis_David,_Le_Serment_des_Horaces.jpg?width=800)<br>Oath of the Horatii |
+| ![Chân dung Jean-Auguste-Dominique Ingres](https://commons.wikimedia.org/wiki/Special:FilePath/Ingres,_Self-portrait.jpg?width=160)<br>**Jean-Auguste-Dominique Ingres** | ![Grande Odalisque](https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Auguste_Dominique_Ingres,_La_Grande_Odalisque,_1814.jpg?width=800)<br>Grande Odalisque |
+
 ### Kiến trúc
 
 - **Balthasar Neumann:** cung điện Würzburg, cầu thang và gian phòng Rococo.
@@ -404,6 +355,13 @@ Kiến trúc lý tưởng
 - **Jacques-Germain Soufflot:** Panthéon Paris, mái vòm và hàng cột cổ điển.
 - **Claude-Nicolas Ledoux:** kiến trúc lý tưởng, hình học thuần khiết.
 - Link trực tiếp: [Würzburg Residence - UNESCO](https://whc.unesco.org/en/list/169/), [Panthéon Paris](https://www.paris-pantheon.fr/en/), [Ledoux - Bảo tàng Carnavalet](https://www.carnavalet.paris.fr/en).
+
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Balthasar Neumann](https://commons.wikimedia.org/wiki/Special:FilePath/Balthasar_Neumann.jpg?width=160)<br>**Balthasar Neumann** | ![Würzburg Residence](https://commons.wikimedia.org/wiki/Special:FilePath/Residencia,_Wurzburgo,_Alemania,_2025-10-03,_DD_104.jpg?width=800)<br>Würzburg Residence |
+| ![Chân dung Robert Adam](https://commons.wikimedia.org/wiki/Special:FilePath/Robert-adam.jpg?width=160)<br>**Robert Adam** | ![Phong cách Adam](https://commons.wikimedia.org/wiki/Special:FilePath/Syon_House_2018-06.jpg?width=800)<br>Phong cách Adam |
+| ![Chân dung Jacques-Germain Soufflot](https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Germain_Soufflot_%281713_-1780%29.jpg?width=160)<br>**Jacques-Germain Soufflot** | ![Panthéon Paris](https://commons.wikimedia.org/wiki/Special:FilePath/Pantheon_of_Paris_007.JPG?width=800)<br>Panthéon Paris |
+| ![Chân dung Claude-Nicolas Ledoux](https://commons.wikimedia.org/wiki/Special:FilePath/Claude-Nicolas_Ledoux_and_his_Daughter.JPG?width=160)<br>**Claude-Nicolas Ledoux** | ![Kiến trúc lý tưởng](https://commons.wikimedia.org/wiki/Special:FilePath/France_arc_et_senas_saline_royal_main_building_1.jpg?width=800)<br>Kiến trúc lý tưởng |
 
 ## 6. Lãng mạn và Hiện thực (khoảng 1800 - 1870)
 
@@ -423,50 +381,17 @@ Lãng mạn đề cao cảm xúc, thiên nhiên, cá nhân và lịch sử dân 
 
 [Verdi - La Traviata](https://www.youtube.com/results?search_query=Verdi%20La%20Traviata%20full%20opera)
 
-![Francisco Goya](https://commons.wikimedia.org/wiki/Special:FilePath/El_Tres_de_Mayo%2C_por_Francisco_de_Goya%2C_del_Museo_del_Prado_%28baja%29.jpg?width=500)
-Francisco Goya
-The Third of May 1808
-
-![Eugène Delacroix](https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg?width=500)
-Eugène Delacroix
-Liberty Leading the People
-
-![Caspar David Friedrich](https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpeg?width=500)
-Caspar David Friedrich
-Wanderer above the Sea of Fog
-
-![J. M. W. Turner](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Mallord_William_Turner_-_Rain%2C_Steam_and_Speed_-_Google_Art_Project.jpg?width=500)
-J. M. W. Turner
-Rain, Steam and Speed
-
-![Gustave Courbet](https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Courbet_-_The_Stone_Breakers_-_Google_Art_Project.jpg?width=500)
-Gustave Courbet
-The Stone Breakers
-
-![Jean-François Millet](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg?width=500)
-Jean-François Millet
-The Gleaners
-
-![Augustus Pugin](https://commons.wikimedia.org/wiki/Special:FilePath/Augustus_Pugin.jpg?width=500)
-Augustus Pugin
-Gothic Revival
-
-![Charles Barry](https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Barry.jpg?width=500)
-Charles Barry
-Palace of Westminster
-
-![Joseph Paxton](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Paxton.jpg?width=500)
-Joseph Paxton
-Crystal Palace
-
 ### Âm nhạc
 
-- **Ludwig van Beethoven:** cầu nối Classical và Romantic; *Symphony No. 9* mở rộng hình thức giao hưởng. — [▶ YouTube](https://www.youtube.com/results?search_query=Beethoven%20Symphony%20No%209)
-- **Franz Schubert:** Lied, giai điệu giàu chất thơ. — [▶ YouTube](https://www.youtube.com/results?search_query=Schubert%20lied)
-- **Frédéric Chopin:** piano độc tấu, ballad và nocturne. — [▶ YouTube](https://www.youtube.com/results?search_query=Chopin%20Nocturne%20Op%209%20No%202)
-- **Giuseppe Verdi:** opera Ý, *La Traviata*, *Aida*. — [▶ YouTube](https://www.youtube.com/results?search_query=Verdi%20La%20Traviata)
-- **Richard Wagner:** nhạc kịch tổng thể, *Ring Cycle*, leitmotif. — [▶ YouTube](https://www.youtube.com/results?search_query=Wagner%20Ride%20of%20the%20Valkyries)
 - Tham khảo: [Romantic music - Britannica](https://www.britannica.com/art/Romantic-music), [Beethoven - Beethoven-Haus Bonn](https://www.beethoven.de/en/).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Ludwig van Beethoven](https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven.jpg?width=160)<br>**Ludwig van Beethoven** | cầu nối Classical và Romantic; *Symphony No. 9* mở rộng hình thức giao hưởng.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Beethoven%20Symphony%20No%209) |
+| ![Chân dung Franz Schubert](https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Schubert_by_Wilhelm_August_Rieder_1875_larger_version.png?width=160)<br>**Franz Schubert** | Lied, giai điệu giàu chất thơ.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Schubert%20lied) |
+| ![Chân dung Frédéric Chopin](https://commons.wikimedia.org/wiki/Special:FilePath/Chopin,_by_Wodzinska.JPG?width=160)<br>**Frédéric Chopin** | piano độc tấu, ballad và nocturne.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Chopin%20Nocturne%20Op%209%20No%202) |
+| ![Chân dung Giuseppe Verdi](https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe_Verdi_xilografia.jpg?width=160)<br>**Giuseppe Verdi** | opera Ý, *La Traviata*, *Aida*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Verdi%20La%20Traviata) |
+| ![Chân dung Richard Wagner](https://commons.wikimedia.org/wiki/Special:FilePath/RichardWagner.jpg?width=160)<br>**Richard Wagner** | nhạc kịch tổng thể, *Ring Cycle*, leitmotif.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Wagner%20Ride%20of%20the%20Valkyries) |
 
 ### Hội họa
 
@@ -478,6 +403,15 @@ Crystal Palace
 - **Jean-François Millet:** *The Gleaners*, đời sống nông dân.
 - Tác phẩm trực tiếp: [Goya - Prado](https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid/9f9a4a1d-1a4d-4b6d-b8a1-1e1b1f7b1b1b), [Delacroix - Louvre](https://www.louvre.fr/en/explore/the-palace/liberty-leading-the-people), [Friedrich - Hamburger Kunsthalle](https://www.hamburger-kunsthalle.de/en/collection/artists/caspar-david-friedrich), [Turner - National Gallery](https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway), [Courbet - Met essay](https://www.metmuseum.org/toah/hd/rlsm/hd_rlsm.htm), [Millet - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/des-glaneuses-7130).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Francisco Goya](https://commons.wikimedia.org/wiki/Special:FilePath/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg?width=160)<br>**Francisco Goya** | ![The Third of May 1808](https://commons.wikimedia.org/wiki/Special:FilePath/El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg?width=800)<br>The Third of May 1808 |
+| ![Chân dung Eugène Delacroix](https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_25.jpg?width=160)<br>**Eugène Delacroix** | ![Liberty Leading the People](https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg?width=800)<br>Liberty Leading the People |
+| ![Chân dung Caspar David Friedrich](https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Johann_Baehr_-_Bildnis_des_Malers_Caspar_David_Friedrich.jpg?width=160)<br>**Caspar David Friedrich** | ![Wanderer above the Sea of Fog](https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg?width=800)<br>Wanderer above the Sea of Fog |
+| ![Chân dung J. M. W. Turner](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Mallord_William_Turner_auto-retrato.jpg?width=160)<br>**J. M. W. Turner** | ![Rain, Steam and Speed](https://commons.wikimedia.org/wiki/Special:FilePath/Rain_Steam_and_Speed_the_Great_Western_Railway.jpg?width=800)<br>Rain, Steam and Speed |
+| ![Chân dung Gustave Courbet](https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Courbet,_photograph_Atelier_Nadar,_c._1860s.jpg?width=160)<br>**Gustave Courbet** | ![The Stone Breakers](https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg?width=800)<br>The Stone Breakers |
+| ![Chân dung Jean-François Millet](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-FrancoisMillet%28Nadar%29.jpg?width=160)<br>**Jean-François Millet** | ![The Gleaners](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg?width=800)<br>The Gleaners |
+
 ### Kiến trúc
 
 - **Gothic Revival:** Augustus Pugin, Charles Barry; Nhà Quốc hội Anh.
@@ -485,11 +419,17 @@ Crystal Palace
 - **Kiến trúc sắt kính:** Crystal Palace (Joseph Paxton) cho Triển lãm 1851.
 - Link trực tiếp: [Palace of Westminster - UNESCO](https://whc.unesco.org/en/list/426/), [Opéra Garnier](https://www.operadeparis.fr/en/visit/opera-garnier), [Crystal Palace - V&A](https://www.vam.ac.uk/articles/the-crystal-palace).
 
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Augustus Pugin](https://commons.wikimedia.org/wiki/Special:FilePath/Augustus_Welby_Northmore_Pugin_from_NPG.jpg?width=160)<br>**Augustus Pugin** | ![Gothic Revival](https://commons.wikimedia.org/wiki/Special:FilePath/Scarisbrick_Hall,_April_2015.JPG?width=800)<br>Gothic Revival |
+| ![Chân dung Charles Barry](https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Charles_Barry_by_John_Prescott_Knight.jpg?width=160)<br>**Charles Barry** | ![Palace of Westminster](https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg?width=800)<br>Palace of Westminster |
+| ![Chân dung Joseph Paxton](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Paxton_by_Maull_&_Co,_c1860s.jpg?width=160)<br>**Joseph Paxton** | ![Crystal Palace](https://commons.wikimedia.org/wiki/Special:FilePath/Crystal_Palace_General_view_from_Water_Temple.jpg?width=800)<br>Crystal Palace |
+
 ## 7. Ấn tượng và Hậu ấn tượng (khoảng 1860 - 1900)
 
 Ấn tượng tập trung vào ánh sáng, màu sắc và khoảnh khắc; Hậu ấn tượng mở rộng cấu trúc, biểu cảm và biểu tượng. Âm nhạc đi tìm màu sắc hòa âm mới, tiến tới hiện đại.
 
-![Vincent van Gogh, The Starry Night](https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1000)
+![Vincent van Gogh, The Starry Night](https://commons.wikimedia.org/wiki/Special:FilePath/VanGogh-starry_night_ballance1.jpg?width=1000)
 
 *Vincent van Gogh, The Starry Night. [Xem tại nguồn chính thức](https://www.moma.org/collection/works/79802).*
 
@@ -499,52 +439,15 @@ Crystal Palace
 
 [Ravel - Boléro](https://www.youtube.com/results?search_query=Ravel%20Bolero)
 
-![Claude Monet](https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Impression%2C_soleil_levant.jpg?width=500)
-Claude Monet
-Impression, Sunrise
-
-![Pierre-Auguste Renoir](https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?width=500)
-Pierre-Auguste Renoir
-Bal du moulin de la Galette
-
-![Edgar Degas](https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_The_Dance_Class_-_Google_Art_Project.jpg?width=500)
-Edgar Degas
-The Dance Class
-
-![Berthe Morisot](https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg?width=500)
-Berthe Morisot
-The Cradle
-
-![Vincent van Gogh](https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=500)
-Vincent van Gogh
-The Starry Night
-
-![Paul Cézanne](https://commons.wikimedia.org/wiki/Special:FilePath/Paul_C%C3%A9zanne_-_Self-Portrait_-_Google_Art_Project.jpg?width=500)
-Paul Cézanne
-Chân dung tự họa
-
-![Georges Seurat](https://commons.wikimedia.org/wiki/Special:FilePath/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg?width=500)
-Georges Seurat
-A Sunday on La Grande Jatte
-
-![Paul Gauguin](https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_-_D%27ou_venons-nous.jpg?width=500)
-Paul Gauguin
-Where Do We Come From?
-
-![Hector Guimard](https://commons.wikimedia.org/wiki/Special:FilePath/Hector_Guimard.jpg?width=500)
-Hector Guimard
-Ga metro Paris
-
-![Antoni Gaudí](https://commons.wikimedia.org/wiki/Special:FilePath/Antoni_Gaud%C3%AD.jpg?width=500)
-Antoni Gaudí
-Sagrada Família
-
 ### Âm nhạc
 
-- **Claude Debussy:** *Prélude à l'après-midi d'un faune*, hòa âm toàn cung, màu sắc mơ hồ. — [▶ YouTube](https://www.youtube.com/results?search_query=Debussy%20Prelude%20afternoon%20faun)
-- **Maurice Ravel:** *Boléro*, *Daphnis et Chloé*, dàn nhạc tinh xảo. — [▶ YouTube](https://www.youtube.com/results?search_query=Ravel%20Bolero)
-- **Erik Satie:** tối giản, Gymnopédies, ảnh hưởng đến nghệ thuật tiên phong. — [▶ YouTube](https://www.youtube.com/results?search_query=Satie%20Gymnopedie)
 - Tham khảo: [Impressionism in music - Britannica](https://www.britannica.com/art/impressionism-music), [Debussy - BnF](https://www.bnf.fr/en).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Claude Debussy](https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Debussy_by_Atelier_Nadar.jpg?width=160)<br>**Claude Debussy** | *Prélude à l'après-midi d'un faune*, hòa âm toàn cung, màu sắc mơ hồ.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Debussy%20Prelude%20afternoon%20faun) |
+| ![Chân dung Maurice Ravel](https://commons.wikimedia.org/wiki/Special:FilePath/Maurice_Ravel_1925.jpg?width=160)<br>**Maurice Ravel** | *Boléro*, *Daphnis et Chloé*, dàn nhạc tinh xảo.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Ravel%20Bolero) |
+| ![Chân dung Erik Satie](https://commons.wikimedia.org/wiki/Special:FilePath/Satie-erik-4ff9d0bde1749.jpg?width=160)<br>**Erik Satie** | tối giản, Gymnopédies, ảnh hưởng đến nghệ thuật tiên phong.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Satie%20Gymnopedie) |
 
 ### Hội họa
 
@@ -558,17 +461,33 @@ Sagrada Família
 - **Paul Gauguin:** *Where Do We Come From? What Are We? Where Are We Going?*, màu sắc biểu tượng.
 - Tác phẩm trực tiếp: [Monet - Marmottan](https://www.marmottan.fr/en/collections/impression-sunrise/), [Renoir - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/bal-du-moulin-de-la-galette-7260), [Degas - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/la-classe-de-danse-7100), [Morisot - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/le-berceau-7170), [Van Gogh - MoMA](https://www.moma.org/collection/works/79802), [Cézanne - MoMA](https://www.moma.org/collection/works/78486), [Seurat - Art Institute Chicago](https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884), [Gauguin - MFA Boston](https://www.mfa.org/collections/object/where-do-we-come-from-what-are-we-what-are-we-going-to-33558).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Claude Monet](https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_1899_Nadar_crop.jpg?width=160)<br>**Claude Monet** | ![Impression, Sunrise](https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet,_Impression,_soleil_levant.jpg?width=800)<br>Impression, Sunrise |
+| ![Chân dung Pierre-Auguste Renoir](https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Auguste_Renoir,_uncropped_image.jpg?width=160)<br>**Pierre-Auguste Renoir** | ![Bal du moulin de la Galette](https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg?width=800)<br>Bal du moulin de la Galette |
+| ![Chân dung Edgar Degas](https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_self_portrait_1855FXD.jpg?width=160)<br>**Edgar Degas** | ![The Dance Class](https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_The_Dance_Class.jpg?width=800)<br>The Dance Class |
+| ![Chân dung Berthe Morisot](https://commons.wikimedia.org/wiki/Special:FilePath/Morisot_berthe_photo.jpg?width=160)<br>**Berthe Morisot** | ![The Cradle](https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg?width=800)<br>The Cradle |
+| ![Chân dung Vincent van Gogh](https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait_-_Vincent_van_Gogh.jpg?width=160)<br>**Vincent van Gogh** | ![The Starry Night](https://commons.wikimedia.org/wiki/Special:FilePath/VanGogh-starry_night_ballance1.jpg?width=800)<br>The Starry Night |
+| ![Chân dung Paul Cézanne](https://commons.wikimedia.org/wiki/Special:FilePath/Paul-Cezanne.jpg?width=160)<br>**Paul Cézanne** | ![Mont Sainte-Victoire](https://commons.wikimedia.org/wiki/Special:FilePath/Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg?width=800)<br>Mont Sainte-Victoire |
+| ![Chân dung Georges Seurat](https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_1888_%28cropped%29.jpg?width=160)<br>**Georges Seurat** | ![A Sunday on La Grande Jatte](https://commons.wikimedia.org/wiki/Special:FilePath/A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg?width=800)<br>A Sunday on La Grande Jatte |
+| ![Chân dung Paul Gauguin](https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_1891.png?width=160)<br>**Paul Gauguin** | ![Where Do We Come From?](https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_-_D'ou_venons-nous.jpg?width=800)<br>Where Do We Come From? |
+
 ### Kiến trúc
 
 - **Art Nouveau:** Hector Guimard với các ga metro Paris; Antoni Gaudí với Sagrada Família, Casa Batlló.
 - **Kỹ thuật mới:** tháp Eiffel (1889) biểu tượng của sắt và kỹ thuật.
 - Link trực tiếp: [Eiffel Tower](https://www.toureiffel.paris/en), [Sagrada Família](https://sagradafamilia.org/en/), [Casa Batlló](https://www.casabatllo.es/en/), [Guimard - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks).
 
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Hector Guimard](https://commons.wikimedia.org/wiki/Special:FilePath/Hector-Guimard-%281907%29.jpg?width=160)<br>**Hector Guimard** | ![Ga metro Paris](https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A9tro_P%C3%A8re_Lachaise_sous_la_neige_01.jpg?width=800)<br>Ga metro Paris |
+| ![Chân dung Antoni Gaudí](https://commons.wikimedia.org/wiki/Special:FilePath/Antoni_Gaud%C3%AD.jpg?width=160)<br>**Antoni Gaudí** | ![Sagrada Família](https://commons.wikimedia.org/wiki/Special:FilePath/SF_maig_2_cropped.jpg?width=800)<br>Sagrada Família |
+
 ## 8. Hiện đại (khoảng 1900 - 1945)
 
 Chủ nghĩa hiện đại phá vỡ quy ước: không gian phẳng, hình học, vô thức, tốc độ và công nghiệp. Âm nhạc rời khỏi điệu tính; kiến trúc chức năng hóa; hội họa trở thành phòng thí nghiệm về hình thức.
 
-![Frank Lloyd Wright, Fallingwater](https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater_-_Frank_Lloyd_Wright.jpg?width=1000)
+![Frank Lloyd Wright, Fallingwater](https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater3.jpg?width=1000)
 
 *Frank Lloyd Wright, Fallingwater. [Xem tại nguồn chính thức](https://fallingwater.org/).*
 
@@ -580,58 +499,17 @@ Chủ nghĩa hiện đại phá vỡ quy ước: không gian phẳng, hình họ
 
 [Gershwin - Rhapsody in Blue](https://www.youtube.com/results?search_query=Gershwin%20Rhapsody%20in%20Blue)
 
-![Henri Matisse](https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Matisse%2C_1909%2C_La_danse_%28II%29%2C_oil_on_canvas%2C_260_x_391_cm%2C_The_Hermitage%2C_St._Petersburg.jpg?width=500)
-Henri Matisse
-Dance II
-
-![Pablo Picasso](https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Picasso%2C_1937%2C_Guernica.jpg?width=500)
-Pablo Picasso
-Guernica
-
-![Georges Braque](https://commons.wikimedia.org/wiki/Special:FilePath/GeorgesBraqueTreesAtEstaque.jpg?width=500)
-Georges Braque
-Trees at L&#x27;Estaque
-
-![Wassily Kandinsky](https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky%2C_1913%2C_Composition_7.jpg?width=500)
-Wassily Kandinsky
-Composition VII
-
-![Piet Mondrian](https://commons.wikimedia.org/wiki/Special:FilePath/Piet_Mondriaan%2C_1942-43%2C_Broadway_Boogie_Woogie%2C_1942-43.jpg?width=500)
-Piet Mondrian
-Broadway Boogie Woogie
-
-![Salvador Dalí](https://commons.wikimedia.org/wiki/Special:FilePath/The_Persistence_of_Memory.jpg?width=500)
-Salvador Dalí
-The Persistence of Memory
-
-![Frida Kahlo](https://commons.wikimedia.org/wiki/Special:FilePath/The_Two_Fridas.jpg?width=500)
-Frida Kahlo
-The Two Fridas
-
-![Frank Lloyd Wright](https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Lloyd_Wright.jpg?width=500)
-Frank Lloyd Wright
-Fallingwater
-
-![Le Corbusier](https://commons.wikimedia.org/wiki/Special:FilePath/Le_Corbusier_%281964%29.jpg?width=500)
-Le Corbusier
-Villa Savoye
-
-![Walter Gropius](https://commons.wikimedia.org/wiki/Special:FilePath/Walter_Gropius.jpg?width=500)
-Walter Gropius
-Bauhaus Dessau
-
-![Ludwig Mies van der Rohe](https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_Mies_van_der_Rohe.jpg?width=500)
-Ludwig Mies van der Rohe
-Barcelona Pavilion
-
 ### Âm nhạc
 
-- **Igor Stravinsky:** *The Rite of Spring*, nhịp điệu bất quy tắc, gây tranh cãi. — [▶ YouTube](https://www.youtube.com/results?search_query=Stravinsky%20Rite%20of%20Spring)
-- **Arnold Schoenberg:** mười hai cung, *Pierrot Lunaire*. — [▶ YouTube](https://www.youtube.com/results?search_query=Schoenberg%20Pierrot%20Lunaire)
-- **Alban Berg:** *Wozzeck*, biểu cảm và cấu trúc. — [▶ YouTube](https://www.youtube.com/results?search_query=Berg%20Wozzeck)
-- **Béla Bartók:** âm nhạc dân gian Đông Âu, nhịp điệu phức tạp. — [▶ YouTube](https://www.youtube.com/results?search_query=Bartok%20Music%20for%20Strings%20Percussion%20Celesta)
-- **George Gershwin:** *Rhapsody in Blue*, giao thoa jazz và cổ điển. — [▶ YouTube](https://www.youtube.com/results?search_query=Gershwin%20Rhapsody%20in%20Blue)
 - Tham khảo: [Modernism in music - Britannica](https://www.britannica.com/art/modernism-music), [Stravinsky - BnF](https://www.bnf.fr/en).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung Igor Stravinsky](https://commons.wikimedia.org/wiki/Special:FilePath/Igor_Stravinsky_LOC_32392u.jpg?width=160)<br>**Igor Stravinsky** | *The Rite of Spring*, nhịp điệu bất quy tắc, gây tranh cãi.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Stravinsky%20Rite%20of%20Spring) |
+| ![Chân dung Arnold Schoenberg](https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_sch%C3%B6nberg_man_ray.jpg?width=160)<br>**Arnold Schoenberg** | mười hai cung, *Pierrot Lunaire*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Schoenberg%20Pierrot%20Lunaire) |
+| ![Chân dung Alban Berg](https://commons.wikimedia.org/wiki/Special:FilePath/Alban_Berg_%281885%E2%80%931935%29_~1930_%C2%A9_Max_Fenichel_%281885%E2%80%931942%29.jpg?width=160)<br>**Alban Berg** | *Wozzeck*, biểu cảm và cấu trúc.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Berg%20Wozzeck) |
+| ![Chân dung Béla Bartók](https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A9la_Bart%C3%B3k_1943.jpg?width=160)<br>**Béla Bartók** | âm nhạc dân gian Đông Âu, nhịp điệu phức tạp.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Bartok%20Music%20for%20Strings%20Percussion%20Celesta) |
+| ![Chân dung George Gershwin](https://commons.wikimedia.org/wiki/Special:FilePath/George_Gershwin_1937.jpg?width=160)<br>**George Gershwin** | *Rhapsody in Blue*, giao thoa jazz và cổ điển.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Gershwin%20Rhapsody%20in%20Blue) |
 
 ### Hội họa
 
@@ -644,6 +522,16 @@ Barcelona Pavilion
 - **Frida Kahlo:** chân dung tự họa, bản sắc và đau đớn.
 - Tác phẩm trực tiếp: [Matisse - Hermitage](https://www.hermitagemuseum.org/wps/portal/hermitage/digital-collection/01.+Paintings/28450), [Picasso - Museo Reina Sofía](https://www.museoreinasofia.es/en/collection/artwork/guernica), [Kandinsky - Tretyakov](https://www.tretyakovgallery.ru/en/collection/kompozitsiya-vii/), [Mondrian - MoMA](https://www.moma.org/collection/works/78682), [Dalí - MoMA](https://www.moma.org/collection/works/79018), [Kahlo - Harry Ransom Center](https://www.hrc.utexas.edu/arts/kahlo/).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Henri Matisse](https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Henri_Matisse_1933_May_20.jpg?width=160)<br>**Henri Matisse** | ![Dance II](https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg?width=800)<br>Dance II |
+| ![Chân dung Pablo Picasso](https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_picasso_1.jpg?width=160)<br>**Pablo Picasso** | ![Guernica](https://en.wikipedia.org/wiki/Special:FilePath/PicassoGuernica.jpg?width=800)<br>Guernica |
+| ![Chân dung Georges Braque](https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Braque,_1908,_photograph_published_in_Gelett_Burgess,_The_Wild_Men_of_Paris,_Architectural_Record,_May_1910.jpg?width=160)<br>**Georges Braque** | ![Trees at L&#x27;Estaque](https://commons.wikimedia.org/wiki/Special:FilePath/GeorgesBraqueTreesAtEstaque.jpg?width=800)<br>Trees at L&#x27;Estaque |
+| ![Chân dung Wassily Kandinsky](https://commons.wikimedia.org/wiki/Special:FilePath/Wassily_kandinsky.jpg?width=160)<br>**Wassily Kandinsky** | ![Composition VII](https://commons.wikimedia.org/wiki/Special:FilePath/Composition_VII_-_Wassily_Kandinsky,_GAC.jpg?width=800)<br>Composition VII |
+| ![Chân dung Piet Mondrian](https://commons.wikimedia.org/wiki/Special:FilePath/Piet_Mondriaan.jpg?width=160)<br>**Piet Mondrian** | ![Broadway Boogie Woogie](https://commons.wikimedia.org/wiki/Special:FilePath/Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg?width=800)<br>Broadway Boogie Woogie |
+| ![Chân dung Salvador Dalí](https://commons.wikimedia.org/wiki/Special:FilePath/Salvador_Dal%C3%AD_1939.jpg?width=160)<br>**Salvador Dalí** | ![The Persistence of Memory](https://en.wikipedia.org/wiki/Special:FilePath/The_Persistence_of_Memory.jpg?width=800)<br>The Persistence of Memory |
+| ![Chân dung Frida Kahlo](https://commons.wikimedia.org/wiki/Special:FilePath/Frida_Kahlo,_by_Guillermo_Kahlo_%28cropped%29.jpg?width=160)<br>**Frida Kahlo** | ![The Two Fridas](https://en.wikipedia.org/wiki/Special:FilePath/The_Two_Fridas.jpg?width=800)<br>The Two Fridas |
+
 ### Kiến trúc
 
 - **Frank Lloyd Wright:** Fallingwater, kiến trúc hòa vào thiên nhiên.
@@ -652,11 +540,18 @@ Barcelona Pavilion
 - **Ludwig Mies van der Rohe:** Barcelona Pavilion, "less is more".
 - Link trực tiếp: [Fallingwater](https://fallingwater.org/), [Villa Savoye](https://www.villa-savoye.fr/en/), [Bauhaus Dessau](https://www.bauhaus-dessau.de/en/), [Barcelona Pavilion](https://miesbcn.com/en/).
 
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Frank Lloyd Wright](https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Lloyd_Wright_portrait.jpg?width=160)<br>**Frank Lloyd Wright** | ![Fallingwater](https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater,_PA_1997_06.jpg?width=800)<br>Fallingwater |
+| ![Chân dung Le Corbusier](https://commons.wikimedia.org/wiki/Special:FilePath/Le_Corbusier_%281964%29.jpg?width=160)<br>**Le Corbusier** | ![Villa Savoye](https://commons.wikimedia.org/wiki/Special:FilePath/Villa_Savoye_%288237925975%29.jpg?width=800)<br>Villa Savoye |
+| ![Chân dung Walter Gropius](https://commons.wikimedia.org/wiki/Special:FilePath/WalterGropius-1919.jpg?width=160)<br>**Walter Gropius** | ![Bauhaus Dessau](https://commons.wikimedia.org/wiki/Special:FilePath/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?width=800)<br>Bauhaus Dessau |
+| ![Chân dung Ludwig Mies van der Rohe](https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_Mies_van_der_Rohe.jpg?width=160)<br>**Ludwig Mies van der Rohe** | ![Barcelona Pavilion](https://commons.wikimedia.org/wiki/Special:FilePath/The_Barcelona_Pavilion,_Barcelona,_2010.jpg?width=800)<br>Barcelona Pavilion |
+
 ## 9. Hậu chiến và Đương đại (1945 - nay)
 
 Sau 1945, trung tâm nghệ thuật dịch chuyển sang New York và lan rộng toàn cầu. Nghệ thuật trừu tượng, pop, tối giản, sắp đặt, video và kỹ thuật số mở rộng khái niệm tác phẩm. Kiến trúc chuyển sang hình dạng phi tuyến, bền vững và đô thị hóa.
 
-![Guggenheim Museum Bilbao, Frank Gehry](https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim_Bilbao_-_Panorama.jpg?width=1000)
+![Guggenheim Museum Bilbao, Frank Gehry](https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Guggenheim,_Bilbao_%2831273245344%29.jpg?width=1000)
 
 *Guggenheim Museum Bilbao, Frank Gehry. [Xem tại nguồn chính thức](https://www.guggenheim-bilbao.eus/en).*
 
@@ -668,54 +563,17 @@ Sau 1945, trung tâm nghệ thuật dịch chuyển sang New York và lan rộng
 
 [Arvo Pärt - Spiegel im Spiegel](https://www.youtube.com/results?search_query=Arvo%20Part%20Spiegel%20im%20Spiegel)
 
-![Jackson Pollock](https://commons.wikimedia.org/wiki/Special:FilePath/Number_31%2C_1950.jpg?width=500)
-Jackson Pollock
-One: Number 31, 1950
-
-![Mark Rothko](https://commons.wikimedia.org/wiki/Special:FilePath/Rothko%2C_No._61_%28Rust_and_Blue%29.jpg?width=500)
-Mark Rothko
-No. 61 (Rust and Blue)
-
-![Andy Warhol](https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%27s_Soup_Cans_MOMA.jpg?width=500)
-Andy Warhol
-Campbell&#x27;s Soup Cans
-
-![Roy Lichtenstein](https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Lichtenstein%2C_Whaam%21.jpg?width=500)
-Roy Lichtenstein
-Whaam!
-
-![Jean-Michel Basquiat](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Michel_Basquiat.jpg?width=500)
-Jean-Michel Basquiat
-Chân dung Basquiat
-
-![Yayoi Kusama](https://commons.wikimedia.org/wiki/Special:FilePath/Yayoi_Kusama_%282012%29.jpg?width=500)
-Yayoi Kusama
-Chân dung Kusama
-
-![Frank Gehry](https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Gehry_%282007%29.jpg?width=500)
-Frank Gehry
-Guggenheim Bilbao
-
-![Zaha Hadid](https://commons.wikimedia.org/wiki/Special:FilePath/Zaha_Hadid.jpg?width=500)
-Zaha Hadid
-Kiến trúc tham số
-
-![Tadao Ando](https://commons.wikimedia.org/wiki/Special:FilePath/Tadao_Ando.jpg?width=500)
-Tadao Ando
-Chichu Art Museum
-
-![Renzo Piano](https://commons.wikimedia.org/wiki/Special:FilePath/Renzo_Piano.jpg?width=500)
-Renzo Piano
-Centre Pompidou
-
 ### Âm nhạc
 
-- **John Cage:** *4'33"*, âm thanh môi trường và ngẫu nhiên. — [▶ YouTube](https://www.youtube.com/results?search_query=John%20Cage%204%2033)
-- **Karlheinz Stockhausen:** âm nhạc điện tử, không gian âm thanh. — [▶ YouTube](https://www.youtube.com/results?search_query=Stockhausen%20electronic%20music)
-- **Steve Reich:** minimalism, *Music for 18 Musicians*. — [▶ YouTube](https://www.youtube.com/results?search_query=Steve%20Reich%20Music%20for%2018%20Musicians)
-- **Philip Glass:** opera và tối giản. — [▶ YouTube](https://www.youtube.com/results?search_query=Philip%20Glass%20opera)
-- **Arvo Pärt:** tintinnabuli, thinh lặng và thiêng liêng. — [▶ YouTube](https://www.youtube.com/results?search_query=Arvo%20Part%20Spiegel%20im%20Spiegel)
 - Tham khảo: [Contemporary classical music - Britannica](https://www.britannica.com/art/contemporary-classical-music), [IRCAM](https://www.ircam.fr/).
+
+| Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
+|:---:|---|
+| ![Chân dung John Cage](https://commons.wikimedia.org/wiki/Special:FilePath/Opdracht_GPD_componist_John_Cage_,_kop,_Bestanddeelnr_934-2728.jpg?width=160)<br>**John Cage** | *4'33"*, âm thanh môi trường và ngẫu nhiên.<br>[▶ Nghe](https://www.youtube.com/results?search_query=John%20Cage%204%2033) |
+| ![Chân dung Karlheinz Stockhausen](https://commons.wikimedia.org/wiki/Special:FilePath/Stockhausen_March_2004_excerpt.jpg?width=160)<br>**Karlheinz Stockhausen** | âm nhạc điện tử, không gian âm thanh.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Stockhausen%20electronic%20music) |
+| ![Chân dung Steve Reich](https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Reich,_composer,_cropped.jpg?width=160)<br>**Steve Reich** | minimalism, *Music for 18 Musicians*.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Steve%20Reich%20Music%20for%2018%20Musicians) |
+| ![Chân dung Philip Glass](https://commons.wikimedia.org/wiki/Special:FilePath/Philip_Glass_018_crop.jpg?width=160)<br>**Philip Glass** | opera và tối giản.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Philip%20Glass%20opera) |
+| ![Chân dung Arvo Pärt](https://commons.wikimedia.org/wiki/Special:FilePath/Arvo_P%C3%A4rt.jpg?width=160)<br>**Arvo Pärt** | tintinnabuli, thinh lặng và thiêng liêng.<br>[▶ Nghe](https://www.youtube.com/results?search_query=Arvo%20Part%20Spiegel%20im%20Spiegel) |
 
 ### Hội họa
 
@@ -727,6 +585,15 @@ Centre Pompidou
 - **Yayoi Kusama:** dots, infinity rooms, sắp đặt.
 - Tác phẩm trực tiếp: [Pollock - MoMA](https://www.moma.org/collection/works/78386), [Rothko - Tate](https://www.tate.org.uk/art/artworks/rothko-no-61-rust-and-blue-t01167), [Warhol - MoMA](https://www.moma.org/collection/works/79809), [Lichtenstein - Tate](https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897), [Basquiat - Brooklyn Museum](https://www.brooklynmuseum.org/opencollection/artists/307), [Kusama - Tate](https://www.tate.org.uk/art/artists/yayoi-kusama-8098).
 
+| Họa sĩ | Tác phẩm tiêu biểu |
+|:---:|---|
+| ![Chân dung Jackson Pollock](https://commons.wikimedia.org/wiki/Special:FilePath/Jackson_Pollock's_passport_%28cropped%29.jpg?width=160)<br>**Jackson Pollock** | ![One: Number 31, 1950](https://commons.wikimedia.org/wiki/Special:FilePath/Regarding_One.jpg?width=800)<br>One: Number 31, 1950 |
+| ![Chân dung Mark Rothko](https://commons.wikimedia.org/wiki/Special:FilePath/Consuelo_Kanaga,_Mark_Rothko,_Yorktown_Heights,_ca._1949.jpg?width=160)<br>**Mark Rothko** | ![No. 61 (Rust and Blue)](https://en.wikipedia.org/wiki/Special:FilePath/No_61_Mark_Rothko.jpg?width=800)<br>No. 61 (Rust and Blue) |
+| ![Chân dung Andy Warhol](https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg?width=160)<br>**Andy Warhol** | ![Campbell&#x27;s Soup Cans](https://commons.wikimedia.org/wiki/Special:FilePath/Campbell's_Soup_Cans_by_Andy_Warhol.jpg?width=800)<br>Campbell&#x27;s Soup Cans |
+| ![Chân dung Roy Lichtenstein](https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Lichtenstein,_painter_1969_%28cropped%29.jpg?width=160)<br>**Roy Lichtenstein** | ![Whaam!](https://en.wikipedia.org/wiki/Special:FilePath/Roy_Lichtenstein_Whaam.jpg?width=800)<br>Whaam! |
+| **Jean-Michel Basquiat** | ![Chân dung Basquiat](https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Michel_Basquiat.jpg?width=800)<br>Chân dung Basquiat |
+| **Yayoi Kusama** | ![Chân dung Kusama](https://commons.wikimedia.org/wiki/Special:FilePath/Yayoi_Kusama_in_2005.jpg?width=800)<br>Chân dung Kusama |
+
 ### Kiến trúc
 
 - **Frank Gehry:** Guggenheim Bilbao, hình khối kim loại uốn lượn.
@@ -734,6 +601,13 @@ Centre Pompidou
 - **Tadao Ando:** bê tông, ánh sáng, thiền.
 - **Renzo Piano:** Centre Pompidou, tái cấu trúc không gian văn hóa.
 - Link trực tiếp: [Guggenheim Bilbao](https://www.guggenheim-bilbao.eus/en), [Zaha Hadid - Design Museum](https://designmuseum.org/designers/zaha-hadid), [Tadao Ando - Chichu Art Museum](https://benesse-artsite.jp/en/art/chichu.html), [Centre Pompidou](https://www.centrepompidou.fr/en/).
+
+| Kiến trúc sư | Công trình tiêu biểu |
+|:---:|---|
+| ![Chân dung Frank Gehry](https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Gehry,_Viljo_Revell_Centenary_reception,_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?width=160)<br>**Frank Gehry** | ![Guggenheim Bilbao](https://commons.wikimedia.org/wiki/Special:FilePath/2019-04-28_Bilbao_%28Espa%C3%B1a_2019%29_Guggenheim_Museum.jpg?width=800)<br>Guggenheim Bilbao |
+| ![Chân dung Zaha Hadid](https://commons.wikimedia.org/wiki/Special:FilePath/Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013_%28cropped%29.jpg?width=160)<br>**Zaha Hadid** | ![Kiến trúc tham số](https://commons.wikimedia.org/wiki/Special:FilePath/Heydar_Aliyev_Center_1.2.jpg?width=800)<br>Kiến trúc tham số |
+| ![Chân dung Tadao Ando](https://commons.wikimedia.org/wiki/Special:FilePath/Tadao_Ando.jpg?width=160)<br>**Tadao Ando** | ![Chichu Art Museum](https://commons.wikimedia.org/wiki/Special:FilePath/150505_Chichu_Art_Museum_Naoshima_Island_Kagawa_pref_Japan01s3.jpg?width=800)<br>Chichu Art Museum |
+| ![Chân dung Renzo Piano](https://commons.wikimedia.org/wiki/Special:FilePath/Renzo_Piano.jpg?width=160)<br>**Renzo Piano** | ![Centre Pompidou](https://commons.wikimedia.org/wiki/Special:FilePath/Centre_Pompidou_%40_Jardin_Anne-Frank.jpg?width=800)<br>Centre Pompidou |
 
 ## Bảng đối chiếu nhanh
 
