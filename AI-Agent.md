@@ -16,11 +16,11 @@ skos:broader:
   - "[[Trí tuệ nhân tạo]]"
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:07+07:00"
 inLanguage: "vi"
 keywords:
   - ai-agent
@@ -42,7 +42,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [Trí tuệ nhân tạo](https://vi.wikipedia.org/wiki/Triệ̣̂c_Nhân_Tạo) – Định nghĩa chung và lịch sử phát triển.
 - **Article chính:** Stanford HAI – [What is an AI Agent?](https://hai.stanford.edu/) – Phân tích các đặc điểm cốt lõi.
-- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (đối tượng chính), [[Bản thể học]] (cơ sở lý luận), [[GraphRAG]] (ứng dụng thực tế).
+- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (đối tượng chính), [[Ontology (tin học)]] (cơ sở lý luận), [[GraphRAG]] (ứng dụng thực tế).
 
 ## Tổng quan
 

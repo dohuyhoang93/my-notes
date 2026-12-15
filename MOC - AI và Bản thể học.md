@@ -10,6 +10,7 @@ about:
   - "Trí tuệ nhân tạo"
   - "Mô hình ngôn ngữ lớn"
   - "Bản thể học"
+  - "Ontology (tin học)"
   - "Đồ thị tri thức"
   - "AI Agent"
   - "Neurosymbolic AI"
@@ -24,6 +25,7 @@ hasPart:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Đồ thị tri thức]]"
   - "[[RDF]]"
   - "[[RDFS]]"
@@ -46,7 +48,7 @@ hasPart:
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
   - "[[spec_skos_schema_pipeline]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-15T14:09:00+07:00"
+dateModified: "2026-12-15T16:00:12+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -66,14 +68,18 @@ creativeWorkStatus: "evergreen"
 > [!abstract] Vì sao có MOC này
 > Đây là cụm tri thức dày nhất của vault: từ **khái niệm AI/LLM** → **kiến trúc tri thức ngữ nghĩa** → **tranh luận vì sao tác nhân tự trị cần bản thể học** → **rủi ro vận hành**. MOC gom các note rời thành một đường đọc có thứ tự, kèm danh sách khoảng trống cần lấp.
 
+> [!note] Bản thể học (triết học) và Ontology (tin học) — hai note, không trùng lặp
+> Từ 2026-12-15, [[Bản thể học]] chỉ giữ nghĩa **triết học** (cái gì tồn tại, cam kết bản thể luận), còn [[Ontology (tin học)]] giữ nghĩa **kỹ thuật** (artifact lớp/thuộc tính/ràng buộc để máy suy luận). Trước đó cả hai nằm chung một note, khiến [[Đồ thị tri thức]] — vốn thuộc Computer Science — treo dưới một note triết học và lĩnh vực `Ontology` không có note nào. Hai note liên kết ngang, không lồng nhau: ontology tin học *chịu ảnh hưởng* của bản thể học, không phải một loại của nó.
+
 ## 1. Khái niệm nền (Lớp 1)
 | Khái niệm | Vai trò trong cụm | Trạng thái |
 |---|---|---|
 | [[Trí tuệ nhân tạo]] | Gốc: tác tử thông minh, nhận thức môi trường và hành động | evergreen |
 | [[Mô hình ngôn ngữ lớn]] | Con của AI: Transformer, dự đoán token, suy luận ngữ cảnh | evergreen |
 | [[Rủi ro ảo giác AI]] | Mặt trái của LLM: thông tin bịa nhưng tự tin cao | seed |
-| [[Bản thể học]] | Chuẩn hóa thực thể & quan hệ — nền của dữ liệu ngữ nghĩa | evergreen |
-| [[Đồ thị tri thức]] | Con của bản thể học: nút–cạnh để suy luận | evergreen |
+| [[Bản thể học]] | Gốc triết học: cái gì tồn tại → buộc phải chọn phạm trù trước khi mô hình hoá | evergreen |
+| [[Ontology (tin học)]] | Đặc tả hình thức máy đọc được (lớp, thuộc tính, ràng buộc) — artifact để agent kiểm tra | growing |
+| [[Đồ thị tri thức]] | Con của ontology tin học: nút–cạnh để suy luận | evergreen |
 | [[Nhận thức luận]] | Lăng kính đánh giá bằng chứng, giải thích vì sao ảo giác nguy hiểm | growing |
 | [[Sinh học thần kinh]] | Nguồn cảm hứng của mạng nơ-ron (không phải mô phỏng) | growing |
 | [[AI-Agent]] | Tác nhân tự trị: vòng lặp Perceive–Decide–Act | growing |
@@ -115,7 +121,7 @@ creativeWorkStatus: "evergreen"
 
 ## 4. Đường đọc gợi ý
 1. **Nhập môn khái niệm:** [[Trí tuệ nhân tạo]] → [[Mô hình ngôn ngữ lớn]] → [[Rủi ro ảo giác AI]].
-2. **Vì sao cần ngữ nghĩa:** [[Bản thể học]] → [[Đồ thị tri thức]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
+2. **Vì sao cần ngữ nghĩa:** [[Bản thể học]] (gốc triết học) → [[Ontology (tin học)]] (artifact) → [[Đồ thị tri thức]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
 3. **Chuẩn nền:** [[RDF]] → [[RDFS]] → [[OWL]].
 4. **Kiểm chứng dữ liệu:** [[SHACL]] → [[Giả định thế giới đóng]] → [[Datalog]] (kiểm tra vs suy diễn).
 5. **Lập luận chuyên sâu:** [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] → nguồn [[Clippings/Why Agentic Systems Need Ontologies]].

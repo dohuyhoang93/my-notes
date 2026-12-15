@@ -21,11 +21,11 @@ isPartOf:
 mentions:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Đồ thị tri thức]]"
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T14:19:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-15T16:00:15+07:00"
 inLanguage: "vi"
 keywords:
   - ai-llm
@@ -75,7 +75,7 @@ Hệ thống ghi chú được phân tách thành hai lớp thực thể rõ rà
 ### Lớp 1: Lớp Khái niệm & Bản thể học (`schema:DefinedTerm` + `skos:Concept`)
 Dùng cho các ghi chú đóng vai trò là "nút neo" tư duy (ví dụ: *Bản thể học*, *Mô hình ngôn ngữ lớn*, *Rủi ro ảo giác AI*).
 * **Định danh & Từ đồng nghĩa:** Sử dụng `skos:prefLabel` làm tên gọi chuẩn duy nhất và `skos:altLabel` chứa mọi từ viết tắt, thuật ngữ tiếng Anh/tiếng Việt tương đương để tránh trùng lặp khái niệm.
-* **Trục dọc (Phân cấp Taxonomy):** Sử dụng `skos:broader` (khái niệm cha) và `skos:narrower` (khái niệm con) để hình thành cây tri thức từ tổng quát đến chi tiết (ví dụ: *Triết học* $\rightarrow$ *Bản thể học* $\rightarrow$ *Đồ thị tri thức*).
+* **Trục dọc (Phân cấp Taxonomy):** Sử dụng `skos:broader` (khái niệm cha) và `skos:narrower` (khái niệm con) để hình thành cây tri thức từ tổng quát đến chi tiết (ví dụ: *Triết học* $\rightarrow$ *Bản thể học*; nhánh kỹ thuật riêng: *Ontology (tin học)* $\rightarrow$ *Đồ thị tri thức*).
 * **Trục ngang (Cầu nối liên ngành):** Sử dụng `skos:related` để nối hai khái niệm ở các miền tri thức (`skos:inScheme`) khác nhau nhưng có sự giao thoa về bản chất (ví dụ: nối *Mô hình ngôn ngữ lớn* ở mảng AI sang *Rủi ro ảo giác AI* ở mảng Quản trị Rủi ro).
 
 ### Lớp 2: Lớp Tài liệu & Tri thức Ứng dụng (`schema:Article` và các lớp con)

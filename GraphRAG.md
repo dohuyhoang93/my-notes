@@ -16,10 +16,10 @@ skos:broader:
   - "[[Đồ thị tri thức]]"
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Prompt-Engineering|Prompt Engineering]]"
 dateCreated: "2026-12-09T14:52:35+07:00"
-dateModified: "2026-12-15T14:08:00+07:00"
+dateModified: "2026-12-15T16:00:09+07:00"
 inLanguage: "vi"
 keywords:
   - graph-rag
@@ -41,7 +41,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [Graph RAG](https://vi.wikipedia.org/wiki/Graph_RAG) – Concept overview and difference to Vector RAG.
 - **Article chính:** "Graph RAG vs Vector RAG" – Medium datastax (2024) – So sánh hai phương pháp Retrieval-Augmented Generation.
-- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (triển khai), [[Bản thể học]] (cấu trúc dữ liệu), [[Prompt-Engineering|Prompt Engineering]] (cách đặt câu hỏi).
+- **Kết nối trong vault:** [[Mô hình ngôn ngữ lớn]] (triển khai), [[Ontology (tin học)]] (cấu trúc dữ liệu), [[Prompt-Engineering|Prompt Engineering]] (cách đặt câu hỏi).
 
 ## Tổng quan
 
@@ -53,7 +53,7 @@ GraphRAG là phương pháp Retrieval-Augmented Generation sử dụng kiến th
 
 * **Khái niệm rộng hơn (Broader):** [[Đồ thị tri thức]]
 * **Khái niệm hẹp hơn (Narrower):** (chưa tách)
-* **Khái niệm liên quan ngang hàng (Related):** [[Mô hình ngôn ngữ lớn]], [[Bản thể học]], [[Prompt-Engineering|Prompt Engineering]]
+* **Khái niệm liên quan ngang hàng (Related):** [[Mô hình ngôn ngữ lớn]], [[Ontology (tin học)]], [[Prompt-Engineering|Prompt Engineering]]
 
 ## Các tài liệu nhắc đến khái niệm này
 

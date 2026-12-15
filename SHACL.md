@@ -20,9 +20,9 @@ skos:related:
   - "[[OWL]]"
   - "[[RDFS]]"
   - "[[Giả định thế giới đóng]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
 dateCreated: "2026-12-09T16:03:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:06+07:00"
 inLanguage: "vi"
 keywords:
   - shacl
@@ -50,7 +50,7 @@ SHACL là công cụ thực dụng nhất để làm **guardrail tất định**
 
 * **Khái niệm rộng hơn (Broader):** [[RDF]]
 * **Khái niệm hẹp hơn (Narrower):** —
-* **Khái niệm liên quan ngang hàng (Related):** [[OWL]], [[RDFS]], [[Giả định thế giới đóng]], [[Bản thể học]]
+* **Khái niệm liên quan ngang hàng (Related):** [[OWL]], [[RDFS]], [[Giả định thế giới đóng]], [[Ontology (tin học)]]
 
 ## Nội dung chính
 

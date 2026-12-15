@@ -21,7 +21,7 @@ const domains = [
   { label: "4. Phân tích dữ liệu & Công cụ tư duy", genre: "Data Analytics & Thinking Tools", docType: "HowTo", tag: "data-tools" },
   { label: "5. Sản xuất công nghiệp & Tự động hóa", genre: "Industrial Automation & Lean", docType: "HowTo", tag: "automation" },
   { label: "6. Triết học", genre: "Philosophy", docType: "ScholarlyArticle", tag: "philosophy" },
-  { label: "7. Bản thể học (Ontology)", genre: "Ontology", docType: "ScholarlyArticle", tag: "ontology" },
+  { label: "7. Ontology (tin học)", genre: "Ontology", docType: "ScholarlyArticle", tag: "ontology" },
   { label: "8. Toán học", genre: "Mathematics", docType: "ScholarlyArticle", tag: "math" },
   { label: "9. Ngôn ngữ học", genre: "Linguistics", docType: "ScholarlyArticle", tag: "linguistics" },
   { label: "10. Tư duy & Nhận thức", genre: "Cognitive Science & Thinking", docType: "ScholarlyArticle", tag: "thinking" },

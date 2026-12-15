@@ -17,7 +17,7 @@ hasPart:
   - "[[Nhận thức luận]]"
   - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
 dateCreated: "2026-12-15T14:05:52+07:00"
-dateModified: "2026-12-15T14:05:52+07:00"
+dateModified: "2026-12-15T16:00:13+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -38,14 +38,16 @@ creativeWorkStatus: "growing"
 > [[Triết học]] là **tầng gốc** của vault: bản thể học trở thành ontology trong khoa học máy tính, nhận thức luận trở thành tiêu chuẩn đánh giá bằng chứng cho AI. Nhưng trước 2026-12-15 nó không có MOC — chỉ xuất hiện như "khái niệm nền" trong [[MOC - AI và Bản thể học]]. MOC này tách đường đọc triết học ra khỏi đường đọc kỹ thuật.
 
 > [!note] Vì sao Bản thể học và Nhận thức luận nằm ở hai MOC
-> Chúng có mặt trong cả [[MOC - AI và Bản thể học]] (vai trò: nền của ontology/đồ thị tri thức, đánh giá rủi ro ảo giác) và ở đây (vai trò: nhánh của Triết học). Đây là **hai đường đọc khác nhau trên cùng một nút**, không phải trùng lặp nội dung — giống cách [[12 điểm đòn bẩy của Donella Meadows]] nằm ở cả MOC Lean và MOC Tư duy hệ thống.
+> Chúng có mặt trong cả [[MOC - AI và Bản thể học]] (vai trò: nền triết học của ontology/đồ thị tri thức, đánh giá rủi ro ảo giác) và ở đây (vai trò: nhánh của Triết học). Đây là **hai đường đọc khác nhau trên cùng một nút**, không phải trùng lặp nội dung — giống cách [[12 điểm đòn bẩy của Donella Meadows]] nằm ở cả MOC Lean và MOC Tư duy hệ thống.
+>
+> Từ 2026-12-15 phần **kỹ thuật** của "ontology" đã tách sang [[Ontology (tin học)]] (lĩnh vực `Ontology`, nằm trong [[MOC - AI và Bản thể học]]). MOC này chỉ còn nghĩa triết học.
 
 ## 1. Khái niệm (Lớp 1)
 
 | Khái niệm | Câu hỏi nó trả lời | Trạng thái |
 |---|---|---|
 | [[Triết học]] | Những giả định nào các ngành khác mặc nhiên chấp nhận? | growing |
-| [[Bản thể học]] | Cái gì tồn tại, và tồn tại như thế nào? → chuẩn hoá thực thể trong ontology | evergreen |
+| [[Bản thể học]] | Cái gì tồn tại, và tồn tại như thế nào? → vì sao phải chọn phạm trù trước khi mô hình hoá | evergreen |
 | [[Nhận thức luận]] | Ta biết được gì, và dựa vào đâu để tin? → vì sao ảo giác AI nguy hiểm | growing |
 
 ## 2. Ứng dụng (Lớp 2)
@@ -57,7 +59,7 @@ creativeWorkStatus: "growing"
 ## 3. Đường đọc gợi ý
 
 1. **Tầng gốc:** [[Triết học]] → hai nhánh [[Bản thể học]] và [[Nhận thức luận]].
-2. **Chuyển sang kỹ thuật:** [[Bản thể học]] → [[Đồ thị tri thức]] → [[OWL]] (qua [[MOC - AI và Bản thể học]]).
+2. **Chuyển sang kỹ thuật:** [[Bản thể học]] → [[Ontology (tin học)]] (artifact) → [[Đồ thị tri thức]] → [[OWL]] (qua [[MOC - AI và Bản thể học]]).
 3. **Chuyển sang đánh giá bằng chứng:** [[Nhận thức luận]] → [[Rủi ro ảo giác AI]].
 4. **Giới hạn của hệ hình thức:** [[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]] → [[Định lý bất toàn - Godel]] (qua [[MOC - Nền tảng hình thức và Phân tích chương trình]]).
 
@@ -65,7 +67,7 @@ creativeWorkStatus: "growing"
 
 - [ ] Thiếu khái niệm Lớp 1: **Luân lý học (ethics)**, **Tư duy phản biện Paul-Elder**, **Giới hạn nhận thức (bounded rationality)**, **Nhất quán và đầy đủ (consistency & completeness)** — tất cả đã được dùng trong note Lớp 2 nhưng chưa có note nền.
 - [ ] Chưa có note về **tin cậy nhận thức (epistemic trust)** trong hệ thống AI — cầu nối trực tiếp giữa Nhận thức luận và [[Rủi ro ảo giác AI]].
-- [ ] `skos:inScheme` **Ontology** hiện chưa được dùng cho note nào ([[Bản thể học]] đang ở `Philosophy`) — cần quyết định: tách một note "Ontology (tin học)" khỏi "Bản thể học (triết học)" hay bỏ lĩnh vực này.
+- [x] `skos:inScheme` **Ontology** đã có note gốc: tách [[Ontology (tin học)]] khỏi [[Bản thể học]] ngày 2026-12-15 (top concept của lĩnh vực `Ontology`, `broader: []`, `narrower: [[Đồ thị tri thức]]`). Bản thể học giữ `Philosophy`, bỏ `narrower`, chuyển sang `related` với note kỹ thuật.
 - [ ] Chưa có note tác giả (`schema:Person`) cho các triết gia/nguồn được trích — hiện chỉ truy vết qua `source`.
 - [ ] Cặp note Brandon Sanderson: bản ngắn đã `archived`, nhưng chưa có dòng ghi trong MOC này giải thích khác biệt — nên thêm khi viết lại bản canonical.
 

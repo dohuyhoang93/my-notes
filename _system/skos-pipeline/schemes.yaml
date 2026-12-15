@@ -6,7 +6,7 @@ schemes:
   - {id: data-tools,       label: "Data Analytics & Thinking Tools", prefLabel: {en: "Data Analytics & Thinking Tools", vi: "Phân tích dữ liệu & Công cụ tư duy"}}
   - {id: automation,       label: "Industrial Automation & Lean", prefLabel: {en: "Industrial Automation & Lean", vi: "Tự động hóa công nghiệp & Lean"}}
   - {id: philosophy,       label: "Philosophy", prefLabel: {en: "Philosophy", vi: "Triết học"}}
-  - {id: ontology,         label: "Ontology", prefLabel: {en: "Ontology", vi: "Bản thể học"}}
+  - {id: ontology,         label: "Ontology", prefLabel: {en: "Ontology", vi: "Ontology (tin học)"}}
   - {id: mathematics,      label: "Mathematics", prefLabel: {en: "Mathematics", vi: "Toán học"}}
   - {id: linguistics,      label: "Linguistics", prefLabel: {en: "Linguistics", vi: "Ngôn ngữ học"}}
   - {id: thinking,         label: "Cognitive Science & Thinking", prefLabel: {en: "Cognitive Science & Thinking", vi: "Khoa học nhận thức & Tư duy"}}

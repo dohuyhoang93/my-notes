@@ -19,9 +19,9 @@ skos:narrower: []
 skos:related:
   - "[[OWL]]"
   - "[[SHACL]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
 dateCreated: "2026-12-09T16:01:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:05+07:00"
 inLanguage: "vi"
 keywords:
   - rdfs
@@ -49,7 +49,7 @@ RDFS **suy diễn** (infer) chứ không **cưỡng chế** (enforce): nếu `:t
 
 * **Khái niệm rộng hơn (Broader):** [[RDF]]
 * **Khái niệm hẹp hơn (Narrower):** —
-* **Khái niệm liên quan ngang hàng (Related):** [[OWL]], [[SHACL]], [[Bản thể học]]
+* **Khái niệm liên quan ngang hàng (Related):** [[OWL]], [[SHACL]], [[Ontology (tin học)]]
 
 ## Nội dung chính
 

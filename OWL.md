@@ -21,8 +21,10 @@ skos:related:
   - "[[SHACL]]"
   - "[[Hệ tiên đề hình thức]]"
   - "[[Logic toán học]]"
+  - "[[Ontology (tin học)]]"
+  - "[[RDF]]"
 dateCreated: "2026-12-09T16:02:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:17+07:00"
 inLanguage: "vi"
 keywords:
   - owl
@@ -50,7 +52,7 @@ Nói ngắn: RDFS nói *"cái gì liên quan tới cái gì"*; OWL nói *"cái g
 
 * **Khái niệm rộng hơn (Broader):** [[RDF]]
 * **Khái niệm hẹp hơn (Narrower):** —
-* **Khái niệm liên quan ngang hàng (Related):** [[RDFS]], [[SHACL]], [[Hệ tiên đề hình thức]], [[Logic toán học]]
+* **Khái niệm liên quan ngang hàng (Related):** [[RDFS]], [[SHACL]], [[Hệ tiên đề hình thức]], [[Logic toán học]], [[Ontology (tin học)]]
 
 ## Nội dung chính
 

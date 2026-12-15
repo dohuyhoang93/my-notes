@@ -14,11 +14,11 @@ about:
 isPartOf:
   - "[[MOC - AI và Bản thể học]]"
 mentions:
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Đồ thị tri thức]]"
 dateCreated: 2026-12-08T14:54:01+07:00
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-15T16:00:14+07:00"
 inLanguage: vi
 keywords:
   - schema.org

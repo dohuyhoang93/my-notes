@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-15 (bản 3.0 — audit toàn vault: thêm 3 MOC cho các cụm chưa gom, sửa chuỗi lỗi dữ liệu liên kết/isPartOf, phủ MOC toàn bộ note nội dung)
+> **Cập nhật lần cuối:** 2026-12-15 (bản 3.1 — tách `Ontology (tin học)` khỏi `Bản thể học`; lĩnh vực 7 có note gốc)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **115 file `.md`**. Vùng nội dung sống: **58 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
+**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **116 file `.md`**. Vùng nội dung sống: **59 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
 
 ---
 
@@ -41,18 +41,21 @@ Khi AI làm việc với vault này, nó phải:
 
 Nút neo của đồ thị. Mỗi khái niệm là một file ở root, frontmatter theo `_system/templates/Schema-SKOS-Templater.md`.
 
-**34 khái niệm hiện có và quan hệ cha–con (rút gọn):**
+**59 khái niệm hiện có và quan hệ cha–con (rút gọn):**
 
 ```
 PHILOSOPHY
 └── Triết học
-    ├── Bản thể học
-    │   └── Đồ thị tri thức        [inScheme: Computer Science]
-    │       └── RDF                [inScheme: Computer Science]
-    │           └── RDFS
-    │           └── OWL            (related: Hệ tiên đề hình thức, SHACL)
-    │           └── SHACL          (related: Giả định thế giới đóng)
+    ├── Bản thể học                 ⇢ Ontology (tin học), Nhận thức luận, Trí tuệ nhân tạo
     └── Nhận thức luận
+
+ONTOLOGY (tin học — artifact kỹ thuật)
+└── Ontology (tin học)              [top concept của Ontology; related: Bản thể học, RDF, RDFS, OWL, SHACL]
+    └── Đồ thị tri thức             [inScheme: Computer Science]
+        └── RDF                     [inScheme: Computer Science]
+            ├── RDFS
+            ├── OWL                 (related: Hệ tiên đề hình thức, SHACL)
+            └── SHACL               (related: Giả định thế giới đóng)
 
 MATHEMATICS
 ├── Logic toán học
@@ -69,10 +72,9 @@ MATHEMATICS
 └── Lý thuyết phạm trù
     ⇢ Lý thuyết tập hợp, CFG (Control Flow Graph), Datalog
 
-COMPUTER SCIENCE (phân tích chương trình)
-├── CFG (Control Flow Graph)
-│   ⇢ Polonius của Rust Borrow checker, Datalog, Máy trạng thái hữu hạn
-└── Đồ thị tri thức (broader: Bản thể học)
+COMPUTER SCIENCE (phân tích chương trình; Đồ thị tri thức + họ RDF đã ở nhánh ONTOLOGY trên)
+└── CFG (Control Flow Graph)
+    ⇢ Polonius của Rust Borrow checker, Datalog, Máy trạng thái hữu hạn
 
 ARTIFICIAL INTELLIGENCE & LLM
 └── Trí tuệ nhân tạo
@@ -133,7 +135,7 @@ ART & AESTHETICS
 
 | MOC | Phủ cụm | `hasPart` |
 |---|---|---|
-| `MOC - AI và Bản thể học.md` | AI, LLM, agent, ontology, knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | 21 note |
+| `MOC - AI và Bản thể học.md` | AI, LLM, agent, ontology (triết học + tin học), knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | 25 note |
 | `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản) + LangGraph + guardrail ontology | 6 note |
 | `MOC - Tự động hóa và Lean.md` | Lean, PFMECA/APN, trình tự lắp ráp | 8 note |
 | `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp | 11 note |
@@ -241,7 +243,7 @@ creativeWorkStatus: "growing"
 4. Data Analytics & Thinking Tools — `data-tools`
 5. Industrial Automation & Lean — `automation`
 6. Philosophy — `philosophy`
-7. Ontology — `ontology`
+7. Ontology — `ontology` (nghĩa kỹ thuật: ontology như artifact lớp/thuộc tính/ràng buộc; nghĩa triết học thuộc `Philosophy`)
 8. Mathematics — `math`
 9. Linguistics — `linguistics`
 10. Cognitive Science & Thinking — `thinking`
@@ -316,11 +318,13 @@ Các chiều truy xuất chuẩn: theo `name`/tên file, theo `genre`, theo `@ty
 
 **Q: "Vì sao tác nhân AI cần bản thể học, và ai nói điều đó?"**
 ```
-Bản thể học --NARROWER--> Đồ thị tri thức
-   ← ABOUT -- Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS
-   ← MENTIONS -- Phân tích ... Paul-Elder --CITES--> Clippings/Why Agentic Systems Need Ontologies
+Bản thể học --RELATED--> Ontology (tin học) --NARROWER--> Đồ thị tri thức --NARROWER--> RDF → {RDFS, OWL, SHACL}
+   ← ABOUT -- Phân tích ... Why Agentic Systems Need Ontologies (Paul-Elder)
+   ← ABOUT -- Triển khai guardrail ontology cho agent - từ slide tới code
+   ← MENTIONS -- Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS
+   --CITES--> Clippings/Why Agentic Systems Need Ontologies
    --CITES--> _support/why AI need ontology.txt
-   ↳ gap: chưa có khái niệm "Neurosymbolic AI"
+   ↳ gap: chưa có khái niệm "TBox/ABox"
 ```
 
 **Q: "Spec-Driven Development nên đọc bản nào?"**
@@ -405,9 +409,9 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - Note tác giả (`schema:Person`) vẫn có thể tạo nếu muốn truy vết theo tác giả; hiện không còn link gãy nào trỏ tới họ.
 
 ### 12.2. Khoảng trống khái niệm ưu tiên
-**Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`.
+**Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`, `Ontology (tin học)`.
 
-**Còn thiếu** (cập nhật sau audit 2026-12-15): `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`, `Lý thuyết đồ thị`, `Lý thuyết dàn (lattice)`, `Phân tích tĩnh (static analysis)`, `Lý thuyết kiểu`, `Vòng phản hồi (feedback loop)`, `Tồn lượng và dòng (stock and flow)`, `Quản lý tri thức cá nhân (PKM)`, `SCADA/HMI`, `Luân lý học`, `Ontology (tin học)`.
+**Còn thiếu** (cập nhật sau audit 2026-12-15): `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`, `Lý thuyết đồ thị`, `Lý thuyết dàn (lattice)`, `Phân tích tĩnh (static analysis)`, `Lý thuyết kiểu`, `Vòng phản hồi (feedback loop)`, `Tồn lượng và dòng (stock and flow)`, `Quản lý tri thức cá nhân (PKM)`, `SCADA/HMI`, `Luân lý học`.
 
 ### 12.3. Việc chuyển đổi còn treo
 - 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
@@ -450,6 +454,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-13 | **Bản 2.8** — dọn hệ thống template: **chỉ giữ `Schema-SKOS-Templater.md`**, xoá 4 template lỗi thời (`schema-skos-concept.md`, `schema-skos-note.md`, `SchemaOrg-Templater.md`, `default.md`). Sửa `@context.skos` → `http://www.w3.org/2004/02/skos/core#` (khớp migration); bỏ khối JSON-LD nhúng trùng-lặp trong template để frontmatter là nguồn duy nhất. |
 | 2026-12-15 | **Bản 2.9** — thêm 5 khái niệm Lớp 1 liên kết thành một chuỗi lập luận: `Lý thuyết tập hợp`, `Lý thuyết phạm trù` (Mathematics); `Datalog` (broader: Hệ thống hình thức), `CFG (Control Flow Graph)`, `Polonius của Rust Borrow checker` (broader: Datalog) — ba note sau `inScheme: Computer Science`. Tạo MOC thứ 5 `MOC - Nền tảng hình thức và Phân tích chương trình` (12 note) gom cụm toán học nền + phân tích chương trình trước đây không có MOC; thêm `Datalog` vào `MOC - AI và Bản thể học` (bảng 1b, `hasPart`, `about`, đường đọc) và liên kết ngang hai MOC. Quy mô: 112 file `.md`, 58 L1, 20 L2, 5 MOC; **0 wikilink gãy** trong 6 file mới. |
 | 2026-12-15 | **Bản 3.0** — audit toàn vault + lấp khoảng trống MOC: (1) tạo 3 MOC cho các cụm trước đây không có MOC — `MOC - Điều khiển học và Tự động hoá` (14 note), `MOC - Tư duy hệ thống và Công cụ tư duy` (5 note), `MOC - Triết học và Nhận thức luận` (4 note); (2) nối `MOC - AI và Bản thể học` với `Prompt-Engineering`, `GraphRAG`, `spec_skos_schema_pipeline`, bỏ link nguồn `Clippings/` khỏi `hasPart`; (3) thêm `Spec-Driven-Development` (khái niệm) vào MOC SDD để hết mồ côi; (4) điền `isPartOf` cho 13 tài liệu Lớp 2 trước đây để trống, `about`/`mentions`/`keywords` cho 3 tài liệu legacy; (5) sửa link gãy `GraphRAG → Prompt-Engineering`, viết lại `skos:definition` placeholder và đổi `skos:inScheme` của GraphRAG sang AI & LLM; (6) `archived` bản Brandon Sanderson rút gọn (canonical là bản dài). Kết quả: **77/78 note nội dung thuộc ít nhất một MOC** — ngoại lệ duy nhất là note đã `archived`; 0 wikilink gãy; `vault_checker` không còn V-14/V-27. Quy mô: 115 file `.md`, 58 L1, 20 L2, 8 MOC. Tồn đọng ghi ở §12.2 (27 note `seed`, 7 lĩnh vực chưa dùng, `Ontology` chưa có note). |
+| 2026-12-15 | **Bản 3.1** — tách hai nghĩa của "ontology": tạo note Lớp 1 `Ontology (tin học)` (`inScheme: Ontology`, top concept — `broader: []`, `narrower: [[Đồ thị tri thức]]`, `related: Bản thể học, RDF, RDFS, OWL, SHACL`); `Bản thể học` giữ `Philosophy` (nghĩa triết học), bỏ `narrower: Đồ thị tri thức`, chuyển sang `related` với note kỹ thuật. Cập nhật `Đồ thị tri thức` (broader → `Ontology (tin học)`), `RDF`/`RDFS`/`SHACL`/`GraphRAG`/`AI-Agent`/`Neurosymbolic-AI` (related + sửa `broader` sai của Neurosymbolic-AI về `Trí tuệ nhân tạo`), `about` của 2 tài liệu L2 (Phân tích Paul-Elder, Triển khai guardrail), `MOC - AI và Bản thể học` (25 note, callout phân biệt hai note), `MOC - Triết học và Nhận thức luận` (đóng gap lĩnh vực `Ontology`), template (nhãn lĩnh vực 7), `schemes.yaml` (prefLabel vi), AGENTS §3.1/§5/§8.2. Hết cảnh báo `V-30 ontology: 0 top concept`. Quy mô: 116 file `.md`, 59 L1, 20 L2, 8 MOC; 7 lĩnh vực chưa có khái niệm Lớp 1 (Linguistics, Cognitive Science & Thinking — có 1 tài liệu, Operations & Organization, Corporate Governance, Economics, Marketing, Finance & Investing). |
 
 ---
 

@@ -9,7 +9,7 @@ alternateName:
   - "Deterministic Ontology Guardrails for Agents"
 genre: "Artificial Intelligence & LLM"
 about:
-  - "Bản thể học"
+  - "Ontology (tin học)"
   - "Đồ thị tri thức"
   - "Neurosymbolic AI"
   - "AI Agent"
@@ -20,7 +20,7 @@ about:
 isPartOf:
   - "[[MOC - AI và Bản thể học]]"
 mentions:
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Đồ thị tri thức]]"
   - "[[Neurosymbolic-AI]]"
   - "[[AI-Agent]]"
@@ -33,7 +33,7 @@ mentions:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]"
 dateCreated: "2026-12-09T16:10:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:11+07:00"
 inLanguage: "vi"
 keywords:
   - guardrail
@@ -277,7 +277,7 @@ Giới hạn số vòng `repair` (ví dụ 3) để tránh đúng lỗi mà bài
 - [[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]] — lập luận gốc và các block-ID trích dẫn.
 - [[Neurosymbolic-AI]] — khung "agent đề xuất, ontology cho phép".
 - [[AI-Agent]] — đối tượng được kiểm soát.
-- [[Bản thể học]] → [[Đồ thị tri thức]] → [[RDF]] → [[RDFS]] → [[OWL]] → [[SHACL]] — chuỗi công cụ.
+- [[Ontology (tin học)]] → [[Đồ thị tri thức]] → [[RDF]] → [[RDFS]] → [[OWL]] → [[SHACL]] — chuỗi công cụ.
 - [[Giả định thế giới đóng]] — nền lý thuyết của validation.
 - [[Máy trạng thái hữu hạn]] — tầng kiểm tra thứ tự.
 - [[Sử dụng LangGraph để điều phối các tác nhân]] — FSM ở tầng orchestration.
@@ -293,7 +293,7 @@ Giới hạn số vòng `repair` (ví dụ 3) để tránh đúng lỗi mà bài
 >   "@id": "urn:obsidian:note:20261209160100",
 >   "name": "Triển khai guardrail ontology cho agent - từ slide tới code",
 >   "genre": "Artificial Intelligence & LLM",
->   "about": ["Bản thể học", "Đồ thị tri thức", "Neurosymbolic AI", "AI Agent", "SHACL", "OWL", "RDFS", "RDF"]
+>   "about": ["Ontology (tin học)", "Đồ thị tri thức", "Neurosymbolic AI", "AI Agent", "SHACL", "OWL", "RDFS", "RDF"]
 > }
 > ```
 

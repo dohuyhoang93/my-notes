@@ -14,14 +14,15 @@ skos:altLabel:
 skos:definition: "Cơ sở tri thức sử dụng mô hình dữ liệu dạng đồ thị để tích hợp, liên kết các thực thể và biểu diễn ngữ nghĩa."
 skos:inScheme: "Computer Science"
 skos:broader:
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
 skos:narrower:
   - "[[RDF]]"
 skos:related:
+  - "[[Bản thể học]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[SHACL]]"
 dateCreated: "2026-12-08T13:44:03+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:03+07:00"
 inLanguage: "vi"
 keywords:
   - cs
@@ -37,10 +38,12 @@ creativeWorkStatus: "evergreen"
 ## Định nghĩa cốt lõi (Definition)
 Mạng lưới các nút (thực thể) và cạnh (quan hệ ngữ nghĩa) tuân theo một lược đồ bản thể học nhất định, giúp máy tính suy luận logic.
 
+Đồ thị tri thức là **dạng triển khai** của [[Ontology (tin học)]]: ontology khai báo lớp và ràng buộc (TBox), đồ thị chứa các sự kiện cụ thể (ABox). Không có ontology, đồ thị chỉ là mạng liên kết không kiểm chứng được.
+
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
-* **Khái niệm rộng hơn (Broader):** [[Bản thể học]]
-* **Khái niệm hẹp hơn (Narrower):** 
-* **Khái niệm liên quan ngang hàng (Related):** [[Mô hình ngôn ngữ lớn]]
+* **Khái niệm rộng hơn (Broader):** [[Ontology (tin học)]]
+* **Khái niệm hẹp hơn (Narrower):** [[RDF]]
+* **Khái niệm liên quan ngang hàng (Related):** [[Bản thể học]], [[Mô hình ngôn ngữ lớn]], [[SHACL]]
 
 ## Các tài liệu nhắc đến khái niệm này
 ```dataview

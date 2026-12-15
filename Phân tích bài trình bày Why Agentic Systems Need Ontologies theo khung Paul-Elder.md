@@ -10,7 +10,7 @@ alternateName:
   - "Phân tích phản biện Frank Coyle về Ontology cho Agentic AI"
 genre: "Artificial Intelligence & LLM"
 about:
-  - "Bản thể học"
+  - "Ontology (tin học)"
   - "Đồ thị tri thức"
   - "AI Agents"
   - "Neurosymbolic AI"
@@ -18,7 +18,7 @@ about:
 isPartOf:
   - "[[MOC - AI và Bản thể học]]"
 mentions:
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
   - "[[Đồ thị tri thức]]"
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
@@ -31,7 +31,7 @@ mentions:
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
   - "[[_support/why AI need ontology.txt]]"
 dateCreated: "2026-12-09T13:41:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-15T16:00:10+07:00"
 inLanguage: "vi"
 keywords:
   - ontology
@@ -66,7 +66,7 @@ Ghi chú này mổ xẻ toàn bộ bài trình bày **"Why Agentic Systems Need 
 ### 1. Vấn đề (Purpose / Issue)
 - **Vấn đề cốt lõi:** Các hệ thống tác nhân (agentic systems) dựa trên [[Mô hình ngôn ngữ lớn]] vận hành bằng **suy luận xác suất** nên rất sáng tạo và linh hoạt, nhưng không đáng tin cậy để tự đưa ra quyết định nghiệp vụ hoặc thực thi hành động có hệ quả trong thế giới thực mà không bị kiểm soát ([[Clippings/Why Agentic Systems Need Ontologies#^blk-thesis]], [[Clippings/Why Agentic Systems Need Ontologies#^blk-generative-value]]).
 - **Lỗi vận hành của vòng lặp agent:** Khi tác nhân chạy trong vòng lặp tự trị (`Perceive → Decide → Act`), nó dễ rơi vào vòng lặp vô hạn, trôi lệch mục tiêu (*goal drift*), thổi phồng chi phí token, hoặc thực hiện các thao tác sai lệch nghiệp vụ như hoàn tiền hai lần, chuyển tiền nhầm đối tượng, hay tự bịa trạng thái đơn hàng ([[Clippings/Why Agentic Systems Need Ontologies#^blk-loop-breaks]], [[Clippings/Why Agentic Systems Need Ontologies#^blk-concrete-errors]]).
-- **Mục đích của tác giả:** Đề xuất kiến trúc **Neurosymbolic AI** — giữ nguyên năng lực diễn giải xác suất của LLM ở bên trong, đồng thời bao bọc bên ngoài bằng một lớp **hàng rào logic giới hạn** (*bounded symbolic guardrails*) xây dựng trên [[Bản thể học]] (RDFS + OWL) và kiểm tra kiểu dữ liệu (Pydantic) trước khi cho phép thay đổi trạng thái hệ thống ([[Clippings/Why Agentic Systems Need Ontologies#^blk-neurosymbolic]], [[Clippings/Why Agentic Systems Need Ontologies#^blk-layered-arch]], [[_support/why AI need ontology.txt]] dòng 120–134).
+- **Mục đích của tác giả:** Đề xuất kiến trúc **Neurosymbolic AI** — giữ nguyên năng lực diễn giải xác suất của LLM ở bên trong, đồng thời bao bọc bên ngoài bằng một lớp **hàng rào logic giới hạn** (*bounded symbolic guardrails*) xây dựng trên [[Ontology (tin học)]] (RDFS + OWL) và kiểm tra kiểu dữ liệu (Pydantic) trước khi cho phép thay đổi trạng thái hệ thống ([[Clippings/Why Agentic Systems Need Ontologies#^blk-neurosymbolic]], [[Clippings/Why Agentic Systems Need Ontologies#^blk-layered-arch]], [[_support/why AI need ontology.txt]] dòng 120–134).
 
 ---
 
@@ -146,7 +146,7 @@ Những tiền đề ngầm mà lập luận của tác giả đang dựa vào:
 
 ## Related Notes & Concepts
 - Tài liệu nguồn chính: [[Clippings/Why Agentic Systems Need Ontologies]] | [[_support/why AI need ontology.txt]]
-- Khái niệm nền tảng trong Vault: [[Bản thể học]] | [[Đồ thị tri thức]] | [[Trí tuệ nhân tạo]] | [[Mô hình ngôn ngữ lớn]] | [[Rủi ro ảo giác AI]]
+- Khái niệm nền tảng trong Vault: [[Ontology (tin học)]] | [[Đồ thị tri thức]] | [[Trí tuệ nhân tạo]] | [[Mô hình ngôn ngữ lớn]] | [[Rủi ro ảo giác AI]]
 - Chuẩn kiểm chứng: [[RDF]] | [[RDFS]] | [[OWL]] | [[SHACL]] | [[Giả định thế giới đóng]]
 - Triển khai chi tiết: [[Triển khai guardrail ontology cho agent - từ slide tới code]] — ba tầng kiểm tra, SHACL, FSM + event log.
 - Ghi chú liên quan: [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]] | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]
@@ -163,7 +163,7 @@ Những tiền đề ngầm mà lập luận của tác giả đang dựa vào:
 >   "name": "Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder",
 >   "genre": "Artificial Intelligence & LLM",
 >   "about": [
->     "Bản thể học",
+>     "Ontology (tin học)",
 >     "Đồ thị tri thức",
 >     "AI Agents",
 >     "Neurosymbolic AI",

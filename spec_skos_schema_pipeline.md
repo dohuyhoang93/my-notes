@@ -13,11 +13,11 @@ about:
   - "Schema.org"
 mentions:
   - "[[Đồ thị tri thức]]"
-  - "[[Bản thể học]]"
+  - "[[Ontology (tin học)]]"
 isPartOf:
   - "[[MOC - AI và Bản thể học]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:16+07:00"
 inLanguage: "vi"
 keywords:
   - skos

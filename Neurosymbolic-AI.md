@@ -13,15 +13,16 @@ skos:altLabel:
 skos:definition: "Definition of Neurosymbolic AI in the context of knowledge management and Artificial Intelligence & LLM."
 skos:inScheme: "Artificial Intelligence & LLM"
 skos:broader:
-  - "[[Bản thể học]]"
+  - "[[Trí tuệ nhân tạo]]"
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Hệ tiên đề hình thức]]"
   - "[[Logic toán học]]"
   - "[[OWL]]"
   - "[[SHACL]]"
+  - "[[Ontology (tin học)]]"
 dateCreated: "2026-12-09T14:52:34+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-15T16:00:08+07:00"
 inLanguage: "vi"
 keywords:
   - neurosymbolic
@@ -43,7 +44,7 @@ creativeWorkStatus: "growing"
 
 - **Wikipedia:** [Trí tuệ nhân tạo Neurosymbolic](https://vi.wikipedia.org/wiki/Trí_tự_Neurosymbolic) – Übersicht und Entwicklungsgeschichte.
 - **Article chính:** "Neurosymbolic AI: The Third Wave" – Stanford – Phát triển từ năm 2019.
-- **Kết nối trong vault:** [[Bản thể học]] (cơ sở lý luận), [[Mô hình ngôn ngữ lớn]] (triển khai), [[Hệ tiên đề hình thức]] (khung lý luận), [[Logic toán học]] (công cụ chứng minh).
+- **Kết nối trong vault:** [[Ontology (tin học)]] (cơ sở lý luận), [[Mô hình ngôn ngữ lớn]] (triển khai), [[Hệ tiên đề hình thức]] (khung lý luận), [[Logic toán học]] (công cụ chứng minh).
 
 ## Tổng quan
 
