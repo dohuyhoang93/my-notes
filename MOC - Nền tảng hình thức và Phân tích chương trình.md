@@ -14,6 +14,14 @@ about:
   - "CFG (Control Flow Graph)"
   - "Datalog"
   - "Polonius của Rust Borrow checker"
+  - "Lý thuyết đồ thị"
+  - "Lý thuyết dàn (lattice)"
+  - "Phân tích tĩnh (static analysis)"
+  - "Abstract interpretation"
+  - "Lý thuyết kiểu (type theory)"
+  - "TLA+ (kiểm chứng mô hình)"
+  - "Chứng minh phân cấp"
+  - "Nhất quán và đầy đủ"
 hasPart:
   - "[[Lý thuyết tập hợp]]"
   - "[[Lý thuyết phạm trù]]"
@@ -27,8 +35,16 @@ hasPart:
   - "[[CFG (Control Flow Graph)]]"
   - "[[Datalog]]"
   - "[[Polonius của Rust Borrow checker]]"
+  - "[[Lý thuyết đồ thị]]"
+  - "[[Lý thuyết dàn (lattice)]]"
+  - "[[Phân tích tĩnh (static analysis)]]"
+  - "[[Abstract interpretation]]"
+  - "[[Lý thuyết kiểu (type theory)]]"
+  - "[[TLA+ (kiểm chứng mô hình)]]"
+  - "[[Chứng minh phân cấp]]"
+  - "[[Nhất quán và đầy đủ]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -55,9 +71,15 @@ creativeWorkStatus: "growing"
 | Khái niệm | Vai trò trong cụm | Trạng thái |
 |---|---|---|
 | [[Lý thuyết tập hợp]] | Nền của mọi thứ: quan hệ = tập bộ, hàm = tập cặp; ZFC giới hạn tập nào được tồn tại | growing |
+| [[Lý thuyết đồ thị]] | Đỉnh–cạnh, đường đi, cây; cha của [[CFG (Control Flow Graph)]] | growing |
+| [[Lý thuyết dàn (lattice)]] | Trật tự có join/meet; nền của điểm bất động và phân tích trừu tượng | growing |
 | [[Lý thuyết phạm trù]] | Trừu tượng hoá trên tập hợp: vật + cấu xạ; monad, hàm tử, phổ dụng | growing |
 | [[Logic toán học]] | Cú pháp – ngữ nghĩa – quan hệ hệ quả logic | growing |
+| [[Nhất quán và đầy đủ]] | Hai tính chất nền: không mâu thuẫn và chứng minh đủ mọi câu đúng | growing |
+| [[Lý thuyết kiểu (type theory)]] | Kiểu là mệnh đề, chương trình là chứng minh (Curry–Howard); nền của Lean/Coq | growing |
 | [[Hệ thống hình thức]] | Ngôn ngữ + tiên đề + luật suy luận, kiểm chứng cơ học được | growing |
+| [[TLA+ (kiểm chứng mô hình)]] | Đặc tả hệ đồng thời và kiểm tra bằng model checker TLC | growing |
+| [[Chứng minh phân cấp]] | Chứng minh nhiều tầng của Lamport — kiểm tra cục bộ từng bước | seed |
 | [[Hệ tiên đề hình thức]] | Bộ tiên đề cụ thể; nơi bắt đầu mọi chứng minh | growing |
 | [[Số học Peano]] | Hệ tiên đề nhỏ nhất đủ dựng số tự nhiên — ví dụ mẫu của "đủ mạnh" | growing |
 | [[Định lý bất toàn - Godel]] | Giới hạn: hệ đủ mạnh thì có câu đúng mà không chứng minh được | growing |
@@ -67,6 +89,8 @@ creativeWorkStatus: "growing"
 | Khái niệm | Vai trò trong cụm | Trạng thái |
 |---|---|---|
 | [[CFG (Control Flow Graph)]] | Không gian "điểm" của chương trình: basic block + cạnh điều khiển; đầu vào của mọi phân tích luồng dữ liệu | growing |
+| [[Phân tích tĩnh (static analysis)]] | Suy ra tính chất chương trình mà không thực thi: dataflow, type checking, lint | growing |
+| [[Abstract interpretation]] | Khung xấp xỉ an toàn (sound) trên dàn — nền của static analyzer công nghiệp | growing |
 | [[Datalog]] | Ngôn ngữ luật khai báo luôn dừng; ngữ nghĩa điểm bất động trên tập sự kiện | growing |
 | [[Polonius của Rust Borrow checker]] | Ứng dụng: borrow checker của Rust viết lại thành Datalog trên CFG | growing |
 | [[Máy trạng thái hữu hạn]] | Mô hình trạng thái để chặn chuỗi hành động sai thứ tự (dùng cho guardrail agent) | growing |
@@ -84,10 +108,10 @@ creativeWorkStatus: "growing"
 
 ## 4. Khoảng trống cần lấp
 
-- [ ] Chưa có khái niệm Lớp 1 cho **Lý thuyết đồ thị** — hiện [[CFG (Control Flow Graph)]] không có cha trong SKOS, và nhiều note khác (đồ thị tri thức, động lực học hệ thống) đang thiếu cùng một nền.
-- [ ] Chưa có note cho **Lý thuyết trật tự / dàn (lattice)** — mắt xích giải thích vì sao mọi phân tích luồng dữ liệu và Datalog đều hội tụ.
-- [ ] Chưa có khái niệm **Phân tích tĩnh (static analysis)** và **Abstract interpretation** — hiện chỉ xuất hiện rải rác trong thân bài.
-- [ ] Chưa có note Lớp 1 cho **Lý thuyết kiểu (type theory)** — cầu nối giữa tập hợp/phạm trù và ngôn ngữ lập trình; cũng là nền của Lean/Coq.
+- [x] Đã có khái niệm Lớp 1 cho **Lý thuyết đồ thị** ([[Lý thuyết đồ thị]]) — [[CFG (Control Flow Graph)]] nay có cha trong SKOS — 2026-12-17.
+- [x] Đã có **Lý thuyết dàn (lattice)** ([[Lý thuyết dàn (lattice)]]) — 2026-12-17.
+- [x] Đã có **Phân tích tĩnh (static analysis)** ([[Phân tích tĩnh (static analysis)]]) và **Abstract interpretation** ([[Abstract interpretation]]) — 2026-12-17.
+- [x] Đã có **Lý thuyết kiểu (type theory)** ([[Lý thuyết kiểu (type theory)]]); bổ sung thêm [[TLA+ (kiểm chứng mô hình)]], [[Chứng minh phân cấp]], [[Nhất quán và đầy đủ]] — 2026-12-17.
 - [ ] Chưa có note so sánh **Datalog vs OWL reasoner vs SHACL** về độ phức tạp và khả năng giải thích — cần cho quyết định chọn lớp kiểm chứng trong production.
 - [ ] Chưa có ví dụ chạy được trong vault: một chương trình Datalog nhỏ (Souffle hoặc `ddlog`) kèm dữ liệu mẫu để đối chiếu với phần lý thuyết.
 

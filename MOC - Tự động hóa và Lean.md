@@ -12,8 +12,14 @@ about:
   - "PFMECA"
   - "RPN-AP"
   - "Trình tự lắp ráp"
+  - "Lãng phí (Muda)"
+  - "OEE"
+  - "Năng lực dây chuyền"
 hasPart:
   - "[[Lean]]"
+  - "[[Lãng phí (Muda)]]"
+  - "[[OEE]]"
+  - "[[Năng lực dây chuyền]]"
   - "[[PFMECA]]"
   - "[[RPN-AP]]"
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
@@ -22,7 +28,7 @@ hasPart:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
 dateCreated: "2026-12-09T14:02:03+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -55,6 +61,9 @@ creativeWorkStatus: "evergreen"
 | Khái niệm | Vai trò | Trạng thái |
 |---|---|---|
 | [[Lean]] | Triết lý loại bỏ lãng phí trước khi tự động hóa | growing |
+| [[Lãng phí (Muda)]] | Bảy dạng lãng phí (TIMWOOD) — sản xuất thừa là gốc | growing |
+| [[OEE]] | Overall Equipment Effectiveness = A × P × Q; đo tổn thất thiết bị | seed |
+| [[Năng lực dây chuyền]] | Sản lượng giới hạn bởi nút cổ chai; takt time | seed |
 | [[PFMECA]] | Phân tích rủi ro theo chức năng và chế độ hỏng | growing |
 | [[RPN-AP]] | Hai cách ưu tiên hành động: điểm rủi ro vs hành động phòng ngừa | growing |
 
@@ -75,8 +84,8 @@ creativeWorkStatus: "evergreen"
 
 ## 5. Khoảng trống cần lấp
 - [ ] Ba note cốt lõi đều `seed` — đây là tri thức đã dùng thật nhưng chưa được đúc kết; nên nâng lên `growing` và bổ sung ví dụ/bằng chứng.
-- [ ] Thiếu khái niệm Lớp 1: **Lãng phí (Muda)**, **OEE**, **Năng lực dây chuyền** (Lean, PFMECA, RPN/AP đã có note).
-- [ ] Thiếu note về **an toàn máy** (interlock, emergency stop) dù đã xuất hiện trong ví dụ PFMECA.
+- [x] Đã có khái niệm Lớp 1: [[Lãng phí (Muda)]], [[OEE]], [[Năng lực dây chuyền]] — 2026-12-17.
+- [x] Đã có note về an toàn máy: [[An toàn máy (interlock, emergency stop)]] — đặt trong [[MOC - Điều khiển học và Tự động hoá]] — 2026-12-17.
 
 ## Ghi nguồn tham khảo
 

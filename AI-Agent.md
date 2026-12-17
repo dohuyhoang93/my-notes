@@ -14,13 +14,17 @@ skos:definition: "Definition of AI Agent in the context of knowledge management 
 skos:inScheme: "Artificial Intelligence & LLM"
 skos:broader:
   - "[[Trí tuệ nhân tạo]]"
+skos:narrower:
+  - "[[Human-in-the-loop]]"
+  - "[[MCP (Model Context Protocol)]]"
+  - "[[Vòng lặp Perceive–Decide–Act]]"
 skos:related:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Ontology (tin học)]]"
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-15T16:00:07+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-agent
@@ -37,6 +41,12 @@ creativeWorkStatus: "growing"
 ---
 
 # AI Agent
+
+## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
+
+* **Khái niệm rộng hơn (Broader):** [[Trí tuệ nhân tạo]]
+* **Khái niệm hẹp hơn (Narrower):** [[Human-in-the-loop]], [[MCP (Model Context Protocol)]], [[Vòng lặp Perceive–Decide–Act]]
+* **Khái niệm liên quan ngang hàng (Related):** [[Mô hình ngôn ngữ lớn]], [[Ontology (tin học)]], [[Máy trạng thái hữu hạn]]
 
 ## Ghi nguồn
 

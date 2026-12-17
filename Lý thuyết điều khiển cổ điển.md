@@ -19,10 +19,12 @@ skos:narrower:
   - "[[Biến đổi Laplace]]"
   - "[[Tiêu chuẩn ổn định Nyquist]]"
   - "[[Smith predictor]]"
+  - "[[Bộ điều khiển trạng thái (state-space)]]"
+  - "[[Dead time]]"
 skos:related:
   - "[[Hệ thống hình thức]]"
 dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - control-theory
@@ -48,7 +50,7 @@ Lý thuyết điều khiển cổ điển mô tả hệ tuyến tính bất bi�
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** —
-* **Khái niệm hẹp hơn (Narrower):** [[Điều khiển phản hồi]], [[Hàm truyền]], [[Biến đổi Laplace]], [[Tiêu chuẩn ổn định Nyquist]], [[Smith predictor]]
+* **Khái niệm hẹp hơn (Narrower):** [[Điều khiển phản hồi]], [[Hàm truyền]], [[Biến đổi Laplace]], [[Tiêu chuẩn ổn định Nyquist]], [[Smith predictor]], [[Bộ điều khiển trạng thái (state-space)]], [[Dead time]]
 * **Khái niệm liên quan (Related):** [[Hệ thống hình thức]]
 
 ## Ghi nguồn

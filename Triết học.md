@@ -18,10 +18,11 @@ skos:narrower:
   - "[[Bản thể học]]"
   - "[[Nhận thức luận]]"
   - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+  - "[[Luân lý học]]"
 skos:related:
   - "[[Logic toán học]]"
 dateCreated: "2026-12-09T14:00:01+07:00"
-dateModified: "2026-12-17T17:38:00+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - philosophy
@@ -37,7 +38,7 @@ Triết học là hoạt động lập luận có hệ thống nhằm làm rõ n
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** (gốc của hệ thống Philosophy)
-* **Khái niệm hẹp hơn (Narrower):** [[Bản thể học]], [[Nhận thức luận]], [[Dòng chảy lịch sử nghệ thuật thế giới]]
+* **Khái niệm hẹp hơn (Narrower):** [[Bản thể học]], [[Nhận thức luận]], [[Dòng chảy lịch sử nghệ thuật thế giới]], [[Luân lý học]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Logic toán học]]
 
 ## Các tài liệu nhắc đến khái niệm này

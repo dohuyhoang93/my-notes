@@ -15,12 +15,13 @@ skos:definition: "Nhánh triết học nghiên cứu bản chất, nguồn gốc
 skos:inScheme: "Philosophy"
 skos:broader:
   - "[[Triết học]]"
-skos:narrower: []
+skos:narrower:
+  - "[[Epistemic trust]]"
 skos:related:
   - "[[Rủi ro ảo giác AI]]"
   - "[[Bản thể học]]"
 dateCreated: "2026-12-09T14:00:06+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - philosophy
@@ -40,7 +41,7 @@ Trong vault này, nhận thức luận là lăng kính để đánh giá **chấ
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** [[Triết học]]
-* **Khái niệm hẹp hơn (Narrower):**
+* **Khái niệm hẹp hơn (Narrower):** [[Epistemic trust]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Rủi ro ảo giác AI]], [[Bản thể học]]
 
 ## Các tài liệu nhắc đến khái niệm này

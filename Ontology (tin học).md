@@ -17,6 +17,7 @@ skos:inScheme: "Ontology"
 skos:broader: []
 skos:narrower:
   - "[[Đồ thị tri thức]]"
+  - "[[TBox và ABox]]"
 skos:related:
   - "[[Bản thể học]]"
   - "[[RDF]]"
@@ -27,7 +28,7 @@ skos:related:
   - "[[Neurosymbolic-AI]]"
   - "[[GraphRAG]]"
 dateCreated: "2026-12-15T16:00:01+07:00"
-dateModified: "2026-12-15T16:00:01+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - ontology
@@ -107,7 +108,7 @@ LLM sinh ra hành động dưới dạng văn bản hoặc JSON — không có g
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** (không có — đây là **top concept** của lĩnh vực `Ontology`)
-* **Khái niệm hẹp hơn (Narrower):** [[Đồ thị tri thức]]
+* **Khái niệm hẹp hơn (Narrower):** [[Đồ thị tri thức]], [[TBox và ABox]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Bản thể học]], [[RDF]], [[RDFS]], [[OWL]], [[SHACL]], [[AI-Agent]], [[Neurosymbolic-AI]], [[GraphRAG]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -10,14 +10,24 @@ about:
   - "Triết học"
   - "Bản thể học"
   - "Nhận thức luận"
+  - "Luân lý học"
+  - "Tư duy phản biện Paul-Elder"
+  - "Giới hạn nhận thức"
+  - "Nhất quán và đầy đủ"
+  - "Epistemic trust"
   - "Định lý bất toàn - Godel"
 hasPart:
   - "[[Triết học]]"
   - "[[Bản thể học]]"
   - "[[Nhận thức luận]]"
+  - "[[Luân lý học]]"
+  - "[[Tư duy phản biện Paul-Elder]]"
+  - "[[Giới hạn nhận thức]]"
+  - "[[Nhất quán và đầy đủ]]"
+  - "[[Epistemic trust]]"
   - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
 dateCreated: "2026-12-15T14:05:52+07:00"
-dateModified: "2026-12-15T16:00:13+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -49,6 +59,11 @@ creativeWorkStatus: "growing"
 | [[Triết học]] | Những giả định nào các ngành khác mặc nhiên chấp nhận? | growing |
 | [[Bản thể học]] | Cái gì tồn tại, và tồn tại như thế nào? → vì sao phải chọn phạm trù trước khi mô hình hoá | evergreen |
 | [[Nhận thức luận]] | Ta biết được gì, và dựa vào đâu để tin? → vì sao ảo giác AI nguy hiểm | growing |
+| [[Luân lý học]] | Ta nên làm gì? Trách nhiệm, thiên lệch, quyền riêng tư trong hệ thống AI | growing |
+| [[Epistemic trust]] | Vì sao và khi nào ta có căn cứ để tin một nguồn tri thức | growing |
+| [[Tư duy phản biện Paul-Elder]] | Khung phân tích lập luận: yếu tố tư duy, chuẩn trí tuệ, phẩm chất trí tuệ | growing |
+| [[Giới hạn nhận thức]] | Duy lý có giới hạn: năng lực, thông tin và thời gian hữu hạn | growing |
+| [[Nhất quán và đầy đủ]] | Hai tính chất nền của hệ hình thức; giới hạn Gödel | growing |
 
 ## 2. Ứng dụng (Lớp 2)
 
@@ -65,8 +80,8 @@ creativeWorkStatus: "growing"
 
 ## 4. Khoảng trống cần lấp
 
-- [ ] Thiếu khái niệm Lớp 1: **Luân lý học (ethics)**, **Tư duy phản biện Paul-Elder**, **Giới hạn nhận thức (bounded rationality)**, **Nhất quán và đầy đủ (consistency & completeness)** — tất cả đã được dùng trong note Lớp 2 nhưng chưa có note nền.
-- [ ] Chưa có note về **tin cậy nhận thức (epistemic trust)** trong hệ thống AI — cầu nối trực tiếp giữa Nhận thức luận và [[Rủi ro ảo giác AI]].
+- [x] Đã có khái niệm Lớp 1: [[Luân lý học]], [[Tư duy phản biện Paul-Elder]], [[Giới hạn nhận thức]], [[Nhất quán và đầy đủ]] — 2026-12-17.
+- [x] Đã có note về tin cậy nhận thức: [[Epistemic trust]] — cầu nối giữa [[Nhận thức luận]] và [[Rủi ro ảo giác AI]] — 2026-12-17.
 - [x] `skos:inScheme` **Ontology** đã có note gốc: tách [[Ontology (tin học)]] khỏi [[Bản thể học]] ngày 2026-12-15 (top concept của lĩnh vực `Ontology`, `broader: []`, `narrower: [[Đồ thị tri thức]]`). Bản thể học giữ `Philosophy`, bỏ `narrower`, chuyển sang `related` với note kỹ thuật.
 - [ ] Chưa có note tác giả (`schema:Person`) cho các triết gia/nguồn được trích — hiện chỉ truy vết qua `source`.
 - [ ] Cặp note Brandon Sanderson: bản ngắn đã `archived`, nhưng chưa có dòng ghi trong MOC này giải thích khác biệt — nên thêm khi viết lại bản canonical.

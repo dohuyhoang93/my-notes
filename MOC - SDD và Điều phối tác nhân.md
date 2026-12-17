@@ -11,16 +11,23 @@ about:
   - "Quy trình phát triển phần mềm"
   - "Điều phối đa tác nhân"
   - "Human-in-the-loop"
+  - "Independent Review"
+  - "Gate và Approval"
+  - "Implementation Manifest"
 hasPart:
   - "[[Spec-Driven Development Guide v3]]"
   - "[[Spec-Driven Development Guide v2]]"
   - "[[Spec-Driven Development RFC]]"
   - "[[Spec-Driven Development]]"
   - "[[Spec-Driven-Development]]"
+  - "[[Human-in-the-loop]]"
+  - "[[Independent Review]]"
+  - "[[Gate và Approval]]"
+  - "[[Implementation Manifest]]"
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
   - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
 dateCreated: "2026-12-09T14:02:02+07:00"
-dateModified: "2026-12-15T14:10:00+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -53,6 +60,16 @@ creativeWorkStatus: "evergreen"
 > [!note] Khái niệm và tài liệu
 > [[Spec-Driven-Development]] là **khái niệm chung** (định nghĩa phương pháp, `evergreen`); [[Spec-Driven Development]] là **bản ghi gốc v1** đã `archived`. Hai tên chỉ khác dấu gạch nối — đây là di sản chuyển đổi, không phải hai phương pháp khác nhau.
 
+### 1b. Khái niệm phương pháp (Lớp 1)
+
+| Khái niệm | Vai trò trong quy trình | Trạng thái |
+|---|---|---|
+| [[Spec-Driven-Development]] | Định nghĩa chung của phương pháp: spec là nguồn sự thật | evergreen |
+| [[Independent Review]] | Người/agent không tạo ra sản phẩm kiểm tra nó theo tiêu chí đã định | growing |
+| [[Gate và Approval]] | Cổng chất lượng: chỉ đi tiếp khi đạt tiêu chí và được phê duyệt | growing |
+| [[Implementation Manifest]] | Bản kê kiểm chứng: tệp đổi, test chạy, bằng chứng kèm theo | growing |
+| [[Human-in-the-loop]] | Con người trong vòng quyết định — điểm chặn trước hành động không thể hoàn tác | growing |
+
 ## 2. Điều phối đa tác nhân
 * [[Sử dụng LangGraph để điều phối các tác nhân]] — báo cáo đánh giá LangGraph cho kiến trúc **7 reviewer (OpenCode CLI) + 1 user-gate scribe (CommandCode CLI) + 8 executor (Antigravity CLI)**. Kết luận: phù hợp cao nhờ state machine, vòng revise, fan-out, interrupt/checkpoint, resume sau lỗi.
 * [[Triển khai guardrail ontology cho agent - từ slide tới code]] — lớp kiểm tra tất định (cú pháp → trạng thái → ngữ nghĩa) để biến "review độc lập" từ quy ước thành cổng máy chặn được.
@@ -72,7 +89,7 @@ creativeWorkStatus: "evergreen"
 5. **Liên hệ với tư duy hệ thống:** [[12 điểm đòn bẩy của Donella Meadows]] (cấp 5–6: quy tắc và luồng thông tin) — SDD thực chất là can thiệp vào cấu trúc thông tin của tổ chức.
 
 ## 5. Khoảng trống cần lấp
-- [ ] Chưa có khái niệm Lớp 1 riêng cho **Independent Review**, **Human-in-the-loop**, **Gate/Approval**, **Implementation Manifest**.
+- [x] Đã có khái niệm Lớp 1: [[Independent Review]], [[Gate và Approval]], [[Implementation Manifest]], [[Human-in-the-loop]] — 2026-12-17.
 - [ ] [[Spec-Driven Development Guide v3]] dài ~103 KB — nên tách thành các note con (mỗi phần một note) và biến v3 thành MOC kỹ thuật; khi đó `hasPart` mới phản ánh đúng cấu trúc.
 - [ ] Chưa có note ghi lại **kết quả áp dụng thực tế** v3 (incident, bài học) — hiện chỉ có đề xuất, chưa có bằng chứng vận hành.
 - [ ] Chưa nối **review độc lập** của SDD với **guardrail tự động** của agent loop — hiện là hai quy ước song song, chưa thành một cổng thống nhất.

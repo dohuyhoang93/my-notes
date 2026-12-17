@@ -21,11 +21,12 @@ skos:narrower:
   - "[[Gain scheduling]]"
   - "[[Điều khiển tầng (cascade control)]]"
   - "[[Phương pháp Ziegler–Nichols]]"
+  - "[[Anti-windup]]"
 skos:related:
   - "[[PLC]]"
   - "[[DCS]]"
 dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - feedback
@@ -51,7 +52,7 @@ creativeWorkStatus: "seed"
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** [[Lý thuyết điều khiển cổ điển]]
-* **Khái niệm hẹp hơn (Narrower):** [[Integral windup]], [[Feed forward]], [[Gain scheduling]], [[Điều khiển tầng (cascade control)]], [[Phương pháp Ziegler–Nichols]]
+* **Khái niệm hẹp hơn (Narrower):** [[Integral windup]], [[Feed forward]], [[Gain scheduling]], [[Điều khiển tầng (cascade control)]], [[Phương pháp Ziegler–Nichols]], [[Anti-windup]]
 * **Khái niệm liên quan (Related):** [[PLC]], [[DCS]]
 
 ## Ghi nguồn

@@ -10,6 +10,15 @@ about:
   - "Tư duy hệ thống"
   - "Động lực học hệ thống"
   - "Mô hình tảng băng (Iceberg Model)"
+  - "Vòng phản hồi"
+  - "Tồn lượng và dòng"
+  - "Độ trễ"
+  - "Archetype hệ thống"
+  - "Mô thức tư duy"
+  - "Complex Systems"
+  - "PKM"
+  - "Zettelkasten"
+  - "Bộ não thứ hai"
   - "12 điểm đòn bẩy của Donella Meadows"
   - "Nhào lộn với hệ thống - Dancing With Systems"
   - "Cách ghi chú bằng Obsidian"
@@ -17,12 +26,21 @@ hasPart:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
   - "[[Mô hình tảng băng (Iceberg Model)]]"
+  - "[[Vòng phản hồi]]"
+  - "[[Tồn lượng và dòng]]"
+  - "[[Độ trễ]]"
+  - "[[Archetype hệ thống]]"
+  - "[[Mô thức tư duy]]"
+  - "[[Complex Systems]]"
+  - "[[PKM]]"
+  - "[[Zettelkasten]]"
+  - "[[Bộ não thứ hai]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
   - "[[Cách ghi chú bằng Obsidian]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-17T17:36:00+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -49,8 +67,22 @@ creativeWorkStatus: "growing"
 | Khái niệm | Vai trò | Trạng thái |
 |---|---|---|
 | [[Tư duy hệ thống]] | Cách nhìn: hệ quả đến từ cấu trúc, không từ ý chí cá nhân | growing |
+| [[Mô thức tư duy]] | Tầng sâu nhất của tảng băng: giả định và cách nhìn chi phối hành vi | growing |
+| [[Complex Systems]] | Hệ phi tuyến, thích nghi, có emergence — không dự đoán được dài hạn | growing |
 | [[Động lực học hệ thống]] | Công cụ: vòng phản hồi, tồn lượng và dòng, độ trễ | growing |
+| [[Vòng phản hồi]] | Vòng tăng cường khuếch đại, vòng cân bằng kìm hãm | growing |
+| [[Tồn lượng và dòng]] | Tích luỹ (stock) và tốc độ thay đổi (flow) — quán tính của hệ | growing |
+| [[Độ trễ]] | Trễ giữa hành động và kết quả → dao động nếu phản ứng quá mức | growing |
+| [[Archetype hệ thống]] | Mẫu cấu trúc lặp lại: limits to growth, shifting the burden... | seed |
 | [[Mô hình tảng băng (Iceberg Model)]] | Khung chẩn đoán bốn tầng: sự kiện → khuôn mẫu → cấu trúc → mô thức tư duy; dùng ảnh `_support/ASC-Iceberg-Model.png` | growing |
+
+### 1b. Quản lý tri thức cá nhân và ghi chú (Lớp 1)
+
+| Khái niệm | Vai trò | Trạng thái |
+|---|---|---|
+| [[PKM]] | Quản lý tri thức cá nhân: capture → organize → distill → express | growing |
+| [[Zettelkasten]] | Ghi chú nguyên tử, định danh và liên kết — mạng thay vì thư mục | growing |
+| [[Bộ não thứ hai]] | Hệ thống lưu trữ bên ngoài; tổ chức PARA theo hành động | growing |
 
 ## 2. Tài liệu (Lớp 2) và công cụ
 
@@ -72,8 +104,8 @@ creativeWorkStatus: "growing"
 
 ## 4. Khoảng trống cần lấp
 
-- [ ] Thiếu khái niệm Lớp 1: **Vòng phản hồi (feedback loop)**, **Tồn lượng và dòng (stock and flow)**, **Độ trễ (delay)**, **Archetype hệ thống** (limits to growth, shifting the burden…).
-- [ ] Thiếu khái niệm **Quản lý tri thức cá nhân (PKM)**, **Zettelkasten**, **Bộ não thứ hai** — hiện chỉ có note Lớp 2 về Obsidian, không có nền khái niệm để so sánh phương pháp.
+- [x] Đã có khái niệm Lớp 1: [[Vòng phản hồi]], [[Tồn lượng và dòng]], [[Độ trễ]], [[Archetype hệ thống]], [[Mô thức tư duy]], [[Complex Systems]] — 2026-12-17.
+- [x] Đã có khái niệm [[PKM]], [[Zettelkasten]], [[Bộ não thứ hai]] — nền khái niệm để so sánh các phương pháp ghi chú — 2026-12-17.
 - [ ] [[Cách ghi chú bằng Obsidian]] là note legacy: `about`/`mentions` trống, `keywords` trống, `description` là list thay vì chuỗi — cần chuẩn hoá khi có thời gian.
 - [ ] Chưa có note về **phản hồi trong tổ chức** (quy trình, KPI sinh hành vi sai) dù vault có nhiều ghi chú vận hành.
 - [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.

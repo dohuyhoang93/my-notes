@@ -12,6 +12,14 @@ about:
   - "PID_controller"
   - "PLC"
   - "DCS"
+  - "SCADA và HMI"
+  - "OPC UA"
+  - "Biến tần (VFD)"
+  - "Cảm biến – cơ cấu chấp hành"
+  - "Dead time"
+  - "Anti-windup"
+  - "Bộ điều khiển trạng thái (state-space)"
+  - "An toàn máy (interlock, emergency stop)"
 hasPart:
   - "[[Lý thuyết điều khiển cổ điển]]"
   - "[[Điều khiển phản hồi]]"
@@ -19,16 +27,24 @@ hasPart:
   - "[[Biến đổi Laplace]]"
   - "[[Tiêu chuẩn ổn định Nyquist]]"
   - "[[Smith predictor]]"
+  - "[[Dead time]]"
   - "[[Integral windup]]"
+  - "[[Anti-windup]]"
+  - "[[Bộ điều khiển trạng thái (state-space)]]"
   - "[[Feed forward]]"
   - "[[Gain scheduling]]"
   - "[[Điều khiển tầng (cascade control)]]"
   - "[[Phương pháp Ziegler–Nichols]]"
   - "[[PLC]]"
   - "[[DCS]]"
+  - "[[SCADA và HMI]]"
+  - "[[OPC UA]]"
+  - "[[Biến tần (VFD)]]"
+  - "[[Cảm biến – cơ cấu chấp hành]]"
+  - "[[An toàn máy (interlock, emergency stop)]]"
   - "[[PID_controller]]"
 dateCreated: "2026-12-15T14:05:50+07:00"
-dateModified: "2026-12-15T14:05:50+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -56,6 +72,8 @@ creativeWorkStatus: "growing"
 | [[Hàm truyền]] | Tỉ số Laplace của đầu ra/đầu vào — đối tượng để thiết kế bộ điều khiển | seed |
 | [[Biến đổi Laplace]] | Công cụ biến phương trình vi phân thành đại số | seed |
 | [[Tiêu chuẩn ổn định Nyquist]] | Đếm vòng bao điểm −1 trên biểu đồ Nyquist để biết vòng kín có ổn định | seed |
+| [[Dead time]] | Trễ vận chuyển thuần e^{-sT}: không làm mềm mà dịch toàn bộ đáp ứng | growing |
+| [[Bộ điều khiển trạng thái (state-space)]] | Mô hình x' = Ax + Bu, phản hồi trạng thái, LQR, observer | growing |
 
 ## 2. Vòng điều khiển và các biến thể
 
@@ -65,6 +83,7 @@ creativeWorkStatus: "growing"
 | [[PID_controller]] | Ba thành phần P/I/D ghép lại: khi nào dùng, khi nào bỏ | growing |
 | [[Phương pháp Ziegler–Nichols]] | Chỉnh Kp, Ki, Kd bằng thực nghiệm | seed |
 | [[Integral windup]] | Vì sao tích phân "no" khi bộ chấp hành bão hoà, và cách chống | seed |
+| [[Anti-windup]] | Ba cách chống tích luỹ: conditional, clamping, back-calculation | growing |
 | [[Feed forward]] | Sửa trước khi sai lệch xảy ra, dựa trên nhiễu đo được | seed |
 | [[Gain scheduling]] | Đổi bộ tham số theo vùng làm việc khi hệ phi tuyến | seed |
 | [[Điều khiển tầng (cascade control)]] | Vòng trong nhanh + vòng ngoài chậm cho hệ có nhiễu phụ | seed |
@@ -76,6 +95,11 @@ creativeWorkStatus: "growing"
 |---|---|---|
 | [[PLC]] | Bộ điều khiển logic khả trình — nơi vòng PID thực sự chạy trong nhà máy | seed |
 | [[DCS]] | Hệ điều khiển phân tán cho dây chuyền liên tục, nhiều vòng | seed |
+| [[SCADA và HMI]] | Giám sát thu thập dữ liệu từ xa và giao diện người–máy | growing |
+| [[OPC UA]] | Chuẩn giao tiếp công nghiệp có mô hình thông tin và bảo mật | growing |
+| [[Cảm biến – cơ cấu chấp hành]] | Cặp phần tử hiện trường: đo biến quá trình và tác động lên quá trình | seed |
+| [[Biến tần (VFD)]] | Điều khiển tốc độ động cơ AC bằng tần số/điện áp; tiết kiệm năng lượng | seed |
+| [[An toàn máy (interlock, emergency stop)]] | Khoá liên động và dừng khẩn cấp theo ISO 13849 / IEC 62061 | growing |
 
 ## 4. Cấu trúc SKOS
 
@@ -83,6 +107,7 @@ creativeWorkStatus: "growing"
 Lý thuyết điều khiển cổ điển
 ├── Điều khiển phản hồi
 │   ├── Integral windup
+│   ├── Anti-windup
 │   ├── Feed forward
 │   ├── Gain scheduling
 │   ├── Điều khiển tầng (cascade control)
@@ -90,8 +115,12 @@ Lý thuyết điều khiển cổ điển
 ├── Hàm truyền
 ├── Biến đổi Laplace
 ├── Tiêu chuẩn ổn định Nyquist
+├── Dead time
+├── Bộ điều khiển trạng thái (state-space)
 └── Smith predictor
 Điều khiển phản hồi ⇢ PLC, DCS        (related)
+Cảm biến – cơ cấu chấp hành ⇢ Biến tần (VFD)
+SCADA và HMI ⇢ OPC UA
 ```
 
 ## 5. Đường đọc gợi ý
@@ -106,9 +135,9 @@ Lý thuyết điều khiển cổ điển
 ## 6. Khoảng trống cần lấp
 
 - [ ] **Toàn bộ 13 khái niệm đang `seed`**, nhiều note là stub có callout "tạo để neo liên kết". Cần nâng [[Lý thuyết điều khiển cổ điển]], [[Điều khiển phản hồi]] lên `growing` trước.
-- [ ] Thiếu khái niệm Lớp 1: **SCADA/HMI**, **OPC UA**, **Biến tần (VFD)**, **Cảm biến – cơ cấu chấp hành**, **Dead time**, **Anti-windup**, **Bộ điều khiển trạng thái (state-space)**.
+- [x] Đã có khái niệm Lớp 1: [[SCADA và HMI]], [[OPC UA]], [[Biến tần (VFD)]], [[Cảm biến – cơ cấu chấp hành]], [[Dead time]], [[Anti-windup]], [[Bộ điều khiển trạng thái (state-space)]] — 2026-12-17.
 - [ ] Chưa có note Lớp 2 ghi lại **một vòng chỉnh định thật** (số liệu, ảnh hưởng, bài học) — hiện chỉ có lý thuyết.
-- [ ] Chưa nối điều khiển học với **an toàn máy** (interlock, emergency stop) — cùng khoảng trống đã ghi ở [[MOC - Tự động hóa và Lean]].
+- [x] Đã nối điều khiển học với an toàn máy: [[An toàn máy (interlock, emergency stop)]] — 2026-12-17.
 - [ ] Chưa có ví dụ mô phỏng (Python/`control` library) để so sánh P, PI, PID trên cùng một đối tượng.
 
 ## Ghi nguồn tham khảo

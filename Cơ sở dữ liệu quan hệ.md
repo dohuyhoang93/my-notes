@@ -15,11 +15,17 @@ skos:altLabel:
 skos:definition: "Hệ quản trị dữ liệu tổ chức thông tin thành các quan hệ (bảng) gồm bộ và thuộc tính, truy vấn khai báo bằng SQL dựa trên mô hình quan hệ của E. F. Codd; tách biểu diễn logic khỏi lưu trữ vật lý và bảo đảm toàn vẹn bằng ràng buộc cùng giao dịch ACID."
 skos:inScheme: "Computer Science"
 skos:broader: []
-skos:narrower: []
+skos:narrower:
+  - "[[ACID]]"
+  - "[[Chỉ mục (index, B-tree)]]"
+  - "[[Giao dịch phân tán]]"
+  - "[[Mô hình nhất quán]]"
+  - "[[One size fits all]]"
+  - "[[Query optimizer]]"
 skos:related:
   - "[[Đồng thuận phân tán]]"
 dateCreated: "2026-12-17T17:20:01+07:00"
-dateModified: "2026-12-17T17:20:01+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs
@@ -69,7 +75,7 @@ Trong bài *One Size Fits All* (2005), Stonebraker cùng cộng sự lập luậ
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** — (top concept của lĩnh vực `Computer Science`)
-* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm hẹp hơn (Narrower):** [[ACID]], [[Chỉ mục (index, B-tree)]], [[Giao dịch phân tán]], [[Mô hình nhất quán]], [[One size fits all]], [[Query optimizer]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Đồng thuận phân tán]]
 
 ## Liên kết trong vault

@@ -18,11 +18,14 @@ skos:narrower:
   - "[[Hệ tiên đề hình thức]]"
   - "[[Định lý bất toàn - Godel]]"
   - "[[Giả định thế giới đóng]]"
+  - "[[Chứng minh phân cấp]]"
+  - "[[Lý thuyết kiểu (type theory)]]"
+  - "[[Nhất quán và đầy đủ]]"
 skos:related:
   - "[[Triết học]]"
   - "[[Hệ thống hình thức]]"
 dateCreated: "2026-12-09T14:00:02+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - math
@@ -40,7 +43,7 @@ Logic toán học biến "suy luận đúng" thành đối tượng nghiên cứ
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** (gốc của hệ thống Mathematics)
-* **Khái niệm hẹp hơn (Narrower):** [[Hệ tiên đề hình thức]], [[Định lý bất toàn - Godel]]
+* **Khái niệm hẹp hơn (Narrower):** [[Hệ tiên đề hình thức]], [[Định lý bất toàn - Godel]], [[Giả định thế giới đóng]], [[Chứng minh phân cấp]], [[Lý thuyết kiểu (type theory)]], [[Nhất quán và đầy đủ]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Triết học]], [[Hệ thống hình thức]]
 
 ## Các tài liệu nhắc đến khái niệm này

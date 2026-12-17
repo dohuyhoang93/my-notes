@@ -18,12 +18,14 @@ skos:broader:
   - "[[Hệ thống hình thức]]"
 skos:narrower:
   - "[[Đồng thuận phân tán]]"
+  - "[[Event Sourcing]]"
+  - "[[Replicated state machine]]"
 skos:related:
   - "[[AI-Agent]]"
   - "[[Logic toán học]]"
   - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
 dateCreated: "2026-12-09T16:05:00+07:00"
-dateModified: "2026-12-17T17:39:00+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - fsm
@@ -56,7 +58,7 @@ Với agent, FSM là cách **hợp pháp hóa hành động theo thứ tự**: k
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** [[Hệ thống hình thức]]
-* **Khái niệm hẹp hơn (Narrower):** [[Đồng thuận phân tán]]
+* **Khái niệm hẹp hơn (Narrower):** [[Đồng thuận phân tán]], [[Event Sourcing]], [[Replicated state machine]]
 * **Khái niệm liên quan ngang hàng (Related):** [[AI-Agent]], [[Logic toán học]], [[Sử dụng LangGraph để điều phối các tác nhân]]
 
 ## Nội dung chính

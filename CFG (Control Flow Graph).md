@@ -14,7 +14,8 @@ skos:altLabel:
   - "CFG"
 skos:definition: "Đồ thị có hướng biểu diễn mọi đường thi hành có thể của một chương trình: nút là basic block (đoạn lệnh tuần tự không rẽ nhánh), cạnh là bước chuyển điều khiển; là đầu vào chuẩn của phân tích tĩnh, tối ưu hoá biên dịch và kiểm tra an toàn bộ nhớ."
 skos:inScheme: "Computer Science"
-skos:broader: []
+skos:broader:
+  - "[[Lý thuyết đồ thị]]"
 skos:narrower: []
 skos:related:
   - "[[Polonius của Rust Borrow checker]]"
@@ -22,7 +23,7 @@ skos:related:
   - "[[Máy trạng thái hữu hạn]]"
   - "[[Lý thuyết phạm trù]]"
 dateCreated: "2026-12-15T11:37:43+07:00"
-dateModified: "2026-12-15T11:37:43+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs
@@ -53,7 +54,7 @@ CFG là đồ thị có hướng G = (B, E, entry, exit): nút thuộc B là **b
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
-* **Khái niệm rộng hơn (Broader):** (chưa có — vault thiếu note "Lý thuyết đồ thị"; đã ghi vào khoảng trống của MOC)
+* **Khái niệm rộng hơn (Broader):** [[Lý thuyết đồ thị]] — chương trình là một đường đi qua đồ thị các khối lệnh.
 * **Khái niệm hẹp hơn (Narrower):** (chưa tách: dominator tree, SSA form, call graph)
 * **Khái niệm liên quan ngang hàng (Related):** [[Polonius của Rust Borrow checker]], [[Datalog]], [[Máy trạng thái hữu hạn]], [[Lý thuyết phạm trù]]
 

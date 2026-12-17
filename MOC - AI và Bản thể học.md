@@ -21,6 +21,16 @@ about:
   - "Datalog"
   - "Prompt Engineering"
   - "GraphRAG"
+  - "Transformer"
+  - "Embedding"
+  - "RAG"
+  - "Tìm kiếm vector"
+  - "AI Hallucination"
+  - "TBox và ABox"
+  - "Event Sourcing"
+  - "Human-in-the-loop"
+  - "Vòng lặp Perceive–Decide–Act"
+  - "MCP (Model Context Protocol)"
 hasPart:
   - "[[Trí tuệ nhân tạo]]"
   - "[[Mô hình ngôn ngữ lớn]]"
@@ -47,8 +57,18 @@ hasPart:
   - "[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]"
   - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
   - "[[spec_skos_schema_pipeline]]"
+  - "[[Transformer]]"
+  - "[[Embedding]]"
+  - "[[RAG]]"
+  - "[[Tìm kiếm vector]]"
+  - "[[AI Hallucination]]"
+  - "[[TBox và ABox]]"
+  - "[[Event Sourcing]]"
+  - "[[Human-in-the-loop]]"
+  - "[[Vòng lặp Perceive–Decide–Act]]"
+  - "[[MCP (Model Context Protocol)]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-15T16:00:12+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -76,13 +96,22 @@ creativeWorkStatus: "evergreen"
 |---|---|---|
 | [[Trí tuệ nhân tạo]] | Gốc: tác tử thông minh, nhận thức môi trường và hành động | evergreen |
 | [[Mô hình ngôn ngữ lớn]] | Con của AI: Transformer, dự đoán token, suy luận ngữ cảnh | evergreen |
+| [[Transformer]] | Kiến trúc self-attention xử lý song song chuỗi — nền của LLM hiện đại | growing |
+| [[Embedding]] | Biểu diễn vector của từ/câu/ảnh; đầu vào của tìm kiếm ngữ nghĩa | growing |
+| [[RAG]] | Truy hồi bằng chứng rồi đưa vào ngữ cảnh để giảm ảo giác | growing |
+| [[Tìm kiếm vector]] | Truy hồi gần nhất bằng ANN (HNSW, IVF) trên không gian vector | growing |
 | [[Rủi ro ảo giác AI]] | Mặt trái của LLM: thông tin bịa nhưng tự tin cao | seed |
+| [[AI Hallucination]] | Tên tiếng Anh của hiện tượng ảo giác; nguyên nhân và cách giảm thiểu | growing |
 | [[Bản thể học]] | Gốc triết học: cái gì tồn tại → buộc phải chọn phạm trù trước khi mô hình hoá | evergreen |
 | [[Ontology (tin học)]] | Đặc tả hình thức máy đọc được (lớp, thuộc tính, ràng buộc) — artifact để agent kiểm tra | growing |
+| [[TBox và ABox]] | Tách tri thức khái niệm (TBox) khỏi khẳng định cá thể (ABox) | growing |
 | [[Đồ thị tri thức]] | Con của ontology tin học: nút–cạnh để suy luận | evergreen |
 | [[Nhận thức luận]] | Lăng kính đánh giá bằng chứng, giải thích vì sao ảo giác nguy hiểm | growing |
 | [[Sinh học thần kinh]] | Nguồn cảm hứng của mạng nơ-ron (không phải mô phỏng) | growing |
 | [[AI-Agent]] | Tác nhân tự trị: vòng lặp Perceive–Decide–Act | growing |
+| [[Vòng lặp Perceive–Decide–Act]] | Chu trình perceive → decide → act, cần điều kiện dừng và bộ nhớ | growing |
+| [[Human-in-the-loop]] | Điểm phê duyệt/can thiệp của con người trong vòng quyết định | growing |
+| [[MCP (Model Context Protocol)]] | Chuẩn kết nối agent với công cụ, dữ liệu và tài nguyên | growing |
 | [[Neurosymbolic-AI]] | Hợp nhất động cơ xác suất với hàng rào biểu tượng | growing |
 | [[Prompt-Engineering]] | Thiết kế chỉ dẫn, quản lý ngữ cảnh và token cho LLM | growing |
 | [[GraphRAG]] | Truy xuất theo đồ thị + suy luận nhiều bước, thay cho chỉ mục vector thuần | growing |
@@ -98,6 +127,7 @@ creativeWorkStatus: "evergreen"
 | [[Datalog]] | Suy diễn sự kiện mới bằng luật Horn, luôn dừng, giải thích được | growing |
 | [[Giả định thế giới đóng]] | Nền lý thuyết: "không khai báo = sai" | growing |
 | [[Máy trạng thái hữu hạn]] | Kiểm tra thứ tự hành động theo trạng thái | growing |
+| [[Event Sourcing]] | Lưu chuỗi sự kiện bất biến, dựng lại trạng thái bằng replay | growing |
 
 ## 2. Tài liệu trụ cột (Lớp 2)
 | Tài liệu | Nội dung cốt lõi | Trạng thái |
@@ -130,7 +160,8 @@ creativeWorkStatus: "evergreen"
 8. **Chuẩn hóa ghi chú:** [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
 
 ## 5. Khoảng trống cần lấp
-- [ ] Chưa có khái niệm Lớp 1 riêng cho **TBox/ABox**, **Event Sourcing**, **Human-in-the-loop**, **Vòng lặp Perceive–Decide–Act** (hiện chỉ giải thích trong note Lớp 2).
+- [x] Đã có khái niệm Lớp 1 cho **TBox/ABox** ([[TBox và ABox]]), **Event Sourcing** ([[Event Sourcing]]), **Human-in-the-loop** ([[Human-in-the-loop]]) và **Vòng lặp Perceive–Decide–Act** ([[Vòng lặp Perceive–Decide–Act]]) — 2026-12-17.
+- [x] Đã bổ sung Lớp 1 cho chuỗi RAG: [[Transformer]], [[Embedding]], [[RAG]], [[Tìm kiếm vector]], [[AI Hallucination]], [[MCP (Model Context Protocol)]] — 2026-12-17.
 - [ ] 8 note trong `_source/` chưa được "chưng cất" thành topic note — hiện chỉ là bản gốc, chưa có tri thức ứng dụng.
 - [ ] `Rủi ro ảo giác AI` vẫn `seed` dù được trích dẫn nhiều — cần nâng lên `growing`.
 - [ ] Chưa có note benchmark so sánh **OWL reasoner vs SHACL validator** (độ trễ, độ phủ, tool support) để chọn cho production.

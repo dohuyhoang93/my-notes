@@ -15,12 +15,16 @@ skos:definition: "Phương pháp luận mô hình hóa (Jay Forrester, MIT) bi�
 skos:inScheme: "Data Analytics & Thinking Tools"
 skos:broader:
   - "[[Tư duy hệ thống]]"
-skos:narrower: []
+skos:narrower:
+  - "[[Archetype hệ thống]]"
+  - "[[Tồn lượng và dòng]]"
+  - "[[Vòng phản hồi]]"
+  - "[[Độ trễ]]"
 skos:related:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
 dateCreated: "2026-12-09T14:00:09+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools
@@ -46,7 +50,7 @@ Khác biệt mấu chốt: mô hình động lực học trả lời được c�
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** [[Tư duy hệ thống]]
-* **Khái niệm hẹp hơn (Narrower):**
+* **Khái niệm hẹp hơn (Narrower):** [[Archetype hệ thống]], [[Tồn lượng và dòng]], [[Vòng phản hồi]], [[Độ trễ]]
 * **Khái niệm liên quan ngang hàng (Related):** [[12 điểm đòn bẩy của Donella Meadows]], [[Tư duy hệ thống và Động lực học hệ thống]]
 
 ## Các tài liệu nhắc đến khái niệm này

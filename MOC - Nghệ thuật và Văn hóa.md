@@ -12,6 +12,7 @@ about:
   - "Âm nhạc"
   - "Hội họa"
   - "Kiến trúc"
+  - "Worldbuilding"
 hasPart:
   - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
   - "[[Nghệ thuật tiền sử và Cổ đại]]"
@@ -24,8 +25,9 @@ hasPart:
   - "[[Hiện đại]]"
   - "[[Đương đại]]"
   - "[[Thiết kế công nghiệp]]"
+  - "[[Worldbuilding]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T19:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -59,6 +61,7 @@ creativeWorkStatus: "growing"
 | [[Ấn tượng và Hậu ấn tượng]] | 1860 – 1900 | seed |
 | [[Hiện đại]] | 1900 – 1945 | seed |
 | [[Đương đại]] | 1945 – nay | seed |
+| [[Worldbuilding]] | Xây dựng thế giới hư cấu nhất quán (địa lý, lịch sử, quy tắc) — giao điểm tự sự và hệ tiên đề | growing |
 
 ## 2. Đường đọc gợi ý
 

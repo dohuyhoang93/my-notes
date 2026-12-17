@@ -16,11 +16,13 @@ skos:definition: "Bài toán buộc nhiều tiến trình trong một hệ phân
 skos:inScheme: "Computer Science"
 skos:broader:
   - "[[Máy trạng thái hữu hạn]]"
-skos:narrower: []
+skos:narrower:
+  - "[[Paxos]]"
+  - "[[Raft]]"
 skos:related:
   - "[[Cơ sở dữ liệu quan hệ]]"
 dateCreated: "2026-12-17T17:20:02+07:00"
-dateModified: "2026-12-17T17:20:02+07:00"
+dateModified: "2026-12-17T19:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs
@@ -80,7 +82,7 @@ Các thuật toán đồng thuận hiện thực hóa ý tưởng **replicated s
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** [[Máy trạng thái hữu hạn]] (lớp sao chép máy trạng thái)
-* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm hẹp hơn (Narrower):** [[Paxos]], [[Raft]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Cơ sở dữ liệu quan hệ]]
 
 ## Liên kết trong vault
