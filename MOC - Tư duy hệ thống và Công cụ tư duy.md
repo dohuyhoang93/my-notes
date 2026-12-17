@@ -18,7 +18,7 @@ hasPart:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Cách ghi chú bằng Obsidian]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-15T14:05:51+07:00"
+dateModified: "2026-12-17T17:05:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -70,6 +70,8 @@ creativeWorkStatus: "growing"
 - [ ] [[Cách ghi chú bằng Obsidian]] là note legacy: `about`/`mentions` trống, `keywords` trống, `description` là list thay vì chuỗi — cần chuẩn hoá khi có thời gian.
 - [ ] Chưa có note về **phản hồi trong tổ chức** (quy trình, KPI sinh hành vi sai) dù vault có nhiều ghi chú vận hành.
 - [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.
+- [ ] Nguyên liệu mới (2026-12-17) chưa chưng cất thành note Lớp 2: [[Clippings/Dancing With Systems]] (Meadows 2002) và [[Clippings/Leverage Points Places to Intervene in a System]] (bản gốc 1999, đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]); cả hai clipping chưa có block-ID `^blk-`.
+- [ ] `_support/ASC-Iceberg-Model.png` (mô hình tảng băng: sự kiện → khuôn mẫu → cấu trúc → mô thức tư duy) chưa có note nào tham chiếu — ứng viên cho khái niệm Lớp 1 hoặc hình minh hoạ `Động lực học hệ thống`.
 
 ## Ghi nguồn tham khảo
 
@@ -81,7 +83,7 @@ creativeWorkStatus: "growing"
   - [Systems thinking](https://en.wikipedia.org/wiki/Systems_thinking)
   - [System dynamics](https://en.wikipedia.org/wiki/System_dynamics)
   - [Twelve leverage points](https://en.wikipedia.org/wiki/Twelve_leverage_points)
-- **Nguồn trong vault:** `_support/Obsidian_Note_PhD.txt` (transcript video ghi chú).
+- **Nguồn trong vault:** `_support/Obsidian_Note_PhD.txt` (transcript video ghi chú); [[Clippings/Leverage Points Places to Intervene in a System]] (bản gốc 1999, tiếng Việt); [[Clippings/Dancing With Systems]] (bài tiếp theo, 2002).
 
 ## Related
 

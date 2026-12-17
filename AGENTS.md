@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-15 (bản 3.1 — tách `Ontology (tin học)` khỏi `Bản thể học`; lĩnh vực 7 có note gốc)
+> **Cập nhật lần cuối:** 2026-12-17 (bản 3.2 — audit sau khi thêm 2 clipping Meadows + 4 tài liệu phụ trợ; chưa có note nội dung mới ở root)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại** (đo 2026-12-15, đếm cả `_system/`): **116 file `.md`**. Vùng nội dung sống: **59 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 2 clipping, 1 note trong `_support/`, 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
+**Quy mô hiện tại** (đo 2026-12-17, đếm cả `_system/`): **118 file `.md`**. Vùng nội dung sống: **59 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 4 clipping, 1 note trong `_support/` (tổng 8 file trong `_support/`), 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
 
 ---
 
@@ -393,7 +393,7 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 
 ### 12.1. Wikilink gãy (kiểm tra bằng script audit)
 
-**Trạng thái 2026-12-15: 0 wikilink gãy** trên vùng nội dung sống (root + `Clippings/`), sau khi audit bỏ qua code block/inline code và tính cả file không phải `.md` (`.txt`, `.png`) làm đích hợp lệ. Script audit mẫu nằm ngoài vault (thư mục temp), có thể yêu cầu AI tạo lại. Lần audit này đã sửa `GraphRAG → [[Prompt Engineering]]` (file 0 byte đã bị xóa, đích đúng là `[[Prompt-Engineering]]`).
+**Trạng thái 2026-12-17: 0 wikilink gãy** trên vùng nội dung sống (root + `Clippings/`), sau khi audit bỏ qua code block/inline code, tính cả file không phải `.md` (`.txt`, `.png`) và link kèm đường dẫn (`Clippings/...`, `_support/...`) làm đích hợp lệ. Script audit mẫu nằm ngoài vault (thư mục temp), có thể yêu cầu AI tạo lại. Lần audit 2026-12-15 đã sửa `GraphRAG → [[Prompt Engineering]]` (file 0 byte đã bị xóa, đích đúng là `[[Prompt-Engineering]]`). Sau khi thêm 2 clipping mới (2026-12-17), root không có link gãy mới; hai link `[[...]]` còn lại chỉ là ví dụ cú pháp trong inline code của `Cách ghi chú bằng Obsidian`.
 
 Các nhóm từng gãy đã xử lý:
 
@@ -422,6 +422,17 @@ Còn lại **không phải link gãy** nhưng cần biết:
 ### 12.4. Sai lệch chuẩn đã biết (chấp nhận, không sửa hàng loạt)
 - `skos` trong `@context`: **đã chuẩn hoá 2026-12-13** toàn vault (77 note) về `http://www.w3.org/2004/02/skos/core#` bằng `--migrate-context --apply`. Note mới phải dùng IRI chuẩn này; `--migrate-context` idempotent nếu cần chạy lại.
 - Nhiều note legacy trộn tiếng Việt/Anh trong cùng frontmatter — không sao, miễn `inLanguage` đúng với thân bài chính.
+
+### 12.5. Nguyên liệu mới chưa chưng cất (2026-12-17)
+Đợt bổ sung sau commit `7c8d0b1` chỉ thêm file ngoài vùng sống (không có note Lớp 1/Lớp 2/MOC mới ở root):
+
+- `Clippings/Dancing With Systems.md` — bài luận Donella Meadows (2002), bản dịch tiếng Việt, có frontmatter clipper, **0 block-ID `^blk-`**. Chưa có note Lớp 2 nào nhắc tới; chưa nằm trong MOC (khoảng trống của `MOC - Tư duy hệ thống và Công cụ tư duy`).
+- `Clippings/Leverage Points Places to Intervene in a System.md` — bản gốc tiếng Việt của bài luận 1999, có frontmatter clipper (CRLF), **0 block-ID `^blk-`**. Đây là nguồn gốc của note Lớp 2 `12 điểm đòn bẩy của Donella Meadows` (hiện `source` ghi URL ChatGPT) — nên bổ sung cạnh `CITES` tới clipping này.
+- `_support/Turing Award Winner_ Disagreeing with Google, Postgres, Future Problems _ Mike Stonebraker-en.srt` (3567 dòng thoại) và `_support/Turing Award Winner_ Thinking Clearly, Paxos vs Raft, Working With Dijkstra _ Leslie Lamport-en.txt` (4484 dòng) — transcript phỏng vấn chưa chưng cất; gợi ý chủ đề: cơ sở dữ liệu quan hệ/Postgres, đồng thuận phân tán (Paxos/Raft), hệ phân tán. Chưa có khái niệm Lớp 1 tương ứng.
+- `_support/ASC-Iceberg-Model.png` — ảnh mô hình tảng băng (Iceberg model); **không có note nào tham chiếu** (grep 0 kết quả).
+- `_support/Machine learning QA.txt` — hỏi–đáp về học sâu; file **UTF-16LE có BOM**, không phải UTF-8 (đọc bằng `utf-16`, nếu đọc UTF-8 sẽ ra ký tự rác).
+
+Ghi chú chung: 3/4 clipping hiện có **không có `^blk-`** (`giá trị nội suy là gì`, `Dancing With Systems`, `Leverage Points`); chỉ `Why Agentic Systems Need Ontologies` có 18 block-ID. Vì `Clippings/` là vùng chỉ đọc, muốn trích dẫn theo block cần người dùng đồng ý bổ sung block-ID.
 
 ---
 
@@ -454,6 +465,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 | 2026-12-13 | **Bản 2.8** — dọn hệ thống template: **chỉ giữ `Schema-SKOS-Templater.md`**, xoá 4 template lỗi thời (`schema-skos-concept.md`, `schema-skos-note.md`, `SchemaOrg-Templater.md`, `default.md`). Sửa `@context.skos` → `http://www.w3.org/2004/02/skos/core#` (khớp migration); bỏ khối JSON-LD nhúng trùng-lặp trong template để frontmatter là nguồn duy nhất. |
 | 2026-12-15 | **Bản 2.9** — thêm 5 khái niệm Lớp 1 liên kết thành một chuỗi lập luận: `Lý thuyết tập hợp`, `Lý thuyết phạm trù` (Mathematics); `Datalog` (broader: Hệ thống hình thức), `CFG (Control Flow Graph)`, `Polonius của Rust Borrow checker` (broader: Datalog) — ba note sau `inScheme: Computer Science`. Tạo MOC thứ 5 `MOC - Nền tảng hình thức và Phân tích chương trình` (12 note) gom cụm toán học nền + phân tích chương trình trước đây không có MOC; thêm `Datalog` vào `MOC - AI và Bản thể học` (bảng 1b, `hasPart`, `about`, đường đọc) và liên kết ngang hai MOC. Quy mô: 112 file `.md`, 58 L1, 20 L2, 5 MOC; **0 wikilink gãy** trong 6 file mới. |
 | 2026-12-15 | **Bản 3.0** — audit toàn vault + lấp khoảng trống MOC: (1) tạo 3 MOC cho các cụm trước đây không có MOC — `MOC - Điều khiển học và Tự động hoá` (14 note), `MOC - Tư duy hệ thống và Công cụ tư duy` (5 note), `MOC - Triết học và Nhận thức luận` (4 note); (2) nối `MOC - AI và Bản thể học` với `Prompt-Engineering`, `GraphRAG`, `spec_skos_schema_pipeline`, bỏ link nguồn `Clippings/` khỏi `hasPart`; (3) thêm `Spec-Driven-Development` (khái niệm) vào MOC SDD để hết mồ côi; (4) điền `isPartOf` cho 13 tài liệu Lớp 2 trước đây để trống, `about`/`mentions`/`keywords` cho 3 tài liệu legacy; (5) sửa link gãy `GraphRAG → Prompt-Engineering`, viết lại `skos:definition` placeholder và đổi `skos:inScheme` của GraphRAG sang AI & LLM; (6) `archived` bản Brandon Sanderson rút gọn (canonical là bản dài). Kết quả: **77/78 note nội dung thuộc ít nhất một MOC** — ngoại lệ duy nhất là note đã `archived`; 0 wikilink gãy; `vault_checker` không còn V-14/V-27. Quy mô: 115 file `.md`, 58 L1, 20 L2, 8 MOC. Tồn đọng ghi ở §12.2 (27 note `seed`, 7 lĩnh vực chưa dùng, `Ontology` chưa có note). |
+| 2026-12-17 | **Bản 3.2** — audit sau đợt thêm file mới (commit gần nhất `7c8d0b1`): không có note Lớp 1/Lớp 2/MOC mới ở root; thêm 2 clipping Meadows (`Clippings/Dancing With Systems.md`, `Clippings/Leverage Points Places to Intervene in a System.md`) và 4 file `_support/` (2 transcript Turing Award, `ASC-Iceberg-Model.png`, `Machine learning QA.txt` UTF-16). Kết quả kiểm tra: 59 L1, 20 L2, 8 MOC + dashboard; 0 wikilink gãy vùng sống; 0 note mồ côi MOC (trừ bản Brandon `archived`); 0 note thiếu `dateCreated`/`dateModified`; 0 scheme/genre sai; `broader/narrower` đối xứng 0 lỗi mới (8 cặp bất đối xứng cũ tồn tại); 118 file `.md`. Đã nối `12 điểm đòn bẩy của Donella Meadows` với clipping gốc (CITES) và ghi nguyên liệu mới chưa chưng cất ở §12.5 + gaps của `MOC - Tư duy hệ thống và Công cụ tư duy`. |
 | 2026-12-15 | **Bản 3.1** — tách hai nghĩa của "ontology": tạo note Lớp 1 `Ontology (tin học)` (`inScheme: Ontology`, top concept — `broader: []`, `narrower: [[Đồ thị tri thức]]`, `related: Bản thể học, RDF, RDFS, OWL, SHACL`); `Bản thể học` giữ `Philosophy` (nghĩa triết học), bỏ `narrower: Đồ thị tri thức`, chuyển sang `related` với note kỹ thuật. Cập nhật `Đồ thị tri thức` (broader → `Ontology (tin học)`), `RDF`/`RDFS`/`SHACL`/`GraphRAG`/`AI-Agent`/`Neurosymbolic-AI` (related + sửa `broader` sai của Neurosymbolic-AI về `Trí tuệ nhân tạo`), `about` của 2 tài liệu L2 (Phân tích Paul-Elder, Triển khai guardrail), `MOC - AI và Bản thể học` (25 note, callout phân biệt hai note), `MOC - Triết học và Nhận thức luận` (đóng gap lĩnh vực `Ontology`), template (nhãn lĩnh vực 7), `schemes.yaml` (prefLabel vi), AGENTS §3.1/§5/§8.2. Hết cảnh báo `V-30 ontology: 0 top concept`. Quy mô: 116 file `.md`, 59 L1, 20 L2, 8 MOC; 7 lĩnh vực chưa có khái niệm Lớp 1 (Linguistics, Cognitive Science & Thinking — có 1 tài liệu, Operations & Organization, Corporate Governance, Economics, Marketing, Finance & Investing). |
 
 ---
