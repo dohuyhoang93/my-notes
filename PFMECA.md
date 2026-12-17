@@ -14,11 +14,13 @@ skos:definition: "Definition of PFMECA in the context of knowledge management an
 skos:inScheme: "Industrial Automation & Lean"
 skos:broader:
   - "[[Lean]]"
+skos:narrower:
+  - "[[RPN-AP]]"
 skos:related:
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
   - "[[RPN-AP]]"
 dateCreated: "2026-12-09T14:52:39+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - pfmeca
@@ -45,5 +47,11 @@ creativeWorkStatus: "growing"
 ## Tổng quan
 
 PFMECA (Phân tích Thất bại Phương pháp và Hiệu ứng trên Quy trình) là kỹ thuật phân tích rủi ro trong sản xuất để xác định các điểm khi có thể xảy ra thất bại, đánh giá mức độ nghiêm trọng và xác định các bước phòng ngừa. Kết quả bao gồm RPN (Risk Priority Number) và Assessment Priority (AP).
+
+## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
+
+* **Khái niệm rộng hơn (Broader):** [[Lean]]
+* **Khái niệm hẹp hơn (Narrower):** [[RPN-AP]]
+* **Khái niệm liên quan ngang hàng (Related):** [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]], [[RPN-AP]]
 
 <!-- Tự động trích từ Wikipedia và ASQ -->

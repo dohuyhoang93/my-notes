@@ -25,16 +25,16 @@ skos:related:
   - "[[Nhận thức luận]]"
   - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
 dateCreated: "2026-12-07T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - mathematics
   - logic
   - incompleteness
   - kurt-godel
-  - Định lý Gödel
-  - Định lý bất toàn Gödel
-  - Gödel's incompleteness theorems
+  - định-lý-gödel
+  - định-lý-bất-toàn-gödel
+  - gödel-s-incompleteness-theorems
 tags:
   - mathematics
   - logic

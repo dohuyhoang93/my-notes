@@ -14,11 +14,12 @@ skos:definition: "Definition of RPN/AP in the context of knowledge management an
 skos:inScheme: "Risk Management"
 skos:broader:
   - "[[PFMECA]]"
+skos:narrower: []
 skos:related:
   - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
   - "[[PFMECA]]"
 dateCreated: "2026-12-09T14:52:40+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - rpn
@@ -45,5 +46,11 @@ creativeWorkStatus: "growing"
 ## Tổng quan
 
 RPN (Risk Priority Number) và AP (Assessment Priority) là hai con số đánh giá rủi ro trong PFMECA. **RPN** đo lường mức rủi ro tổng hợp (Severity × Occurrence × Detection), trong khi **AP** đánh giá mức độ cần xử lý ngay lập tức. Hai con số này giúp quản lý ưu tiên cácFailure Mode cần can thiệp tức thời.
+
+## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
+
+* **Khái niệm rộng hơn (Broader):** [[PFMECA]]
+* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm liên quan ngang hàng (Related):** [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]], [[PFMECA]]
 
 <!-- Tự động trích từ Wikipedia và ASQ -->

@@ -16,10 +16,12 @@ skos:inScheme: "Artificial Intelligence & LLM"
 skos:broader: []
 skos:narrower:
   - "[[Mô hình ngôn ngữ lớn]]"
+  - "[[AI-Agent]]"
+  - "[[Neurosymbolic-AI]]"
 skos:related:
   - "[[Sinh học thần kinh]]"
 dateCreated: "2026-12-08T13:38:01+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-llm
@@ -35,7 +37,7 @@ Lĩnh vực khoa học máy tính nghiên cứu các tác tử thông minh (inte
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** 
-* **Khái niệm hẹp hơn (Narrower):** [[Mô hình ngôn ngữ lớn]]
+* **Khái niệm hẹp hơn (Narrower):** [[Mô hình ngôn ngữ lớn]], [[AI-Agent]], [[Neurosymbolic-AI]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Sinh học thần kinh]]
 
 ## Các tài liệu nhắc đến khái niệm này

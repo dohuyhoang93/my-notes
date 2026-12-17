@@ -17,12 +17,13 @@ skos:broader:
   - "[[Ontology (tin học)]]"
 skos:narrower:
   - "[[RDF]]"
+  - "[[GraphRAG]]"
 skos:related:
   - "[[Bản thể học]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[SHACL]]"
 dateCreated: "2026-12-08T13:44:03+07:00"
-dateModified: "2026-12-15T16:00:03+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs
@@ -42,7 +43,7 @@ Mạng lưới các nút (thực thể) và cạnh (quan hệ ngữ nghĩa) tuâ
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** [[Ontology (tin học)]]
-* **Khái niệm hẹp hơn (Narrower):** [[RDF]]
+* **Khái niệm hẹp hơn (Narrower):** [[RDF]], [[GraphRAG]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Bản thể học]], [[Mô hình ngôn ngữ lớn]], [[SHACL]]
 
 ## Các tài liệu nhắc đến khái niệm này

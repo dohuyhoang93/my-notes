@@ -9,16 +9,20 @@ description: "Bản đồ nội dung cho cụm tư duy hệ thống (vòng phả
 about:
   - "Tư duy hệ thống"
   - "Động lực học hệ thống"
+  - "Mô hình tảng băng (Iceberg Model)"
   - "12 điểm đòn bẩy của Donella Meadows"
+  - "Nhào lộn với hệ thống - Dancing With Systems"
   - "Cách ghi chú bằng Obsidian"
 hasPart:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
+  - "[[Mô hình tảng băng (Iceberg Model)]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
+  - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
   - "[[Cách ghi chú bằng Obsidian]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-17T17:05:00+07:00"
+dateModified: "2026-12-17T17:36:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -46,6 +50,7 @@ creativeWorkStatus: "growing"
 |---|---|---|
 | [[Tư duy hệ thống]] | Cách nhìn: hệ quả đến từ cấu trúc, không từ ý chí cá nhân | growing |
 | [[Động lực học hệ thống]] | Công cụ: vòng phản hồi, tồn lượng và dòng, độ trễ | growing |
+| [[Mô hình tảng băng (Iceberg Model)]] | Khung chẩn đoán bốn tầng: sự kiện → khuôn mẫu → cấu trúc → mô thức tư duy; dùng ảnh `_support/ASC-Iceberg-Model.png` | growing |
 
 ## 2. Tài liệu (Lớp 2) và công cụ
 
@@ -53,15 +58,17 @@ creativeWorkStatus: "growing"
 |---|---|---|
 | [[Tư duy hệ thống và Động lực học hệ thống]] | Bảng so sánh hai khái niệm, ví dụ nhà máy, vì sao phải đọc cùng nhau | growing |
 | [[12 điểm đòn bẩy của Donella Meadows]] | Thang 12 tầng can thiệp: từ tham số (yếu) tới mô hình tư duy (mạnh) | growing |
+| [[Nhào lộn với hệ thống - Dancing With Systems]] | 14 nguyên tắc thực hành khi làm việc cùng hệ thống: không kiểm soát được, chỉ có thể "nhảy cùng"; tư duy hệ thống biết ≠ làm | growing |
 | [[Cách ghi chú bằng Obsidian]] | Hệ thống ghi chú nghiên cứu kiểu "Wikipedia cá nhân": chủ đề, liên kết, truy vết nguồn | growing |
 
 ## 3. Đường đọc gợi ý
 
-1. **Nhập môn:** [[Tư duy hệ thống]] → [[Động lực học hệ thống]].
+1. **Nhập môn:** [[Tư duy hệ thống]] → [[Động lực học hệ thống]] → [[Mô hình tảng băng (Iceberg Model)]] (biết mình đang nhìn ở tầng nào).
 2. **Hiểu sâu và so sánh:** [[Tư duy hệ thống và Động lực học hệ thống]].
 3. **Chọn tầng can thiệp:** [[12 điểm đòn bẩy của Donella Meadows]] — đọc trước khi đề xuất bất kỳ thay đổi nào.
-4. **Giữ tri thức dùng lại được:** [[Cách ghi chú bằng Obsidian]] → áp trực tiếp vào vault này (xem `AGENTS.md`).
-5. **Áp vào vận hành:** [[MOC - Tự động hóa và Lean]] — Lean/PFMECA thực chất can thiệp ở cấp 5–10 của thang đòn bẩy.
+4. **Tư thế thực hành:** [[Nhào lộn với hệ thống - Dancing With Systems]] — 14 nguyên tắc đứng khi đi trên địa hình đòn bẩy; đọc cùng [[Mô hình tảng băng (Iceberg Model)]].
+5. **Giữ tri thức dùng lại được:** [[Cách ghi chú bằng Obsidian]] → áp trực tiếp vào vault này (xem `AGENTS.md`).
+6. **Áp vào vận hành:** [[MOC - Tự động hóa và Lean]] — Lean/PFMECA thực chất can thiệp ở cấp 5–10 của thang đòn bẩy.
 
 ## 4. Khoảng trống cần lấp
 
@@ -70,8 +77,8 @@ creativeWorkStatus: "growing"
 - [ ] [[Cách ghi chú bằng Obsidian]] là note legacy: `about`/`mentions` trống, `keywords` trống, `description` là list thay vì chuỗi — cần chuẩn hoá khi có thời gian.
 - [ ] Chưa có note về **phản hồi trong tổ chức** (quy trình, KPI sinh hành vi sai) dù vault có nhiều ghi chú vận hành.
 - [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.
-- [ ] Nguyên liệu mới (2026-12-17) chưa chưng cất thành note Lớp 2: [[Clippings/Dancing With Systems]] (Meadows 2002) và [[Clippings/Leverage Points Places to Intervene in a System]] (bản gốc 1999, đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]); cả hai clipping chưa có block-ID `^blk-`.
-- [ ] `_support/ASC-Iceberg-Model.png` (mô hình tảng băng: sự kiện → khuôn mẫu → cấu trúc → mô thức tư duy) chưa có note nào tham chiếu — ứng viên cho khái niệm Lớp 1 hoặc hình minh hoạ `Động lực học hệ thống`.
+- [x] Nguyên liệu mới (2026-12-17) đã chưng cất: [[Clippings/Dancing With Systems]] → [[Nhào lộn với hệ thống - Dancing With Systems]]; [[Clippings/Leverage Points Places to Intervene in a System]] đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]; cả hai clipping đã có block-ID `^blk-` (`^blk-dance-*`, `^blk-leverage-*`).
+- [x] `_support/ASC-Iceberg-Model.png` đã có note sử dụng: [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
 
 ## Ghi nguồn tham khảo
 

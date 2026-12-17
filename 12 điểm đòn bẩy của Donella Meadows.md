@@ -20,8 +20,10 @@ mentions:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
+  - "[[Mô hình tảng băng (Iceberg Model)]]"
+  - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
 dateCreated: "2026-12-09T14:01:01+07:00"
-dateModified: "2026-12-17T17:05:00+07:00"
+dateModified: "2026-12-17T17:35:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools
@@ -84,7 +86,7 @@ Donella Meadows – 1999 · Sắp xếp từ điểm đòn bẩy yếu nhất đ
 
 Nguồn: [Leverage Points – The Donella Meadows Project](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/?trk=public_profile__reactions-text&utm_source=chatgpt.com).
 
-Bản dịch trong vault: [[Clippings/Leverage Points Places to Intervene in a System]] (bài luận gốc 1999, tiếng Việt; chưa có block-ID `^blk-` nên trích dẫn theo note).
+Bản dịch trong vault: [[Clippings/Leverage Points Places to Intervene in a System]] (bài luận gốc 1999, tiếng Việt; đã có block-ID `^blk-leverage-12` … `^blk-leverage-1` để trích dẫn theo từng cấp, `^blk-leverage-list12` cho danh sách 12 mục, `^blk-leverage-stock-flow` cho ví dụ bồn tắm/tồn lượng–dòng).
 
 The Donella Meadows Project+1
 
@@ -332,7 +334,8 @@ ChatGPT có thể mắc lỗi. Hãy kiểm tra thông tin quan trọng.
 
 ## Related Notes & Concepts
 * **Khái niệm nền:** [[Động lực học hệ thống]], [[Tư duy hệ thống]]
-* **Tài liệu cùng nguồn:** [[Tư duy hệ thống và Động lực học hệ thống]]
+* **Tài liệu cùng nguồn:** [[Nhào lộn với hệ thống - Dancing With Systems]], [[Tư duy hệ thống và Động lực học hệ thống]]
+* **Khung liên quan:** [[Mô hình tảng băng (Iceberg Model)]]
 * **Ứng dụng:** [[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]], [[PFMECA - RPN - APN]]
 
 > [!info]- Đặc tả JSON-LD của Tài liệu này

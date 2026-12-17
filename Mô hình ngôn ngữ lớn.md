@@ -15,11 +15,12 @@ skos:definition: "Mô hình học sâu được huấn luyện trên tập dữ 
 skos:inScheme: "Artificial Intelligence & LLM"
 skos:broader:
   - "[[Trí tuệ nhân tạo]]"
-skos:narrower: []
+skos:narrower:
+  - "[[Prompt-Engineering]]"
 skos:related:
   - "[[Rủi ro ảo giác AI]]"
 dateCreated: "2026-12-08T13:38:02+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - ai-llm
@@ -35,7 +36,7 @@ Mô hình ngôn ngữ dựa trên mạng nơ-ron nhân tạo với hàng tỷ th
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** [[Trí tuệ nhân tạo]]
-* **Khái niệm hẹp hơn (Narrower):** 
+* **Khái niệm hẹp hơn (Narrower):** [[Prompt-Engineering]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Rủi ro ảo giác AI]]
 
 ## Các tài liệu nhắc đến khái niệm này

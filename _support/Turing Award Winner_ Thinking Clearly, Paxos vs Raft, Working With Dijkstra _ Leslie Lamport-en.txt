@@ -1,0 +1,5980 @@
+1
+00:00:00,160 --> 00:00:05,279
+If you think you know something but
+
+2
+00:00:02,720 --> 00:00:06,319
+don't write it down, you only think you
+
+3
+00:00:05,279 --> 00:00:08,400
+know it.
+
+4
+00:00:06,319 --> 00:00:09,760
+>> This is Leslie Lamport. He's a Turing
+
+5
+00:00:08,400 --> 00:00:11,840
+Award winner famous for his
+
+6
+00:00:09,760 --> 00:00:13,360
+contributions to distributed systems.
+
+7
+00:00:11,840 --> 00:00:15,040
+And I interviewed him for the stories
+
+8
+00:00:13,360 --> 00:00:18,480
+behind his papers.
+
+9
+00:00:15,040 --> 00:00:21,119
+>> Their reaction shocked me. They became
+
+10
+00:00:18,480 --> 00:00:22,880
+angry. I really thought they might
+
+11
+00:00:21,119 --> 00:00:26,080
+physically attack me.
+
+12
+00:00:22,880 --> 00:00:29,039
+>> What was it about Dystra's old solution
+
+13
+00:00:26,080 --> 00:00:31,519
+that you felt was unsatisfactory? It was
+
+14
+00:00:29,039 --> 00:00:34,000
+not an obvious idea to most people that
+
+15
+00:00:31,519 --> 00:00:36,160
+had actually impressed Dystra.
+
+16
+00:00:34,000 --> 00:00:37,520
+>> As the inventor of the Paxus algorithm,
+
+17
+00:00:36,160 --> 00:00:39,040
+I asked them his thoughts on the
+
+18
+00:00:37,520 --> 00:00:41,360
+competing raft algorithm.
+
+19
+00:00:39,040 --> 00:00:44,480
+>> There was a bug discovered in Raft and
+
+20
+00:00:41,360 --> 00:00:46,719
+fixed, but I believe the algorithm that
+
+21
+00:00:44,480 --> 00:00:48,000
+they found more understandable was one
+
+22
+00:00:46,719 --> 00:00:49,840
+with that bug.
+
+23
+00:00:48,000 --> 00:00:51,920
+>> I also enjoyed reflecting over his
+
+24
+00:00:49,840 --> 00:00:54,239
+50-year career. You say things like,
+
+25
+00:00:51,920 --> 00:00:56,559
+"You never considered yourself smart.
+
+26
+00:00:54,239 --> 00:00:58,160
+How could that be?" Stupid people think
+
+27
+00:00:56,559 --> 00:01:00,559
+they're smart because they're too stupid
+
+28
+00:00:58,160 --> 00:01:02,800
+to realize they're not.
+
+29
+00:01:00,559 --> 00:01:05,040
+>> You felt like a failure at some point
+
+30
+00:01:02,800 --> 00:01:08,080
+because you wanted to develop this grand
+
+31
+00:01:05,040 --> 00:01:10,000
+theory of concurrency and you never
+
+32
+00:01:08,080 --> 00:01:11,840
+discovered it. Do you still feel that
+
+33
+00:01:10,000 --> 00:01:15,640
+way?
+
+34
+00:01:11,840 --> 00:01:15,640
+Here's the full episode.
+
+35
+00:01:17,360 --> 00:01:21,360
+I wanted to start with the bakery
+
+36
+00:01:18,799 --> 00:01:23,439
+algorithm. What is the problem that the
+
+37
+00:01:21,360 --> 00:01:25,520
+bakery algorithm solves? And you know
+
+38
+00:01:23,439 --> 00:01:29,040
+how did you discover the problem?
+
+39
+00:01:25,520 --> 00:01:34,000
+>> Well uh the problem was invented or
+
+40
+00:01:29,040 --> 00:01:38,799
+discovered by Edkar Dystra in a 1965 I
+
+41
+00:01:34,000 --> 00:01:41,840
+think it was 1965 paper and that began I
+
+42
+00:01:38,799 --> 00:01:45,840
+consider that really the beginning of
+
+43
+00:01:41,840 --> 00:01:49,680
+the theory of uh concurrency concurrent
+
+44
+00:01:45,840 --> 00:01:51,200
+programming. He was the first one who
+
+45
+00:01:49,680 --> 00:01:54,799
+really
+
+46
+00:01:51,200 --> 00:01:58,240
+made use of the idea of of concurrency
+
+47
+00:01:54,799 --> 00:02:02,640
+as a way of structuring programs as a as
+
+48
+00:01:58,240 --> 00:02:06,560
+a collection of semi-independent tasks
+
+49
+00:02:02,640 --> 00:02:08,640
+and the processes have to uh synchronize
+
+50
+00:02:06,560 --> 00:02:10,879
+with one another. Uh one of the
+
+51
+00:02:08,640 --> 00:02:13,680
+processes or you know among the
+
+52
+00:02:10,879 --> 00:02:16,560
+processes would be well this was in the
+
+53
+00:02:13,680 --> 00:02:19,040
+days of time sharing uh you know right
+
+54
+00:02:16,560 --> 00:02:23,200
+at really at the beginning of beginnings
+
+55
+00:02:19,040 --> 00:02:26,000
+of time sharing and the idea of multiple
+
+56
+00:02:23,200 --> 00:02:28,640
+people using the same computer. People
+
+57
+00:02:26,000 --> 00:02:32,080
+realized that computers were worked
+
+58
+00:02:28,640 --> 00:02:35,120
+faster than humans and so and computers
+
+59
+00:02:32,080 --> 00:02:38,319
+were very expensive in those days. So uh
+
+60
+00:02:35,120 --> 00:02:40,400
+they wanted they could use a computer to
+
+61
+00:02:38,319 --> 00:02:43,200
+simultaneously
+
+62
+00:02:40,400 --> 00:02:46,879
+to be used simultaneously by multiple
+
+63
+00:02:43,200 --> 00:02:49,840
+people. The program that each user was
+
+64
+00:02:46,879 --> 00:02:52,160
+running you know was a separate program
+
+65
+00:02:49,840 --> 00:02:54,640
+but sometimes you know there were
+
+66
+00:02:52,160 --> 00:02:57,680
+resources that got shared. for example,
+
+67
+00:02:54,640 --> 00:03:00,400
+a printer, two people trying to print on
+
+68
+00:02:57,680 --> 00:03:02,640
+the same printer at the same time. Well,
+
+69
+00:03:00,400 --> 00:03:06,000
+the result would be, you know, not very
+
+70
+00:03:02,640 --> 00:03:10,319
+satisfactory. So uh he realized there
+
+71
+00:03:06,000 --> 00:03:12,959
+was this problem of uh synchronizing
+
+72
+00:03:10,319 --> 00:03:15,200
+um multiple processes via the idea of
+
+73
+00:03:12,959 --> 00:03:16,959
+what he called a critical section or
+
+74
+00:03:15,200 --> 00:03:20,640
+some piece of code in each of the
+
+75
+00:03:16,959 --> 00:03:22,959
+processes so that at most one process
+
+76
+00:03:20,640 --> 00:03:25,680
+can be executing that piece of code at
+
+77
+00:03:22,959 --> 00:03:28,239
+any particular time. So that code might
+
+78
+00:03:25,680 --> 00:03:31,040
+be the code that prints something on the
+
+79
+00:03:28,239 --> 00:03:34,319
+printer. So the problem was how to get
+
+80
+00:03:31,040 --> 00:03:37,360
+the uh processes to synchronize among
+
+81
+00:03:34,319 --> 00:03:39,680
+themselves so that at most one process
+
+82
+00:03:37,360 --> 00:03:42,480
+was executing its critical section at a
+
+83
+00:03:39,680 --> 00:03:47,120
+time. And
+
+84
+00:03:42,480 --> 00:03:50,400
+um it was in 1972 that I learned about
+
+85
+00:03:47,120 --> 00:03:55,440
+the problem because there was an article
+
+86
+00:03:50,400 --> 00:03:58,080
+giving a solution to it um in the CACM
+
+87
+00:03:55,440 --> 00:04:02,159
+communications of the ACM
+
+88
+00:03:58,080 --> 00:04:04,799
+and uh I mean I used to program and I
+
+89
+00:04:02,159 --> 00:04:09,519
+liked little programming problems you
+
+90
+00:04:04,799 --> 00:04:11,920
+know uh and this was just a very nice
+
+91
+00:04:09,519 --> 00:04:15,360
+little programming problem.
+
+92
+00:04:11,920 --> 00:04:17,199
+And so I looked at the solution, which
+
+93
+00:04:15,360 --> 00:04:20,000
+is fairly complicated, and I said, "Oh,
+
+94
+00:04:17,199 --> 00:04:24,240
+gee, that shouldn't be so hard." And so
+
+95
+00:04:20,000 --> 00:04:28,000
+I whipped off a very simple uh algorithm
+
+96
+00:04:24,240 --> 00:04:31,600
+for two processes and submitted it to
+
+97
+00:04:28,000 --> 00:04:35,680
+CACM. And a couple of weeks later, I
+
+98
+00:04:31,600 --> 00:04:38,720
+received uh a letter from the editor uh
+
+99
+00:04:35,680 --> 00:04:41,360
+pointing out the bug in my program. So
+
+100
+00:04:38,720 --> 00:04:45,280
+that had two effects.
+
+101
+00:04:41,360 --> 00:04:47,280
+The first was that I realized that
+
+102
+00:04:45,280 --> 00:04:52,560
+concurrent programs were hard to get
+
+103
+00:04:47,280 --> 00:04:56,880
+right and that you needed a proof that
+
+104
+00:04:52,560 --> 00:04:59,440
+they were correct. And second uh was
+
+105
+00:04:56,880 --> 00:05:02,960
+that made me feel I'm gonna solve that
+
+106
+00:04:59,440 --> 00:05:07,280
+damn problem. And I came up with the
+
+107
+00:05:02,960 --> 00:05:11,600
+bakery algorithm which was inspired by
+
+108
+00:05:07,280 --> 00:05:15,039
+uh the idea came from you know what now
+
+109
+00:05:11,600 --> 00:05:18,720
+called the deli problem where you have a
+
+110
+00:05:15,039 --> 00:05:21,280
+deli counter and that collects you know
+
+111
+00:05:18,720 --> 00:05:23,600
+tickets a roll of tickets and every
+
+112
+00:05:21,280 --> 00:05:26,960
+customer would come in and take a ticket
+
+113
+00:05:23,600 --> 00:05:29,600
+and then the the next person s to to be
+
+114
+00:05:26,960 --> 00:05:31,520
+served would be the one with the highest
+
+115
+00:05:29,600 --> 00:05:34,639
+the lowest numbered ticket uh that
+
+116
+00:05:31,520 --> 00:05:38,639
+hadn't been served yet. And basically
+
+117
+00:05:34,639 --> 00:05:42,560
+that I took that idea uh but since uh
+
+118
+00:05:38,639 --> 00:05:45,919
+there was no central server uh or at
+
+119
+00:05:42,560 --> 00:05:50,880
+least the the problem is as specified by
+
+120
+00:05:45,919 --> 00:05:53,520
+Dystra involved no central control. Each
+
+121
+00:05:50,880 --> 00:05:55,680
+process basically had to choose their
+
+122
+00:05:53,520 --> 00:05:58,080
+own ticket. That was you know the basic
+
+123
+00:05:55,680 --> 00:06:02,000
+idea and the algorithm was you know
+
+124
+00:05:58,080 --> 00:06:03,680
+quite simple. And I wrote a a proof of
+
+125
+00:06:02,000 --> 00:06:07,039
+correctness.
+
+126
+00:06:03,680 --> 00:06:09,919
+And uh the proof of correctness revealed
+
+127
+00:06:07,039 --> 00:06:13,280
+to me that
+
+128
+00:06:09,919 --> 00:06:15,759
+this algorithm was had this very
+
+129
+00:06:13,280 --> 00:06:18,560
+interesting property.
+
+130
+00:06:15,759 --> 00:06:20,720
+There was a general feeling in fact
+
+131
+00:06:18,560 --> 00:06:23,680
+somebody published in a in a book or
+
+132
+00:06:20,720 --> 00:06:27,280
+paper saying you know that it was
+
+133
+00:06:23,680 --> 00:06:30,880
+impossible to implement mutual exclusion
+
+134
+00:06:27,280 --> 00:06:32,800
+like this without using some lower level
+
+135
+00:06:30,880 --> 00:06:36,639
+mutual exclusion.
+
+136
+00:06:32,800 --> 00:06:41,520
+And the way most the mutual exclusion
+
+137
+00:06:36,639 --> 00:06:43,360
+that was assumed generally was that of
+
+138
+00:06:41,520 --> 00:06:46,560
+shared registers. you know, shared
+
+139
+00:06:43,360 --> 00:06:49,759
+pieces of memory that could be written
+
+140
+00:06:46,560 --> 00:06:52,479
+and write and uh read by different
+
+141
+00:06:49,759 --> 00:06:54,880
+processes. And the idea is that, you
+
+142
+00:06:52,479 --> 00:06:56,639
+know, you couldn't have one process, you
+
+143
+00:06:54,880 --> 00:06:58,800
+know, two processes writing at the same
+
+144
+00:06:56,639 --> 00:07:01,599
+time or one process reading while the
+
+145
+00:06:58,800 --> 00:07:04,800
+other process was writing. People
+
+146
+00:07:01,599 --> 00:07:07,199
+assumed that those actions were atomic.
+
+147
+00:07:04,800 --> 00:07:09,840
+They always performed as if they
+
+148
+00:07:07,199 --> 00:07:13,120
+occurred in some specific order. But the
+
+149
+00:07:09,840 --> 00:07:14,800
+amazing thing about the bakery algorithm
+
+150
+00:07:13,120 --> 00:07:19,360
+was that it didn't require that
+
+151
+00:07:14,800 --> 00:07:21,759
+assumption. It it used uh each shared
+
+152
+00:07:19,360 --> 00:07:24,080
+memory a piece of memory was only
+
+153
+00:07:21,759 --> 00:07:26,639
+written by a single process. So it
+
+154
+00:07:24,080 --> 00:07:29,440
+didn't have to worry about two processes
+
+155
+00:07:26,639 --> 00:07:31,680
+interfering with each other. The only
+
+156
+00:07:29,440 --> 00:07:36,160
+problem that you might come is that
+
+157
+00:07:31,680 --> 00:07:37,919
+somebody reading the uh value while it
+
+158
+00:07:36,160 --> 00:07:41,039
+was being written might get you know
+
+159
+00:07:37,919 --> 00:07:43,199
+some unknown value but the algorithm
+
+160
+00:07:41,039 --> 00:07:45,919
+worked anyway.
+
+161
+00:07:43,199 --> 00:07:48,400
+If somebody read if one process read
+
+162
+00:07:45,919 --> 00:07:50,720
+while the registers was being written
+
+163
+00:07:48,400 --> 00:07:53,440
+that process reading process could get
+
+164
+00:07:50,720 --> 00:07:56,720
+absolutely any value and the algorithm
+
+165
+00:07:53,440 --> 00:07:59,360
+still worked. I saw in your your writing
+
+166
+00:07:56,720 --> 00:08:03,759
+about this problem that you shared it
+
+167
+00:07:59,360 --> 00:08:07,759
+with a colleague named Anatol Hol and
+
+168
+00:08:03,759 --> 00:08:08,879
+the proof was so remarkable that uh they
+
+169
+00:08:07,759 --> 00:08:11,039
+didn't believe it and
+
+170
+00:08:08,879 --> 00:08:13,360
+>> well the the result was so remarkable.
+
+171
+00:08:11,039 --> 00:08:16,879
+>> Yes. Yes. that didn't believe it.
+
+172
+00:08:13,360 --> 00:08:18,720
+>> And uh you know I wrote the proof on the
+
+173
+00:08:16,879 --> 00:08:20,800
+on the
+
+174
+00:08:18,720 --> 00:08:22,720
+whiteboard for him and you know he
+
+175
+00:08:20,800 --> 00:08:24,160
+couldn't find it but he went home and
+
+176
+00:08:22,720 --> 00:08:27,280
+saying there must be something wrong
+
+177
+00:08:24,160 --> 00:08:28,400
+with it and uh he obviously never found
+
+178
+00:08:27,280 --> 00:08:31,680
+anything wrong with it.
+
+179
+00:08:28,400 --> 00:08:34,080
+>> Right. I saw the name of the paper is a
+
+180
+00:08:31,680 --> 00:08:35,839
+new solution of Dystra's concurrent
+
+181
+00:08:34,080 --> 00:08:39,279
+programming problem.
+
+182
+00:08:35,839 --> 00:08:42,080
+What was it about Dystra's old solution
+
+183
+00:08:39,279 --> 00:08:44,159
+that you felt was unsatisfactory and
+
+184
+00:08:42,080 --> 00:08:47,440
+made you want to solve this problem?
+
+185
+00:08:44,159 --> 00:08:51,200
+>> Uh well, there was an unsatisfactory
+
+186
+00:08:47,440 --> 00:08:53,760
+aspect of his original solution that had
+
+187
+00:08:51,200 --> 00:08:56,880
+the property that if there were a lot of
+
+188
+00:08:53,760 --> 00:09:00,320
+if processes kept trying to uh enter
+
+189
+00:08:56,880 --> 00:09:02,720
+their critical section uh an individual
+
+190
+00:09:00,320 --> 00:09:06,399
+process might be starved. might never
+
+191
+00:09:02,720 --> 00:09:10,240
+get access to to the critical section
+
+192
+00:09:06,399 --> 00:09:14,640
+that was solved uh by you know the next
+
+193
+00:09:10,240 --> 00:09:17,839
+solution I think was Don Kuth's the
+
+194
+00:09:14,640 --> 00:09:20,959
+condition that was
+
+195
+00:09:17,839 --> 00:09:24,640
+desired or that that measured that what
+
+196
+00:09:20,959 --> 00:09:27,440
+was considered the uh the efficiency of
+
+197
+00:09:24,640 --> 00:09:31,200
+it was how long a process might have to
+
+198
+00:09:27,440 --> 00:09:34,480
+wait and I believe that the bakery
+
+199
+00:09:31,200 --> 00:09:37,519
+algorith of them was the first one that
+
+200
+00:09:34,480 --> 00:09:40,640
+was really first come first served. That
+
+201
+00:09:37,519 --> 00:09:43,920
+is if one process came if what it meant
+
+202
+00:09:40,640 --> 00:09:47,120
+is if one process chose its number
+
+203
+00:09:43,920 --> 00:09:48,959
+before another process tried to enter
+
+204
+00:09:47,120 --> 00:09:50,399
+the first process would enter the
+
+205
+00:09:48,959 --> 00:09:52,720
+critical section before the other
+
+206
+00:09:50,399 --> 00:09:55,839
+process did. And I believe the bakery
+
+207
+00:09:52,720 --> 00:09:58,480
+algorithm was the first one with that uh
+
+208
+00:09:55,839 --> 00:10:03,120
+with that property. And also I think it
+
+209
+00:09:58,480 --> 00:10:05,680
+was simpler than uh other uh solutions
+
+210
+00:10:03,120 --> 00:10:11,120
+>> in a lot of the writing. I see that you
+
+211
+00:10:05,680 --> 00:10:13,519
+worked with Dystra and I saw in 1976
+
+212
+00:10:11,120 --> 00:10:15,680
+you actually worked for a month in the
+
+213
+00:10:13,519 --> 00:10:18,000
+Netherlands and you worked with them.
+
+214
+00:10:15,680 --> 00:10:20,800
+Can you talk about that a little bit?
+
+215
+00:10:18,000 --> 00:10:23,360
+>> Dyster used to had the things they're
+
+216
+00:10:20,800 --> 00:10:26,160
+called EWDs his initials.
+
+217
+00:10:23,360 --> 00:10:28,160
+little papers, things that when he he
+
+218
+00:10:26,160 --> 00:10:30,399
+thought of something, had some idea, he
+
+219
+00:10:28,160 --> 00:10:32,800
+would write it down and send it out to
+
+220
+00:10:30,399 --> 00:10:37,040
+people. Well, one of those EWDs was
+
+221
+00:10:32,800 --> 00:10:40,959
+about he and uh some
+
+222
+00:10:37,040 --> 00:10:43,360
+associates or actually sort of mentees I
+
+223
+00:10:40,959 --> 00:10:44,480
+guess you would call them wrote this
+
+224
+00:10:43,360 --> 00:10:46,480
+this algorithm. It was the first
+
+225
+00:10:44,480 --> 00:10:49,839
+concurrent garbage collection algorithm.
+
+226
+00:10:46,480 --> 00:10:53,360
+a way of writing programs evolved where
+
+227
+00:10:49,839 --> 00:10:56,320
+there was a pool of memory
+
+228
+00:10:53,360 --> 00:10:59,200
+uh that when a program would need a
+
+229
+00:10:56,320 --> 00:11:01,600
+piece of memory, it would ask some
+
+230
+00:10:59,200 --> 00:11:04,720
+server for it and be given this piece of
+
+231
+00:11:01,600 --> 00:11:08,240
+memory. Uh but at some point it would
+
+232
+00:11:04,720 --> 00:11:11,279
+stop using that memory. But the program
+
+233
+00:11:08,240 --> 00:11:13,440
+itself wouldn't know that the one the
+
+234
+00:11:11,279 --> 00:11:15,839
+particular process that created this
+
+235
+00:11:13,440 --> 00:11:17,839
+memory you know wouldn't know whether
+
+236
+00:11:15,839 --> 00:11:20,079
+some other process is using that memory
+
+237
+00:11:17,839 --> 00:11:22,720
+or not. So there was an additional
+
+238
+00:11:20,079 --> 00:11:24,880
+process called the garbage collector
+
+239
+00:11:22,720 --> 00:11:28,800
+which would go around examining the
+
+240
+00:11:24,880 --> 00:11:31,440
+memory and decide which pieces of memory
+
+241
+00:11:28,800 --> 00:11:33,519
+were no longer being used and then put
+
+242
+00:11:31,440 --> 00:11:37,600
+them back on the it's called the free
+
+243
+00:11:33,519 --> 00:11:40,399
+list and in which uh the uh server that
+
+244
+00:11:37,600 --> 00:11:43,760
+the process that was giving out the uh
+
+245
+00:11:40,399 --> 00:11:46,320
+uh memory would be able to to take it. I
+
+246
+00:11:43,760 --> 00:11:49,839
+looked at it and I realized that uh I
+
+247
+00:11:46,320 --> 00:11:53,360
+could simplify the algorithm. Uh because
+
+248
+00:11:49,839 --> 00:11:56,480
+he had some some spe the the handling of
+
+249
+00:11:53,360 --> 00:11:58,959
+the free list was done by a special
+
+250
+00:11:56,480 --> 00:12:01,200
+process that you know which had it to
+
+251
+00:11:58,959 --> 00:12:04,399
+worry about its own coordination with
+
+252
+00:12:01,200 --> 00:12:07,519
+the uh uh the processes that were using
+
+253
+00:12:04,399 --> 00:12:11,200
+the memory. And I realized that that
+
+254
+00:12:07,519 --> 00:12:13,360
+free list could just be made part of the
+
+255
+00:12:11,200 --> 00:12:16,079
+regular data structure.
+
+256
+00:12:13,360 --> 00:12:19,839
+uh so it didn't need special handling
+
+257
+00:12:16,079 --> 00:12:22,959
+and that seemed to me like a very uh
+
+258
+00:12:19,839 --> 00:12:26,399
+simple idea and a very obvious idea and
+
+259
+00:12:22,959 --> 00:12:28,160
+I sent it to him and then when I get got
+
+260
+00:12:26,399 --> 00:12:31,519
+the next version of the paper I
+
+261
+00:12:28,160 --> 00:12:35,440
+discovered he had made me an author and
+
+262
+00:12:31,519 --> 00:12:37,920
+I thought that was very generous of him
+
+263
+00:12:35,440 --> 00:12:40,720
+uh to have to have done that because it
+
+264
+00:12:37,920 --> 00:12:45,519
+seemed like very simple idea
+
+265
+00:12:40,720 --> 00:12:50,079
+and I mean very obvious vious idea and
+
+266
+00:12:45,519 --> 00:12:53,360
+I later realized much later that it was
+
+267
+00:12:50,079 --> 00:12:56,639
+not an obvious idea to most people
+
+268
+00:12:53,360 --> 00:12:58,800
+uh and that that had actually impressed
+
+269
+00:12:56,639 --> 00:13:00,480
+uh Dystra
+
+270
+00:12:58,800 --> 00:13:03,920
+when that was the only thing I actually
+
+271
+00:13:00,480 --> 00:13:07,440
+did with Dystra many years later he said
+
+272
+00:13:03,920 --> 00:13:08,959
+that I had uh a remarkable ability at
+
+273
+00:13:07,440 --> 00:13:13,440
+abstraction
+
+274
+00:13:08,959 --> 00:13:17,200
+only in very recent years I mean Maybe
+
+275
+00:13:13,440 --> 00:13:20,720
+maybe after I got the touring award that
+
+276
+00:13:17,200 --> 00:13:23,200
+I realized that the reason for my
+
+277
+00:13:20,720 --> 00:13:26,000
+success and the reason I got it wind up
+
+278
+00:13:23,200 --> 00:13:28,800
+wound up getting a touring award was not
+
+279
+00:13:26,000 --> 00:13:32,079
+that I was particularly that smart but
+
+280
+00:13:28,800 --> 00:13:33,680
+that I had this gift of abstraction and
+
+281
+00:13:32,079 --> 00:13:37,279
+Dystra
+
+282
+00:13:33,680 --> 00:13:41,839
+was smart enough to realize that I was
+
+283
+00:13:37,279 --> 00:13:43,839
+invited to uh spend a month uh but not
+
+284
+00:13:41,839 --> 00:13:47,680
+with Dysterra, with a colleague of his,
+
+285
+00:13:43,839 --> 00:13:50,079
+Carl Carl Holton. Only one thing that
+
+286
+00:13:47,680 --> 00:13:54,160
+was ever published came out of that.
+
+287
+00:13:50,079 --> 00:13:56,399
+Carl and I would uh meet with Dystra
+
+288
+00:13:54,160 --> 00:13:59,440
+once a week. Uh in the in the course of
+
+289
+00:13:56,399 --> 00:14:03,279
+that discussion, the idea somehow came
+
+290
+00:13:59,440 --> 00:14:05,360
+up that led to uh a variant of the
+
+291
+00:14:03,279 --> 00:14:09,519
+bakery algorithm that I wrote up and
+
+292
+00:14:05,360 --> 00:14:11,920
+published. Uh so that was the the one
+
+293
+00:14:09,519 --> 00:14:14,240
+tangible result that that came from my
+
+294
+00:14:11,920 --> 00:14:16,639
+month in uh the Netherlands.
+
+295
+00:14:14,240 --> 00:14:19,279
+>> Yeah. I I saw that you wrote that. Yeah.
+
+296
+00:14:16,639 --> 00:14:21,519
+You you spent one afternoon a week
+
+297
+00:14:19,279 --> 00:14:24,320
+working, talking and drinking beer at
+
+298
+00:14:21,519 --> 00:14:27,360
+Dextrous House and you kind of don't
+
+299
+00:14:24,320 --> 00:14:29,920
+remember exactly who was uh you know in
+
+300
+00:14:27,360 --> 00:14:32,000
+charge of uh what on that paper, but
+
+301
+00:14:29,920 --> 00:14:34,560
+>> yeah. Well, I don't think I was really
+
+302
+00:14:32,000 --> 00:14:37,360
+could have gotten that drunk because uh
+
+303
+00:14:34,560 --> 00:14:38,639
+I probably drove to the meeting and back
+
+304
+00:14:37,360 --> 00:14:39,519
+from the meeting. So,
+
+305
+00:14:38,639 --> 00:14:41,680
+>> Right. Right.
+
+306
+00:14:39,519 --> 00:14:44,880
+>> The the Dutch beer that I was drinking
+
+307
+00:14:41,680 --> 00:14:46,959
+was not very alcoholic.
+
+308
+00:14:44,880 --> 00:14:49,680
+>> I wanted to talk about your most cited
+
+309
+00:14:46,959 --> 00:14:51,839
+paper, the one titled time clocks and
+
+310
+00:14:49,680 --> 00:14:54,399
+the ordering of events and distributed
+
+311
+00:14:51,839 --> 00:14:56,079
+systems. What's the story behind the
+
+312
+00:14:54,399 --> 00:14:57,040
+paper and the problem you were solving
+
+313
+00:14:56,079 --> 00:15:00,560
+with it?
+
+314
+00:14:57,040 --> 00:15:03,920
+>> The origin was simple. uh it well
+
+315
+00:15:00,560 --> 00:15:06,800
+somebody sent me a paper on building
+
+316
+00:15:03,920 --> 00:15:09,279
+distributed databases and so where
+
+317
+00:15:06,800 --> 00:15:11,839
+you'll have well multiple copies of the
+
+318
+00:15:09,279 --> 00:15:15,120
+data in different places and you need to
+
+319
+00:15:11,839 --> 00:15:19,360
+keep them synchronized in some way. I
+
+320
+00:15:15,120 --> 00:15:21,920
+looked at it and I realized that their
+
+321
+00:15:19,360 --> 00:15:24,560
+solution had this problem
+
+322
+00:15:21,920 --> 00:15:26,399
+that the se that it it had the property
+
+323
+00:15:24,560 --> 00:15:28,560
+that things would be executed as if they
+
+324
+00:15:26,399 --> 00:15:30,959
+occurred in subsequence but that
+
+325
+00:15:28,560 --> 00:15:32,720
+sequence could be different from the
+
+326
+00:15:30,959 --> 00:15:36,800
+sequence in which they actually
+
+327
+00:15:32,720 --> 00:15:40,720
+happened. The notion of of what you know
+
+328
+00:15:36,800 --> 00:15:45,120
+happening before means is not obvious or
+
+329
+00:15:40,720 --> 00:15:46,959
+not obvious to most people but I happen
+
+330
+00:15:45,120 --> 00:15:49,440
+to
+
+331
+00:15:46,959 --> 00:15:53,440
+you know learn about you know special
+
+332
+00:15:49,440 --> 00:15:56,800
+relativity in particular uh what's known
+
+333
+00:15:53,440 --> 00:16:00,880
+as the it's the space-time view of of
+
+334
+00:15:56,800 --> 00:16:03,120
+special relativity where you basically
+
+335
+00:16:00,880 --> 00:16:06,560
+consider space and time together just
+
+336
+00:16:03,120 --> 00:16:09,440
+one four-dimensional thing and that was
+
+337
+00:16:06,560 --> 00:16:12,320
+Einstein wrote his paper in 1905 and and
+
+338
+00:16:09,440 --> 00:16:15,519
+in I think it was 1909
+
+339
+00:16:12,320 --> 00:16:18,720
+uh somebody whose name I'm blocking on
+
+340
+00:16:15,519 --> 00:16:21,120
+provided this four-dimensional view and
+
+341
+00:16:18,720 --> 00:16:24,079
+that four-dimensional view has the the
+
+342
+00:16:21,120 --> 00:16:26,639
+particular notion of what it means for
+
+343
+00:16:24,079 --> 00:16:31,440
+one pro one event to occur before
+
+344
+00:16:26,639 --> 00:16:36,160
+another and that notion is that one
+
+345
+00:16:31,440 --> 00:16:38,000
+event happens before another. If a a
+
+346
+00:16:36,160 --> 00:16:42,079
+signal
+
+347
+00:16:38,000 --> 00:16:44,560
+uh was emitted from the first event and
+
+348
+00:16:42,079 --> 00:16:47,440
+received by the whoever did that second
+
+349
+00:16:44,560 --> 00:16:49,759
+event before that second event happened,
+
+350
+00:16:47,440 --> 00:16:51,440
+but the communication could not travel
+
+351
+00:16:49,759 --> 00:16:52,959
+faster than the speed of light because
+
+352
+00:16:51,440 --> 00:16:55,839
+nothing can travel faster than the speed
+
+353
+00:16:52,959 --> 00:16:58,560
+of light. Well, I realized there was an
+
+354
+00:16:55,839 --> 00:17:02,320
+obvious analogy.
+
+355
+00:16:58,560 --> 00:17:06,000
+Uh the notion of happens before is
+
+356
+00:17:02,320 --> 00:17:09,280
+exactly the same as in relativity except
+
+357
+00:17:06,000 --> 00:17:12,959
+instead of being whether something one
+
+358
+00:17:09,280 --> 00:17:15,360
+event can influence another by things
+
+359
+00:17:12,959 --> 00:17:18,000
+traveling at the speed of light, it's
+
+360
+00:17:15,360 --> 00:17:21,120
+whether the first event could have
+
+361
+00:17:18,000 --> 00:17:23,679
+affected the other by information sent
+
+362
+00:17:21,120 --> 00:17:27,199
+over messages that were actually sent in
+
+363
+00:17:23,679 --> 00:17:29,919
+the system. The thing that you know blew
+
+364
+00:17:27,199 --> 00:17:32,080
+people away was this this definition of
+
+365
+00:17:29,919 --> 00:17:35,120
+of happens before in a distributed
+
+366
+00:17:32,080 --> 00:17:38,400
+system with also this was the first
+
+367
+00:17:35,120 --> 00:17:41,120
+paper I would call like you know had a
+
+368
+00:17:38,400 --> 00:17:45,120
+scientific result about distributed
+
+369
+00:17:41,120 --> 00:17:47,280
+systems. I made perhaps you know mistake
+
+370
+00:17:45,120 --> 00:17:52,000
+that I was warned against at some point
+
+371
+00:17:47,280 --> 00:17:55,520
+of having two ideas in in one paper. The
+
+372
+00:17:52,000 --> 00:17:57,600
+other thing that I realized was that
+
+373
+00:17:55,520 --> 00:18:00,720
+there was an an algorithm that would
+
+374
+00:17:57,600 --> 00:18:04,320
+show whether one event that it would
+
+375
+00:18:00,720 --> 00:18:06,880
+produce an ordering that satisfied this
+
+376
+00:18:04,320 --> 00:18:08,960
+that condition that if some if one event
+
+377
+00:18:06,880 --> 00:18:10,799
+happened the other before the other then
+
+378
+00:18:08,960 --> 00:18:14,080
+that first event would be ordered before
+
+379
+00:18:10,799 --> 00:18:17,200
+the other. And I realized that if you
+
+380
+00:18:14,080 --> 00:18:21,039
+had an algorithm to do that, you could
+
+381
+00:18:17,200 --> 00:18:22,799
+use it to basically provide the the
+
+382
+00:18:21,039 --> 00:18:25,039
+synchronization you needed for any
+
+383
+00:18:22,799 --> 00:18:27,039
+distributed system
+
+384
+00:18:25,039 --> 00:18:30,799
+because you could describe that system
+
+385
+00:18:27,039 --> 00:18:32,799
+in terms of a state machine. And a state
+
+386
+00:18:30,799 --> 00:18:36,799
+machine as as I described it then is
+
+387
+00:18:32,799 --> 00:18:40,720
+something that has a state and process
+
+388
+00:18:36,799 --> 00:18:43,760
+executes you know uh commands that need
+
+389
+00:18:40,720 --> 00:18:47,360
+to be executed in order and the command
+
+390
+00:18:43,760 --> 00:18:50,559
+simply is something that makes a change
+
+391
+00:18:47,360 --> 00:18:53,039
+of the state and and produces a value.
+
+392
+00:18:50,559 --> 00:18:56,160
+And so you can just describe this state
+
+393
+00:18:53,039 --> 00:18:58,799
+machine as just you know how event how
+
+394
+00:18:56,160 --> 00:19:00,880
+commands affect the state and and how
+
+395
+00:18:58,799 --> 00:19:02,400
+they produce and what you know what the
+
+396
+00:19:00,880 --> 00:19:04,640
+new state is as a function of the
+
+397
+00:19:02,400 --> 00:19:07,440
+original state and what the value is as
+
+398
+00:19:04,640 --> 00:19:10,000
+a function of the original state. It it
+
+399
+00:19:07,440 --> 00:19:13,520
+turned out that this was very obvious to
+
+400
+00:19:10,000 --> 00:19:17,600
+me, but that's really in practice
+
+401
+00:19:13,520 --> 00:19:21,440
+the important idea in that paper
+
+402
+00:19:17,600 --> 00:19:23,840
+because it showed that this method of
+
+403
+00:19:21,440 --> 00:19:27,200
+building distributed systems by thinking
+
+404
+00:19:23,840 --> 00:19:30,000
+in terms of state machine and and can
+
+405
+00:19:27,200 --> 00:19:32,240
+thinking about concurrent systems in
+
+406
+00:19:30,000 --> 00:19:37,200
+terms of state machines.
+
+407
+00:19:32,240 --> 00:19:39,919
+Um but that part was completely ignored.
+
+408
+00:19:37,200 --> 00:19:43,840
+As a matter of fact, twice I talked to
+
+409
+00:19:39,919 --> 00:19:45,760
+people about that paper and they said
+
+410
+00:19:43,840 --> 00:19:48,720
+there was nothing in that paper about
+
+411
+00:19:45,760 --> 00:19:51,280
+state machines and I had to go back and
+
+412
+00:19:48,720 --> 00:19:53,200
+reread and reread the paper to be sure I
+
+413
+00:19:51,280 --> 00:19:55,919
+wasn't going crazy and it really did
+
+414
+00:19:53,200 --> 00:19:59,280
+talk about state machines. It's
+
+415
+00:19:55,919 --> 00:20:01,440
+important uh for another reason. uh if
+
+416
+00:19:59,280 --> 00:20:04,000
+you're trying to understand a concurrent
+
+417
+00:20:01,440 --> 00:20:06,080
+program you concurrent programs are
+
+418
+00:20:04,000 --> 00:20:08,960
+written the bakery algorithm is really
+
+419
+00:20:06,080 --> 00:20:12,880
+an exception uh concurrent programs are
+
+420
+00:20:08,960 --> 00:20:15,120
+written assuming atomic actions so that
+
+421
+00:20:12,880 --> 00:20:19,120
+you assume that the execution behaves
+
+422
+00:20:15,120 --> 00:20:21,120
+like a a sequence you you can assume
+
+423
+00:20:19,120 --> 00:20:24,640
+that the execution proceeds as a
+
+424
+00:20:21,120 --> 00:20:28,000
+sequence of events. It turns out that
+
+425
+00:20:24,640 --> 00:20:30,720
+the way to understand, you know, why why
+
+426
+00:20:28,000 --> 00:20:32,559
+does a program produce the right answer?
+
+427
+00:20:30,720 --> 00:20:34,720
+Well, the answer is well, you it you
+
+428
+00:20:32,559 --> 00:20:37,200
+give it the uh the you know the right
+
+429
+00:20:34,720 --> 00:20:40,400
+input. You give it the input and then it
+
+430
+00:20:37,200 --> 00:20:41,600
+produces the right answer. Well, but by
+
+431
+00:20:40,400 --> 00:20:43,280
+the time you're in the middle of
+
+432
+00:20:41,600 --> 00:20:45,679
+execution,
+
+433
+00:20:43,280 --> 00:20:48,880
+what it was given at the beginning is
+
+434
+00:20:45,679 --> 00:20:51,280
+ancient history. The only thing that
+
+435
+00:20:48,880 --> 00:20:53,679
+that tells the program what to do next
+
+436
+00:20:51,280 --> 00:20:56,720
+is its current state.
+
+437
+00:20:53,679 --> 00:20:59,120
+And the way to understand
+
+438
+00:20:56,720 --> 00:21:01,039
+uh a program, you know, a simple program
+
+439
+00:20:59,120 --> 00:21:04,799
+that just, you know, takes input and
+
+440
+00:21:01,039 --> 00:21:09,039
+produces an answer is to say what is the
+
+441
+00:21:04,799 --> 00:21:12,400
+property of the state at each point that
+
+442
+00:21:09,039 --> 00:21:15,200
+ensures that the answer it produces is
+
+443
+00:21:12,400 --> 00:21:20,000
+correct is going to be correct. And that
+
+444
+00:21:15,200 --> 00:21:23,200
+property which is mathematically a fun a
+
+445
+00:21:20,000 --> 00:21:25,120
+boolean valued function of the state is
+
+446
+00:21:23,200 --> 00:21:28,080
+called an invariant.
+
+447
+00:21:25,120 --> 00:21:30,960
+And understanding the invariant
+
+448
+00:21:28,080 --> 00:21:34,400
+is the way to understand the system. You
+
+449
+00:21:30,960 --> 00:21:36,159
+know the the program and I realized that
+
+450
+00:21:34,400 --> 00:21:38,400
+the same thing is true of concurrent
+
+451
+00:21:36,159 --> 00:21:40,320
+systems and concurrent programs. People
+
+452
+00:21:38,400 --> 00:21:43,039
+like to write proof you know behavioral
+
+453
+00:21:40,320 --> 00:21:46,640
+proofs reasoning about sequences.
+
+454
+00:21:43,039 --> 00:21:50,400
+And the problem with that is that the
+
+455
+00:21:46,640 --> 00:21:52,400
+number of sequences possible sequences
+
+456
+00:21:50,400 --> 00:21:54,159
+you know is exponential in the length of
+
+457
+00:21:52,400 --> 00:21:57,760
+the sequence
+
+458
+00:21:54,159 --> 00:22:00,159
+while the com so your complexity of your
+
+459
+00:21:57,760 --> 00:22:03,760
+reasoning gets to be very complicated.
+
+460
+00:22:00,159 --> 00:22:06,159
+It's very easy to to miss cases. Um but
+
+461
+00:22:03,760 --> 00:22:08,240
+the complexity of an invariance proof
+
+462
+00:22:06,159 --> 00:22:09,919
+the complexity of the invariant
+
+463
+00:22:08,240 --> 00:22:13,520
+basically
+
+464
+00:22:09,919 --> 00:22:16,480
+is well oh god it's the number of
+
+465
+00:22:13,520 --> 00:22:19,120
+possible executions is exponential in
+
+466
+00:22:16,480 --> 00:22:22,320
+the number of processes
+
+467
+00:22:19,120 --> 00:22:23,840
+but the
+
+468
+00:22:22,320 --> 00:22:26,720
+uh
+
+469
+00:22:23,840 --> 00:22:29,760
+the behavior of the proof of a an
+
+470
+00:22:26,720 --> 00:22:32,000
+invariance proof is quadratic in the
+
+471
+00:22:29,760 --> 00:22:34,240
+number of processes. you know that's
+
+472
+00:22:32,000 --> 00:22:37,280
+basically why invariance proofs are
+
+473
+00:22:34,240 --> 00:22:40,880
+better but you know there's still for a
+
+474
+00:22:37,280 --> 00:22:44,159
+long time that you know people you know
+
+475
+00:22:40,880 --> 00:22:47,360
+doing uh distributed systems theory are
+
+476
+00:22:44,159 --> 00:22:49,600
+trying to do it uh you know develop you
+
+477
+00:22:47,360 --> 00:22:51,760
+know methods and formalism something
+
+478
+00:22:49,600 --> 00:22:54,000
+that are based on partial orderings and
+
+479
+00:22:51,760 --> 00:22:56,880
+that they've you know published a lot of
+
+480
+00:22:54,000 --> 00:22:58,400
+papers but it's just you know not the
+
+481
+00:22:56,880 --> 00:23:00,720
+way if you want to do it in practice
+
+482
+00:22:58,400 --> 00:23:03,120
+that's that's not the way to do it and I
+
+483
+00:23:00,720 --> 00:23:05,360
+shouldn't say you know it's not the way
+
+484
+00:23:03,120 --> 00:23:10,080
+uh you know there are algorithms like
+
+485
+00:23:05,360 --> 00:23:12,240
+the bakery algorithm that you know you
+
+486
+00:23:10,080 --> 00:23:14,880
+know thinking in partial orderings is in
+
+487
+00:23:12,240 --> 00:23:17,600
+fact a very good way of doing it but
+
+488
+00:23:14,880 --> 00:23:20,640
+those are the exceptions the the work
+
+489
+00:23:17,600 --> 00:23:24,480
+the method that works you know that you
+
+490
+00:23:20,640 --> 00:23:26,159
+can be sure will will will work is the
+
+491
+00:23:24,480 --> 00:23:27,919
+use of invariance
+
+492
+00:23:26,159 --> 00:23:31,600
+>> I want to talk about the I guess the
+
+493
+00:23:27,919 --> 00:23:32,960
+next paper which uh is the Byzantines
+
+494
+00:23:31,600 --> 00:23:34,880
+general's problem. I think that's
+
+495
+00:23:32,960 --> 00:23:37,039
+something that we hear about and we
+
+496
+00:23:34,880 --> 00:23:39,600
+learn about when you're going through
+
+497
+00:23:37,039 --> 00:23:41,840
+college and computer science and the
+
+498
+00:23:39,600 --> 00:23:45,360
+name is great and I want to know the the
+
+499
+00:23:41,840 --> 00:23:48,880
+story behind that problem. After I wrote
+
+500
+00:23:45,360 --> 00:23:51,200
+that time clocks paper that was a tells
+
+501
+00:23:48,880 --> 00:23:54,400
+you how to build a distributed system
+
+502
+00:23:51,200 --> 00:23:57,919
+but assuming no failures and it was
+
+503
+00:23:54,400 --> 00:23:59,600
+obvious that um
+
+504
+00:23:57,919 --> 00:24:01,600
+you know distributed one reason for a
+
+505
+00:23:59,600 --> 00:24:03,520
+distributed systems is you have multiple
+
+506
+00:24:01,600 --> 00:24:06,880
+computers so if one fails you can you
+
+507
+00:24:03,520 --> 00:24:11,039
+know keep going. in particular
+
+508
+00:24:06,880 --> 00:24:15,039
+uh that was the problem that
+
+509
+00:24:11,039 --> 00:24:17,840
+it was being solved at SRRI when I uh
+
+510
+00:24:15,039 --> 00:24:20,159
+when I joined it but before I got to
+
+511
+00:24:17,840 --> 00:24:25,360
+SRRI and I started working on that
+
+512
+00:24:20,159 --> 00:24:27,120
+problem and I uh there's no notion of
+
+513
+00:24:25,360 --> 00:24:28,799
+idea of you know what I should think
+
+514
+00:24:27,120 --> 00:24:32,320
+about is you know what what can a
+
+515
+00:24:28,799 --> 00:24:34,000
+failure do so I assume that you know the
+
+516
+00:24:32,320 --> 00:24:37,039
+worst possible case that a failed
+
+517
+00:24:34,000 --> 00:24:41,039
+process might do absolutely anything.
+
+518
+00:24:37,039 --> 00:24:44,159
+And I came up with an algorithm that
+
+519
+00:24:41,039 --> 00:24:47,840
+basically would uh implement a state
+
+520
+00:24:44,159 --> 00:24:50,559
+machine uh
+
+521
+00:24:47,840 --> 00:24:52,799
+under that assumption and that the
+
+522
+00:24:50,559 --> 00:24:55,200
+algorithm I came out with used digital
+
+523
+00:24:52,799 --> 00:24:57,919
+signatures. Yeah. So that it used the
+
+524
+00:24:55,200 --> 00:25:00,000
+fact that a faulty process might do
+
+525
+00:24:57,919 --> 00:25:02,159
+anything but it could not forge the
+
+526
+00:25:00,000 --> 00:25:05,600
+signature of another process
+
+527
+00:25:02,159 --> 00:25:07,679
+>> which just means that the message can be
+
+528
+00:25:05,600 --> 00:25:10,559
+trusted that it came from a private
+
+529
+00:25:07,679 --> 00:25:12,799
+>> right so that you can relay messages and
+
+530
+00:25:10,559 --> 00:25:14,960
+the people know can check that the
+
+531
+00:25:12,799 --> 00:25:18,720
+relayed message is actually the one that
+
+532
+00:25:14,960 --> 00:25:22,880
+was originally sent uh and so that a
+
+533
+00:25:18,720 --> 00:25:26,000
+solution using that when I got to SRRI I
+
+534
+00:25:22,880 --> 00:25:29,760
+realized that the people were were
+
+535
+00:25:26,000 --> 00:25:32,240
+trying to solve the same problem. Uh but
+
+536
+00:25:29,760 --> 00:25:34,240
+there are two differences. First of all,
+
+537
+00:25:32,240 --> 00:25:36,480
+at the time I did this was you know
+
+538
+00:25:34,240 --> 00:25:38,240
+1975.
+
+539
+00:25:36,480 --> 00:25:40,159
+very few people know knew about digital
+
+540
+00:25:38,240 --> 00:25:42,400
+signatures and in fact I don't remember
+
+541
+00:25:40,159 --> 00:25:46,080
+when the Diffy Helman paper was
+
+542
+00:25:42,400 --> 00:25:48,240
+published but it was around 1975
+
+543
+00:25:46,080 --> 00:25:51,440
+and I happen to know about digital
+
+544
+00:25:48,240 --> 00:25:53,120
+signatures because Whit Diffy who was
+
+545
+00:25:51,440 --> 00:25:58,159
+one of the author two authors of that
+
+546
+00:25:53,120 --> 00:26:00,880
+paper uh was a friend of mine and in
+
+547
+00:25:58,159 --> 00:26:03,279
+fact at one point we were at a coffee
+
+548
+00:26:00,880 --> 00:26:05,120
+house uh and he was describing these
+
+549
+00:26:03,279 --> 00:26:08,400
+things that he said we have this problem
+
+550
+00:26:05,120 --> 00:26:10,320
+of building digital signatures uh you
+
+551
+00:26:08,400 --> 00:26:13,200
+know we haven't solved and I said oh
+
+552
+00:26:10,320 --> 00:26:15,679
+that seems easy enough and uh and I sat
+
+553
+00:26:13,200 --> 00:26:18,799
+down and literally on a napkin I wrote
+
+554
+00:26:15,679 --> 00:26:20,799
+out a a you know the first digital
+
+555
+00:26:18,799 --> 00:26:23,840
+signature algorithm. It was not
+
+556
+00:26:20,799 --> 00:26:27,840
+practical at the time because it it
+
+557
+00:26:23,840 --> 00:26:32,880
+required basically something like uh
+
+558
+00:26:27,840 --> 00:26:34,880
+you know 128 bits to sign one bit of the
+
+559
+00:26:32,880 --> 00:26:37,440
+you know of of the thing you they're
+
+560
+00:26:34,880 --> 00:26:39,039
+signing. It's not quite that bad because
+
+561
+00:26:37,440 --> 00:26:42,880
+you know as you might think because you
+
+562
+00:26:39,039 --> 00:26:45,679
+could use sign not a
+
+563
+00:26:42,880 --> 00:26:48,799
+the entire dent document but a hash of
+
+564
+00:26:45,679 --> 00:26:52,720
+that document which you assume you know
+
+565
+00:26:48,799 --> 00:26:54,720
+people cannot forge uh
+
+566
+00:26:52,720 --> 00:26:57,039
+>> the hash they can't reverse
+
+567
+00:26:54,720 --> 00:26:59,360
+>> yeah you can't reverse you go take a
+
+568
+00:26:57,039 --> 00:27:02,000
+hash and and you know you find some
+
+569
+00:26:59,360 --> 00:27:04,720
+other hash that you know or some other
+
+570
+00:27:02,000 --> 00:27:06,799
+document that satisfies that hash. But
+
+571
+00:27:04,720 --> 00:27:08,880
+anyway, that's why I had, you know,
+
+572
+00:27:06,799 --> 00:27:12,159
+digital signatures were part of my
+
+573
+00:27:08,880 --> 00:27:15,600
+toolkit. Uh, so the people at SRRI
+
+574
+00:27:12,159 --> 00:27:17,760
+didn't have that, but they also had a
+
+575
+00:27:15,600 --> 00:27:20,880
+nicer abstraction
+
+576
+00:27:17,760 --> 00:27:23,039
+of it. Instead of getting agreement on a
+
+577
+00:27:20,880 --> 00:27:25,919
+sequence among the processes on a
+
+578
+00:27:23,039 --> 00:27:30,400
+sequence of commands,
+
+579
+00:27:25,919 --> 00:27:34,000
+uh they would agree have an algorithm
+
+580
+00:27:30,400 --> 00:27:38,080
+for agreement on a single command and
+
+581
+00:27:34,000 --> 00:27:41,039
+then that algorithm would be uh executed
+
+582
+00:27:38,080 --> 00:27:44,640
+multiple times to and you know that was
+
+583
+00:27:41,039 --> 00:27:47,520
+a nicer way of of describing
+
+584
+00:27:44,640 --> 00:27:50,799
+uh you know what you're doing than than
+
+585
+00:27:47,520 --> 00:27:53,600
+the than than my method. So the first
+
+586
+00:27:50,799 --> 00:27:58,320
+paper that was published uh use gave
+
+587
+00:27:53,600 --> 00:28:00,480
+both the their original oh so but since
+
+588
+00:27:58,320 --> 00:28:02,399
+they didn't have digital
+
+589
+00:28:00,480 --> 00:28:05,520
+signatures they used a different
+
+590
+00:28:02,399 --> 00:28:10,000
+algorithm uh and they had the property
+
+591
+00:28:05,520 --> 00:28:13,440
+that to tolerate one faulty process uh
+
+592
+00:28:10,000 --> 00:28:15,760
+you needed four processes whereas if you
+
+593
+00:28:13,440 --> 00:28:18,960
+used digital signatures you only needed
+
+594
+00:28:15,760 --> 00:28:22,240
+three processes. So the original paper
+
+595
+00:28:18,960 --> 00:28:25,600
+contained both algorithms and so I was
+
+596
+00:28:22,240 --> 00:28:28,399
+one of the authors. The other algorithm
+
+597
+00:28:25,600 --> 00:28:32,000
+without digital signatures is is more
+
+598
+00:28:28,399 --> 00:28:37,039
+complicated and the general one for end
+
+599
+00:28:32,000 --> 00:28:39,840
+processes was really a work of genius.
+
+600
+00:28:37,039 --> 00:28:42,080
+Uh it was almost incomprehensible. You
+
+601
+00:28:39,840 --> 00:28:45,600
+just had to read in this complicated
+
+602
+00:28:42,080 --> 00:28:47,840
+proof that uh you know for the arbitrary
+
+603
+00:28:45,600 --> 00:28:50,640
+case of an arbitrary number of processes
+
+604
+00:28:47,840 --> 00:28:53,679
+you need n pro for to tolerate n faults
+
+605
+00:28:50,640 --> 00:28:55,679
+you needed four n processes whereas with
+
+606
+00:28:53,679 --> 00:28:58,399
+digital signatures you need three n
+
+607
+00:28:55,679 --> 00:29:01,120
+processes and the the algorithm for
+
+608
+00:28:58,399 --> 00:29:04,880
+single fault wasn't hard but the one for
+
+609
+00:29:01,120 --> 00:29:07,200
+multiple four parts was uh Marshall Peas
+
+610
+00:29:04,880 --> 00:29:11,360
+was the one who did it and just
+
+611
+00:29:07,200 --> 00:29:16,000
+brilliant uh Later in a in a later paper
+
+612
+00:29:11,360 --> 00:29:19,360
+I uh I discovered uh a simpler proof one
+
+613
+00:29:16,000 --> 00:29:23,279
+that was an inductive proofly proof that
+
+614
+00:29:19,360 --> 00:29:27,039
+if it works for n minus one you know you
+
+615
+00:29:23,279 --> 00:29:30,720
+it worked for n with 3 n if it works for
+
+616
+00:29:27,039 --> 00:29:32,720
+3 n * n minus one the original paper was
+
+617
+00:29:30,720 --> 00:29:35,520
+uh you know the original one was just
+
+618
+00:29:32,720 --> 00:29:40,240
+brilliant uh who would have discovered
+
+619
+00:29:35,520 --> 00:29:44,000
+it anyway um so we published that paper
+
+620
+00:29:40,240 --> 00:29:46,159
+and I realized that this was this the
+
+621
+00:29:44,000 --> 00:29:48,000
+whole idea of Byzantine fault. So the
+
+622
+00:29:46,159 --> 00:29:50,960
+thing is that Byzantine well Byzantine
+
+623
+00:29:48,000 --> 00:29:54,399
+fault is one that where process assume a
+
+624
+00:29:50,960 --> 00:29:56,320
+process can do anything. Now I was
+
+625
+00:29:54,399 --> 00:29:57,679
+assuming that you know processing can do
+
+626
+00:29:56,320 --> 00:30:01,279
+anything because you know I didn't know
+
+627
+00:29:57,679 --> 00:30:03,520
+what to assume but the people at SRRI
+
+628
+00:30:01,279 --> 00:30:06,640
+had the contract for building a
+
+629
+00:30:03,520 --> 00:30:10,159
+multipprocess multi- computer system for
+
+630
+00:30:06,640 --> 00:30:13,360
+flying airplanes and so they were the
+
+631
+00:30:10,159 --> 00:30:15,919
+ones who appreciated the need for
+
+632
+00:30:13,360 --> 00:30:18,080
+solving processes that can do malicious
+
+633
+00:30:15,919 --> 00:30:21,840
+things because they they really couldn't
+
+634
+00:30:18,080 --> 00:30:24,480
+assume what it would do. And every time
+
+635
+00:30:21,840 --> 00:30:28,480
+you would get an algorithm and you you'd
+
+636
+00:30:24,480 --> 00:30:30,080
+see, oh, uh, well, this algorithm, you
+
+637
+00:30:28,480 --> 00:30:32,399
+know, try to get an algorithm with three
+
+638
+00:30:30,080 --> 00:30:35,440
+processes, you know, for one fault, you
+
+639
+00:30:32,399 --> 00:30:37,840
+know, you'd find that, you know, oh, you
+
+640
+00:30:35,440 --> 00:30:39,279
+know, this this works and it must be,
+
+641
+00:30:37,840 --> 00:30:41,760
+you know, really couldn't happen in
+
+642
+00:30:39,279 --> 00:30:45,120
+practice. And then you'd be able to find
+
+643
+00:30:41,760 --> 00:30:48,159
+some sequence of plausible failures that
+
+644
+00:30:45,120 --> 00:30:51,200
+would lead the algorithm to be defeated
+
+645
+00:30:48,159 --> 00:30:55,200
+if there were a faulty process. So you
+
+646
+00:30:51,200 --> 00:30:59,279
+needed four uh and for some reason you
+
+647
+00:30:55,200 --> 00:31:02,240
+know I thought that digital signatures
+
+648
+00:30:59,279 --> 00:31:04,799
+was almost a metaphor in the algorithm
+
+649
+00:31:02,240 --> 00:31:07,200
+that it should be possible
+
+650
+00:31:04,799 --> 00:31:10,960
+you know since we weren't worried about
+
+651
+00:31:07,200 --> 00:31:13,760
+malicious failures but but you know just
+
+652
+00:31:10,960 --> 00:31:17,120
+things that happen randomly that there
+
+653
+00:31:13,760 --> 00:31:22,000
+should be some way of of writing a
+
+654
+00:31:17,120 --> 00:31:23,600
+digital signature algorithm that uh you
+
+655
+00:31:22,000 --> 00:31:28,399
+know would have a sufficiently low
+
+656
+00:31:23,600 --> 00:31:30,640
+probability of of failing but
+
+657
+00:31:28,399 --> 00:31:33,039
+I never worked on that and nobody else
+
+658
+00:31:30,640 --> 00:31:36,000
+ever did. So that those that algorithm
+
+659
+00:31:33,039 --> 00:31:37,840
+was was pretty much ignored because
+
+660
+00:31:36,000 --> 00:31:40,159
+digital signatures were very expensive
+
+661
+00:31:37,840 --> 00:31:43,600
+in those days. I don't know what's being
+
+662
+00:31:40,159 --> 00:31:45,600
+done now because you know computers are
+
+663
+00:31:43,600 --> 00:31:49,679
+digital signatures are just computing
+
+664
+00:31:45,600 --> 00:31:53,039
+and computing is you know is cheap. Uh
+
+665
+00:31:49,679 --> 00:31:55,200
+but uh I remember at some point I
+
+666
+00:31:53,039 --> 00:31:58,080
+happened to be communicating with
+
+667
+00:31:55,200 --> 00:32:00,159
+someone who was an engineer at Boeing
+
+668
+00:31:58,080 --> 00:32:04,640
+and I asked whether they knew about
+
+669
+00:32:00,159 --> 00:32:08,480
+those results and he said yes when that
+
+670
+00:32:04,640 --> 00:32:11,600
+he in fact uh was the one at Boeing who
+
+671
+00:32:08,480 --> 00:32:16,640
+would read that paper and his reaction
+
+672
+00:32:11,600 --> 00:32:18,240
+was oh we need four
+
+673
+00:32:16,640 --> 00:32:21,039
+four computers.
+
+674
+00:32:18,240 --> 00:32:24,480
+Uh but at any rate I realized that this
+
+675
+00:32:21,039 --> 00:32:27,919
+was an important result and it should be
+
+676
+00:32:24,480 --> 00:32:29,760
+well known and I had learned one thing
+
+677
+00:32:27,919 --> 00:32:31,519
+from Dystra.
+
+678
+00:32:29,760 --> 00:32:33,760
+uh Dy, you know, one of the things I
+
+679
+00:32:31,519 --> 00:32:35,919
+learned from Dystra, he wrote this paper
+
+680
+00:32:33,760 --> 00:32:39,039
+called the the dining philosophers
+
+681
+00:32:35,919 --> 00:32:42,159
+problem. And that paper got a lot of
+
+682
+00:32:39,039 --> 00:32:43,919
+attention, but the dining philosophers
+
+683
+00:32:42,159 --> 00:32:47,279
+problem, I won't go into what it is, but
+
+684
+00:32:43,919 --> 00:32:49,519
+I think the basic problem uh was not
+
+685
+00:32:47,279 --> 00:32:52,559
+particularly interesting, but it had a
+
+686
+00:32:49,519 --> 00:32:55,120
+cute story to it. It involved a bunch of
+
+687
+00:32:52,559 --> 00:32:57,279
+philosophers sitting around a table with
+
+688
+00:32:55,120 --> 00:32:59,120
+uh some funny kind of spaghetti that it
+
+689
+00:32:57,279 --> 00:33:01,679
+required two forks and there was one
+
+690
+00:32:59,120 --> 00:33:04,640
+fork between you know each fork would be
+
+691
+00:33:01,679 --> 00:33:06,799
+shared with two people and uh but and I
+
+692
+00:33:04,640 --> 00:33:09,760
+think realized it was because of that
+
+693
+00:33:06,799 --> 00:33:13,600
+cute story that that problem was was
+
+694
+00:33:09,760 --> 00:33:17,360
+popular. And so I decided that you know
+
+695
+00:33:13,600 --> 00:33:19,519
+this this our work needed a cute story
+
+696
+00:33:17,360 --> 00:33:21,840
+you know a nice story and I in invented
+
+697
+00:33:19,519 --> 00:33:24,559
+Byzantine generals with the idea being
+
+698
+00:33:21,840 --> 00:33:27,120
+that you have a group of you know for
+
+699
+00:33:24,559 --> 00:33:29,039
+the for the one failure case you have
+
+700
+00:33:27,120 --> 00:33:32,480
+four generals who have to agree whether
+
+701
+00:33:29,039 --> 00:33:34,000
+or not to attack. uh and if they all
+
+702
+00:33:32,480 --> 00:33:37,760
+attack
+
+703
+00:33:34,000 --> 00:33:39,919
+uh they'll win the battle. But if only
+
+704
+00:33:37,760 --> 00:33:42,240
+some of them attack or if even if three
+
+705
+00:33:39,919 --> 00:33:44,880
+of them attack they'll win the battle.
+
+706
+00:33:42,240 --> 00:33:48,320
+But if only two attack you know they
+
+707
+00:33:44,880 --> 00:33:52,000
+would lose. But one of the the generals
+
+708
+00:33:48,320 --> 00:33:54,559
+might be uh a traitor. And so how could
+
+709
+00:33:52,000 --> 00:33:56,399
+you you know solve this problem? And so
+
+710
+00:33:54,559 --> 00:33:58,240
+so it's phrased in terms of these
+
+711
+00:33:56,399 --> 00:34:00,320
+generals having to communicate and
+
+712
+00:33:58,240 --> 00:34:04,240
+decide whether to make the single
+
+713
+00:34:00,320 --> 00:34:08,879
+decision whether to uh attack or or
+
+714
+00:34:04,240 --> 00:34:11,760
+retreat. Um and you know I called it the
+
+715
+00:34:08,879 --> 00:34:15,359
+Byzantine generals uh problem.
+
+716
+00:34:11,760 --> 00:34:18,320
+>> I saw in your your uh notes about the
+
+717
+00:34:15,359 --> 00:34:20,159
+problem that there was maybe a subset of
+
+718
+00:34:18,320 --> 00:34:22,480
+the problem or a prior version that was
+
+719
+00:34:20,159 --> 00:34:22,960
+called the Chinese general's problem or
+
+720
+00:34:22,480 --> 00:34:26,000
+something like that.
+
+721
+00:34:22,960 --> 00:34:32,000
+>> Oh yeah. that yeah I was uh there was a
+
+722
+00:34:26,000 --> 00:34:36,560
+different problem that uh Jim Gray uh
+
+723
+00:34:32,000 --> 00:34:38,159
+described uh as an impossibility result
+
+724
+00:34:36,560 --> 00:34:40,560
+basically it's called the Chinese
+
+725
+00:34:38,159 --> 00:34:43,119
+generals problem and I I won't bother
+
+726
+00:34:40,560 --> 00:34:46,800
+going into what it is and so that gave
+
+727
+00:34:43,119 --> 00:34:49,119
+me the idea of generals uh I actually
+
+728
+00:34:46,800 --> 00:34:52,159
+initially thought of the idea of
+
+729
+00:34:49,119 --> 00:34:55,040
+Albanian generals because at that time
+
+730
+00:34:52,159 --> 00:34:56,639
+Albania was a black hole as far as the
+
+731
+00:34:55,040 --> 00:34:58,880
+rest of the world was concerned. It was
+
+732
+00:34:56,639 --> 00:35:03,040
+a communist regime, a part of the the
+
+733
+00:34:58,880 --> 00:35:05,280
+Soviet uh block, but it was even more
+
+734
+00:35:03,040 --> 00:35:08,400
+Soviet than the Soviet Republic and and
+
+735
+00:35:05,280 --> 00:35:11,520
+and you know, more restrictive. So
+
+736
+00:35:08,400 --> 00:35:13,440
+someone uh my boss said, "Well, you
+
+737
+00:35:11,520 --> 00:35:15,920
+know, there are Albanians in the world,
+
+738
+00:35:13,440 --> 00:35:18,079
+so shouldn't that so should have a
+
+739
+00:35:15,920 --> 00:35:19,599
+different name?" And then I I realized
+
+740
+00:35:18,079 --> 00:35:23,280
+that Byzantine there aren't any
+
+741
+00:35:19,599 --> 00:35:25,359
+Byzantiums Byzantines around and that
+
+742
+00:35:23,280 --> 00:35:27,839
+was the perfect name. So
+
+743
+00:35:25,359 --> 00:35:30,160
+>> it's interesting to me in the story that
+
+744
+00:35:27,839 --> 00:35:33,040
+because this isn't the first time the
+
+745
+00:35:30,160 --> 00:35:36,079
+problem was specified but it was the
+
+746
+00:35:33,040 --> 00:35:38,000
+first time that you had named it uh um
+
+747
+00:35:36,079 --> 00:35:40,079
+gave it a good catchy name essentially
+
+748
+00:35:38,000 --> 00:35:42,720
+and and uh you know added some
+
+749
+00:35:40,079 --> 00:35:44,800
+additional results. What was it that you
+
+750
+00:35:42,720 --> 00:35:46,640
+saw in that problem that made it
+
+751
+00:35:44,800 --> 00:35:49,359
+interesting? Or rather like how do you
+
+752
+00:35:46,640 --> 00:35:51,680
+know that a problem is worth putting
+
+753
+00:35:49,359 --> 00:35:54,960
+extra time into? Oh, well this one it
+
+754
+00:35:51,680 --> 00:35:56,880
+was because you know the it was obvious
+
+755
+00:35:54,960 --> 00:35:58,720
+that people were going to be building
+
+756
+00:35:56,880 --> 00:36:01,280
+that computers were going to fly our
+
+757
+00:35:58,720 --> 00:36:03,920
+airplane fly airplanes and the reason in
+
+758
+00:36:01,280 --> 00:36:06,160
+fact because was was that this was
+
+759
+00:36:03,920 --> 00:36:10,960
+during the the time of the oil crisis in
+
+760
+00:36:06,160 --> 00:36:12,560
+the 70s and that they knew people knew
+
+761
+00:36:10,960 --> 00:36:15,839
+that they could build more
+
+762
+00:36:12,560 --> 00:36:17,680
+energyefficient planes by reducing the
+
+763
+00:36:15,839 --> 00:36:19,200
+size the the size of the control
+
+764
+00:36:17,680 --> 00:36:21,440
+surfaces.
+
+765
+00:36:19,200 --> 00:36:25,440
+But that made the plane aerodynamically
+
+766
+00:36:21,440 --> 00:36:28,079
+unstable. Uh and a a pilot couldn't make
+
+767
+00:36:25,440 --> 00:36:30,320
+the all the adjustments needed to, you
+
+768
+00:36:28,079 --> 00:36:33,760
+know, to keep it flying, but a computer
+
+769
+00:36:30,320 --> 00:36:35,599
+could. So it was clear the future was,
+
+770
+00:36:33,760 --> 00:36:38,000
+you know, airplanes were going to be
+
+771
+00:36:35,599 --> 00:36:42,320
+flying be flown by computers as they
+
+772
+00:36:38,000 --> 00:36:45,440
+are, you know, today. uh and
+
+773
+00:36:42,320 --> 00:36:47,920
+uh people didn't realize they thought
+
+774
+00:36:45,440 --> 00:36:50,160
+that oh if you want to be able to
+
+775
+00:36:47,920 --> 00:36:51,680
+tolerate one fault you just use three
+
+776
+00:36:50,160 --> 00:36:53,839
+computers
+
+777
+00:36:51,680 --> 00:36:56,800
+and they didn't realize that you know
+
+778
+00:36:53,839 --> 00:36:58,800
+with arbitrary faults you need four and
+
+779
+00:36:56,800 --> 00:37:00,640
+so that was a really important result
+
+780
+00:36:58,800 --> 00:37:03,440
+and that's why I believe that it it
+
+781
+00:37:00,640 --> 00:37:05,040
+needed to to be well known
+
+782
+00:37:03,440 --> 00:37:09,680
+>> generally when you look at the problems
+
+783
+00:37:05,040 --> 00:37:11,440
+that you are solving with your work Um,
+
+784
+00:37:09,680 --> 00:37:13,839
+how'd you decide? Cuz if you're working
+
+785
+00:37:11,440 --> 00:37:16,320
+at a company, you can decide based off
+
+786
+00:37:13,839 --> 00:37:18,000
+of maybe the I guess the impact to the
+
+787
+00:37:16,320 --> 00:37:19,680
+company like is it going to make more
+
+788
+00:37:18,000 --> 00:37:22,320
+money or save cost or something like
+
+789
+00:37:19,680 --> 00:37:27,040
+that. But I wonder in your work across
+
+790
+00:37:22,320 --> 00:37:29,920
+your career um you know think about the
+
+791
+00:37:27,040 --> 00:37:32,720
+bakery problem or some of your later
+
+792
+00:37:29,920 --> 00:37:34,160
+work as well. How do you know it's it's
+
+793
+00:37:32,720 --> 00:37:37,440
+so open-ended. How do you know which
+
+794
+00:37:34,160 --> 00:37:39,599
+problems are uh the ones worthwhile?
+
+795
+00:37:37,440 --> 00:37:42,160
+Throughout my career, I worked for
+
+796
+00:37:39,599 --> 00:37:44,960
+private companies, you know, not, you
+
+797
+00:37:42,160 --> 00:37:49,040
+know, not in academia or or for the
+
+798
+00:37:44,960 --> 00:37:53,200
+government. Uh, and so some problems
+
+799
+00:37:49,040 --> 00:37:54,720
+arose because of, you know, sometimes,
+
+800
+00:37:53,200 --> 00:37:58,560
+you know, an engineer would have a
+
+801
+00:37:54,720 --> 00:38:01,040
+problem and come come to me. And so, uh,
+
+802
+00:37:58,560 --> 00:38:02,880
+you know, DIS Paxos, for example, was
+
+803
+00:38:01,040 --> 00:38:05,040
+was a case of that that somebody
+
+804
+00:38:02,880 --> 00:38:09,040
+actually wanted an algorithm to do what
+
+805
+00:38:05,040 --> 00:38:11,200
+it did. You mentioned earlier Paxos and
+
+806
+00:38:09,040 --> 00:38:14,400
+I know that's one of your your most
+
+807
+00:38:11,200 --> 00:38:17,040
+famous uh works. Curious about the story
+
+808
+00:38:14,400 --> 00:38:17,839
+behind maybe that paper and the problem
+
+809
+00:38:17,040 --> 00:38:19,680
+you're solving.
+
+810
+00:38:17,839 --> 00:38:21,680
+>> Well, the problem I was trying is
+
+811
+00:38:19,680 --> 00:38:24,320
+exactly the same problem as I was
+
+812
+00:38:21,680 --> 00:38:28,480
+solving in the the Byzantine general's
+
+813
+00:38:24,320 --> 00:38:32,160
+work uh basically building a a fault
+
+814
+00:38:28,480 --> 00:38:34,960
+tolerant state machine. But by that time
+
+815
+00:38:32,160 --> 00:38:37,760
+it was you know the in the faults that
+
+816
+00:38:34,960 --> 00:38:39,359
+interested industry were ones where
+
+817
+00:38:37,760 --> 00:38:42,320
+failure meant that the computer just
+
+818
+00:38:39,359 --> 00:38:46,400
+stopped the not not that it did
+
+819
+00:38:42,320 --> 00:38:49,760
+arbitrary things. So uh the paxos is an
+
+820
+00:38:46,400 --> 00:38:52,720
+algorithm for uh
+
+821
+00:38:49,760 --> 00:38:56,240
+for for building fault tolerance systems
+
+822
+00:38:52,720 --> 00:38:57,839
+for handling that class of faults. uh
+
+823
+00:38:56,240 --> 00:39:01,119
+and
+
+824
+00:38:57,839 --> 00:39:04,880
+the people I was working at was which
+
+825
+00:39:01,119 --> 00:39:07,839
+the it was the deck circ
+
+826
+00:39:04,880 --> 00:39:09,839
+was in which I joined in 1985 and they
+
+827
+00:39:07,839 --> 00:39:11,599
+built a
+
+828
+00:39:09,839 --> 00:39:15,280
+uh
+
+829
+00:39:11,599 --> 00:39:20,160
+one of the first operating systems that
+
+830
+00:39:15,280 --> 00:39:23,280
+uh was a a distributed operating system.
+
+831
+00:39:20,160 --> 00:39:26,720
+Uh so that
+
+832
+00:39:23,280 --> 00:39:28,880
+um basically everybody had the they
+
+833
+00:39:26,720 --> 00:39:31,440
+basically these are the people who had
+
+834
+00:39:28,880 --> 00:39:34,160
+come from Xerox Park and had invented
+
+835
+00:39:31,440 --> 00:39:36,560
+personal computing but they also had the
+
+836
+00:39:34,160 --> 00:39:39,599
+notion of distributed personal computing
+
+837
+00:39:36,560 --> 00:39:42,480
+and they invented the Ethernet uh you
+
+838
+00:39:39,599 --> 00:39:46,960
+know for that. So they basically all of
+
+839
+00:39:42,480 --> 00:39:50,640
+the uh computers in the building were on
+
+840
+00:39:46,960 --> 00:39:53,920
+a single Ethernet network and shared a
+
+841
+00:39:50,640 --> 00:39:56,000
+common storage uh and they had an
+
+842
+00:39:53,920 --> 00:39:58,160
+algorithm for maintaining consistency of
+
+843
+00:39:56,000 --> 00:40:00,079
+that storage and I didn't believe well
+
+844
+00:39:58,160 --> 00:40:02,880
+they didn't have an algorithm they had
+
+845
+00:40:00,079 --> 00:40:06,560
+an operating system with code that did
+
+846
+00:40:02,880 --> 00:40:09,760
+that um and
+
+847
+00:40:06,560 --> 00:40:13,760
+I didn't believe that what they what
+
+848
+00:40:09,760 --> 00:40:19,599
+they did was possible. Uh,
+
+849
+00:40:13,760 --> 00:40:22,560
+namely I I didn't think um
+
+850
+00:40:19,599 --> 00:40:25,440
+well I forget exactly why I didn't think
+
+851
+00:40:22,560 --> 00:40:27,839
+it was possible but at any rate I
+
+852
+00:40:25,440 --> 00:40:31,119
+started you know trying to uh come up
+
+853
+00:40:27,839 --> 00:40:33,359
+with a a an impossibility proof and
+
+854
+00:40:31,119 --> 00:40:35,119
+start solidity proof well and an
+
+855
+00:40:33,359 --> 00:40:37,119
+algorithm to solve this would have to do
+
+856
+00:40:35,119 --> 00:40:39,839
+this and in order to do this it would
+
+857
+00:40:37,119 --> 00:40:42,160
+have to do that and at some point I
+
+858
+00:40:39,839 --> 00:40:43,920
+stopped and said oh this isn't a proof.
+
+859
+00:40:42,160 --> 00:40:46,000
+It it can't. This is an algorithm that
+
+860
+00:40:43,920 --> 00:40:49,680
+does it.
+
+861
+00:40:46,000 --> 00:40:50,400
+>> You said that they had code but not an
+
+862
+00:40:49,680 --> 00:40:51,119
+algorithm.
+
+863
+00:40:50,400 --> 00:40:54,160
+>> Yeah.
+
+864
+00:40:51,119 --> 00:40:55,760
+>> Um what do you mean by that? when most
+
+865
+00:40:54,160 --> 00:40:58,240
+people sit down and start writing
+
+866
+00:40:55,760 --> 00:41:01,040
+programs that you know they start by
+
+867
+00:40:58,240 --> 00:41:04,560
+thinking in terms of code
+
+868
+00:41:01,040 --> 00:41:06,480
+and one of the things I learned fairly
+
+869
+00:41:04,560 --> 00:41:10,240
+early in my career I don't remember
+
+870
+00:41:06,480 --> 00:41:13,440
+exactly when that back in in the days
+
+871
+00:41:10,240 --> 00:41:15,680
+when I started writing algorithms people
+
+872
+00:41:13,440 --> 00:41:18,319
+talked about people were calling them
+
+873
+00:41:15,680 --> 00:41:20,160
+programs and I was probably calling them
+
+874
+00:41:18,319 --> 00:41:22,400
+programs too I mean I remember then at
+
+875
+00:41:20,160 --> 00:41:25,839
+some point I realized that that wasn't
+
+876
+00:41:22,400 --> 00:41:27,359
+wasn't talking about programs. I was
+
+877
+00:41:25,839 --> 00:41:28,880
+talking about al interested in
+
+878
+00:41:27,359 --> 00:41:32,079
+algorithms.
+
+879
+00:41:28,880 --> 00:41:34,079
+Uh and an algorithm is something that's
+
+880
+00:41:32,079 --> 00:41:37,440
+more abstract than a pro than than a
+
+881
+00:41:34,079 --> 00:41:39,520
+program. U an algorithm can be you know
+
+882
+00:41:37,440 --> 00:41:42,560
+a program is written in in some
+
+883
+00:41:39,520 --> 00:41:45,119
+particular code. But an algorithm can be
+
+884
+00:41:42,560 --> 00:41:46,720
+implemented if programs written in any
+
+885
+00:41:45,119 --> 00:41:50,880
+any kinds of code. It's it's something
+
+886
+00:41:46,720 --> 00:41:53,520
+that's that's at a higher level of of of
+
+887
+00:41:50,880 --> 00:41:55,520
+abstraction. And of course I like that
+
+888
+00:41:53,520 --> 00:41:57,359
+because abstraction is something I'm I
+
+889
+00:41:55,520 --> 00:41:59,760
+was good at, you know, even without
+
+890
+00:41:57,359 --> 00:42:01,760
+realizing that that's what I was doing.
+
+891
+00:41:59,760 --> 00:42:05,040
+Uh
+
+892
+00:42:01,760 --> 00:42:07,680
+and so
+
+893
+00:42:05,040 --> 00:42:11,359
+what I've spent a large part of my
+
+894
+00:42:07,680 --> 00:42:16,079
+career basically from maybe about you
+
+895
+00:42:11,359 --> 00:42:18,079
+know 2000 or so onward uh was
+
+896
+00:42:16,079 --> 00:42:20,079
+getting people who build concurrent
+
+897
+00:42:18,079 --> 00:42:24,720
+systems
+
+898
+00:42:20,079 --> 00:42:27,599
+uh to not just write code but to have an
+
+899
+00:42:24,720 --> 00:42:32,079
+algorithm. Now a system does lots of
+
+900
+00:42:27,599 --> 00:42:36,800
+things but there should be some kernel
+
+901
+00:42:32,079 --> 00:42:39,280
+of the of the program that's that's
+
+902
+00:42:36,800 --> 00:42:41,920
+involved with synchronizing the
+
+903
+00:42:39,280 --> 00:42:43,680
+different processes
+
+904
+00:42:41,920 --> 00:42:48,079
+or the distributed system the different
+
+905
+00:42:43,680 --> 00:42:50,160
+computers and that code
+
+906
+00:42:48,079 --> 00:42:53,359
+you know is very hard to get you know
+
+907
+00:42:50,160 --> 00:42:54,960
+the you know that correct so you you
+
+908
+00:42:53,359 --> 00:42:57,599
+don't want to think in terms of code
+
+909
+00:42:54,960 --> 00:43:00,079
+because static coding, you know,
+
+910
+00:42:57,599 --> 00:43:02,480
+conflates, you know, a lot of issues
+
+911
+00:43:00,079 --> 00:43:05,760
+that are irrelevant to the concurrency
+
+912
+00:43:02,480 --> 00:43:08,400
+aspect. And so you should be thinking,
+
+913
+00:43:05,760 --> 00:43:10,720
+you know, first get an algorithm that
+
+914
+00:43:08,400 --> 00:43:14,240
+does that synchronization and then
+
+915
+00:43:10,720 --> 00:43:17,200
+implement that algorithm. I was looking
+
+916
+00:43:14,240 --> 00:43:20,960
+at the Paxos paper and uh some of your
+
+917
+00:43:17,200 --> 00:43:24,240
+notes about it and I saw that um there's
+
+918
+00:43:20,960 --> 00:43:26,079
+a there's an eight-year gap between when
+
+919
+00:43:24,240 --> 00:43:28,079
+you came up with the algorithm and when
+
+920
+00:43:26,079 --> 00:43:30,319
+the the paper was actually published
+
+921
+00:43:28,079 --> 00:43:32,160
+called Part-Time Parliament is the name
+
+922
+00:43:30,319 --> 00:43:35,760
+of the paper. Why why is there an
+
+923
+00:43:32,160 --> 00:43:38,880
+eight-year gap? Oh, well
+
+924
+00:43:35,760 --> 00:43:41,440
+the re the referees originally said well
+
+925
+00:43:38,880 --> 00:43:44,640
+this paper is okay you know not terribly
+
+926
+00:43:41,440 --> 00:43:48,079
+important but fortunately Butler Lamson
+
+927
+00:43:44,640 --> 00:43:51,280
+realized the importance of the algorithm
+
+928
+00:43:48,079 --> 00:43:53,040
+and together with the idea of you know I
+
+929
+00:43:51,280 --> 00:43:56,720
+guess you can implement anything because
+
+930
+00:43:53,040 --> 00:43:58,720
+it's implementing a state machine uh and
+
+931
+00:43:56,720 --> 00:44:00,480
+you know went about proceed uh
+
+932
+00:43:58,720 --> 00:44:03,520
+procilitizing
+
+933
+00:44:00,480 --> 00:44:07,040
+uh building your systems you know using
+
+934
+00:44:03,520 --> 00:44:11,280
+paxos uh you know and and thinking in
+
+935
+00:44:07,040 --> 00:44:15,200
+terms of state machines and uh so you
+
+936
+00:44:11,280 --> 00:44:17,599
+know I wasn't uh so the idea was getting
+
+937
+00:44:15,200 --> 00:44:20,960
+out so you know I was in no hurry to
+
+938
+00:44:17,599 --> 00:44:24,480
+publish so you know I just let the paper
+
+939
+00:44:20,960 --> 00:44:29,040
+sit and eventually uh there was a new
+
+940
+00:44:24,480 --> 00:44:30,720
+editor that came along and uh
+
+941
+00:44:29,040 --> 00:44:32,960
+uh
+
+942
+00:44:30,720 --> 00:44:35,359
+he said that you know I think the status
+
+943
+00:44:32,960 --> 00:44:37,760
+of the paper was that it was just uh you
+
+944
+00:44:35,359 --> 00:44:41,440
+know it had been accepted but had no and
+
+945
+00:44:37,760 --> 00:44:43,760
+needed revision and uh so he decided
+
+946
+00:44:41,440 --> 00:44:46,960
+that yeah let's you know to to publish
+
+947
+00:44:43,760 --> 00:44:52,240
+it and uh it was eventually published
+
+948
+00:44:46,960 --> 00:44:55,280
+with little some a few things that uh to
+
+949
+00:44:52,240 --> 00:44:58,000
+take well to to mention work that had
+
+950
+00:44:55,280 --> 00:45:03,760
+been done in the in the in the uh
+
+951
+00:44:58,000 --> 00:45:07,440
+interim and what I got is uh got a Keith
+
+952
+00:45:03,760 --> 00:45:11,359
+Marzulo uh you know to do that part for
+
+953
+00:45:07,440 --> 00:45:13,760
+me. Uh and uh so the story was that this
+
+954
+00:45:11,359 --> 00:45:16,319
+manuscript this was that well the story
+
+955
+00:45:13,760 --> 00:45:18,240
+about Paxos was that you know was a this
+
+956
+00:45:16,319 --> 00:45:21,040
+happened you know centuries ago and you
+
+957
+00:45:18,240 --> 00:45:22,800
+know this manuscript and uh I used that
+
+958
+00:45:21,040 --> 00:45:24,480
+to the effect that you know when
+
+959
+00:45:22,800 --> 00:45:28,000
+something you know the tales of
+
+960
+00:45:24,480 --> 00:45:30,400
+something were I considered obvious and
+
+961
+00:45:28,000 --> 00:45:33,119
+you know not interesting you know the
+
+962
+00:45:30,400 --> 00:45:36,079
+the paper would say it's not clear how
+
+963
+00:45:33,119 --> 00:45:40,160
+the Paxons what the Paxons did you know
+
+964
+00:45:36,079 --> 00:45:42,960
+at this point but Um at any rate and uh
+
+965
+00:45:40,160 --> 00:45:47,359
+so uh
+
+966
+00:45:42,960 --> 00:45:51,040
+and Keith you know kept up the that idea
+
+967
+00:45:47,359 --> 00:45:52,960
+that you know this was a you know a
+
+968
+00:45:51,040 --> 00:45:56,160
+description of this ancient thing and
+
+969
+00:45:52,960 --> 00:45:59,040
+and he wrote a you know a little prefix
+
+970
+00:45:56,160 --> 00:46:02,000
+or a preface or something to to it and
+
+971
+00:45:59,040 --> 00:46:04,880
+uh you know added maybe I think some uh
+
+972
+00:46:02,000 --> 00:46:06,800
+references. I saw in your writing too
+
+973
+00:46:04,880 --> 00:46:08,560
+when you were talking about presenting
+
+974
+00:46:06,800 --> 00:46:10,960
+the paper initially,
+
+975
+00:46:08,560 --> 00:46:13,599
+>> you even uh dressed up in like an
+
+976
+00:46:10,960 --> 00:46:15,359
+Indiana Jones style archaeologist. Well,
+
+977
+00:46:13,599 --> 00:46:18,079
+how did that go when you presented about
+
+978
+00:46:15,359 --> 00:46:20,480
+this Paxos uh paper and algorithm?
+
+979
+00:46:18,079 --> 00:46:23,440
+>> Well, I think the the lecture may have
+
+980
+00:46:20,480 --> 00:46:24,960
+gone well, but uh I think nobody
+
+981
+00:46:23,440 --> 00:46:26,400
+understood the algorithm where nobody
+
+982
+00:46:24,960 --> 00:46:27,440
+understood the significance of the
+
+983
+00:46:26,400 --> 00:46:29,040
+algorithm.
+
+984
+00:46:27,440 --> 00:46:32,240
+>> It sounds like no one understood it
+
+985
+00:46:29,040 --> 00:46:35,760
+except for Butler Lamson. What what did
+
+986
+00:46:32,240 --> 00:46:37,680
+he see that made him unique? I guess.
+
+987
+00:46:35,760 --> 00:46:40,720
+>> Well, he had a good understanding of
+
+988
+00:46:37,680 --> 00:46:43,119
+building systems, you know, he really
+
+989
+00:46:40,720 --> 00:46:45,680
+deserved his touring award. He was one
+
+990
+00:46:43,119 --> 00:46:48,319
+of the original people at Xerox Park who
+
+991
+00:46:45,680 --> 00:46:49,920
+were building distributed uh personal
+
+992
+00:46:48,319 --> 00:46:52,800
+computing.
+
+993
+00:46:49,920 --> 00:46:55,920
+He and Chuck Thacker, I think, were
+
+994
+00:46:52,800 --> 00:46:59,200
+probably the two senior people, you
+
+995
+00:46:55,920 --> 00:47:02,800
+know, in that lab. I saw later there was
+
+996
+00:46:59,200 --> 00:47:04,800
+a paper which describes a new algorithm
+
+997
+00:47:02,800 --> 00:47:07,839
+which seems to solve the same problem.
+
+998
+00:47:04,800 --> 00:47:09,520
+The raft paper. I was wondering if you
+
+999
+00:47:07,839 --> 00:47:12,880
+read that and what your thoughts were on
+
+1000
+00:47:09,520 --> 00:47:15,200
+on that versus Paxos. The authors of
+
+1001
+00:47:12,880 --> 00:47:17,839
+that actually sent me a draft of the
+
+1002
+00:47:15,200 --> 00:47:23,200
+original paper and I looked at it and
+
+1003
+00:47:17,839 --> 00:47:25,520
+said uh I forget whether I said send it
+
+1004
+00:47:23,200 --> 00:47:26,960
+back to me when you have an algorithm or
+
+1005
+00:47:25,520 --> 00:47:30,400
+send that back to me when you have a
+
+1006
+00:47:26,960 --> 00:47:32,880
+proof. I I forget which one it was and
+
+1007
+00:47:30,400 --> 00:47:35,920
+uh you got the idea and they really they
+
+1008
+00:47:32,880 --> 00:47:39,599
+they did write you know add a proof in
+
+1009
+00:47:35,920 --> 00:47:42,800
+the paper or not. Uh yeah and I never
+
+1010
+00:47:39,599 --> 00:47:45,920
+read future later versions and someone
+
+1011
+00:47:42,800 --> 00:47:47,760
+whose judgment I value said you know had
+
+1012
+00:47:45,920 --> 00:47:50,880
+read it and said that it's basically
+
+1013
+00:47:47,760 --> 00:47:55,280
+it's it's the Paxos paper but no but
+
+1014
+00:47:50,880 --> 00:47:59,520
+with some of the the tales left
+
+1015
+00:47:55,280 --> 00:48:01,760
+unfinished by the Paxos paper uh by uh
+
+1016
+00:47:59,520 --> 00:48:06,160
+you know filled some of the tales filled
+
+1017
+00:48:01,760 --> 00:48:09,440
+in but they you know described it in a
+
+1018
+00:48:06,160 --> 00:48:12,480
+in a very different Hey, the basic idea
+
+1019
+00:48:09,440 --> 00:48:15,839
+of the what Paxos works is it's two
+
+1020
+00:48:12,480 --> 00:48:20,000
+phases and you're trying to implement a
+
+1021
+00:48:15,839 --> 00:48:22,880
+sequence of you know of decisions and it
+
+1022
+00:48:20,000 --> 00:48:24,480
+turns out you can do the first phase
+
+1023
+00:48:22,880 --> 00:48:30,000
+once
+
+1024
+00:48:24,480 --> 00:48:33,599
+for a whole it involves a leader. So um
+
+1025
+00:48:30,000 --> 00:48:35,839
+and the leader has to get elected. Uh so
+
+1026
+00:48:33,599 --> 00:48:39,839
+but it turns out that you can do the
+
+1027
+00:48:35,839 --> 00:48:43,280
+first uh phase once
+
+1028
+00:48:39,839 --> 00:48:46,559
+uh and you don't have to do it again as
+
+1029
+00:48:43,280 --> 00:48:49,200
+long as you have the same leader. Uh but
+
+1030
+00:48:46,559 --> 00:48:52,160
+it's only the second part that you have
+
+1031
+00:48:49,200 --> 00:48:55,040
+to do and then you have to elect the the
+
+1032
+00:48:52,160 --> 00:48:57,440
+new leader if a new leader fails and do
+
+1033
+00:48:55,040 --> 00:49:00,319
+the first part. So think about it in
+
+1034
+00:48:57,440 --> 00:49:02,640
+those two phases. But the way people the
+
+1035
+00:49:00,319 --> 00:49:06,400
+way engineers you know like to think
+
+1036
+00:49:02,640 --> 00:49:08,960
+about it is well you do this you know
+
+1037
+00:49:06,400 --> 00:49:11,440
+you talking about the first part the the
+
+1038
+00:49:08,960 --> 00:49:14,160
+second phase you keep doing this uh
+
+1039
+00:49:11,440 --> 00:49:16,000
+until the leader fa fails and then you
+
+1040
+00:49:14,160 --> 00:49:19,520
+go back then you have to do this thing
+
+1041
+00:49:16,000 --> 00:49:22,319
+so it's explaining it in the in the
+
+1042
+00:49:19,520 --> 00:49:25,920
+opposite order uh and in fact you know
+
+1043
+00:49:22,319 --> 00:49:29,680
+when you start it from from fresh the uh
+
+1044
+00:49:25,920 --> 00:49:32,319
+you don't have to do the first uh uh the
+
+1045
+00:49:29,680 --> 00:49:34,000
+first phase you can you basically what
+
+1046
+00:49:32,319 --> 00:49:37,920
+what's done in the first phase could be
+
+1047
+00:49:34,000 --> 00:49:39,599
+just built in into the initial state but
+
+1048
+00:49:37,920 --> 00:49:41,680
+you know I think that that's the right
+
+1049
+00:49:39,599 --> 00:49:46,800
+you know of those two phases the way to
+
+1050
+00:49:41,680 --> 00:49:48,960
+understand it uh but you know the raft
+
+1051
+00:49:46,800 --> 00:49:51,760
+people also had this idea that you know
+
+1052
+00:49:48,960 --> 00:49:53,520
+raft is better because it's simpler and
+
+1053
+00:49:51,760 --> 00:49:56,720
+I I must say that a lot of people say
+
+1054
+00:49:53,520 --> 00:49:58,640
+that uh Paxos is hard to understand and
+
+1055
+00:49:56,720 --> 00:50:00,480
+I don't understand why. I mean, I've
+
+1056
+00:49:58,640 --> 00:50:02,559
+explained it to some people in five
+
+1057
+00:50:00,480 --> 00:50:04,319
+minutes and they understood it. At any
+
+1058
+00:50:02,559 --> 00:50:07,520
+rate, the raft people said that one of
+
+1059
+00:50:04,319 --> 00:50:09,599
+the ideas were simpler because and they
+
+1060
+00:50:07,520 --> 00:50:13,920
+even have, you know, taught, you know,
+
+1061
+00:50:09,599 --> 00:50:16,079
+Paxos to one class and and uh the raft
+
+1062
+00:50:13,920 --> 00:50:18,000
+to another and they took and then yes,
+
+1063
+00:50:16,079 --> 00:50:21,119
+the people all the students said that
+
+1064
+00:50:18,000 --> 00:50:22,960
+yes, it was more understandable. Uh the
+
+1065
+00:50:21,119 --> 00:50:26,559
+interesting thing about it though is
+
+1066
+00:50:22,960 --> 00:50:31,440
+that uh there was a bug discovered in
+
+1067
+00:50:26,559 --> 00:50:33,119
+raft and fixed but I believe that the
+
+1068
+00:50:31,440 --> 00:50:37,040
+algorithm that they found more
+
+1069
+00:50:33,119 --> 00:50:41,440
+understandable was one with that bug.
+
+1070
+00:50:37,040 --> 00:50:43,119
+So uh made me realize that uh you know
+
+1071
+00:50:41,440 --> 00:50:47,040
+what most people you know what does
+
+1072
+00:50:43,119 --> 00:50:49,119
+understanding mean and for me
+
+1073
+00:50:47,040 --> 00:50:51,599
+understanding means you know you can
+
+1074
+00:50:49,119 --> 00:50:54,079
+write a proof of it but what
+
+1075
+00:50:51,599 --> 00:50:57,839
+understanding means for most people is
+
+1076
+00:50:54,079 --> 00:51:00,000
+warm fuzzy feeling and you know the raft
+
+1077
+00:50:57,839 --> 00:51:03,440
+description gave them you know more of a
+
+1078
+00:51:00,000 --> 00:51:06,000
+warm fuzzy feeling because you know you
+
+1079
+00:51:03,440 --> 00:51:08,319
+know that that was seems to be the way
+
+1080
+00:51:06,000 --> 00:51:11,280
+you know programmers, you know, like to
+
+1081
+00:51:08,319 --> 00:51:13,839
+think about the the algorithm, you know,
+
+1082
+00:51:11,280 --> 00:51:16,880
+you know, the second phase, you know,
+
+1083
+00:51:13,839 --> 00:51:18,960
+first until, you know, you get a failure
+
+1084
+00:51:16,880 --> 00:51:22,720
+and uh
+
+1085
+00:51:18,960 --> 00:51:24,960
+but the way I describe it is one that
+
+1086
+00:51:22,720 --> 00:51:26,960
+helps you get a better understanding of
+
+1087
+00:51:24,960 --> 00:51:28,559
+why it actually works.
+
+1088
+00:51:26,960 --> 00:51:31,119
+>> So, yeah, we talked about a lot of your
+
+1089
+00:51:28,559 --> 00:51:33,440
+papers. I know one of your other uh
+
+1090
+00:51:31,119 --> 00:51:37,040
+contributions whether you knew it or not
+
+1091
+00:51:33,440 --> 00:51:40,240
+at the time was latte and uh building
+
+1092
+00:51:37,040 --> 00:51:42,960
+that and something that has impacted the
+
+1093
+00:51:40,240 --> 00:51:46,880
+entire academic community. What's the
+
+1094
+00:51:42,960 --> 00:51:52,240
+story behind wanting to build latte?
+
+1095
+00:51:46,880 --> 00:51:57,440
+>> Oh, that was uh very simple. Um,
+
+1096
+00:51:52,240 --> 00:52:02,240
+I was wanted I was in the process of
+
+1097
+00:51:57,440 --> 00:52:06,079
+starting to write a book and uh
+
+1098
+00:52:02,240 --> 00:52:08,800
+it was clear that tech was the basic uh
+
+1099
+00:52:06,079 --> 00:52:13,040
+type setting system that one had to use.
+
+1100
+00:52:08,800 --> 00:52:16,480
+But you know I felt that I would need
+
+1101
+00:52:13,040 --> 00:52:21,920
+macros uh to make tech do what I wanted
+
+1102
+00:52:16,480 --> 00:52:25,440
+it to do. And uh so
+
+1103
+00:52:21,920 --> 00:52:28,480
+I decide figured with uh been a little
+
+1104
+00:52:25,440 --> 00:52:31,280
+extra effort uh I could make the macros
+
+1105
+00:52:28,480 --> 00:52:32,960
+usable by other people. The system I had
+
+1106
+00:52:31,280 --> 00:52:38,480
+been using before tech it's called
+
+1107
+00:52:32,960 --> 00:52:43,280
+scribe and uh that really had the basic
+
+1108
+00:52:38,480 --> 00:52:46,800
+idea of scribe was that
+
+1109
+00:52:43,280 --> 00:52:48,960
+you describe the logical structure of of
+
+1110
+00:52:46,800 --> 00:52:51,440
+the document
+
+1111
+00:52:48,960 --> 00:52:54,800
+not and the
+
+1112
+00:52:51,440 --> 00:52:56,480
+and scribe will do the formatting. Well,
+
+1113
+00:52:54,800 --> 00:53:01,040
+scribe didn't do that great a job of
+
+1114
+00:52:56,480 --> 00:53:04,319
+formatting. Uh so, uh but
+
+1115
+00:53:01,040 --> 00:53:07,680
+obviously, you know, I like the idea
+
+1116
+00:53:04,319 --> 00:53:10,400
+abstraction that it's the ideas that
+
+1117
+00:53:07,680 --> 00:53:13,119
+matter, not the text that ma, you know,
+
+1118
+00:53:10,400 --> 00:53:16,480
+the the writing that matters, not the
+
+1119
+00:53:13,119 --> 00:53:21,319
+type setting. And so,
+
+1120
+00:53:16,480 --> 00:53:21,319
+um, I actually
+
+1121
+00:53:21,359 --> 00:53:27,200
+at some point, uh, I met Peter Gordon,
+
+1122
+00:53:24,800 --> 00:53:28,640
+Addison Wesley, uh, I'm not sure what
+
+1123
+00:53:27,200 --> 00:53:31,040
+what you would call him, but he looks
+
+1124
+00:53:28,640 --> 00:53:34,240
+for, you know, books to publish. And,
+
+1125
+00:53:31,040 --> 00:53:37,839
+uh, he convinced me that I should write
+
+1126
+00:53:34,240 --> 00:53:39,200
+a book on it. And those days, it never
+
+1127
+00:53:37,839 --> 00:53:41,920
+occurred to me people would actually
+
+1128
+00:53:39,200 --> 00:53:45,599
+spend money for a book about software.
+
+1129
+00:53:41,920 --> 00:53:50,800
+But you know what the hell? And what he
+
+1130
+00:53:45,599 --> 00:53:53,200
+did was he introduced me to uh a
+
+1131
+00:53:50,800 --> 00:53:56,720
+typographic designer at uh Addison
+
+1132
+00:53:53,200 --> 00:53:59,760
+Wesley who was responsible for really
+
+1133
+00:53:56,720 --> 00:54:03,200
+for the typographic design that's in the
+
+1134
+00:53:59,760 --> 00:54:05,920
+standard uh latex styles. You know,
+
+1135
+00:54:03,200 --> 00:54:08,880
+basically I just did that in my quote
+
+1136
+00:54:05,920 --> 00:54:12,319
+spare time. You know, took me six or
+
+1137
+00:54:08,880 --> 00:54:14,400
+nine months or so. I I suppose the uh
+
+1138
+00:54:12,319 --> 00:54:16,640
+statute of limitations has run out, but
+
+1139
+00:54:14,400 --> 00:54:19,599
+I was really, you know, spent some time
+
+1140
+00:54:16,640 --> 00:54:22,319
+working on that when I was allegedly,
+
+1141
+00:54:19,599 --> 00:54:26,319
+you know, billing the time to some
+
+1142
+00:54:22,319 --> 00:54:28,960
+project that had nothing to do with it.
+
+1143
+00:54:26,319 --> 00:54:31,040
+>> On the topic of writing, you have a
+
+1144
+00:54:28,960 --> 00:54:32,880
+quote that I really enjoy. It's if
+
+1145
+00:54:31,040 --> 00:54:35,839
+you're if you're thinking without
+
+1146
+00:54:32,880 --> 00:54:38,160
+writing, you only think you're thinking.
+
+1147
+00:54:35,839 --> 00:54:40,800
+And I was curious to hear your thoughts
+
+1148
+00:54:38,160 --> 00:54:43,760
+on what you mean by that.
+
+1149
+00:54:40,800 --> 00:54:46,319
+>> Well, it was really meant for, you know,
+
+1150
+00:54:43,760 --> 00:54:47,839
+people building computer systems. You
+
+1151
+00:54:46,319 --> 00:54:50,480
+have an idea and you think it's going to
+
+1152
+00:54:47,839 --> 00:54:52,240
+work. Uh or you have something that, you
+
+1153
+00:54:50,480 --> 00:54:54,640
+know, you think is something that
+
+1154
+00:54:52,240 --> 00:54:56,880
+somebody else will you want to use.
+
+1155
+00:54:54,640 --> 00:55:00,240
+Well, write a description of it. Uh
+
+1156
+00:54:56,880 --> 00:55:04,160
+there's an old maxim that I don't I
+
+1157
+00:55:00,240 --> 00:55:06,079
+heard uh that is you know write the
+
+1158
+00:55:04,160 --> 00:55:11,760
+instruction manual before you write the
+
+1159
+00:55:06,079 --> 00:55:16,079
+program. a great advice. Uh I did not do
+
+1160
+00:55:11,760 --> 00:55:19,839
+that uh with latte but it I definitely
+
+1161
+00:55:16,079 --> 00:55:22,480
+when I was writing the book and I
+
+1162
+00:55:19,839 --> 00:55:25,440
+discovered that something was hard to to
+
+1163
+00:55:22,480 --> 00:55:27,839
+describe hard to explain that needed to
+
+1164
+00:55:25,440 --> 00:55:31,280
+be changed and I made you know a number
+
+1165
+00:55:27,839 --> 00:55:34,400
+of uh of changes to it uh as a result of
+
+1166
+00:55:31,280 --> 00:55:36,720
+that but uh I didn't start at the
+
+1167
+00:55:34,400 --> 00:55:39,200
+beginning with the instruction manual.
+
+1168
+00:55:36,720 --> 00:55:41,520
+Why is writing conducive to good
+
+1169
+00:55:39,200 --> 00:55:45,200
+thinking?
+
+1170
+00:55:41,520 --> 00:55:47,359
+>> Because it's very easy to
+
+1171
+00:55:45,200 --> 00:55:50,079
+uh
+
+1172
+00:55:47,359 --> 00:55:56,160
+it's very easy to fool yourself.
+
+1173
+00:55:50,079 --> 00:55:59,440
+Uh I mean that underlies my uh my whole
+
+1174
+00:55:56,160 --> 00:56:02,000
+idea of of writing proofs. One thing I
+
+1175
+00:55:59,440 --> 00:56:03,680
+learned is that you had to write a a
+
+1176
+00:56:02,000 --> 00:56:05,200
+correctness proof of an concurrent
+
+1177
+00:56:03,680 --> 00:56:08,799
+algorithm.
+
+1178
+00:56:05,200 --> 00:56:11,200
+And when my algorithm was starting to
+
+1179
+00:56:08,799 --> 00:56:14,559
+get more complicated,
+
+1180
+00:56:11,200 --> 00:56:16,960
+the proofs started I started writ
+
+1181
+00:56:14,559 --> 00:56:18,960
+PhD in math. I knew how to write proofs
+
+1182
+00:56:16,960 --> 00:56:22,000
+and I was starting writing the proofs
+
+1183
+00:56:18,960 --> 00:56:24,480
+the way I would normally do. And I
+
+1184
+00:56:22,000 --> 00:56:27,280
+realized it just didn't work because
+
+1185
+00:56:24,480 --> 00:56:28,880
+there were just so many details involved
+
+1186
+00:56:27,280 --> 00:56:32,559
+and I just couldn't keep track of them
+
+1187
+00:56:28,880 --> 00:56:34,240
+and whether I had done it. And so as a
+
+1188
+00:56:32,559 --> 00:56:35,760
+computer science know how to deal with
+
+1189
+00:56:34,240 --> 00:56:39,359
+concurrency
+
+1190
+00:56:35,760 --> 00:56:41,200
+uh it's hierarchical structure and so I
+
+1191
+00:56:39,359 --> 00:56:44,640
+devised this hierarchical structure
+
+1192
+00:56:41,200 --> 00:56:47,119
+where a proof is uh you know is a
+
+1193
+00:56:44,640 --> 00:56:51,280
+sequence of steps each of which has a
+
+1194
+00:56:47,119 --> 00:56:53,599
+proof and the proof is either a par well
+
+1195
+00:56:51,280 --> 00:56:55,839
+a proof is either a paragraph or a
+
+1196
+00:56:53,599 --> 00:56:59,599
+statement a sequence of steps each with
+
+1197
+00:56:55,839 --> 00:57:01,839
+its proof and that proof can be either a
+
+1198
+00:56:59,599 --> 00:57:04,079
+parag graph or a sequence of steps with
+
+1199
+00:57:01,839 --> 00:57:05,760
+its proof and you know so you break the
+
+1200
+00:57:04,079 --> 00:57:08,720
+whole problem up into these smaller
+
+1201
+00:57:05,760 --> 00:57:10,559
+pieces. So there's never any question of
+
+1202
+00:57:08,720 --> 00:57:12,559
+you know where is this coming from. You
+
+1203
+00:57:10,559 --> 00:57:14,640
+know you're stating that this step
+
+1204
+00:57:12,559 --> 00:57:16,720
+follows from you know this step this
+
+1205
+00:57:14,640 --> 00:57:19,040
+step this step this step and if it does
+
+1206
+00:57:16,720 --> 00:57:21,200
+not follow from that step your proof is
+
+1207
+00:57:19,040 --> 00:57:24,960
+wrong. The theorem might be correct but
+
+1208
+00:57:21,200 --> 00:57:27,040
+but means your proof is wrong. Um well
+
+1209
+00:57:24,960 --> 00:57:30,160
+you know so I've discovered that worked
+
+1210
+00:57:27,040 --> 00:57:33,359
+great on writing my proofs of programs
+
+1211
+00:57:30,160 --> 00:57:35,440
+but I decided to really you know I also
+
+1212
+00:57:33,359 --> 00:57:38,559
+write proofs of theorems you know you
+
+1213
+00:57:35,440 --> 00:57:39,839
+know uh you know think proofs that are
+
+1214
+00:57:38,559 --> 00:57:42,400
+things that are you know more like
+
+1215
+00:57:39,839 --> 00:57:45,839
+ordinary math and I started trying that
+
+1216
+00:57:42,400 --> 00:57:49,440
+on them and I discovered it worked
+
+1217
+00:57:45,839 --> 00:57:50,960
+beautifully. So when I started to to try
+
+1218
+00:57:49,440 --> 00:57:55,280
+to convince mathematicians to write
+
+1219
+00:57:50,960 --> 00:57:57,280
+these proofs uh I started in one small
+
+1220
+00:57:55,280 --> 00:57:59,680
+seminar I went you know won't describe
+
+1221
+00:57:57,280 --> 00:58:02,240
+what it was about but uh and I I
+
+1222
+00:57:59,680 --> 00:58:05,760
+described this this proof through maybe
+
+1223
+00:58:02,240 --> 00:58:08,799
+uh 20 mathematicians or something their
+
+1224
+00:58:05,760 --> 00:58:11,440
+reaction shocked me
+
+1225
+00:58:08,799 --> 00:58:14,240
+they became angry
+
+1226
+00:58:11,440 --> 00:58:17,680
+I really thought that they might
+
+1227
+00:58:14,240 --> 00:58:20,559
+physically attack me. So
+
+1228
+00:58:17,680 --> 00:58:22,160
+I believe that what's going on is that
+
+1229
+00:58:20,559 --> 00:58:24,319
+when pe I mean I believe that's totally
+
+1230
+00:58:22,160 --> 00:58:26,160
+irrational and when people act
+
+1231
+00:58:24,319 --> 00:58:29,200
+irrationally
+
+1232
+00:58:26,160 --> 00:58:32,480
+it tends to be out of fear
+
+1233
+00:58:29,200 --> 00:58:35,760
+and what I believe people are afraid of
+
+1234
+00:58:32,480 --> 00:58:37,200
+is that mathematicians are afraid of is
+
+1235
+00:58:35,760 --> 00:58:40,319
+that they're going to have to write
+
+1236
+00:58:37,200 --> 00:58:44,720
+their proofs to convince a a computer
+
+1237
+00:58:40,319 --> 00:58:47,280
+program and and in fact you know and I
+
+1238
+00:58:44,720 --> 00:58:49,520
+give it a one of those talks I gave you
+
+1239
+00:58:47,280 --> 00:58:51,280
+know I say very clearly this doesn't
+
+1240
+00:58:49,520 --> 00:58:54,240
+have to be you don't have to be any more
+
+1241
+00:58:51,280 --> 00:58:56,720
+formal than you do you can write the
+
+1242
+00:58:54,240 --> 00:58:58,880
+exact same thing proof you know but it's
+
+1243
+00:58:56,720 --> 00:59:00,799
+just a matter of organizing things and
+
+1244
+00:58:58,880 --> 00:59:02,880
+it's very simple you know hierarchical
+
+1245
+00:59:00,799 --> 00:59:05,359
+structure and then when you're using a
+
+1246
+00:59:02,880 --> 00:59:08,720
+fact mention that you're using that
+
+1247
+00:59:05,359 --> 00:59:12,480
+nothing about formalism or anything you
+
+1248
+00:59:08,720 --> 00:59:14,559
+know after I gave that talk someone got
+
+1249
+00:59:12,480 --> 00:59:17,119
+up and said I don't want to have to
+
+1250
+00:59:14,559 --> 00:59:20,000
+write my proof my my proofs for a
+
+1251
+00:59:17,119 --> 00:59:23,040
+computer program.
+
+1252
+00:59:20,000 --> 00:59:26,480
+And in fact, it's more work doing that
+
+1253
+00:59:23,040 --> 00:59:30,480
+because the reason it's more work is
+
+1254
+00:59:26,480 --> 00:59:34,559
+that it reveals what you haven't said
+
+1255
+00:59:30,480 --> 00:59:36,799
+and that there's steps in there that you
+
+1256
+00:59:34,559 --> 00:59:39,680
+know, you may think they're obvious, but
+
+1257
+00:59:36,799 --> 00:59:43,359
+you haven't written them down.
+
+1258
+00:59:39,680 --> 00:59:46,319
+And if you believe something is correct
+
+1259
+00:59:43,359 --> 00:59:49,359
+but don't really if you if you think you
+
+1260
+00:59:46,319 --> 00:59:52,000
+know something but don't write it down,
+
+1261
+00:59:49,359 --> 00:59:53,680
+you only think you know it. And that's
+
+1262
+00:59:52,000 --> 00:59:55,520
+where errors come in. You know, that's
+
+1263
+00:59:53,680 --> 00:59:58,720
+where that one-third of your paper's
+
+1264
+00:59:55,520 --> 01:00:02,240
+errors can, you know, you know, uh, come
+
+1265
+00:59:58,720 --> 01:00:04,720
+in because it really makes you honest.
+
+1266
+01:00:02,240 --> 01:00:06,799
+When I look across your career, I think
+
+1267
+01:00:04,720 --> 01:00:10,000
+you had a lot of contributions people
+
+1268
+01:00:06,799 --> 01:00:12,640
+might expect might come from academia,
+
+1269
+01:00:10,000 --> 01:00:15,440
+these papers and things, but you did uh
+
+1270
+01:00:12,640 --> 01:00:18,000
+all of your work in industry. Why did
+
+1271
+01:00:15,440 --> 01:00:21,280
+you not see yourself as a academic and
+
+1272
+01:00:18,000 --> 01:00:23,839
+more of uh working for industry? Well, I
+
+1273
+01:00:21,280 --> 01:00:27,920
+started out programming
+
+1274
+01:00:23,839 --> 01:00:30,559
+uh and I eventually got jobs where took
+
+1275
+01:00:27,920 --> 01:00:32,880
+me into what we now call computer
+
+1276
+01:00:30,559 --> 01:00:35,760
+science. At the time I never even
+
+1277
+01:00:32,880 --> 01:00:37,599
+realized that uh there was you know
+
+1278
+01:00:35,760 --> 01:00:41,680
+there could be a computer a science of
+
+1279
+01:00:37,599 --> 01:00:43,599
+computing. Uh it wasn't until you know
+
+1280
+01:00:41,680 --> 01:00:47,119
+maybe until
+
+1281
+01:00:43,599 --> 01:00:49,119
+mid to late '7s that I realized yes
+
+1282
+01:00:47,119 --> 01:00:52,960
+there was a computer science and know as
+
+1283
+01:00:49,119 --> 01:00:55,280
+a computer scientist. Um but it never
+
+1284
+01:00:52,960 --> 01:00:58,640
+seemed to me that like computer science
+
+1285
+01:00:55,280 --> 01:01:00,880
+was a an academic subject. At some point
+
+1286
+01:00:58,640 --> 01:01:03,839
+I, you know, had to make a choice
+
+1287
+01:01:00,880 --> 01:01:06,000
+between doing computer science and
+
+1288
+01:01:03,839 --> 01:01:08,559
+without calling it computer science or
+
+1289
+01:01:06,000 --> 01:01:13,839
+or teaching math at a at a university.
+
+1290
+01:01:08,559 --> 01:01:18,240
+And I I chose for random fairly random
+
+1291
+01:01:13,839 --> 01:01:22,640
+reasons to you do computer science. Uh
+
+1292
+01:01:18,240 --> 01:01:25,960
+so it you know for the first
+
+1293
+01:01:22,640 --> 01:01:25,960
+I don't know
+
+1294
+01:01:26,400 --> 01:01:31,200
+well till maybe the mid80s or something
+
+1295
+01:01:28,960 --> 01:01:33,760
+it just didn't seem to me that you know
+
+1296
+01:01:31,200 --> 01:01:36,880
+you know computer science was something
+
+1297
+01:01:33,760 --> 01:01:41,119
+that people needed to go to to a
+
+1298
+01:01:36,880 --> 01:01:45,040
+university to learn. And uh I suppose
+
+1299
+01:01:41,119 --> 01:01:46,640
+afterwards that I was sort of I guess I
+
+1300
+01:01:45,040 --> 01:01:49,280
+I just didn't think it would be fun
+
+1301
+01:01:46,640 --> 01:01:51,359
+teaching computer science. So
+
+1302
+01:01:49,280 --> 01:01:53,359
+>> I saw in your your writing you had a
+
+1303
+01:01:51,359 --> 01:01:56,000
+footnote that said somewhere that you
+
+1304
+01:01:53,359 --> 01:01:58,640
+you you felt like a a failure at some
+
+1305
+01:01:56,000 --> 01:02:02,160
+point because you you wanted to develop
+
+1306
+01:01:58,640 --> 01:02:05,040
+this grand theory of concurrency and you
+
+1307
+01:02:02,160 --> 01:02:06,880
+never discovered it. Um do do you still
+
+1308
+01:02:05,040 --> 01:02:09,440
+feel that way or what are your thoughts
+
+1309
+01:02:06,880 --> 01:02:11,200
+on that that footnote? lots of people
+
+1310
+01:02:09,440 --> 01:02:12,799
+who you know a large percentage of the
+
+1311
+01:02:11,200 --> 01:02:14,160
+people who were doing things like I was
+
+1312
+01:02:12,799 --> 01:02:19,280
+doing which is not a large number of
+
+1313
+01:02:14,160 --> 01:02:21,760
+people uh there's this notion that uh
+
+1314
+01:02:19,280 --> 01:02:24,319
+they're looking for the touring machine
+
+1315
+01:02:21,760 --> 01:02:27,119
+of concurrency you know the touring
+
+1316
+01:02:24,319 --> 01:02:30,960
+machine was this abstraction which
+
+1317
+01:02:27,119 --> 01:02:34,000
+really captured what computing was
+
+1318
+01:02:30,960 --> 01:02:36,400
+uh and
+
+1319
+01:02:34,000 --> 01:02:38,640
+they were looking for something that
+
+1320
+01:02:36,400 --> 01:02:41,680
+would be the you know the touring
+
+1321
+01:02:38,640 --> 01:02:44,400
+machine of of
+
+1322
+01:02:41,680 --> 01:02:47,400
+concurrent computing
+
+1323
+01:02:44,400 --> 01:02:47,400
+and
+
+1324
+01:02:48,079 --> 01:02:51,680
+you know nobody succeeded. I mean there
+
+1325
+01:02:50,559 --> 01:02:55,040
+are some people who think they've
+
+1326
+01:02:51,680 --> 01:02:57,200
+succeeded. Uh the patronets are are
+
+1327
+01:02:55,040 --> 01:03:00,799
+something that uh I guess I don't have
+
+1328
+01:02:57,200 --> 01:03:05,520
+time to to explain but uh there was a
+
+1329
+01:03:00,799 --> 01:03:06,960
+big it was big in the 70s. Uh, and I was
+
+1330
+01:03:05,520 --> 01:03:09,280
+actually surprised to think that there's
+
+1331
+01:03:06,960 --> 01:03:12,799
+still a large community of people doing
+
+1332
+01:03:09,280 --> 01:03:15,680
+uh, patriets. But what I now realize is
+
+1333
+01:03:12,799 --> 01:03:17,119
+that patriets and
+
+1334
+01:03:15,680 --> 01:03:19,839
+most of the things that people were
+
+1335
+01:03:17,119 --> 01:03:22,319
+doing was really language-based.
+
+1336
+01:03:19,839 --> 01:03:25,200
+And I was never interested in languages.
+
+1337
+01:03:22,319 --> 01:03:27,119
+I'm interested in what the language is
+
+1338
+01:03:25,200 --> 01:03:30,640
+expressing.
+
+1339
+01:03:27,119 --> 01:03:32,480
+And you know I realized in some sense
+
+1340
+01:03:30,640 --> 01:03:35,119
+you know maybe I've realized what the
+
+1341
+01:03:32,480 --> 01:03:38,720
+touring machine of of of computing is
+
+1342
+01:03:35,119 --> 01:03:39,760
+state machines. Uh state machines are a
+
+1343
+01:03:38,720 --> 01:03:41,520
+little bit different the way I now
+
+1344
+01:03:39,760 --> 01:03:44,240
+describe them. They don't have commands.
+
+1345
+01:03:41,520 --> 01:03:47,599
+They just have a state and a and a next
+
+1346
+01:03:44,240 --> 01:03:50,240
+state relation. Uh even simpler than
+
+1347
+01:03:47,599 --> 01:03:54,880
+talking about commands and and and
+
+1348
+01:03:50,240 --> 01:03:57,039
+values and stuff. Uh and you know to me
+
+1349
+01:03:54,880 --> 01:04:00,160
+you know that's the uh that's the
+
+1350
+01:03:57,039 --> 01:04:03,440
+touring machine of of con of concurrency
+
+1351
+01:04:00,160 --> 01:04:06,559
+but it
+
+1352
+01:04:03,440 --> 01:04:09,359
+uh it it doesn't have the function that
+
+1353
+01:04:06,559 --> 01:04:13,280
+that touring machines offer because it
+
+1354
+01:04:09,359 --> 01:04:16,400
+it doesn't what touring machines do is
+
+1355
+01:04:13,280 --> 01:04:18,079
+uh describe what's you know what's
+
+1356
+01:04:16,400 --> 01:04:21,680
+possible
+
+1357
+01:04:18,079 --> 01:04:23,200
+uh and state machines can describe
+
+1358
+01:04:21,680 --> 01:04:26,240
+anything
+
+1359
+01:04:23,200 --> 01:04:32,559
+including things that are not possible.
+
+1360
+01:04:26,240 --> 01:04:35,599
+Uh and and in fact uh the there's a good
+
+1361
+01:04:32,559 --> 01:04:37,359
+reason for that. Um
+
+1362
+01:04:35,599 --> 01:04:42,400
+for example
+
+1363
+01:04:37,359 --> 01:04:45,039
+uh when I describe a uh an algorithm I
+
+1364
+01:04:42,400 --> 01:04:48,480
+will talk about you know the values of a
+
+1365
+01:04:45,039 --> 01:04:50,240
+variable you know can be any integer.
+
+1366
+01:04:48,480 --> 01:04:52,319
+Now you can implement the program where
+
+1367
+01:04:50,240 --> 01:04:58,880
+you have any integer
+
+1368
+01:04:52,319 --> 01:05:00,880
+uh but that makes the but talking about
+
+1369
+01:04:58,880 --> 01:05:03,280
+you know computer integers would
+
+1370
+01:05:00,880 --> 01:05:05,680
+complicate things unnecessarily.
+
+1371
+01:05:03,280 --> 01:05:07,359
+The people have this funny idea that you
+
+1372
+01:05:05,680 --> 01:05:10,079
+know because something is infinite it's
+
+1373
+01:05:07,359 --> 01:05:13,039
+more complicated. They got it backwards.
+
+1374
+01:05:10,079 --> 01:05:15,839
+Infinity was introduced to simplify
+
+1375
+01:05:13,039 --> 01:05:18,000
+things. You know the first thing you
+
+1376
+01:05:15,839 --> 01:05:19,599
+learn is arithmetic.
+
+1377
+01:05:18,000 --> 01:05:22,720
+You're learning arithmetic with an
+
+1378
+01:05:19,599 --> 01:05:24,960
+infinite number of integers because if
+
+1379
+01:05:22,720 --> 01:05:27,280
+you restricted to a finite set of
+
+1380
+01:05:24,960 --> 01:05:29,039
+integers, arithmetic becomes much more
+
+1381
+01:05:27,280 --> 01:05:32,079
+complicated.
+
+1382
+01:05:29,039 --> 01:05:34,240
+So you know the abstractions of
+
+1383
+01:05:32,079 --> 01:05:38,240
+mathematics
+
+1384
+01:05:34,240 --> 01:05:40,160
+uh which people find you know because
+
+1385
+01:05:38,240 --> 01:05:44,000
+they don't have the proper training in
+
+1386
+01:05:40,160 --> 01:05:46,559
+mathematics find you know difficult uh
+
+1387
+01:05:44,000 --> 01:05:48,240
+are really what's simplifying things and
+
+1388
+01:05:46,559 --> 01:05:50,400
+that's what you what you use this
+
+1389
+01:05:48,240 --> 01:05:54,640
+mathematics the state machine is
+
+1390
+01:05:50,400 --> 01:05:57,280
+described for me by me using mathematics
+
+1391
+01:05:54,640 --> 01:05:59,440
+that's the right you know the the most
+
+1392
+01:05:57,280 --> 01:06:01,200
+powerful way of doing
+
+1393
+01:05:59,440 --> 01:06:03,119
+But
+
+1394
+01:06:01,200 --> 01:06:06,400
+computer people and computer scientists
+
+1395
+01:06:03,119 --> 01:06:08,240
+and programmers are really hung up on
+
+1396
+01:06:06,400 --> 01:06:11,599
+languages
+
+1397
+01:06:08,240 --> 01:06:14,000
+and so they are looking for you know
+
+1398
+01:06:11,599 --> 01:06:17,440
+they invent all sorts of languages and
+
+1399
+01:06:14,000 --> 01:06:19,039
+they're all describable and in fact if
+
+1400
+01:06:17,440 --> 01:06:21,599
+you want to give them a semantics you
+
+1401
+01:06:19,039 --> 01:06:27,359
+would do it in terms of a state machine
+
+1402
+01:06:21,599 --> 01:06:29,599
+and they just think that this uh you
+
+1403
+01:06:27,359 --> 01:06:31,280
+know this language ES improves your
+
+1404
+01:06:29,599 --> 01:06:35,119
+thinking.
+
+1405
+01:06:31,280 --> 01:06:38,240
+uh it doesn't you may I mean there are
+
+1406
+01:06:35,119 --> 01:06:40,319
+reasons why you use computer languages
+
+1407
+01:06:38,240 --> 01:06:44,079
+and you don't write your your programs
+
+1408
+01:06:40,319 --> 01:06:45,920
+code in math and they involve basically
+
+1409
+01:06:44,079 --> 01:06:48,319
+efficiency
+
+1410
+01:06:45,920 --> 01:06:52,480
+but for understanding you know you can't
+
+1411
+01:06:48,319 --> 01:06:56,319
+build math you can't beat math and you
+
+1412
+01:06:52,480 --> 01:06:59,039
+know attempts to uh do it by something
+
+1413
+01:06:56,319 --> 01:07:03,599
+that looks like a programming language
+
+1414
+01:06:59,039 --> 01:07:05,200
+uh is is just the wrong way to to to
+
+1415
+01:07:03,599 --> 01:07:06,400
+deal when you're trying to deal with
+
+1416
+01:07:05,200 --> 01:07:09,039
+concurrency.
+
+1417
+01:07:06,400 --> 01:07:10,640
+>> When I look at uh everything that you've
+
+1418
+01:07:09,039 --> 01:07:12,960
+written and all the stories, there's
+
+1419
+01:07:10,640 --> 01:07:15,440
+these little anecdotes. There's things
+
+1420
+01:07:12,960 --> 01:07:18,000
+where you say things like you you never
+
+1421
+01:07:15,440 --> 01:07:20,720
+considered yourself smart, but you
+
+1422
+01:07:18,000 --> 01:07:22,960
+noticed that other kids had an awful
+
+1423
+01:07:20,720 --> 01:07:24,960
+time understanding things or yeah,
+
+1424
+01:07:22,960 --> 01:07:28,079
+there's a problem that you solved where
+
+1425
+01:07:24,960 --> 01:07:30,400
+someone else had difficulties, but you
+
+1426
+01:07:28,079 --> 01:07:33,520
+don't view your contribution as a
+
+1427
+01:07:30,400 --> 01:07:36,799
+brilliant one or anything like that. And
+
+1428
+01:07:33,520 --> 01:07:38,319
+that that uh doesn't connect with me
+
+1429
+01:07:36,799 --> 01:07:40,400
+because you've also won a touring award
+
+1430
+01:07:38,319 --> 01:07:43,839
+and done all these amazing things. So,
+
+1431
+01:07:40,400 --> 01:07:46,240
+how could that be that you, you know,
+
+1432
+01:07:43,839 --> 01:07:48,799
+just merely discover things and are are
+
+1433
+01:07:46,240 --> 01:07:51,920
+not smart yet you've achieved so much?
+
+1434
+01:07:48,799 --> 01:07:58,480
+>> Well, this general thing that, you know,
+
+1435
+01:07:51,920 --> 01:08:01,599
+psychologists talk about uh is that when
+
+1436
+01:07:58,480 --> 01:08:04,240
+someone is good at something, they don't
+
+1437
+01:08:01,599 --> 01:08:08,000
+realize how they're good they are at it
+
+1438
+01:08:04,240 --> 01:08:11,440
+because it's simple to them.
+
+1439
+01:08:08,000 --> 01:08:13,520
+There's the opposite one that uh people
+
+1440
+01:08:11,440 --> 01:08:15,760
+who are bad at something think they're
+
+1441
+01:08:13,520 --> 01:08:17,600
+better than they are because they're bad
+
+1442
+01:08:15,760 --> 01:08:21,040
+at it.
+
+1443
+01:08:17,600 --> 01:08:22,719
+Or to put uh a little bit more
+
+1444
+01:08:21,040 --> 01:08:24,319
+concisely,
+
+1445
+01:08:22,719 --> 01:08:25,839
+stupid people think they're smart
+
+1446
+01:08:24,319 --> 01:08:30,319
+because they're too stupid to realize
+
+1447
+01:08:25,839 --> 01:08:33,600
+they're not. Uh my the gift that I have
+
+1448
+01:08:30,319 --> 01:08:35,440
+is not in some sense raw intelligence.
+
+1449
+01:08:33,600 --> 01:08:39,120
+It's abstraction
+
+1450
+01:08:35,440 --> 01:08:42,960
+and it's only recently, you know, the
+
+1451
+01:08:39,120 --> 01:08:46,239
+last 10 or so years
+
+1452
+01:08:42,960 --> 01:08:48,880
+that I realized how much better I am at
+
+1453
+01:08:46,239 --> 01:08:51,279
+that than other people, most other
+
+1454
+01:08:48,880 --> 01:08:53,600
+people. At this point, you've
+
+1455
+01:08:51,279 --> 01:08:56,960
+experienced so much and you when you
+
+1456
+01:08:53,600 --> 01:08:58,560
+look back on your career. If you could
+
+1457
+01:08:56,960 --> 01:09:01,199
+go back to yourself when you just
+
+1458
+01:08:58,560 --> 01:09:03,759
+graduated college and give yourself some
+
+1459
+01:09:01,199 --> 01:09:05,920
+advice knowing what you know now, what
+
+1460
+01:09:03,759 --> 01:09:08,799
+would you say?
+
+1461
+01:09:05,920 --> 01:09:14,480
+>> One thing I've learned fairly early in
+
+1462
+01:09:08,799 --> 01:09:16,560
+my life is that I shouldn't waste time
+
+1463
+01:09:14,480 --> 01:09:18,480
+trying to answer questions that I don't
+
+1464
+01:09:16,560 --> 01:09:20,239
+have to answer.
+
+1465
+01:09:18,480 --> 01:09:22,719
+I don't think about, you know, what I
+
+1466
+01:09:20,239 --> 01:09:25,759
+should have done because uh that's a
+
+1467
+01:09:22,719 --> 01:09:27,520
+question that I don't have to answer.
+
+1468
+01:09:25,759 --> 01:09:29,759
+>> Thank you for listening to the podcast.
+
+1469
+01:09:27,520 --> 01:09:31,839
+It's a passion project of mine that I've
+
+1470
+01:09:29,759 --> 01:09:33,120
+really enjoyed building. Another passion
+
+1471
+01:09:31,839 --> 01:09:35,679
+project that I've been working on kind
+
+1472
+01:09:33,120 --> 01:09:37,920
+of in secret is building an ergonomic
+
+1473
+01:09:35,679 --> 01:09:39,600
+keyboard that I wish existed and I
+
+1474
+01:09:37,920 --> 01:09:42,400
+finally have a prototype. So, I'd love
+
+1475
+01:09:39,600 --> 01:09:44,960
+to show you what we've built. It's ultra
+
+1476
+01:09:42,400 --> 01:09:46,319
+low profile and ergonomic. and I
+
+1477
+01:09:44,960 --> 01:09:48,159
+couldn't find anything like it on the
+
+1478
+01:09:46,319 --> 01:09:49,520
+market. So, that's why we built it. I'll
+
+1479
+01:09:48,159 --> 01:09:50,960
+put a link to the keyboard in the
+
+1480
+01:09:49,520 --> 01:09:52,799
+description. You can take a look and
+
+1481
+01:09:50,960 --> 01:09:54,800
+learn more about the project there. We
+
+1482
+01:09:52,799 --> 01:09:56,400
+could definitely use your support. Also,
+
+1483
+01:09:54,800 --> 01:09:58,800
+if you have any feedback for me about
+
+1484
+01:09:56,400 --> 01:10:00,880
+the show, I'd love to hear it. Comments
+
+1485
+01:09:58,800 --> 01:10:04,000
+on YouTube have led to guests coming on
+
+1486
+01:10:00,880 --> 01:10:05,760
+like Ilia Gregoric and David Fowler. I
+
+1487
+01:10:04,000 --> 01:10:07,760
+wasn't aware of them until someone
+
+1488
+01:10:05,760 --> 01:10:09,440
+dropped a comment. Also, feedback in the
+
+1489
+01:10:07,760 --> 01:10:12,080
+comments helped me learn to reduce the
+
+1490
+01:10:09,440 --> 01:10:13,360
+number of cliffhers in the intros. So,
+
+1491
+01:10:12,080 --> 01:10:14,800
+your comments definitely make a
+
+1492
+01:10:13,360 --> 01:10:16,320
+difference. Please keep letting me know
+
+1493
+01:10:14,800 --> 01:10:17,679
+what you'd like to see more of in the
+
+1494
+01:10:16,320 --> 01:10:20,159
+show, and I'll see you in the next
+
+1495
+01:10:17,679 --> 01:10:20,159
+episode.
+

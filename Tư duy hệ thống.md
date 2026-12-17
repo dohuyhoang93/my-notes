@@ -15,10 +15,12 @@ skos:inScheme: "Data Analytics & Thinking Tools"
 skos:broader: []
 skos:narrower:
   - "[[Động lực học hệ thống]]"
+  - "[[Lean]]"
+  - "[[Mô hình tảng băng (Iceberg Model)]]"
 skos:related:
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
 dateCreated: "2026-12-09T14:00:08+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools
@@ -38,7 +40,7 @@ Tư duy hệ thống (Systems Thinking) trả lời câu hỏi *tại sao hệ t
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 * **Khái niệm rộng hơn (Broader):** (gốc của hệ thống Data Analytics & Thinking Tools)
-* **Khái niệm hẹp hơn (Narrower):** [[Động lực học hệ thống]]
+* **Khái niệm hẹp hơn (Narrower):** [[Động lực học hệ thống]], [[Lean]], [[Mô hình tảng băng (Iceberg Model)]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Tư duy hệ thống và Động lực học hệ thống]]
 
 ## Các tài liệu nhắc đến khái niệm này

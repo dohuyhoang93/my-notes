@@ -1,0 +1,4768 @@
+1
+00:00:00,160 --> 00:00:04,560
+Computer science may well not be a
+
+2
+00:00:02,159 --> 00:00:06,720
+growth industry going forward.
+
+3
+00:00:04,560 --> 00:00:08,800
+>> This is Mike Stonbreaker. He's a touring
+
+4
+00:00:06,720 --> 00:00:10,880
+award winner famous for his fundamental
+
+5
+00:00:08,800 --> 00:00:13,200
+contributions to database systems like
+
+6
+00:00:10,880 --> 00:00:15,200
+creating Postgress and more. What was
+
+7
+00:00:13,200 --> 00:00:17,279
+the hardest part of that?
+
+8
+00:00:15,200 --> 00:00:19,279
+>> Uh query optimizer. It's just
+
+9
+00:00:17,279 --> 00:00:21,119
+algorithmically difficult.
+
+10
+00:00:19,279 --> 00:00:22,240
+>> How do you identify the people who
+
+11
+00:00:21,119 --> 00:00:24,640
+aren't smart?
+
+12
+00:00:22,240 --> 00:00:26,560
+>> Well, I mean it's it's very easy.
+
+13
+00:00:24,640 --> 00:00:27,680
+>> He shared interesting technical takes
+
+14
+00:00:26,560 --> 00:00:30,720
+from his experience
+
+15
+00:00:27,680 --> 00:00:32,480
+>> on our benchmarks. large language models
+
+16
+00:00:30,720 --> 00:00:35,040
+get 0%.
+
+17
+00:00:32,480 --> 00:00:35,680
+>> Why did you disagree so much with map
+
+18
+00:00:35,040 --> 00:00:37,680
+produce?
+
+19
+00:00:35,680 --> 00:00:39,360
+>> That wasn't the only thing Google was
+
+20
+00:00:37,680 --> 00:00:41,920
+stupid about.
+
+21
+00:00:39,360 --> 00:00:44,719
+>> I'm curious your thoughts on unsolved
+
+22
+00:00:41,920 --> 00:00:47,360
+problems in databases and what you think
+
+23
+00:00:44,719 --> 00:00:51,160
+the future might look like.
+
+24
+00:00:47,360 --> 00:00:51,160
+Here's the full episode.
+
+25
+00:00:52,719 --> 00:00:58,320
+The first thing I want to go over is the
+
+26
+00:00:54,800 --> 00:00:59,840
+story of how Postgress got started. But
+
+27
+00:00:58,320 --> 00:01:01,760
+for that I kind of want to start at the
+
+28
+00:00:59,840 --> 00:01:05,920
+beginning. How did you get into building
+
+29
+00:01:01,760 --> 00:01:07,680
+database systems? When I graduated I had
+
+30
+00:01:05,920 --> 00:01:09,360
+the good fortune of being hired at
+
+31
+00:01:07,680 --> 00:01:12,080
+Berkeley
+
+32
+00:01:09,360 --> 00:01:15,040
+and I it was clear I had to you know
+
+33
+00:01:12,080 --> 00:01:18,159
+continuing what I did for my PhD was not
+
+34
+00:01:15,040 --> 00:01:22,159
+going to go anywhere then as well as
+
+35
+00:01:18,159 --> 00:01:24,799
+today. Uh you're way ahead if you get
+
+36
+00:01:22,159 --> 00:01:29,040
+adopted by a mentor
+
+37
+00:01:24,799 --> 00:01:32,880
+who knows the robes. So Gene Wong, who
+
+38
+00:01:29,040 --> 00:01:36,240
+who is still alive and still
+
+39
+00:01:32,880 --> 00:01:37,840
+still kicking, uh took me under his wing
+
+40
+00:01:36,240 --> 00:01:40,400
+and said, "Well, let's do something
+
+41
+00:01:37,840 --> 00:01:44,000
+together."
+
+42
+00:01:40,400 --> 00:01:46,880
+And this was 1971,
+
+43
+00:01:44,000 --> 00:01:50,320
+which was the year after Ted Cod wrote
+
+44
+00:01:46,880 --> 00:01:51,920
+his pioneering paper in in CACM. Gene
+
+45
+00:01:50,320 --> 00:01:55,840
+Wong said, "Well, let's let's take a
+
+46
+00:01:51,920 --> 00:02:00,000
+look at database stuff." And
+
+47
+00:01:55,840 --> 00:02:02,799
+at the time the the competitors were a
+
+48
+00:02:00,000 --> 00:02:04,640
+thing called the Kotil proposal which
+
+49
+00:02:02,799 --> 00:02:08,560
+you're probably too young to have ever
+
+50
+00:02:04,640 --> 00:02:11,280
+heard of. And so it was a low-level
+
+51
+00:02:08,560 --> 00:02:14,879
+spaghetti network proposal
+
+52
+00:02:11,280 --> 00:02:17,200
+uh where you where you executed queries
+
+53
+00:02:14,879 --> 00:02:20,239
+by following pointers
+
+54
+00:02:17,200 --> 00:02:22,400
+and then the the alternative was the IBM
+
+55
+00:02:20,239 --> 00:02:26,160
+proposal which was a hier thing called
+
+56
+00:02:22,400 --> 00:02:29,120
+IMS which is still available and it's
+
+57
+00:02:26,160 --> 00:02:32,400
+hierarchical data. It's a tree. You're
+
+58
+00:02:29,120 --> 00:02:36,800
+organized your data as trees.
+
+59
+00:02:32,400 --> 00:02:40,319
+And even at the time, IBM realized that
+
+60
+00:02:36,800 --> 00:02:44,560
+trees were not general enough to to
+
+61
+00:02:40,319 --> 00:02:47,920
+solve many people's problems.
+
+62
+00:02:44,560 --> 00:02:51,519
+So they hacked on a a way to make it a
+
+63
+00:02:47,920 --> 00:02:53,519
+limited network structure.
+
+64
+00:02:51,519 --> 00:02:58,080
+So it was clear that was a horrible
+
+65
+00:02:53,519 --> 00:03:01,519
+hack. The Kodasil proposal had all kinds
+
+66
+00:02:58,080 --> 00:03:04,800
+of bad properties. Uh besides being
+
+67
+00:03:01,519 --> 00:03:07,280
+low-level and and really hard to debug,
+
+68
+00:03:04,800 --> 00:03:09,760
+uh it also had the property that if
+
+69
+00:03:07,280 --> 00:03:12,080
+anything changed in your what's now
+
+70
+00:03:09,760 --> 00:03:13,760
+called your schema, you basically had to
+
+71
+00:03:12,080 --> 00:03:16,319
+throw away everything and do it all
+
+72
+00:03:13,760 --> 00:03:18,879
+again because it was absolutely rooted
+
+73
+00:03:16,319 --> 00:03:21,280
+of the physical level.
+
+74
+00:03:18,879 --> 00:03:24,080
+Whereas Ted Cod stuff made perfect
+
+75
+00:03:21,280 --> 00:03:25,519
+sense. And so Jean said, "Well, let's
+
+76
+00:03:24,080 --> 00:03:28,720
+build one of these puppies. That's
+
+77
+00:03:25,519 --> 00:03:33,120
+clearly the the next thing to try."
+
+78
+00:03:28,720 --> 00:03:34,959
+So we started building Ingress in 1972
+
+79
+00:03:33,120 --> 00:03:37,519
+while I was an assistant professor at
+
+80
+00:03:34,959 --> 00:03:39,760
+Berkeley. As you know, if you're an
+
+81
+00:03:37,519 --> 00:03:42,000
+assistant professor,
+
+82
+00:03:39,760 --> 00:03:44,720
+you have to you have about you get five
+
+83
+00:03:42,000 --> 00:03:46,640
+years to prove that you're a big
+
+84
+00:03:44,720 --> 00:03:50,400
+and they fire you or they give you
+
+85
+00:03:46,640 --> 00:03:55,440
+tenure. So, Ingress was my ticket to
+
+86
+00:03:50,400 --> 00:03:58,560
+getting tenure which happened in 1976.
+
+87
+00:03:55,440 --> 00:04:01,680
+That was where it started. And then
+
+88
+00:03:58,560 --> 00:04:04,480
+again, you know, happen stance.
+
+89
+00:04:01,680 --> 00:04:06,720
+Uh, at the time, you know, a lot of
+
+90
+00:04:04,480 --> 00:04:10,319
+people would build prototypes which were
+
+91
+00:04:06,720 --> 00:04:12,560
+sort of studenty like code, which means
+
+92
+00:04:10,319 --> 00:04:15,599
+you could get it to run, but if you gave
+
+93
+00:04:12,560 --> 00:04:18,959
+it to anybody else, they couldn't.
+
+94
+00:04:15,599 --> 00:04:22,079
+So we put in the first 90% to get
+
+95
+00:04:18,959 --> 00:04:26,080
+something we could run and then for
+
+96
+00:04:22,079 --> 00:04:29,120
+whatever reason we put in the next 90%
+
+97
+00:04:26,080 --> 00:04:31,600
+to get it to where it really worked.
+
+98
+00:04:29,120 --> 00:04:35,759
+So the University of California version
+
+99
+00:04:31,600 --> 00:04:38,960
+of of Ingress was really worked.
+
+100
+00:04:35,759 --> 00:04:40,960
+And so over the next couple years about
+
+101
+00:04:38,960 --> 00:04:46,800
+a hundred universities started running
+
+102
+00:04:40,960 --> 00:04:49,520
+it because Unix became the big thing.
+
+103
+00:04:46,800 --> 00:04:52,639
+And so this was a database a free
+
+104
+00:04:49,520 --> 00:04:55,759
+database system that ran on Unix.
+
+105
+00:04:52,639 --> 00:04:59,360
+And so it was quite popular in in the
+
+106
+00:04:55,759 --> 00:05:01,520
+academic world. And so we got started
+
+107
+00:04:59,360 --> 00:05:04,160
+getting you know lots of visitors at
+
+108
+00:05:01,520 --> 00:05:07,199
+Berkeley who would say gee this is
+
+109
+00:05:04,160 --> 00:05:10,000
+really nifty looking stuff what's the
+
+110
+00:05:07,199 --> 00:05:12,400
+biggest biggest day incorous application
+
+111
+00:05:10,000 --> 00:05:15,919
+you have
+
+112
+00:05:12,400 --> 00:05:19,840
+and we'd be forced to say not very big
+
+113
+00:05:15,919 --> 00:05:23,199
+and so this was brought home
+
+114
+00:05:19,840 --> 00:05:25,039
+uh in spades when Arizona State
+
+115
+00:05:23,199 --> 00:05:27,360
+University
+
+116
+00:05:25,039 --> 00:05:29,680
+considered running Ingress
+
+117
+00:05:27,360 --> 00:05:32,639
+on their student records data, all
+
+118
+00:05:29,680 --> 00:05:34,560
+40,000 students worth.
+
+119
+00:05:32,639 --> 00:05:38,160
+And they could get over that they had to
+
+120
+00:05:34,560 --> 00:05:40,240
+get an unsupported operating system from
+
+121
+00:05:38,160 --> 00:05:43,440
+Bell Labs.
+
+122
+00:05:40,240 --> 00:05:45,759
+They could also get over they had to uh
+
+123
+00:05:43,440 --> 00:05:48,320
+run an unsupported op unsupported
+
+124
+00:05:45,759 --> 00:05:49,919
+database system from these guys at
+
+125
+00:05:48,320 --> 00:05:52,479
+Berkeley.
+
+126
+00:05:49,919 --> 00:05:54,320
+But the project went down in flames when
+
+127
+00:05:52,479 --> 00:05:57,039
+they realized there was no cobalt
+
+128
+00:05:54,320 --> 00:06:00,240
+available for Unix. and they were a
+
+129
+00:05:57,039 --> 00:06:02,400
+cobalt shop. So unsupported operating
+
+130
+00:06:00,240 --> 00:06:06,319
+system, unsupported database system, no
+
+131
+00:06:02,400 --> 00:06:08,319
+Cobalt doomed us to, you know,
+
+132
+00:06:06,319 --> 00:06:10,400
+irrelevance.
+
+133
+00:06:08,319 --> 00:06:14,639
+And it was clear the only way out of
+
+134
+00:06:10,400 --> 00:06:18,400
+that was to start a company. And so in
+
+135
+00:06:14,639 --> 00:06:20,560
+1980 uh we got venture capital as it
+
+136
+00:06:18,400 --> 00:06:23,520
+existed then
+
+137
+00:06:20,560 --> 00:06:32,000
+and started Ingress Corporation
+
+138
+00:06:23,520 --> 00:06:35,600
+to move uh Ingress to uh to Dex uh VMS
+
+139
+00:06:32,000 --> 00:06:38,720
+uh you know a real a real operating
+
+140
+00:06:35,600 --> 00:06:40,800
+system and we had a real company that
+
+141
+00:06:38,720 --> 00:06:43,360
+would support Ingress and that was the
+
+142
+00:06:40,800 --> 00:06:47,120
+start of the commercial journey.
+
+143
+00:06:43,360 --> 00:06:50,160
+I saw that Ingress was competing with uh
+
+144
+00:06:47,120 --> 00:06:51,039
+Larry Ellison's offering at Oracle.
+
+145
+00:06:50,160 --> 00:06:54,479
+>> Yes,
+
+146
+00:06:51,039 --> 00:06:58,000
+>> I saw that uh Ingress was was certainly
+
+147
+00:06:54,479 --> 00:07:00,080
+better than what they were offering, but
+
+148
+00:06:58,000 --> 00:07:02,160
+they were still competing somehow. How
+
+149
+00:07:00,080 --> 00:07:05,919
+how did they compete?
+
+150
+00:07:02,160 --> 00:07:10,240
+Uh Larry Ellison is a fabulous salesman
+
+151
+00:07:05,919 --> 00:07:12,639
+and he at the time he he would he made
+
+152
+00:07:10,240 --> 00:07:14,160
+present tense and future tense
+
+153
+00:07:12,639 --> 00:07:17,440
+indistinguishable
+
+154
+00:07:14,160 --> 00:07:21,360
+and so he basically lied to customers.
+
+155
+00:07:17,440 --> 00:07:23,840
+He would ship stuff that didn't work
+
+156
+00:07:21,360 --> 00:07:27,360
+and h have his initial customers help
+
+157
+00:07:23,840 --> 00:07:30,880
+him debug it. So I think he he he
+
+158
+00:07:27,360 --> 00:07:33,199
+engaged in what I consider very shady
+
+159
+00:07:30,880 --> 00:07:36,479
+business practices.
+
+160
+00:07:33,199 --> 00:07:39,039
+But lying to customers I think is is you
+
+161
+00:07:36,479 --> 00:07:42,800
+know unconscionable.
+
+162
+00:07:39,039 --> 00:07:44,720
+So for instance
+
+163
+00:07:42,800 --> 00:07:46,720
+uh there's a thing called referential
+
+164
+00:07:44,720 --> 00:07:50,319
+integrity
+
+165
+00:07:46,720 --> 00:07:52,080
+which is if you I if you fire an
+
+166
+00:07:50,319 --> 00:07:54,800
+employee
+
+167
+00:07:52,080 --> 00:07:57,280
+and he's the last person in a given
+
+168
+00:07:54,800 --> 00:07:59,759
+department do you want to delete the
+
+169
+00:07:57,280 --> 00:08:02,400
+department or do you want to have it be
+
+170
+00:07:59,759 --> 00:08:05,520
+a department ghost department? It's it's
+
+171
+00:08:02,400 --> 00:08:08,080
+all that kind of stuff. And so Ingress
+
+172
+00:08:05,520 --> 00:08:11,440
+Corporation implemented referential
+
+173
+00:08:08,080 --> 00:08:14,240
+integrity. Uh Oracle Corporation wrote
+
+174
+00:08:11,440 --> 00:08:16,720
+two manual pages that said here's the
+
+175
+00:08:14,240 --> 00:08:19,840
+definition of referential integrity
+
+176
+00:08:16,720 --> 00:08:22,160
+which everybody agreed to. And then he
+
+177
+00:08:19,840 --> 00:08:25,160
+then down at the bottom it said not yet
+
+178
+00:08:22,160 --> 00:08:25,160
+implemented.
+
+179
+00:08:25,599 --> 00:08:29,599
+>> Interesting. Yeah. I had interviewed
+
+180
+00:08:27,440 --> 00:08:32,240
+someone who worked at Sun Micros
+
+181
+00:08:29,599 --> 00:08:34,479
+Systemystems and they had a similar
+
+182
+00:08:32,240 --> 00:08:37,519
+opinion that they
+
+183
+00:08:34,479 --> 00:08:40,719
+Larry Ellison was a little bit shady. So
+
+184
+00:08:37,519 --> 00:08:43,279
+it seems to be a commonality.
+
+185
+00:08:40,719 --> 00:08:47,279
+Um I also saw somewhere else in
+
+186
+00:08:43,279 --> 00:08:50,880
+something that you had said was that um
+
+187
+00:08:47,279 --> 00:08:53,839
+when Oracle acquired my SQL that
+
+188
+00:08:50,880 --> 00:08:58,560
+everyone kind of got afraid of that and
+
+189
+00:08:53,839 --> 00:09:02,959
+moved to Postgress. That was the genesis
+
+190
+00:08:58,560 --> 00:09:05,040
+of Postgress replacing MySQL as the
+
+191
+00:09:02,959 --> 00:09:07,040
+preferred open-source relational
+
+192
+00:09:05,040 --> 00:09:09,760
+database system.
+
+193
+00:09:07,040 --> 00:09:12,480
+So you you created ingress and there was
+
+194
+00:09:09,760 --> 00:09:14,240
+a lot of technical innovations in it so
+
+195
+00:09:12,480 --> 00:09:18,000
+that it was better than the the
+
+196
+00:09:14,240 --> 00:09:20,000
+incumbents but ultimately it it went
+
+197
+00:09:18,000 --> 00:09:21,760
+away and you developed Postcrest. What
+
+198
+00:09:20,000 --> 00:09:25,360
+what was the thing that Ingress didn't
+
+199
+00:09:21,760 --> 00:09:26,959
+do that Postgress would do? Uh the big
+
+200
+00:09:25,360 --> 00:09:29,200
+thing that guided us at the very
+
+201
+00:09:26,959 --> 00:09:32,480
+beginning
+
+202
+00:09:29,200 --> 00:09:34,080
+was the the original reasoning
+
+203
+00:09:32,480 --> 00:09:37,200
+for
+
+204
+00:09:34,080 --> 00:09:40,080
+the academic version of Ingress was we
+
+205
+00:09:37,200 --> 00:09:43,839
+were going to support a geographic
+
+206
+00:09:40,080 --> 00:09:47,200
+information system that the neighboring
+
+207
+00:09:43,839 --> 00:09:51,120
+professor Pine Veriah wanted.
+
+208
+00:09:47,200 --> 00:09:54,480
+And so to support a GIS system, you need
+
+209
+00:09:51,120 --> 00:09:56,720
+points, lines, polygons, line groups,
+
+210
+00:09:54,480 --> 00:10:00,160
+that sort of stuff.
+
+211
+00:09:56,720 --> 00:10:04,000
+And it was clear that Ingress couldn't
+
+212
+00:10:00,160 --> 00:10:06,320
+do it because the data types we put into
+
+213
+00:10:04,000 --> 00:10:11,519
+Ingress were the standard ones,
+
+214
+00:10:06,320 --> 00:10:13,920
+integers, floats, uh, text, strings, and
+
+215
+00:10:11,519 --> 00:10:16,240
+you couldn't support, you couldn't
+
+216
+00:10:13,920 --> 00:10:21,279
+efficiently support
+
+217
+00:10:16,240 --> 00:10:24,480
+uh, GIS types on top of that. So, as a
+
+218
+00:10:21,279 --> 00:10:27,120
+GIS, the academic version of Incorus was
+
+219
+00:10:24,480 --> 00:10:31,040
+a complete failure.
+
+220
+00:10:27,120 --> 00:10:33,200
+And that was in the back of of our mind.
+
+221
+00:10:31,040 --> 00:10:35,519
+The other thing that happened, this is a
+
+222
+00:10:33,200 --> 00:10:39,120
+little out of chronic chronological
+
+223
+00:10:35,519 --> 00:10:42,640
+sequence, but it helps make the point is
+
+224
+00:10:39,120 --> 00:10:44,560
+that the commercial version of Ingress I
+
+225
+00:10:42,640 --> 00:10:46,880
+think around
+
+226
+00:10:44,560 --> 00:10:49,360
+1985.
+
+227
+00:10:46,880 --> 00:10:50,880
+uh you know there was ANIE had just
+
+228
+00:10:49,360 --> 00:10:53,279
+proposed
+
+229
+00:10:50,880 --> 00:10:55,440
+uh a date and time standard for
+
+230
+00:10:53,279 --> 00:10:59,440
+relational databases
+
+231
+00:10:55,440 --> 00:11:01,519
+and so uh commercial Ingress implemented
+
+232
+00:10:59,440 --> 00:11:04,640
+date and time
+
+233
+00:11:01,519 --> 00:11:08,560
+uh you know using the standard Gregorian
+
+234
+00:11:04,640 --> 00:11:10,480
+calendar and so I was associated with
+
+235
+00:11:08,560 --> 00:11:13,839
+the commercial version of Ingress as
+
+236
+00:11:10,480 --> 00:11:16,640
+well as I was still at the University of
+
+237
+00:11:13,839 --> 00:11:21,120
+California as a professor so I I got a
+
+238
+00:11:16,640 --> 00:11:23,200
+call from from an Ingress customer who
+
+239
+00:11:21,120 --> 00:11:26,959
+said, you know, you implemented date and
+
+240
+00:11:23,200 --> 00:11:29,279
+time wrong. And I said, huh? We
+
+241
+00:11:26,959 --> 00:11:31,360
+implemented the Gregorian calendar and
+
+242
+00:11:29,279 --> 00:11:34,480
+you can subtract
+
+243
+00:11:31,360 --> 00:11:37,120
+uh and you know if it has, you know,
+
+244
+00:11:34,480 --> 00:11:40,640
+days have 30 or 31 months except for
+
+245
+00:11:37,120 --> 00:11:43,839
+February, except for leap years. So
+
+246
+00:11:40,640 --> 00:11:46,079
+subtraction on dates works exactly the
+
+247
+00:11:43,839 --> 00:11:49,680
+way you would expect it to.
+
+248
+00:11:46,079 --> 00:11:54,160
+But he said that's not what I want in
+
+249
+00:11:49,680 --> 00:11:57,200
+his particular world. He he said he was
+
+250
+00:11:54,160 --> 00:12:00,480
+he was dealing with with
+
+251
+00:11:57,200 --> 00:12:04,240
+bond financial instruments and for some
+
+252
+00:12:00,480 --> 00:12:07,760
+reason I mean you got the same amount of
+
+253
+00:12:04,240 --> 00:12:10,560
+interest on a on his financial bonds
+
+254
+00:12:07,760 --> 00:12:12,560
+during each month no matter how long the
+
+255
+00:12:10,560 --> 00:12:15,279
+month was.
+
+256
+00:12:12,560 --> 00:12:18,320
+So he had the date you bought the bond,
+
+257
+00:12:15,279 --> 00:12:20,320
+the date you sold the bond. He wanted to
+
+258
+00:12:18,320 --> 00:12:23,680
+do a subtraction,
+
+259
+00:12:20,320 --> 00:12:25,440
+multiply it by the coupon rate, and say
+
+260
+00:12:23,680 --> 00:12:27,040
+that's what that's the interest we paid
+
+261
+00:12:25,440 --> 00:12:28,880
+you.
+
+262
+00:12:27,040 --> 00:12:32,639
+But of course, his version of
+
+263
+00:12:28,880 --> 00:12:35,600
+subtraction was March 15 minus February
+
+264
+00:12:32,639 --> 00:12:38,240
+15th is 30 days because that's the
+
+265
+00:12:35,600 --> 00:12:42,959
+definition of his calendar.
+
+266
+00:12:38,240 --> 00:12:45,440
+And so he had to uh retrieve two dates
+
+267
+00:12:42,959 --> 00:12:48,880
+out to user code, do the subtraction in
+
+268
+00:12:45,440 --> 00:12:51,440
+user code, put the answer back, and it
+
+269
+00:12:48,880 --> 00:12:52,959
+cost him a factor of two or three in in
+
+270
+00:12:51,440 --> 00:12:55,600
+efficiency.
+
+271
+00:12:52,959 --> 00:12:58,399
+And he said, "Why can't I just overload
+
+272
+00:12:55,600 --> 00:13:01,040
+your definition of subtraction with what
+
+273
+00:12:58,399 --> 00:13:02,800
+I want?" And of course with Ingress, it
+
+274
+00:13:01,040 --> 00:13:06,639
+was hardcoded.
+
+275
+00:13:02,800 --> 00:13:09,839
+And the problem was this is a case where
+
+276
+00:13:06,639 --> 00:13:13,120
+you wanted bond time just like you
+
+277
+00:13:09,839 --> 00:13:15,360
+wanted uh points, lines and polygons.
+
+278
+00:13:13,120 --> 00:13:18,079
+And so Postgress was engineered to have
+
+279
+00:13:15,360 --> 00:13:19,680
+an extendable type system.
+
+280
+00:13:18,079 --> 00:13:24,320
+So you could have whatever data types
+
+281
+00:13:19,680 --> 00:13:26,959
+you wanted and they were very efficient
+
+282
+00:13:24,320 --> 00:13:29,519
+and that was the main gist of Postgress
+
+283
+00:13:26,959 --> 00:13:32,399
+was that it had that flexibility.
+
+284
+00:13:29,519 --> 00:13:36,560
+Uh and as
+
+285
+00:13:32,399 --> 00:13:39,040
+you know in business data processing
+
+286
+00:13:36,560 --> 00:13:42,959
+a lot most people were happy with the
+
+287
+00:13:39,040 --> 00:13:45,440
+standard data types but relational
+
+288
+00:13:42,959 --> 00:13:47,760
+databases started to spread to all kinds
+
+289
+00:13:45,440 --> 00:13:52,560
+of other places what are called abstract
+
+290
+00:13:47,760 --> 00:13:55,839
+data types or you know uh stored
+
+291
+00:13:52,560 --> 00:13:58,959
+procedures you know bunch of names
+
+292
+00:13:55,839 --> 00:14:00,800
+they're called uh you know had had great
+
+293
+00:13:58,959 --> 00:14:04,240
+applicability
+
+294
+00:14:00,800 --> 00:14:08,560
+and so Postgress that was that was the
+
+295
+00:14:04,240 --> 00:14:11,440
+big thing in Postgress. Uh we also
+
+296
+00:14:08,560 --> 00:14:14,000
+Postgress also
+
+297
+00:14:11,440 --> 00:14:17,839
+uh supported what the AI guys at the
+
+298
+00:14:14,000 --> 00:14:22,720
+time wanted in the way of inheritance.
+
+299
+00:14:17,839 --> 00:14:26,079
+Uh we also supported time travel. Uh but
+
+300
+00:14:22,720 --> 00:14:28,480
+the implementation absolutely sucked and
+
+301
+00:14:26,079 --> 00:14:31,440
+it got taken out after a while. So there
+
+302
+00:14:28,480 --> 00:14:33,040
+were a huge number of of really nifty
+
+303
+00:14:31,440 --> 00:14:35,279
+things at Postgress.
+
+304
+00:14:33,040 --> 00:14:37,600
+>> You mentioned you you want to hire
+
+305
+00:14:35,279 --> 00:14:39,839
+extraordinary software engineers and I
+
+306
+00:14:37,600 --> 00:14:42,800
+think you've you've said before that you
+
+307
+00:14:39,839 --> 00:14:45,600
+have no trouble finding those people.
+
+308
+00:14:42,800 --> 00:14:47,279
+How do you identify those people in your
+
+309
+00:14:45,600 --> 00:14:48,959
+hiring that they're the extraordinary
+
+310
+00:14:47,279 --> 00:14:52,240
+ones?
+
+311
+00:14:48,959 --> 00:14:55,199
+It's usually pretty obvious. I mean I
+
+312
+00:14:52,240 --> 00:14:59,040
+have a good feel for how difficult stuff
+
+313
+00:14:55,199 --> 00:15:02,320
+is. if they get 3x the am the the amount
+
+314
+00:14:59,040 --> 00:15:04,399
+done, you know, in school that I think
+
+315
+00:15:02,320 --> 00:15:05,839
+is reasonable, then then they're
+
+316
+00:15:04,399 --> 00:15:07,199
+incredible.
+
+317
+00:15:05,839 --> 00:15:09,040
+>> On the flip side, you had this
+
+318
+00:15:07,199 --> 00:15:12,160
+interesting quote. I wrote I wrote it
+
+319
+00:15:09,040 --> 00:15:15,440
+down. He said, um, I can't stand people
+
+320
+00:15:12,160 --> 00:15:17,839
+who are who aren't really smart. It's
+
+321
+00:15:15,440 --> 00:15:20,720
+challenging to talk to them. How do you
+
+322
+00:15:17,839 --> 00:15:23,600
+identify the people who aren't smart?
+
+323
+00:15:20,720 --> 00:15:28,079
+>> Well, I mean, it's it's very easy. you
+
+324
+00:15:23,600 --> 00:15:30,240
+you talk to them and and it it rapidly
+
+325
+00:15:28,079 --> 00:15:32,480
+you can rapidly surface whether they're
+
+326
+00:15:30,240 --> 00:15:36,160
+smart or not. You know, what was your
+
+327
+00:15:32,480 --> 00:15:38,240
+master's thesis? What did you do? Uh
+
+328
+00:15:36,160 --> 00:15:42,000
+well, how did it how did it exactly
+
+329
+00:15:38,240 --> 00:15:43,680
+work? Well, how did you deal with error
+
+330
+00:15:42,000 --> 00:15:46,880
+conditions?
+
+331
+00:15:43,680 --> 00:15:49,120
+Uh how many processes did you have? Why
+
+332
+00:15:46,880 --> 00:15:51,600
+didn't you use threads?
+
+333
+00:15:49,120 --> 00:15:54,399
+I only you ask them technical deep
+
+334
+00:15:51,600 --> 00:15:56,000
+technical quest questions.
+
+335
+00:15:54,399 --> 00:15:59,680
+>> You you gave a talk and I think there's
+
+336
+00:15:56,000 --> 00:16:02,800
+also a paper behind it of this idea that
+
+337
+00:15:59,680 --> 00:16:05,920
+uh one sizefits all database systems not
+
+338
+00:16:02,800 --> 00:16:09,040
+optimal one size actually fits none and
+
+339
+00:16:05,920 --> 00:16:12,480
+that what you really want is database
+
+340
+00:16:09,040 --> 00:16:14,399
+solutions that target specific needs.
+
+341
+00:16:12,480 --> 00:16:17,759
+What database offerings you see today
+
+342
+00:16:14,399 --> 00:16:20,320
+that are one-sizefits-all? In 2004 when
+
+343
+00:16:17,759 --> 00:16:23,519
+I wrote the paper, we had an academic
+
+344
+00:16:20,320 --> 00:16:26,399
+project which was building what became
+
+345
+00:16:23,519 --> 00:16:29,440
+streambase. And so a stream processing
+
+346
+00:16:26,399 --> 00:16:30,959
+engine looks nothing like a relational
+
+347
+00:16:29,440 --> 00:16:34,880
+database.
+
+348
+00:16:30,959 --> 00:16:36,880
+And we had the gist of an idea for
+
+349
+00:16:34,880 --> 00:16:39,839
+column stores for the for data
+
+350
+00:16:36,880 --> 00:16:43,440
+warehouses which was popularized by
+
+351
+00:16:39,839 --> 00:16:45,759
+Vertica looks nothing like a row store.
+
+352
+00:16:43,440 --> 00:16:48,399
+So here were three wildly different
+
+353
+00:16:45,759 --> 00:16:51,440
+implementations that had no resemblance
+
+354
+00:16:48,399 --> 00:16:54,320
+to each other and in each case they were
+
+355
+00:16:51,440 --> 00:16:57,040
+an order of magnitude faster than the
+
+356
+00:16:54,320 --> 00:16:59,680
+other guys. So it's pretty clear that
+
+357
+00:16:57,040 --> 00:17:01,920
+one side, you know, that in with those
+
+358
+00:16:59,680 --> 00:17:04,880
+three instances,
+
+359
+00:17:01,920 --> 00:17:08,000
+you give up an order of magnitude
+
+360
+00:17:04,880 --> 00:17:10,000
+uh when you're running a database system
+
+361
+00:17:08,000 --> 00:17:12,160
+that isn't
+
+362
+00:17:10,000 --> 00:17:15,919
+that isn't architected for your kind of
+
+363
+00:17:12,160 --> 00:17:18,400
+stuff. I think that's still true. I
+
+364
+00:17:15,919 --> 00:17:23,839
+mean, I think Clickhouse is a column
+
+365
+00:17:18,400 --> 00:17:26,640
+store. Pine cone is faster than
+
+366
+00:17:23,839 --> 00:17:31,520
+userdefined types
+
+367
+00:17:26,640 --> 00:17:34,480
+on on textbased vector processing.
+
+368
+00:17:31,520 --> 00:17:36,320
+And so I think it's it's still very much
+
+369
+00:17:34,480 --> 00:17:38,400
+the case
+
+370
+00:17:36,320 --> 00:17:41,200
+and I think
+
+371
+00:17:38,400 --> 00:17:43,679
+there's no difficulty
+
+372
+00:17:41,200 --> 00:17:46,799
+putting a common parser on top of
+
+373
+00:17:43,679 --> 00:17:49,919
+multiple implementations.
+
+374
+00:17:46,799 --> 00:17:52,880
+uh Postgress has so far chosen not to do
+
+375
+00:17:49,919 --> 00:17:54,480
+that. they don't implement a column
+
+376
+00:17:52,880 --> 00:17:56,880
+store
+
+377
+00:17:54,480 --> 00:18:00,880
+and so I think they are not they are not
+
+378
+00:17:56,880 --> 00:18:02,720
+competitive you know on sizable data
+
+379
+00:18:00,880 --> 00:18:06,320
+warehouses
+
+380
+00:18:02,720 --> 00:18:08,080
+they also don't have multi-node support
+
+381
+00:18:06,320 --> 00:18:11,440
+again for people with big data
+
+382
+00:18:08,080 --> 00:18:13,520
+warehouses that's table stakes so I
+
+383
+00:18:11,440 --> 00:18:17,280
+think it's just as true today as it ever
+
+384
+00:18:13,520 --> 00:18:19,520
+was I think that
+
+385
+00:18:17,280 --> 00:18:21,919
+what is true
+
+386
+00:18:19,520 --> 00:18:24,640
+is that if you want to get going, you
+
+387
+00:18:21,919 --> 00:18:28,080
+have a database problem,
+
+388
+00:18:24,640 --> 00:18:29,840
+you know, the answer is choose Postgress
+
+389
+00:18:28,080 --> 00:18:32,960
+and there's a huge programming
+
+390
+00:18:29,840 --> 00:18:35,760
+community, all kinds of all kinds of,
+
+391
+00:18:32,960 --> 00:18:41,360
+you know, data type implementations.
+
+392
+00:18:35,760 --> 00:18:44,720
+it's free uh and you can find Postgress
+
+393
+00:18:41,360 --> 00:18:47,679
+talent easily and get going
+
+394
+00:18:44,720 --> 00:18:49,360
+and and so I think it's it's it's a
+
+395
+00:18:47,679 --> 00:18:51,280
+great choice for lowest common
+
+396
+00:18:49,360 --> 00:18:55,520
+denominator
+
+397
+00:18:51,280 --> 00:18:57,840
+and until you're trying to do
+
+398
+00:18:55,520 --> 00:19:01,039
+a million transactions a second it works
+
+399
+00:18:57,840 --> 00:19:03,919
+just fine until you're trying to support
+
+400
+00:19:01,039 --> 00:19:05,440
+a pabyte data warehouse it it I say at
+
+401
+00:19:03,919 --> 00:19:07,919
+the low end it it's absolutely
+
+402
+00:19:05,440 --> 00:19:10,720
+Absolutely the right one sizefits-all at
+
+403
+00:19:07,919 --> 00:19:13,120
+the low end it's Postgress at the high
+
+404
+00:19:10,720 --> 00:19:16,559
+end that's just not true
+
+405
+00:19:13,120 --> 00:19:19,440
+>> GPUs do they make available some new
+
+406
+00:19:16,559 --> 00:19:22,080
+opportunities to optimize databases
+
+407
+00:19:19,440 --> 00:19:27,200
+probably but I think the the big
+
+408
+00:19:22,080 --> 00:19:29,919
+challenge is that GPUs are
+
+409
+00:19:27,200 --> 00:19:32,640
+you know sum simd you know single
+
+410
+00:19:29,919 --> 00:19:36,080
+instruction multi- data and that's
+
+411
+00:19:32,640 --> 00:19:38,400
+that's the anathema of indexing
+
+412
+00:19:36,080 --> 00:19:41,360
+And so whenever indexing is the right
+
+413
+00:19:38,400 --> 00:19:43,440
+answer, they're probably not a good
+
+414
+00:19:41,360 --> 00:19:47,760
+idea.
+
+415
+00:19:43,440 --> 00:19:51,520
+And I think uh also you've got to
+
+416
+00:19:47,760 --> 00:19:53,440
+architect them so that the so that the
+
+417
+00:19:51,520 --> 00:19:57,760
+bandwidth
+
+418
+00:19:53,440 --> 00:20:01,520
+so that the bandwidth from storage is is
+
+419
+00:19:57,760 --> 00:20:04,160
+not not the bottleneck. And so if
+
+420
+00:20:01,520 --> 00:20:07,679
+they're an add-on to the CPU as often as
+
+421
+00:20:04,160 --> 00:20:10,080
+not the bus connecting it to the the GPU
+
+422
+00:20:07,679 --> 00:20:13,520
+to the CPU is a bottleneck.
+
+423
+00:20:10,080 --> 00:20:17,840
+>> Can you explain why indexing would be
+
+424
+00:20:13,520 --> 00:20:21,600
+not as effective when there's SIMD?
+
+425
+00:20:17,840 --> 00:20:24,400
+>> So let's let's say I'm I'm
+
+426
+00:20:21,600 --> 00:20:26,559
+looking for Ryan's
+
+427
+00:20:24,400 --> 00:20:28,640
+I'm looking for Ryan's salary and I have
+
+428
+00:20:26,559 --> 00:20:32,240
+a B tree.
+
+429
+00:20:28,640 --> 00:20:36,159
+So you go to the root of the B tree.
+
+430
+00:20:32,240 --> 00:20:38,480
+You find you find the divider that has
+
+431
+00:20:36,159 --> 00:20:41,120
+both sides of Ryan.
+
+432
+00:20:38,480 --> 00:20:44,240
+You follow the pointer.
+
+433
+00:20:41,120 --> 00:20:47,039
+That's a memory access for sure. Then
+
+434
+00:20:44,240 --> 00:20:49,280
+you do it all again and you do this like
+
+435
+00:20:47,039 --> 00:20:52,000
+three or four times.
+
+436
+00:20:49,280 --> 00:20:54,240
+So that doesn't parallelize well. So the
+
+437
+00:20:52,000 --> 00:20:56,640
+answer is indexing doesn't parallelize
+
+438
+00:20:54,240 --> 00:20:58,480
+well. You mentioned B trees. When you
+
+439
+00:20:56,640 --> 00:21:01,360
+first implemented
+
+440
+00:20:58,480 --> 00:21:03,840
+uh that first version of ingress, did
+
+441
+00:21:01,360 --> 00:21:05,440
+you write all of that by hand? Because I
+
+442
+00:21:03,840 --> 00:21:08,159
+imagine there's probably not some
+
+443
+00:21:05,440 --> 00:21:10,320
+existing B tree library or something.
+
+444
+00:21:08,159 --> 00:21:12,960
+>> Yeah, we wrote the original version of
+
+445
+00:21:10,320 --> 00:21:14,240
+ingress was all written from scratch.
+
+446
+00:21:12,960 --> 00:21:16,559
+>> What was the hardest part of that
+
+447
+00:21:14,240 --> 00:21:18,559
+implementation?
+
+448
+00:21:16,559 --> 00:21:20,240
+>> Uh query optimizer.
+
+449
+00:21:18,559 --> 00:21:24,480
+>> And why was that hard?
+
+450
+00:21:20,240 --> 00:21:27,679
+>> It's tough. It's it's just
+
+451
+00:21:24,480 --> 00:21:30,880
+algorithmically difficult. It's still if
+
+452
+00:21:27,679 --> 00:21:33,440
+you ask most any senior database
+
+453
+00:21:30,880 --> 00:21:36,799
+programmer what's the hardest hardest
+
+454
+00:21:33,440 --> 00:21:39,200
+part, they'll still say the optimizer.
+
+455
+00:21:36,799 --> 00:21:41,679
+Map produce came out at some point in
+
+456
+00:21:39,200 --> 00:21:44,559
+the early 2000s and it kind of took the
+
+457
+00:21:41,679 --> 00:21:46,400
+data world by storm. People were really
+
+458
+00:21:44,559 --> 00:21:48,559
+impressed by it. They thought Google
+
+459
+00:21:46,400 --> 00:21:51,280
+really knows what they're doing. this is
+
+460
+00:21:48,559 --> 00:21:53,919
+the best thing since sliced bread. But
+
+461
+00:21:51,280 --> 00:21:55,440
+it seems like when I look at the
+
+462
+00:21:53,919 --> 00:21:58,080
+literature and what you thought at the
+
+463
+00:21:55,440 --> 00:22:00,799
+time, you kind of disagreed heavily. Why
+
+464
+00:21:58,080 --> 00:22:02,320
+did you disagree so much with uh map
+
+465
+00:22:00,799 --> 00:22:04,799
+produce?
+
+466
+00:22:02,320 --> 00:22:07,280
+Well, I think
+
+467
+00:22:04,799 --> 00:22:09,440
+there were a lot of
+
+468
+00:22:07,280 --> 00:22:12,320
+not very enlightened people who said
+
+469
+00:22:09,440 --> 00:22:15,360
+Google Google is really smart. They must
+
+470
+00:22:12,320 --> 00:22:18,400
+know what they're doing and so we'll do
+
+471
+00:22:15,360 --> 00:22:22,559
+whatever they say. And so they would
+
+472
+00:22:18,400 --> 00:22:26,159
+they would uh they would engage in
+
+473
+00:22:22,559 --> 00:22:30,240
+Hadoop or engage with Hadoop. But Hadoop
+
+474
+00:22:26,159 --> 00:22:32,640
+is ridiculously inefficient. And so uh
+
+475
+00:22:30,240 --> 00:22:34,640
+at the time,
+
+476
+00:22:32,640 --> 00:22:36,880
+you know, others, you know, Dave Dwit
+
+477
+00:22:34,640 --> 00:22:40,559
+and others who who were involved in our
+
+478
+00:22:36,880 --> 00:22:42,720
+2011 paper, we understood distributed
+
+479
+00:22:40,559 --> 00:22:44,799
+databases
+
+480
+00:22:42,720 --> 00:22:46,799
+and understood that you could beat the
+
+481
+00:22:44,799 --> 00:22:49,200
+heck out of Hadoop.
+
+482
+00:22:46,799 --> 00:22:52,559
+uh with a distributed database system,
+
+483
+00:22:49,200 --> 00:22:54,080
+which is basically what that 2011 paper
+
+484
+00:22:52,559 --> 00:22:58,240
+says.
+
+485
+00:22:54,080 --> 00:23:01,600
+And of course, it was it's true. And
+
+486
+00:22:58,240 --> 00:23:04,799
+but that wasn't the only that wasn't the
+
+487
+00:23:01,600 --> 00:23:08,080
+only thing Google was stupid about.
+
+488
+00:23:04,799 --> 00:23:11,440
+So Google also
+
+489
+00:23:08,080 --> 00:23:14,000
+had the opinion that eventual
+
+490
+00:23:11,440 --> 00:23:16,640
+consistency was the right way to do
+
+491
+00:23:14,000 --> 00:23:20,640
+concurrency control.
+
+492
+00:23:16,640 --> 00:23:23,679
+And so that was postulated from on high
+
+493
+00:23:20,640 --> 00:23:25,360
+by Google all during that same period of
+
+494
+00:23:23,679 --> 00:23:29,440
+time.
+
+495
+00:23:25,360 --> 00:23:31,840
+And it it wasn't and all the database
+
+496
+00:23:29,440 --> 00:23:36,240
+people said, you know, you're out of
+
+497
+00:23:31,840 --> 00:23:38,799
+your frigin mind because it doesn't it
+
+498
+00:23:36,240 --> 00:23:41,840
+solves one particular kind of problem
+
+499
+00:23:38,799 --> 00:23:44,480
+but only and that very rarely occurs in
+
+500
+00:23:41,840 --> 00:23:45,679
+practice. Why did they pursue eventual
+
+501
+00:23:44,480 --> 00:23:47,760
+consistency?
+
+502
+00:23:45,679 --> 00:23:49,440
+>> Okay, well the idea is that you have an
+
+503
+00:23:47,760 --> 00:23:51,360
+east coast database and a west coast
+
+504
+00:23:49,440 --> 00:23:56,000
+database and they're replicas. So you
+
+505
+00:23:51,360 --> 00:23:58,159
+want them to be the same. If you say I'm
+
+506
+00:23:56,000 --> 00:24:01,360
+going to do a transaction, I'm going to
+
+507
+00:23:58,159 --> 00:24:04,159
+decrement by one the number of widgets
+
+508
+00:24:01,360 --> 00:24:06,720
+in the west coast warehouse then I'm
+
+509
+00:24:04,159 --> 00:24:09,440
+going to with before I commit that
+
+510
+00:24:06,720 --> 00:24:11,679
+transaction I'm going to update the east
+
+511
+00:24:09,440 --> 00:24:15,360
+coast warehouse pay pay a message over
+
+512
+00:24:11,679 --> 00:24:17,679
+and back to update it and then to make
+
+513
+00:24:15,360 --> 00:24:20,559
+sure everything goes well it takes a it
+
+514
+00:24:17,679 --> 00:24:23,679
+takes another roundtrip a message to
+
+515
+00:24:20,559 --> 00:24:26,559
+make sure that both of them actually do
+
+516
+00:24:23,679 --> 00:24:30,240
+the commit correctly. So it's expensive
+
+517
+00:24:26,559 --> 00:24:35,120
+to do a distributed commit and it still
+
+518
+00:24:30,240 --> 00:24:37,679
+is. And so the idea was well you you do
+
+519
+00:24:35,120 --> 00:24:39,520
+the e you do the west coast update you
+
+520
+00:24:37,679 --> 00:24:42,640
+decrease the widgets by one you just
+
+521
+00:24:39,520 --> 00:24:45,840
+send a message asynchronously and not in
+
+522
+00:24:42,640 --> 00:24:49,440
+a transaction so that eventually the
+
+523
+00:24:45,840 --> 00:24:51,360
+east coast uh warehouse gets decremented
+
+524
+00:24:49,440 --> 00:24:53,440
+by one.
+
+525
+00:24:51,360 --> 00:24:55,919
+So meanwhile,
+
+526
+00:24:53,440 --> 00:24:59,520
+if you're on the east coast, you you
+
+527
+00:24:55,919 --> 00:25:01,840
+decrement, you know, food stuffs by one.
+
+528
+00:24:59,520 --> 00:25:04,480
+You send an asynchronous message.
+
+529
+00:25:01,840 --> 00:25:10,159
+Eventually, the West Coast gets it and
+
+530
+00:25:04,480 --> 00:25:14,720
+eventually everything settles out. So if
+
+531
+00:25:10,159 --> 00:25:16,720
+you're allowed to to go below zero
+
+532
+00:25:14,720 --> 00:25:18,240
+then what will happen is if the east
+
+533
+00:25:16,720 --> 00:25:20,240
+coast guy and the west coast guy
+
+534
+00:25:18,240 --> 00:25:22,640
+simultaneously
+
+535
+00:25:20,240 --> 00:25:25,279
+sell the last widget
+
+536
+00:25:22,640 --> 00:25:27,440
+then then eventually
+
+537
+00:25:25,279 --> 00:25:32,159
+uh the
+
+538
+00:25:27,440 --> 00:25:34,320
+state of the warehouse will be minus one
+
+539
+00:25:32,159 --> 00:25:36,799
+and somebody won't get their widget
+
+540
+00:25:34,320 --> 00:25:41,360
+their widget
+
+541
+00:25:36,799 --> 00:25:45,120
+and So, uh, if if you're allowed like
+
+542
+00:25:41,360 --> 00:25:47,679
+Amazon to say usually ships in 24 hours,
+
+543
+00:25:45,120 --> 00:25:51,600
+then maybe you're can allowed to
+
+544
+00:25:47,679 --> 00:25:54,880
+oversell, but most enterprises can't do
+
+545
+00:25:51,600 --> 00:25:58,640
+that. And so eventual consistency just
+
+546
+00:25:54,880 --> 00:26:01,919
+doesn't work. So, we talked a million
+
+547
+00:25:58,640 --> 00:26:04,320
+hours ago about referential integrity.
+
+548
+00:26:01,919 --> 00:26:08,400
+So referential integrity in a sales
+
+549
+00:26:04,320 --> 00:26:12,080
+system is uh integrity constraint is
+
+550
+00:26:08,400 --> 00:26:13,600
+stock is greater than minus one and that
+
+551
+00:26:12,080 --> 00:26:16,320
+fails
+
+552
+00:26:13,600 --> 00:26:19,919
+with eventual consistency.
+
+553
+00:26:16,320 --> 00:26:22,400
+And so uh Jeff Dean finally of Google
+
+554
+00:26:19,919 --> 00:26:26,159
+finally figured that out
+
+555
+00:26:22,400 --> 00:26:29,039
+and uh when they did Spanner, Spanner
+
+556
+00:26:26,159 --> 00:26:31,840
+had a conventional transactional system
+
+557
+00:26:29,039 --> 00:26:34,720
+and so Google comp uh completely
+
+558
+00:26:31,840 --> 00:26:37,840
+abandoned eventual consistency
+
+559
+00:26:34,720 --> 00:26:40,640
+and completely abandoned map reduce.
+
+560
+00:26:37,840 --> 00:26:43,039
+>> So the trade-offs basically um
+
+561
+00:26:40,640 --> 00:26:46,000
+correctness for performance. So, it's
+
+562
+00:26:43,039 --> 00:26:48,799
+performance versus data integrity. And
+
+563
+00:26:46,000 --> 00:26:52,000
+if you don't care about your data,
+
+564
+00:26:48,799 --> 00:26:54,240
+then you're willing to deal with with
+
+565
+00:26:52,000 --> 00:26:56,640
+bad things happening.
+
+566
+00:26:54,240 --> 00:26:58,480
+So, did you ever talk to the Google team
+
+567
+00:26:56,640 --> 00:27:01,279
+while they were doing those things that
+
+568
+00:26:58,480 --> 00:27:05,200
+you thought were so wrong? We talked to
+
+569
+00:27:01,279 --> 00:27:08,640
+them before the
+
+570
+00:27:05,200 --> 00:27:12,320
+2011 paper
+
+571
+00:27:08,640 --> 00:27:15,840
+and said, "Why why don't we why don't we
+
+572
+00:27:12,320 --> 00:27:18,240
+partner up and do some stuff?" And they
+
+573
+00:27:15,840 --> 00:27:20,720
+weren't they weren't interested.
+
+574
+00:27:18,240 --> 00:27:22,640
+So, they declined. Have you seen other
+
+575
+00:27:20,720 --> 00:27:25,200
+examples in other big tech companies
+
+576
+00:27:22,640 --> 00:27:27,760
+where their databases or database
+
+577
+00:27:25,200 --> 00:27:30,640
+solutions where you actively disagree
+
+578
+00:27:27,760 --> 00:27:34,080
+with them? like maybe Amazon or or
+
+579
+00:27:30,640 --> 00:27:37,039
+Facebook. Well, I gave a talk at Amazon
+
+580
+00:27:34,080 --> 00:27:38,960
+maybe three years ago
+
+581
+00:27:37,039 --> 00:27:44,159
+and I told them all the things I thought
+
+582
+00:27:38,960 --> 00:27:47,360
+they were doing wrong and I think uh
+
+583
+00:27:44,159 --> 00:27:50,720
+Amazon's problem is that they are
+
+584
+00:27:47,360 --> 00:27:53,760
+supporting you know
+
+585
+00:27:50,720 --> 00:27:58,159
+15 different database systems
+
+586
+00:27:53,760 --> 00:28:01,039
+and that's about 12 too many. So, so I
+
+587
+00:27:58,159 --> 00:28:03,360
+think they have their own culture and I
+
+588
+00:28:01,039 --> 00:28:05,520
+told I I said you're supporting too many
+
+589
+00:28:03,360 --> 00:28:07,760
+database systems
+
+590
+00:28:05,520 --> 00:28:09,760
+and at this point they haven't chosen to
+
+591
+00:28:07,760 --> 00:28:12,080
+retire any of them.
+
+592
+00:28:09,760 --> 00:28:14,559
+>> Why do you say that the 15 should be
+
+593
+00:28:12,080 --> 00:28:17,440
+three? Well, they're supporting a
+
+594
+00:28:14,559 --> 00:28:21,120
+graph-based database system, and it's
+
+595
+00:28:17,440 --> 00:28:25,120
+well understood that a graph-based
+
+596
+00:28:21,120 --> 00:28:27,919
+database system is almost never the
+
+597
+00:28:25,120 --> 00:28:31,200
+performant option.
+
+598
+00:28:27,919 --> 00:28:34,960
+And so, if you want a graph, if you
+
+599
+00:28:31,200 --> 00:28:38,720
+want, if you like the idea of having a
+
+600
+00:28:34,960 --> 00:28:41,520
+user interface that deals with nodes and
+
+601
+00:28:38,720 --> 00:28:44,559
+edges, that's fine. put put a layer on
+
+602
+00:28:41,520 --> 00:28:48,880
+top of a relational database system that
+
+603
+00:28:44,559 --> 00:28:51,520
+gives you that user model. And so most
+
+604
+00:28:48,880 --> 00:28:53,440
+of their database systems, there's some
+
+605
+00:28:51,520 --> 00:28:56,720
+other of their database systems that
+
+606
+00:28:53,440 --> 00:28:59,039
+better at what it does than
+
+607
+00:28:56,720 --> 00:29:01,120
+than it is.
+
+608
+00:28:59,039 --> 00:29:04,120
+And so so the answer is you should
+
+609
+00:29:01,120 --> 00:29:04,120
+retire
+
+610
+00:29:04,320 --> 00:29:10,240
+you should retire any database system
+
+611
+00:29:06,559 --> 00:29:13,360
+that isn't performant
+
+612
+00:29:10,240 --> 00:29:16,320
+in in a big enough market to justify the
+
+613
+00:29:13,360 --> 00:29:19,919
+maintenance. you've uh influenced
+
+614
+00:29:16,320 --> 00:29:24,240
+industry significantly from academia
+
+615
+00:29:19,919 --> 00:29:28,080
+and my one thought that I had is what
+
+616
+00:29:24,240 --> 00:29:30,559
+why not work directly in industry or why
+
+617
+00:29:28,080 --> 00:29:32,880
+why do you prefer the position of being
+
+618
+00:29:30,559 --> 00:29:36,159
+in academia and having influence in the
+
+619
+00:29:32,880 --> 00:29:38,720
+way that you have versus just uh taking
+
+620
+00:29:36,159 --> 00:29:40,640
+a job at AWS or something like that
+
+621
+00:29:38,720 --> 00:29:43,200
+being a very you know distinguished
+
+622
+00:29:40,640 --> 00:29:46,640
+engineer there
+
+623
+00:29:43,200 --> 00:29:49,440
+uh because that gives you to a boss.
+
+624
+00:29:46,640 --> 00:29:52,159
+And that gives you company rules, limits
+
+625
+00:29:49,440 --> 00:29:55,120
+your ability to publish, limits your
+
+626
+00:29:52,159 --> 00:30:00,760
+ability to go talk at conferences,
+
+627
+00:29:55,120 --> 00:30:00,760
+uh limits your abil your ability to
+
+628
+00:30:01,200 --> 00:30:07,679
+go go poke at what what various
+
+629
+00:30:04,640 --> 00:30:10,399
+competitors are doing that they won't
+
+630
+00:30:07,679 --> 00:30:12,720
+tell their competitors.
+
+631
+00:30:10,399 --> 00:30:15,279
+But mostly I really like being in
+
+632
+00:30:12,720 --> 00:30:17,279
+startups and I and I after the
+
+633
+00:30:15,279 --> 00:30:19,600
+commercial version of Postgress got
+
+634
+00:30:17,279 --> 00:30:22,640
+acquired by InformX.
+
+635
+00:30:19,600 --> 00:30:24,399
+You know I was working part-time for
+
+636
+00:30:22,640 --> 00:30:27,279
+InformX
+
+637
+00:30:24,399 --> 00:30:28,799
+which was a 2,000 person company and I
+
+638
+00:30:27,279 --> 00:30:32,159
+didn't feel like I could make a
+
+639
+00:30:28,799 --> 00:30:35,760
+difference because it was bureaucratic
+
+640
+00:30:32,159 --> 00:30:38,399
+and and whatever the president wanted he
+
+641
+00:30:35,760 --> 00:30:41,919
+got.
+
+642
+00:30:38,399 --> 00:30:44,159
+So, I think I'm just not cut out for I'm
+
+643
+00:30:41,919 --> 00:30:46,320
+not cut out for politicking. I don't do
+
+644
+00:30:44,159 --> 00:30:48,799
+that very well
+
+645
+00:30:46,320 --> 00:30:51,679
+and I have a hard time interacting with
+
+646
+00:30:48,799 --> 00:30:54,640
+people I think are dumb and that again.
+
+647
+00:30:51,679 --> 00:30:58,000
+So, I guess I I I have I have some
+
+648
+00:30:54,640 --> 00:31:00,240
+problems with with big companies.
+
+649
+00:30:58,000 --> 00:31:02,799
+>> I I want to talk a little bit about
+
+650
+00:31:00,240 --> 00:31:05,360
+Debboss. I just thought it was a really
+
+651
+00:31:02,799 --> 00:31:09,120
+interesting technical model. Can you
+
+652
+00:31:05,360 --> 00:31:12,480
+explain what the boss is? We started the
+
+653
+00:31:09,120 --> 00:31:14,960
+academic project in
+
+654
+00:31:12,480 --> 00:31:18,399
+20
+
+655
+00:31:14,960 --> 00:31:20,880
+19 2020 something like that. And the
+
+656
+00:31:18,399 --> 00:31:24,880
+gist of it was
+
+657
+00:31:20,880 --> 00:31:27,520
+uh at that point Mate Mate Haria who is
+
+658
+00:31:24,880 --> 00:31:30,159
+on the faculty at Stanford was also one
+
+659
+00:31:27,520 --> 00:31:33,679
+of the founders of data bricks was the
+
+660
+00:31:30,159 --> 00:31:38,080
+original creator of Spark.
+
+661
+00:31:33,679 --> 00:31:40,480
+And so he said uh
+
+662
+00:31:38,080 --> 00:31:43,600
+at the time data bricks you know
+
+663
+00:31:40,480 --> 00:31:48,159
+basically was running people's spark
+
+664
+00:31:43,600 --> 00:31:52,080
+jobs on the cloud. And so he said at any
+
+665
+00:31:48,159 --> 00:31:54,399
+given time we might be orchestrating a
+
+666
+00:31:52,080 --> 00:31:57,039
+million Spark jobs.
+
+667
+00:31:54,399 --> 00:32:00,880
+And so we have to write a scheduler
+
+668
+00:31:57,039 --> 00:32:03,279
+that's going to decide who to run next
+
+669
+00:32:00,880 --> 00:32:06,399
+at scale a million.
+
+670
+00:32:03,279 --> 00:32:09,279
+And he said there was no we tried all
+
+671
+00:32:06,399 --> 00:32:12,320
+the all the schedulers written by the OS
+
+672
+00:32:09,279 --> 00:32:14,640
+folks and they they couldn't they didn't
+
+673
+00:32:12,320 --> 00:32:16,640
+scale.
+
+674
+00:32:14,640 --> 00:32:20,240
+So we put all the scheduling data in a
+
+675
+00:32:16,640 --> 00:32:22,159
+Postgress database and basically a
+
+676
+00:32:20,240 --> 00:32:24,880
+Postgress application was doing
+
+677
+00:32:22,159 --> 00:32:28,559
+scheduling and then it sort of clicked
+
+678
+00:32:24,880 --> 00:32:30,960
+that by and large most everything you do
+
+679
+00:32:28,559 --> 00:32:34,000
+in an operating system
+
+680
+00:32:30,960 --> 00:32:36,399
+is managing data at scale
+
+681
+00:32:34,000 --> 00:32:38,320
+and you should do that using database
+
+682
+00:32:36,399 --> 00:32:41,279
+technology.
+
+683
+00:32:38,320 --> 00:32:44,240
+So why don't we just replace at least
+
+684
+00:32:41,279 --> 00:32:46,880
+the upper half of Linux with a database
+
+685
+00:32:44,240 --> 00:32:49,360
+system.
+
+686
+00:32:46,880 --> 00:32:52,640
+So that was the gist of the academic
+
+687
+00:32:49,360 --> 00:32:54,480
+project and we worked on it at Berkeley
+
+688
+00:32:52,640 --> 00:32:59,120
+and Stanford
+
+689
+00:32:54,480 --> 00:33:02,159
+uh in the early early 20s and it was it
+
+690
+00:32:59,120 --> 00:33:04,240
+was very successful. It clearly it
+
+691
+00:33:02,159 --> 00:33:07,200
+clearly worked.
+
+692
+00:33:04,240 --> 00:33:12,559
+And in the process
+
+693
+00:33:07,200 --> 00:33:15,840
+uh the Stanford folks wrote an extension
+
+694
+00:33:12,559 --> 00:33:18,320
+to uh JavaScript so that you could
+
+695
+00:33:15,840 --> 00:33:21,440
+program you need some programming world
+
+696
+00:33:18,320 --> 00:33:23,679
+that can can talk to your
+
+697
+00:33:21,440 --> 00:33:27,519
+implementation.
+
+698
+00:33:23,679 --> 00:33:30,080
+So if you're doing what amounts to a
+
+699
+00:33:27,519 --> 00:33:32,960
+programming language and you're running
+
+700
+00:33:30,080 --> 00:33:35,760
+on top of what amounts to an operating
+
+701
+00:33:32,960 --> 00:33:37,919
+system that is a database,
+
+702
+00:33:35,760 --> 00:33:40,000
+then the obvious thing to do is put all
+
+703
+00:33:37,919 --> 00:33:42,399
+your state in the database. And that's
+
+704
+00:33:40,000 --> 00:33:44,080
+exactly what they did. And so we had an
+
+705
+00:33:42,399 --> 00:33:46,640
+innovative
+
+706
+00:33:44,080 --> 00:33:50,399
+programming language model, an
+
+707
+00:33:46,640 --> 00:33:53,840
+innovative operating system model
+
+708
+00:33:50,399 --> 00:33:56,240
+and and of course then the idea was well
+
+709
+00:33:53,840 --> 00:34:00,880
+can we start a company
+
+710
+00:33:56,240 --> 00:34:04,880
+and so we talked to the VCs
+
+711
+00:34:00,880 --> 00:34:06,799
+who to a person said
+
+712
+00:34:04,880 --> 00:34:10,079
+you're you're dreaming if you think
+
+713
+00:34:06,799 --> 00:34:11,760
+you're going to displace Linux. However,
+
+714
+00:34:10,079 --> 00:34:15,760
+this programming language stuff is
+
+715
+00:34:11,760 --> 00:34:19,839
+really nifty. We had what amounted to
+
+716
+00:34:15,760 --> 00:34:21,919
+extensions to JavaScript
+
+717
+00:34:19,839 --> 00:34:24,879
+that would allow
+
+718
+00:34:21,919 --> 00:34:27,760
+any any program to have all of the nice
+
+719
+00:34:24,879 --> 00:34:29,839
+features of a database system. You know,
+
+720
+00:34:27,760 --> 00:34:31,520
+stuff was durable. You could have
+
+721
+00:34:29,839 --> 00:34:34,320
+transactions.
+
+722
+00:34:31,520 --> 00:34:37,359
+If it failed, you'd fail over. You know,
+
+723
+00:34:34,320 --> 00:34:39,599
+it was all that nifty stuff.
+
+724
+00:34:37,359 --> 00:34:44,800
+So we got funded
+
+725
+00:34:39,599 --> 00:34:49,119
+uh to start a company in 2023
+
+726
+00:34:44,800 --> 00:34:51,040
+and that was Debboss Incorporated and we
+
+727
+00:34:49,119 --> 00:34:53,440
+decided that that was the name of the
+
+728
+00:34:51,040 --> 00:34:55,200
+project since it always been the name of
+
+729
+00:34:53,440 --> 00:34:57,839
+the project
+
+730
+00:34:55,200 --> 00:35:00,720
+but we were ba we were basically in the
+
+731
+00:34:57,839 --> 00:35:05,200
+programming language business and so at
+
+732
+00:35:00,720 --> 00:35:07,760
+the current time uh deboss has a version
+
+733
+00:35:05,200 --> 00:35:10,560
+of Typescript a version of Java, version
+
+734
+00:35:07,760 --> 00:35:15,599
+of Joe, Go,
+
+735
+00:35:10,560 --> 00:35:18,400
+and a version of Python, which which are
+
+736
+00:35:15,599 --> 00:35:23,440
+basically seamless. It runs what looks
+
+737
+00:35:18,400 --> 00:35:26,800
+like vanilla programs. In the world of
+
+738
+00:35:23,440 --> 00:35:28,880
+the cloud, there's every incentive for
+
+739
+00:35:26,800 --> 00:35:31,359
+you to structure your your your
+
+740
+00:35:28,880 --> 00:35:34,960
+application as a workflow.
+
+741
+00:35:31,359 --> 00:35:38,480
+And so we decided that we would support
+
+742
+00:35:34,960 --> 00:35:43,040
+a workflow system period.
+
+743
+00:35:38,480 --> 00:35:47,359
+And so the workflow that that deboss
+
+744
+00:35:43,040 --> 00:35:52,400
+supports in those four languages is the
+
+745
+00:35:47,359 --> 00:35:54,320
+steps in in a workflow, the individual
+
+746
+00:35:52,400 --> 00:35:57,359
+micro apps, whatever you want to call
+
+747
+00:35:54,320 --> 00:36:00,800
+them, are transactional.
+
+748
+00:35:57,359 --> 00:36:04,480
+Uh workflows are durable. So that once
+
+749
+00:36:00,800 --> 00:36:10,000
+you do a step it's not forgotten.
+
+750
+00:36:04,480 --> 00:36:13,440
+Uh and it's clear that we can make
+
+751
+00:36:10,000 --> 00:36:16,079
+uh workflows atomic if there was a
+
+752
+00:36:13,440 --> 00:36:19,599
+market for it which means the whole
+
+753
+00:36:16,079 --> 00:36:22,320
+workflow would either finish or look
+
+754
+00:36:19,599 --> 00:36:24,640
+like it never happened. So it has very
+
+755
+00:36:22,320 --> 00:36:27,520
+very nice properties
+
+756
+00:36:24,640 --> 00:36:29,359
+and is
+
+757
+00:36:27,520 --> 00:36:32,480
+a great deal faster and a great deal
+
+758
+00:36:29,359 --> 00:36:34,000
+easier to use than the competition.
+
+759
+00:36:32,480 --> 00:36:37,280
+So
+
+760
+00:36:34,000 --> 00:36:39,599
+the company is selling and innovating in
+
+761
+00:36:37,280 --> 00:36:43,040
+this area.
+
+762
+00:36:39,599 --> 00:36:45,520
+And so so the idea is that you want to
+
+763
+00:36:43,040 --> 00:36:47,839
+make state of your application
+
+764
+00:36:45,520 --> 00:36:50,960
+persistent when you put it in the
+
+765
+00:36:47,839 --> 00:36:53,680
+database. uh and then it and then you
+
+766
+00:36:50,960 --> 00:36:56,800
+figure out how to do it fast.
+
+767
+00:36:53,680 --> 00:36:59,440
+And I think their their
+
+768
+00:36:56,800 --> 00:37:04,160
+business model as we were talking
+
+769
+00:36:59,440 --> 00:37:06,320
+earlier is very much get and get leaf
+
+770
+00:37:04,160 --> 00:37:07,920
+level programmers
+
+771
+00:37:06,320 --> 00:37:11,839
+interested.
+
+772
+00:37:07,920 --> 00:37:14,560
+So it's been very much uh you know tell
+
+773
+00:37:11,839 --> 00:37:17,440
+us leaf level programmer tell us what
+
+774
+00:37:14,560 --> 00:37:19,280
+you need that we don't have get it
+
+775
+00:37:17,440 --> 00:37:24,720
+quickly
+
+776
+00:37:19,280 --> 00:37:26,720
+and convince people to try it and
+
+777
+00:37:24,720 --> 00:37:29,440
+we've been very very successful with
+
+778
+00:37:26,720 --> 00:37:32,400
+other with other startups who want to
+
+779
+00:37:29,440 --> 00:37:35,200
+choose the best thing and we're starting
+
+780
+00:37:32,400 --> 00:37:39,359
+to be to be successful with the the big
+
+781
+00:37:35,200 --> 00:37:42,160
+boys. So it's it's an interesting
+
+782
+00:37:39,359 --> 00:37:46,880
+interesting market and I think the key
+
+783
+00:37:42,160 --> 00:37:50,160
+thing so far it's
+
+784
+00:37:46,880 --> 00:37:54,160
+probably twothirds of the customers are
+
+785
+00:37:50,160 --> 00:37:56,560
+doing agentic AI which means that they
+
+786
+00:37:54,160 --> 00:38:00,880
+have a large language model surrounded
+
+787
+00:37:56,560 --> 00:38:02,480
+by a bunch of stuff that that adds more
+
+788
+00:38:00,880 --> 00:38:05,760
+signal
+
+789
+00:38:02,480 --> 00:38:10,000
+and so far
+
+790
+00:38:05,760 --> 00:38:12,960
+Most of Agentic AI is read only,
+
+791
+00:38:10,000 --> 00:38:14,560
+meaning uh you want to produce a
+
+792
+00:38:12,960 --> 00:38:17,200
+prediction
+
+793
+00:38:14,560 --> 00:38:20,640
+for whether Ryan is is going to be a
+
+794
+00:38:17,200 --> 00:38:23,520
+good customer or not. And so that just
+
+795
+00:38:20,640 --> 00:38:27,920
+runs some stuff and then produces a new
+
+796
+00:38:23,520 --> 00:38:33,280
+thing that's given to somebody. So
+
+797
+00:38:27,920 --> 00:38:37,280
+basically read only which means that uh
+
+798
+00:38:33,280 --> 00:38:42,240
+you're not you're not actually updating
+
+799
+00:38:37,280 --> 00:38:45,599
+Ryan's credit rating or and so I think
+
+800
+00:38:42,240 --> 00:38:48,000
+fairly quickly this the whole world is
+
+801
+00:38:45,599 --> 00:38:50,640
+going to move to using
+
+802
+00:38:48,000 --> 00:38:52,240
+you know agents to do read write
+
+803
+00:38:50,640 --> 00:38:54,480
+applications
+
+804
+00:38:52,240 --> 00:38:58,480
+and that's going to make that's going to
+
+805
+00:38:54,480 --> 00:39:01,920
+make them very very databasey
+
+806
+00:38:58,480 --> 00:39:06,160
+and DeBoss does that stuff really really
+
+807
+00:39:01,920 --> 00:39:10,240
+well. And so, you know, for instance, if
+
+808
+00:39:06,160 --> 00:39:14,079
+you want to write an agent or two agents
+
+809
+00:39:10,240 --> 00:39:15,599
+that move a $100 from my account to your
+
+810
+00:39:14,079 --> 00:39:17,920
+account.
+
+811
+00:39:15,599 --> 00:39:20,240
+And so you debit my account, you
+
+812
+00:39:17,920 --> 00:39:23,760
+increment your account
+
+813
+00:39:20,240 --> 00:39:25,599
+and these two agents have to agree to
+
+814
+00:39:23,760 --> 00:39:29,119
+commit
+
+815
+00:39:25,599 --> 00:39:32,880
+or you have to back everything out,
+
+816
+00:39:29,119 --> 00:39:35,200
+which is to say the workflow needs to be
+
+817
+00:39:32,880 --> 00:39:37,440
+what I called atomic, which is it all
+
+818
+00:39:35,200 --> 00:39:41,040
+happens or it looks like it never
+
+819
+00:39:37,440 --> 00:39:46,160
+happened. And so I think the the demands
+
+820
+00:39:41,040 --> 00:39:48,240
+on in this market will escalate with
+
+821
+00:39:46,160 --> 00:39:52,560
+with things with people wanting stuff to
+
+822
+00:39:48,240 --> 00:39:54,880
+be read, right? And so I think that that
+
+823
+00:39:52,560 --> 00:39:57,200
+will bode well for the market and bode
+
+824
+00:39:54,880 --> 00:39:59,359
+well for deboss.
+
+825
+00:39:57,200 --> 00:40:01,520
+And this this what's being offered in
+
+826
+00:39:59,359 --> 00:40:04,000
+the market today to application
+
+827
+00:40:01,520 --> 00:40:06,160
+developers differs from the original
+
+828
+00:40:04,000 --> 00:40:08,240
+research project where that was actually
+
+829
+00:40:06,160 --> 00:40:11,680
+swapping out the guts of an operating
+
+830
+00:40:08,240 --> 00:40:12,960
+system with a database. I see that's I
+
+831
+00:40:11,680 --> 00:40:16,160
+mean that's really cool. I never
+
+832
+00:40:12,960 --> 00:40:18,320
+imagined replacing all the state of a of
+
+833
+00:40:16,160 --> 00:40:20,800
+an operating system with a database.
+
+834
+00:40:18,320 --> 00:40:22,880
+What's the there there's got to be some
+
+835
+00:40:20,800 --> 00:40:25,680
+trade-off there.
+
+836
+00:40:22,880 --> 00:40:30,160
+Well, a file system written on top of a
+
+837
+00:40:25,680 --> 00:40:33,359
+DBMS is faster than than the Linux file
+
+838
+00:40:30,160 --> 00:40:35,200
+system. The scheduling engine is
+
+839
+00:40:33,359 --> 00:40:38,160
+competitive with other scheduling
+
+840
+00:40:35,200 --> 00:40:41,119
+engines. You can make everything fail
+
+841
+00:40:38,160 --> 00:40:44,480
+over. So, you get high availability
+
+842
+00:40:41,119 --> 00:40:47,280
+without having to do anything else. The
+
+843
+00:40:44,480 --> 00:40:49,839
+answer is there there's really no
+
+844
+00:40:47,280 --> 00:40:52,079
+downside.
+
+845
+00:40:49,839 --> 00:40:55,119
+Then why wouldn't Linux
+
+846
+00:40:52,079 --> 00:40:58,240
+incorporate that and upgrade itself with
+
+847
+00:40:55,119 --> 00:41:00,560
+this? You hope they would. In other
+
+848
+00:40:58,240 --> 00:41:02,560
+words, you should you should keep all
+
+849
+00:41:00,560 --> 00:41:04,960
+the device driver junk down at the
+
+850
+00:41:02,560 --> 00:41:08,480
+bottom because that's there's a lot of
+
+851
+00:41:04,960 --> 00:41:10,000
+it and no one wants to do that and
+
+852
+00:41:08,480 --> 00:41:12,400
+replace everything else with the
+
+853
+00:41:10,000 --> 00:41:14,079
+database implementation.
+
+854
+00:41:12,400 --> 00:41:16,640
+Is that something that you've mentioned
+
+855
+00:41:14,079 --> 00:41:17,839
+to Linux people and what's their typical
+
+856
+00:41:16,640 --> 00:41:20,319
+reaction
+
+857
+00:41:17,839 --> 00:41:23,760
+>> back in the academic project when I'd
+
+858
+00:41:20,319 --> 00:41:26,480
+mentioned that to operating system folks
+
+859
+00:41:23,760 --> 00:41:28,960
+they would get very very threatened
+
+860
+00:41:26,480 --> 00:41:32,319
+which is this is the database guys
+
+861
+00:41:28,960 --> 00:41:34,400
+trying to take over their turf
+
+862
+00:41:32,319 --> 00:41:37,520
+and I think the programming language
+
+863
+00:41:34,400 --> 00:41:40,319
+guys ditto you know which is you know
+
+864
+00:41:37,520 --> 00:41:42,720
+the the the
+
+865
+00:41:40,319 --> 00:41:44,720
+way to implement the runtime for a
+
+866
+00:41:42,720 --> 00:41:46,480
+programming environment is with a
+
+867
+00:41:44,720 --> 00:41:48,960
+database.
+
+868
+00:41:46,480 --> 00:41:50,800
+>> That's uh that's interesting. I mean, if
+
+869
+00:41:48,960 --> 00:41:53,040
+it's objectively true, then maybe it
+
+870
+00:41:50,800 --> 00:41:56,079
+will take over.
+
+871
+00:41:53,040 --> 00:41:59,119
+>> Well, I mean, it took Java 10 years to
+
+872
+00:41:56,079 --> 00:42:02,800
+become widely accepted. I just think the
+
+873
+00:41:59,119 --> 00:42:05,200
+time constant is substantial. I think we
+
+874
+00:42:02,800 --> 00:42:07,760
+talked a lot about the past of databases
+
+875
+00:42:05,200 --> 00:42:10,800
+and I'm curious your thoughts on
+
+876
+00:42:07,760 --> 00:42:13,119
+unsolved problems in databases and what
+
+877
+00:42:10,800 --> 00:42:15,599
+you think the future might look like.
+
+878
+00:42:13,119 --> 00:42:18,480
+>> Okay. So I think two different things
+
+879
+00:42:15,599 --> 00:42:20,400
+that I'd like to talk about. The first
+
+880
+00:42:18,480 --> 00:42:23,440
+one is
+
+881
+00:42:20,400 --> 00:42:26,560
+like everyone else
+
+882
+00:42:23,440 --> 00:42:28,640
+three years ago we started to look at
+
+883
+00:42:26,560 --> 00:42:33,599
+what were large language models good
+
+884
+00:42:28,640 --> 00:42:36,640
+for. So, we've been trying to get what's
+
+885
+00:42:33,599 --> 00:42:39,920
+now called text to SQL
+
+886
+00:42:36,640 --> 00:42:42,720
+uh to we've been we've been trying to
+
+887
+00:42:39,920 --> 00:42:46,680
+make it work
+
+888
+00:42:42,720 --> 00:42:46,680
+on real world databases,
+
+889
+00:42:46,880 --> 00:42:54,079
+especially real world data warehouses.
+
+890
+00:42:50,480 --> 00:42:57,280
+So we've been trying the technology
+
+891
+00:42:54,079 --> 00:42:59,040
+on four different production databases
+
+892
+00:42:57,280 --> 00:43:02,000
+warehouses
+
+893
+00:42:59,040 --> 00:43:05,200
+where we've gotten the workload the
+
+894
+00:43:02,000 --> 00:43:06,960
+actual workload that's run
+
+895
+00:43:05,200 --> 00:43:10,079
+and
+
+896
+00:43:06,960 --> 00:43:12,000
+you know from the actual users using the
+
+897
+00:43:10,079 --> 00:43:15,040
+system
+
+898
+00:43:12,000 --> 00:43:18,160
+and we've gotten them to reverse
+
+899
+00:43:15,040 --> 00:43:23,280
+engineer the text that corresponds to
+
+900
+00:43:18,160 --> 00:43:26,400
+that sequence. So we have text and SQL
+
+901
+00:43:23,280 --> 00:43:28,640
+for we have four benchmarks.
+
+902
+00:43:26,400 --> 00:43:31,119
+>> When you say text to SQL, you mean uh
+
+903
+00:43:28,640 --> 00:43:33,680
+like a human prompting model or
+
+904
+00:43:31,119 --> 00:43:36,319
+something like I would just in English
+
+905
+00:43:33,680 --> 00:43:38,960
+that text would be you know everyone
+
+906
+00:43:36,319 --> 00:43:41,760
+over four years old. Tell me all the
+
+907
+00:43:38,960 --> 00:43:45,440
+professors at MIT who won the touring
+
+908
+00:43:41,760 --> 00:43:48,480
+award. And so an LLM is supposedly good
+
+909
+00:43:45,440 --> 00:43:52,720
+at that.
+
+910
+00:43:48,480 --> 00:43:54,720
+And so uh the text to SQL benchmarks
+
+911
+00:43:52,720 --> 00:43:56,800
+there's a one called spider another one
+
+912
+00:43:54,720 --> 00:43:59,599
+called bird
+
+913
+00:43:56,800 --> 00:44:02,640
+and the best LLM systems are pretty good
+
+914
+00:43:59,599 --> 00:44:04,400
+at those benchmarks you know like 80%
+
+915
+00:44:02,640 --> 00:44:06,800
+accuracy or better
+
+916
+00:44:04,400 --> 00:44:09,040
+>> so not superhuman
+
+917
+00:44:06,800 --> 00:44:12,640
+>> not superhuman but they're pretty good
+
+918
+00:44:09,040 --> 00:44:14,400
+like you would consider using them a and
+
+919
+00:44:12,640 --> 00:44:16,960
+you know like current current
+
+920
+00:44:14,400 --> 00:44:19,359
+leaderboard is something like 85% %
+
+921
+00:44:16,960 --> 00:44:21,520
+accuracy, which I mean it's getting
+
+922
+00:44:19,359 --> 00:44:23,760
+there. You say maybe it's not quite
+
+923
+00:44:21,520 --> 00:44:25,280
+ready for prime time, but it's simply it
+
+924
+00:44:23,760 --> 00:44:28,240
+certainly
+
+925
+00:44:25,280 --> 00:44:30,800
+looks looks pretty good.
+
+926
+00:44:28,240 --> 00:44:35,599
+Well, on our benchmarks,
+
+927
+00:44:30,800 --> 00:44:38,720
+uh, large language models get 0%. And if
+
+928
+00:44:35,599 --> 00:44:42,720
+you enhance them with rag and and all
+
+929
+00:44:38,720 --> 00:44:46,079
+the tricks goes to 10%. And if you give
+
+930
+00:44:42,720 --> 00:44:48,240
+as a prompt the from clause, in other
+
+931
+00:44:46,079 --> 00:44:50,560
+words, all the actual tables that need
+
+932
+00:44:48,240 --> 00:44:53,119
+to be accessed
+
+933
+00:44:50,560 --> 00:44:56,160
+and all the actual join clauses that
+
+934
+00:44:53,119 --> 00:44:59,480
+need to be joined, then accuracy goes to
+
+935
+00:44:56,160 --> 00:44:59,480
+about 35%.
+
+936
+00:45:00,160 --> 00:45:07,520
+So the definition of this stuff doesn't
+
+937
+00:45:04,079 --> 00:45:10,480
+is not ready for prime time and not
+
+938
+00:45:07,520 --> 00:45:13,520
+going to be for a while, if ever.
+
+939
+00:45:10,480 --> 00:45:17,359
+So what what's the difference? Uh number
+
+940
+00:45:13,520 --> 00:45:20,000
+one, data wareh you know LL LLMs are
+
+941
+00:45:17,359 --> 00:45:23,200
+trained on the pile.
+
+942
+00:45:20,000 --> 00:45:25,440
+Data warehouse data is not in the pile.
+
+943
+00:45:23,200 --> 00:45:29,119
+And there's an adage that if you haven't
+
+944
+00:45:25,440 --> 00:45:32,880
+seen the data a couple times before, you
+
+945
+00:45:29,119 --> 00:45:37,760
+have no chance of regurgitating it.
+
+946
+00:45:32,880 --> 00:45:40,800
+That's number one. Uh number two uh
+
+947
+00:45:37,760 --> 00:45:45,440
+query complexity on spider and bird is
+
+948
+00:45:40,800 --> 00:45:49,359
+maybe 10 to 20 lines of SQL. Real world
+
+949
+00:45:45,440 --> 00:45:51,760
+data warehouses it's 100 lines of SQL.
+
+950
+00:45:49,359 --> 00:45:55,839
+Complexity is bigger.
+
+951
+00:45:51,760 --> 00:45:58,240
+Number three the schema in spider and
+
+952
+00:45:55,839 --> 00:46:02,079
+bird is clean.
+
+953
+00:45:58,240 --> 00:46:04,240
+You know the table names are are mmonic.
+
+954
+00:46:02,079 --> 00:46:06,800
+The column names are pneummonic and
+
+955
+00:46:04,240 --> 00:46:08,960
+there's no duplication.
+
+956
+00:46:06,800 --> 00:46:11,680
+In data warehouses, people have
+
+957
+00:46:08,960 --> 00:46:14,160
+materialized views all the time. It
+
+958
+00:46:11,680 --> 00:46:18,160
+means there's redundancy
+
+959
+00:46:14,160 --> 00:46:19,680
+and and column names are often
+
+960
+00:46:18,160 --> 00:46:24,800
+underscore
+
+961
+00:46:19,680 --> 00:46:28,079
+Zuppers blah. And so they're not mmonic.
+
+962
+00:46:24,800 --> 00:46:31,760
+So that makes it a lot harder. uh and
+
+963
+00:46:28,079 --> 00:46:35,839
+then they also have idiosyncratic data.
+
+964
+00:46:31,760 --> 00:46:39,440
+So J term is popular thing at MIT. It's
+
+965
+00:46:35,839 --> 00:46:43,119
+a one-month term in January.
+
+966
+00:46:39,440 --> 00:46:44,880
+Not unique to to MIT but not very
+
+967
+00:46:43,119 --> 00:46:47,520
+popular.
+
+968
+00:46:44,880 --> 00:46:53,440
+So not in the pile
+
+969
+00:46:47,520 --> 00:46:56,640
+idiosyncratic data simple queries schema
+
+970
+00:46:53,440 --> 00:46:59,440
+schema is a mess.
+
+971
+00:46:56,640 --> 00:47:03,200
+make make it not work. And those are
+
+972
+00:46:59,440 --> 00:47:08,079
+true of every data warehouse I know of.
+
+973
+00:47:03,200 --> 00:47:09,839
+And so I think the the technology simply
+
+974
+00:47:08,079 --> 00:47:12,560
+doesn't work and isn't going to work
+
+975
+00:47:09,839 --> 00:47:16,640
+anytime soon.
+
+976
+00:47:12,560 --> 00:47:19,119
+So we've been So what do you do? So well
+
+977
+00:47:16,640 --> 00:47:21,920
+first of all we published our benchmark.
+
+978
+00:47:19,119 --> 00:47:23,599
+It's a thing called Beaver, which is an
+
+979
+00:47:21,920 --> 00:47:25,839
+anonymized
+
+980
+00:47:23,599 --> 00:47:27,920
+and abstracted version of these four
+
+981
+00:47:25,839 --> 00:47:30,160
+data warehouses.
+
+982
+00:47:27,920 --> 00:47:33,200
+And so if you think you're really good
+
+983
+00:47:30,160 --> 00:47:36,319
+at doing text to SQL, try a real
+
+984
+00:47:33,200 --> 00:47:40,400
+benchmark, not a fake one.
+
+985
+00:47:36,319 --> 00:47:43,280
+So number two, uh,
+
+986
+00:47:40,400 --> 00:47:45,119
+borrowing from what I just said, if you
+
+987
+00:47:43,280 --> 00:47:48,160
+don't have all the join terms and you
+
+988
+00:47:45,119 --> 00:47:50,640
+don't have the from clause, you're
+
+989
+00:47:48,160 --> 00:47:52,480
+toast.
+
+990
+00:47:50,640 --> 00:47:57,200
+What's more, if you don't break down the
+
+991
+00:47:52,480 --> 00:48:04,720
+query into simpler pieces, you're toast.
+
+992
+00:47:57,200 --> 00:48:06,800
+So that says to me that uh you want to
+
+993
+00:48:04,720 --> 00:48:10,560
+give
+
+994
+00:48:06,800 --> 00:48:12,319
+your retrieval system simpler pieces
+
+995
+00:48:10,560 --> 00:48:15,760
+which include the from clause and
+
+996
+00:48:12,319 --> 00:48:19,520
+include join terms. That's number one.
+
+997
+00:48:15,760 --> 00:48:22,160
+Uh number two, the minute you want to
+
+998
+00:48:19,520 --> 00:48:24,640
+talk to two different structured
+
+999
+00:48:22,160 --> 00:48:28,559
+databases, you know, like your data
+
+1000
+00:48:24,640 --> 00:48:31,440
+warehouse and your CRM system,
+
+1001
+00:48:28,559 --> 00:48:35,920
+then it's pretty clear to me that doing
+
+1002
+00:48:31,440 --> 00:48:38,960
+a structured data join using an LLM is a
+
+1003
+00:48:35,920 --> 00:48:40,800
+bad idea. It's just you're much better
+
+1004
+00:48:38,960 --> 00:48:43,200
+off
+
+1005
+00:48:40,800 --> 00:48:45,520
+you leaving them as tables and doing a
+
+1006
+00:48:43,200 --> 00:48:47,760
+join in SQL.
+
+1007
+00:48:45,520 --> 00:48:49,280
+So our point of view is we are trying
+
+1008
+00:48:47,760 --> 00:48:51,599
+out
+
+1009
+00:48:49,280 --> 00:48:54,160
+turning everything into tables. You
+
+1010
+00:48:51,599 --> 00:48:56,720
+know, we're we're working with the
+
+1011
+00:48:54,160 --> 00:48:58,960
+Department of Transportation in the city
+
+1012
+00:48:56,720 --> 00:49:02,400
+of Munich, Germany,
+
+1013
+00:48:58,960 --> 00:49:05,119
+and they have six people full-time who
+
+1014
+00:49:02,400 --> 00:49:06,720
+are answering citizens
+
+1015
+00:49:05,119 --> 00:49:08,559
+complaints,
+
+1016
+00:49:06,720 --> 00:49:11,839
+queries,
+
+1017
+00:49:08,559 --> 00:49:14,800
+which are of the form, how come I don't
+
+1018
+00:49:11,839 --> 00:49:17,680
+have enough time to cross this
+
+1019
+00:49:14,800 --> 00:49:20,960
+intersection next to my house before the
+
+1020
+00:49:17,680 --> 00:49:23,680
+light turns? All kinds of stuff. How
+
+1021
+00:49:20,960 --> 00:49:25,920
+come the trolley doesn't stop for enough
+
+1022
+00:49:23,680 --> 00:49:28,319
+time for me to get on the trolley? You
+
+1023
+00:49:25,920 --> 00:49:33,280
+know, it's How come the trolley doesn't
+
+1024
+00:49:28,319 --> 00:49:36,800
+come uh more than once an hour? I mean,
+
+1025
+00:49:33,280 --> 00:49:39,440
+it's all this stuff. Their database is
+
+1026
+00:49:36,800 --> 00:49:42,880
+the trolley schedule, that's SQL. The
+
+1027
+00:49:39,440 --> 00:49:46,800
+light sequencing, that's SQL.
+
+1028
+00:49:42,880 --> 00:49:50,079
+The intersections, that's CAD.
+
+1029
+00:49:46,800 --> 00:49:52,960
+the federal
+
+1030
+00:49:50,079 --> 00:49:57,680
+you know country of Germany regulations
+
+1031
+00:49:52,960 --> 00:50:01,200
+of this stuff that's text city of Munich
+
+1032
+00:49:57,680 --> 00:50:05,520
+regulations for this stuff which is text
+
+1033
+00:50:01,200 --> 00:50:08,640
+so you got to join SQL SQL CAD text and
+
+1034
+00:50:05,520 --> 00:50:12,559
+text so our point of view is turn it all
+
+1035
+00:50:08,640 --> 00:50:16,400
+into SQL all into tables and do a join
+
+1036
+00:50:12,559 --> 00:50:18,960
+with what amounts to a query optimizer
+
+1037
+00:50:16,400 --> 00:50:21,680
+So that's what we're working on. I think
+
+1038
+00:50:18,960 --> 00:50:24,240
+other people will have other ideas but I
+
+1039
+00:50:21,680 --> 00:50:27,760
+think it's extremely fertile area
+
+1040
+00:50:24,240 --> 00:50:30,559
+because people really want to do it.
+
+1041
+00:50:27,760 --> 00:50:33,839
+So that's number one. Uh number two we
+
+1042
+00:50:30,559 --> 00:50:35,760
+talked earlier about agentic AI. The
+
+1043
+00:50:33,839 --> 00:50:38,559
+minute this becomes read write it's a
+
+1044
+00:50:35,760 --> 00:50:40,960
+distributed database problem and you
+
+1045
+00:50:38,559 --> 00:50:43,680
+want atomicity
+
+1046
+00:50:40,960 --> 00:50:47,839
+consistency all that stuff. I think a
+
+1047
+00:50:43,680 --> 00:50:50,400
+very interesting area. So that's pretty
+
+1048
+00:50:47,839 --> 00:50:52,240
+much what I what I am what I'm working
+
+1049
+00:50:50,400 --> 00:50:54,559
+on now
+
+1050
+00:50:52,240 --> 00:50:58,480
+>> on that benchmark where it's 0% right
+
+1051
+00:50:54,559 --> 00:51:00,800
+now. What percent is human? Like if you
+
+1052
+00:50:58,480 --> 00:51:03,040
+took someone who really knows SQL, what
+
+1053
+00:51:00,800 --> 00:51:07,119
+would they score like the average human?
+
+1054
+00:51:03,040 --> 00:51:11,280
+So once you disambiguate the the text,
+
+1055
+00:51:07,119 --> 00:51:13,760
+a a knowledgeable SQL user programmer
+
+1056
+00:51:11,280 --> 00:51:15,680
+with the schema will do will will get
+
+1057
+00:51:13,760 --> 00:51:18,720
+very high accuracy.
+
+1058
+00:51:15,680 --> 00:51:22,160
+>> Okay. Like 90% or something at least.
+
+1059
+00:51:18,720 --> 00:51:25,359
+>> Okay. Okay. Wow. It's I'm surprised that
+
+1060
+00:51:22,160 --> 00:51:27,760
+the LM so score so lowly on on this kind
+
+1061
+00:51:25,359 --> 00:51:29,599
+of benchmark. Maybe when this goes out,
+
+1062
+00:51:27,760 --> 00:51:31,280
+someone who works at Anthropic will
+
+1063
+00:51:29,599 --> 00:51:31,920
+reach out to you or something and say,
+
+1064
+00:51:31,280 --> 00:51:35,040
+"Let's
+
+1065
+00:51:31,920 --> 00:51:38,319
+>> I'd love to I'd love to find out because
+
+1066
+00:51:35,040 --> 00:51:40,640
+I mean it's a terrific success story
+
+1067
+00:51:38,319 --> 00:51:43,920
+>> for people who want to deeply understand
+
+1068
+00:51:40,640 --> 00:51:46,720
+databases and they're looking for some
+
+1069
+00:51:43,920 --> 00:51:48,720
+material to study. Is there a book that
+
+1070
+00:51:46,720 --> 00:51:50,880
+you recommend that's a top technical
+
+1071
+00:51:48,720 --> 00:51:53,839
+book to learn databases
+
+1072
+00:51:50,880 --> 00:51:56,559
+>> papers in the literature?"
+
+1073
+00:51:53,839 --> 00:51:58,880
+I think uh Joey Helerstein and I
+
+1074
+00:51:56,559 --> 00:52:01,280
+published a red book what's called the
+
+1075
+00:51:58,880 --> 00:52:05,920
+red book which is called readings and
+
+1076
+00:52:01,280 --> 00:52:08,800
+database systems. It's now
+
+1077
+00:52:05,920 --> 00:52:10,880
+eight years old. I mean I think that
+
+1078
+00:52:08,800 --> 00:52:13,200
+that would be a great set of readings
+
+1079
+00:52:10,880 --> 00:52:17,200
+for eight years ago
+
+1080
+00:52:13,200 --> 00:52:20,240
+and beyond that uh papers
+
+1081
+00:52:17,200 --> 00:52:22,160
+popular papers from the literature. If
+
+1082
+00:52:20,240 --> 00:52:24,559
+you could go back to yourself when you
+
+1083
+00:52:22,160 --> 00:52:26,400
+just graduated, give yourself some
+
+1084
+00:52:24,559 --> 00:52:28,079
+advice knowing what you know today, what
+
+1085
+00:52:26,400 --> 00:52:30,559
+would you say?
+
+1086
+00:52:28,079 --> 00:52:33,040
+>> Back at when I first took the job at
+
+1087
+00:52:30,559 --> 00:52:34,800
+Berkeley and without thinking about it
+
+1088
+00:52:33,040 --> 00:52:37,200
+much, we said, "Let's write a database
+
+1089
+00:52:34,800 --> 00:52:39,200
+system." And we we knew nothing about
+
+1090
+00:52:37,200 --> 00:52:41,520
+databases,
+
+1091
+00:52:39,200 --> 00:52:44,000
+nothing about implementations. We were
+
+1092
+00:52:41,520 --> 00:52:47,839
+not skilled programmers
+
+1093
+00:52:44,000 --> 00:52:50,640
+like Bill Joy. So starting off doing
+
+1094
+00:52:47,839 --> 00:52:53,280
+something that was that crazy
+
+1095
+00:52:50,640 --> 00:52:57,200
+was really pretty crazy.
+
+1096
+00:52:53,280 --> 00:52:59,760
+And and you know you you effort and you
+
+1097
+00:52:57,200 --> 00:53:03,839
+make stuff work and you learn along the
+
+1098
+00:52:59,760 --> 00:53:06,400
+way. And so I think the answer is
+
+1099
+00:53:03,839 --> 00:53:08,640
+think outside the box.
+
+1100
+00:53:06,400 --> 00:53:11,119
+Think crazy thoughts
+
+1101
+00:53:08,640 --> 00:53:13,599
+and try and do them.
+
+1102
+00:53:11,119 --> 00:53:17,359
+And I think
+
+1103
+00:53:13,599 --> 00:53:20,000
+to me it's not at all obvious. The the
+
+1104
+00:53:17,359 --> 00:53:23,280
+better question is if you were starting
+
+1105
+00:53:20,000 --> 00:53:26,000
+out today, what would you major in? Uh
+
+1106
+00:53:23,280 --> 00:53:27,920
+because I think, you know, computer
+
+1107
+00:53:26,000 --> 00:53:31,119
+science may well not be a growth
+
+1108
+00:53:27,920 --> 00:53:34,400
+industry going forward. And I'm not sure
+
+1109
+00:53:31,119 --> 00:53:36,640
+I would recommend 18 year olds to major
+
+1110
+00:53:34,400 --> 00:53:38,800
+in computer science.
+
+1111
+00:53:36,640 --> 00:53:42,319
+I mean, I think health health care and
+
+1112
+00:53:38,800 --> 00:53:45,280
+and the building trades are are are safe
+
+1113
+00:53:42,319 --> 00:53:48,960
+bets and everything else looks much
+
+1114
+00:53:45,280 --> 00:53:51,280
+riskier. Uh, if if you're about to get
+
+1115
+00:53:48,960 --> 00:53:53,040
+your PhD and are trying to decide what
+
+1116
+00:53:51,280 --> 00:53:55,520
+to do,
+
+1117
+00:53:53,040 --> 00:53:58,079
+then I think life is pretty easy. you
+
+1118
+00:53:55,520 --> 00:54:00,240
+know, take take the most prestigious job
+
+1119
+00:53:58,079 --> 00:54:03,599
+you can get
+
+1120
+00:54:00,240 --> 00:54:05,280
+and find a mentor who's willing to help
+
+1121
+00:54:03,599 --> 00:54:10,079
+you
+
+1122
+00:54:05,280 --> 00:54:12,559
+and then pick some area that isn't, you
+
+1123
+00:54:10,079 --> 00:54:14,880
+know, like our our stuff, you know,
+
+1124
+00:54:12,559 --> 00:54:18,400
+which is called Rubicon, is definitely
+
+1125
+00:54:14,880 --> 00:54:20,960
+not going with the flow. So, choose
+
+1126
+00:54:18,400 --> 00:54:22,880
+something that's not that isn't going
+
+1127
+00:54:20,960 --> 00:54:25,200
+with the flow
+
+1128
+00:54:22,880 --> 00:54:28,559
+and try and make it work. Both my wife
+
+1129
+00:54:25,200 --> 00:54:31,680
+and I said, "F follow your passion.
+
+1130
+00:54:28,559 --> 00:54:33,760
+Somehow the money will work out." And I
+
+1131
+00:54:31,680 --> 00:54:35,200
+don't believe that for a minute, but I
+
+1132
+00:54:33,760 --> 00:54:36,960
+think that's what you have to tell your
+
+1133
+00:54:35,200 --> 00:54:38,559
+kids.
+
+1134
+00:54:36,960 --> 00:54:41,040
+>> And your grandkids.
+
+1135
+00:54:38,559 --> 00:54:43,040
+>> If you don't believe that, then uh why
+
+1136
+00:54:41,040 --> 00:54:46,160
+do you have to tell them that?
+
+1137
+00:54:43,040 --> 00:54:49,040
+>> My wife is is a good example. So she has
+
+1138
+00:54:46,160 --> 00:54:50,800
+an she has a master's degree in computer
+
+1139
+00:54:49,040 --> 00:54:54,160
+science, undergraduate degree in
+
+1140
+00:54:50,800 --> 00:54:57,839
+computer science, and she wanted to be a
+
+1141
+00:54:54,160 --> 00:55:00,000
+teacher, you know, you know, K K12
+
+1142
+00:54:57,839 --> 00:55:01,599
+teacher. And her parents said, "You
+
+1143
+00:55:00,000 --> 00:55:03,599
+can't do that. It doesn't pay enough
+
+1144
+00:55:01,599 --> 00:55:06,480
+money."
+
+1145
+00:55:03,599 --> 00:55:09,520
+And so I think and I think she ever
+
+1146
+00:55:06,480 --> 00:55:12,480
+since that time has regretted
+
+1147
+00:55:09,520 --> 00:55:14,400
+that decision. She wasn't passionate
+
+1148
+00:55:12,480 --> 00:55:17,200
+about doing computer science. it was
+
+1149
+00:55:14,400 --> 00:55:19,599
+simply a trade.
+
+1150
+00:55:17,200 --> 00:55:23,040
+And so I think find something you're
+
+1151
+00:55:19,599 --> 00:55:25,200
+passionate about and and you will, you
+
+1152
+00:55:23,040 --> 00:55:27,760
+know, either
+
+1153
+00:55:25,200 --> 00:55:30,960
+you won't starve. You may not make a lot
+
+1154
+00:55:27,760 --> 00:55:33,280
+of money, but I think chances are you'll
+
+1155
+00:55:30,960 --> 00:55:35,599
+be happier than if you do something
+
+1156
+00:55:33,280 --> 00:55:38,800
+you're not passionate about. Because I
+
+1157
+00:55:35,599 --> 00:55:42,960
+think a lot of people I know view their
+
+1158
+00:55:38,800 --> 00:55:46,480
+job as simply a job and life is what
+
+1159
+00:55:42,960 --> 00:55:48,000
+happens between 5:00 pm and 8 am. I
+
+1160
+00:55:46,480 --> 00:55:50,880
+don't feel that way at all. I really
+
+1161
+00:55:48,000 --> 00:55:53,119
+like what I do. Wouldn't matter whether
+
+1162
+00:55:50,880 --> 00:55:54,960
+I made a lot of money or didn't.
+
+1163
+00:55:53,119 --> 00:55:56,480
+>> Awesome. All right. Well, thank you so
+
+1164
+00:55:54,960 --> 00:55:57,440
+much for your time. Really appreciate
+
+1165
+00:55:56,480 --> 00:55:59,200
+it.
+
+1166
+00:55:57,440 --> 00:56:01,440
+>> Thank you for listening to the podcast.
+
+1167
+00:55:59,200 --> 00:56:03,440
+It's a passion project of mine that I've
+
+1168
+00:56:01,440 --> 00:56:04,799
+really enjoyed building. Another passion
+
+1169
+00:56:03,440 --> 00:56:07,280
+project that I've been working on kind
+
+1170
+00:56:04,799 --> 00:56:09,599
+of in secret is building an ergonomic
+
+1171
+00:56:07,280 --> 00:56:11,200
+keyboard that I wish existed and I
+
+1172
+00:56:09,599 --> 00:56:14,079
+finally have a prototype. So, I'd love
+
+1173
+00:56:11,200 --> 00:56:16,799
+to show you what we've built. It's ultra
+
+1174
+00:56:14,079 --> 00:56:18,480
+low profile and ergonomic and I couldn't
+
+1175
+00:56:16,799 --> 00:56:20,240
+find anything like it on the market. So,
+
+1176
+00:56:18,480 --> 00:56:21,920
+that's why we built it. I'll put a link
+
+1177
+00:56:20,240 --> 00:56:23,520
+to the keyboard in the description. You
+
+1178
+00:56:21,920 --> 00:56:25,119
+can take a look and learn more about the
+
+1179
+00:56:23,520 --> 00:56:27,119
+project there. We could definitely use
+
+1180
+00:56:25,119 --> 00:56:29,119
+your support. Also, if you have any
+
+1181
+00:56:27,119 --> 00:56:31,520
+feedback for me about the show, I'd love
+
+1182
+00:56:29,119 --> 00:56:34,160
+to hear it. Comments on YouTube have led
+
+1183
+00:56:31,520 --> 00:56:36,559
+to guests coming on like Ilia Gregoric
+
+1184
+00:56:34,160 --> 00:56:38,720
+and David Fowler. I wasn't aware of them
+
+1185
+00:56:36,559 --> 00:56:40,240
+until someone dropped a comment. Also,
+
+1186
+00:56:38,720 --> 00:56:42,799
+feedback in the comments helped me learn
+
+1187
+00:56:40,240 --> 00:56:44,640
+to reduce the number of cliffhers in the
+
+1188
+00:56:42,799 --> 00:56:46,079
+intros. So, your comments definitely
+
+1189
+00:56:44,640 --> 00:56:47,680
+make a difference. Please keep letting
+
+1190
+00:56:46,079 --> 00:56:49,200
+me know what you'd like to see more of
+
+1191
+00:56:47,680 --> 00:56:51,760
+in the show, and I'll see you in the
+
+1192
+00:56:49,200 --> 00:56:51,760
+next episode.
+

@@ -16,15 +16,15 @@ You said: giá trị nội suy là gì
 
 ### AI Mode reply for giá trị nội suy là gì
 
-**Giá trị nội suy** là ==\[Highlight start\] giá trị ước tính của một đại lượng tại điểm nằm giữa hai hay nhiều mốc dữ liệu đã biết \[Highlight end\]== . Thay vì đo đạc hoặc tính toán trực tiếp toàn bộ, người ta dùng quy luật từ các điểm có sẵn để suy ra giá trị trung gian đó.
+**Giá trị nội suy** là ==\[Highlight start\] giá trị ước tính của một đại lượng tại điểm nằm giữa hai hay nhiều mốc dữ liệu đã biết \[Highlight end\]== . Thay vì đo đạc hoặc tính toán trực tiếp toàn bộ, người ta dùng quy luật từ các điểm có sẵn để suy ra giá trị trung gian đó. ^blk-interp-definition
 
 Wikipedia +3
 
 Ví dụ dễ hiểu
 
-Giả sử ở phút thứ 1, nhiệt độ là **10°C** và ở phút thứ 2, nhiệt độ là **20°C**. Nếu ước tính theo đường thẳng (nội suy tuyến tính), giá trị nội suy tại phút thứ 1,5 là **15°C**.
+Giả sử ở phút thứ 1, nhiệt độ là **10°C** và ở phút thứ 2, nhiệt độ là **20°C**. Nếu ước tính theo đường thẳng (nội suy tuyến tính), giá trị nội suy tại phút thứ 1,5 là **15°C**. ^blk-interp-example
 
-Công thức nội suy tuyến tính cơ bản cho một điểm x nằm giữa (x₁, y₁) và (x₂, y₂):
+Công thức nội suy tuyến tính cơ bản cho một điểm x nằm giữa (x₁, y₁) và (x₂, y₂): ^blk-interp-formula
 
 CellphoneS +1
 
@@ -63,9 +63,9 @@ vậy là tùy vào công thức mà có các cách nội suy khác nhau
 
 ### AI Mode reply for vậy là tùy vào công thức mà có các cách nội suy khác nhau
 
-**Đúng vậy.** Tùy vào quy luật biến thiên của dữ liệu và mục đích sử dụng mà người ta chọn các công thức nội suy khác nhau để đạt độ chính xác cao nhất.
+**Đúng vậy.** Tùy vào quy luật biến thiên của dữ liệu và mục đích sử dụng mà người ta chọn các công thức nội suy khác nhau để đạt độ chính xác cao nhất. ^blk-interp-choose
 
-Mỗi phương pháp thực chất là việc giả định đường nối giữa các điểm dữ liệu đã biết có hình dạng khác nhau (đường thẳng, đường cong, bậc thang...).
+Mỗi phương pháp thực chất là việc giả định đường nối giữa các điểm dữ liệu đã biết có hình dạng khác nhau (đường thẳng, đường cong, bậc thang...). ^blk-interp-assume-shape
 
 Các phương pháp nội suy phổ biến
 
@@ -77,7 +77,7 @@ Các phương pháp nội suy phổ biến
 
 Cách chọn phương pháp phù hợp
 
-Nếu dữ liệu thay đổi đều đặn hoặc chỉ cần tra bảng tiêu chuẩn, **nội suy tuyến tính** là lựa chọn tốt nhất vì đơn giản và dễ kiểm soát. Nếu dữ liệu biến thiên theo đường cong tự nhiên hoặc cần độ mượt về mặt hình ảnh, bạn nên dùng **nội suy Spline** hoặc **song lập phương**.
+Nếu dữ liệu thay đổi đều đặn hoặc chỉ cần tra bảng tiêu chuẩn, **nội suy tuyến tính** là lựa chọn tốt nhất vì đơn giản và dễ kiểm soát. Nếu dữ liệu biến thiên theo đường cong tự nhiên hoặc cần độ mượt về mặt hình ảnh, bạn nên dùng **nội suy Spline** hoặc **song lập phương**. ^blk-interp-choose-method
 
 Bạn đang muốn tìm hiểu sâu hơn về **công thức của một phương pháp cụ thể** nào, hay đang cần áp dụng nội suy cho **bài toán thực tế** nào? Mình có thể giải thích chi tiết hoặc viết sẵn công thức cho bạn.
 
@@ -93,7 +93,7 @@ Show all
 
 ### AI Mode reply for đường cong bậc thấp (thường là bậc 3) là gì
 
-**Đường cong bậc thấp (thường là bậc 3)** là đường biểu diễn của một hàm đa thức có số mũ cao nhất của biến $xx$ ⁠ không vượt quá 3, tức là có dạng tổng quát ⁠. Trong toán học và đồ họa, đường cong này giúp nối các điểm dữ liệu một cách mềm mại mà không gây ra hiện tượng uốn lượn quá mức.
+**Đường cong bậc thấp (thường là bậc 3)** là đường biểu diễn của một hàm đa thức có số mũ cao nhất của biến $xx$ ⁠ không vượt quá 3, tức là có dạng tổng quát ⁠. Trong toán học và đồ họa, đường cong này giúp nối các điểm dữ liệu một cách mềm mại mà không gây ra hiện tượng uốn lượn quá mức. ^blk-interp-cubic-def
 
 <iframe frameborder="0" sandbox="allow-scripts allow-same-origin" src="https://67x56mkjrotl3cuxuewwj3ixtl78da0kalf76gyr0k1e2j9j2n-h1033611866.scf.usercontent.goog/dataport/shim.html?origin=https%3A%2F%2Fwww.google.com&#38;cache=1&#38;connection_allow=(%22blob%3A*%22%20%22https%3A%2F%2F*.scf.usercontent.goog%2F*%22%20%22https%3A%2F%2Fwww.gstatic.com%2F*%22%20%22https%3A%2F%2Fwidgetlibs.static.usercontent.goog%2F*%22%20%22https%3A%2F%2Fwww.gstatic.com%2Fexternal_hosted%2F*%22%20%22https%3A%2F%2Ffonts.googleapis.com%2F*%22%20%22https%3A%2F%2Ffonts.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn0.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn1.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn2.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn3.gstatic.com%2F*%22)%3Bredirects%3Dallow"></iframe>
 
@@ -106,7 +106,7 @@ Bậc của đường cong được tính như thế nào?
 - **Bậc 3 (Đường cong Cubic):** Có dạng ⁠. Đường này có thể uốn cong hai chiều ngược nhau (tạo hình chữ S mềm mại) để khớp với hướng đi của dữ liệu.
 - **Bậc cao (Bậc 5, bậc 10...):** Phương trình có ⁠. Đường biểu diễn có quá nhiều khúc quanh, rất dễ bị vồng lên hoặc lõm xuống bất thường giữa các điểm dữ liệu.
 
-Tại sao nội suy lại ưu tiên dùng bậc 3?
+Tại sao nội suy lại ưu tiên dùng bậc 3? ^blk-interp-why-cubic
 
 Trong kỹ thuật và thiết kế (như nội suy Cubic Spline), bậc 3 được coi là "tỷ lệ vàng" nhờ các ưu điểm sau:
 
@@ -129,7 +129,7 @@ ví dụ minh họa cách ghép hai đoạn cong bậc 3
 
 ### AI Mode reply for ví dụ minh họa cách ghép hai đoạn cong bậc 3
 
-Để hiểu cách ghép hai đoạn cong bậc 3 (kỹ thuật **Cubic Spline**), ==\[Highlight start\] hãy tưởng tượng bạn có **3 điểm mốc** trên đồ thị và muốn vẽ một đường cong thật mượt đi qua cả 3 điểm này. Thay vì dùng một phương trình lớn, ta sẽ chia làm **2 đoạn cong bậc 3** nối tiếp nhau tại điểm ở giữa \[Highlight end\]== .
+Để hiểu cách ghép hai đoạn cong bậc 3 (kỹ thuật **Cubic Spline**), ==\[Highlight start\] hãy tưởng tượng bạn có **3 điểm mốc** trên đồ thị và muốn vẽ một đường cong thật mượt đi qua cả 3 điểm này. Thay vì dùng một phương trình lớn, ta sẽ chia làm **2 đoạn cong bậc 3** nối tiếp nhau tại điểm ở giữa \[Highlight end\]== . ^blk-interp-cubic-spline
 
 <iframe frameborder="0" sandbox="allow-scripts allow-same-origin" src="https://4bui7z50xo836jhck03k4uqsbscagxu0lv8i6kmhroocoyygzg-h1033611866.scf.usercontent.goog/dataport/shim.html?origin=https%3A%2F%2Fwww.google.com&#38;cache=1&#38;connection_allow=(%22blob%3A*%22%20%22https%3A%2F%2F*.scf.usercontent.goog%2F*%22%20%22https%3A%2F%2Fwww.gstatic.com%2F*%22%20%22https%3A%2F%2Fwidgetlibs.static.usercontent.goog%2F*%22%20%22https%3A%2F%2Fwww.gstatic.com%2Fexternal_hosted%2F*%22%20%22https%3A%2F%2Ffonts.googleapis.com%2F*%22%20%22https%3A%2F%2Ffonts.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn0.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn1.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn2.gstatic.com%2F*%22%20%22https%3A%2F%2Fencrypted-tbn3.gstatic.com%2F*%22)%3Bredirects%3Dallow"></iframe>
 

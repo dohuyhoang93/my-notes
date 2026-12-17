@@ -18,12 +18,12 @@ mentions:
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[Đồ thị tri thức]]"
 dateCreated: 2026-12-08T14:54:01+07:00
-dateModified: "2026-12-15T16:00:14+07:00"
+dateModified: "2026-12-17T17:38:00+07:00"
 inLanguage: vi
 keywords:
-  - schema.org
+  - schema-org
   - vocabulary
-  - knowledge graph
+  - knowledge-graph
   - ontology
   - data-tools
 tags:

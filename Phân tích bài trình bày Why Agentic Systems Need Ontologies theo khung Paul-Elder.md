@@ -31,7 +31,7 @@ mentions:
   - "[[Clippings/Why Agentic Systems Need Ontologies]]"
   - "[[_support/why AI need ontology.txt]]"
 dateCreated: "2026-12-09T13:41:00+07:00"
-dateModified: "2026-12-15T16:00:10+07:00"
+dateModified: "2026-12-17T17:46:00+07:00"
 inLanguage: "vi"
 keywords:
   - ontology
@@ -85,7 +85,7 @@ Tác giả sử dụng các nhóm dữ kiện, cột mốc lịch sử, ví dụ
   - *Dòng dõi Neural / Agent:* John McCarthy (1956) đặt tên "Artificial Intelligence", Selfridge (1959) *Pandemonium*, Marvin Minsky (1986) *Society of Mind*, và mô hình *Rational Agent* (`Perceive → Decide → Act`) của Russell & Norvig ([[Clippings/Why Agentic Systems Need Ontologies#^blk-two-lineages]], [[_support/why AI need ontology.txt]] dòng 62–80).
   - *Dòng dõi Symbolic / Ontology:* Aristotle (~350 TCN) với *Categories*, W. V. O. Quine (1948) *"to be is to be the value of a bound variable"*, và Tom Gruber (1993) định nghĩa ontology là *"formal specification of a shared conceptualization"* ([[Clippings/Why Agentic Systems Need Ontologies#^blk-two-lineages]], [[_support/why AI need ontology.txt]] dòng 81–101).
   - *Bài học AI Winter thập niên 1980:* Các hệ chuyên gia (*Expert Systems*) và dự án tương lai của Nhật Bản tiêu tốn hàng triệu USD nhưng thất bại trong việc mở rộng quy mô (*couldn't scale*) cho thế giới mở; trong khi mạng nơ-ron từ thập niên 60 sau này bùng nổ nhờ GPU của Nvidia ([[Clippings/Why Agentic Systems Need Ontologies#^blk-loop-breaks]], [[_support/why AI need ontology.txt]] dòng 170–195).
-- **Nền tảng lý thuyết tính toán:** Định lý Böhm–Jacopini (1966) chứng minh mọi phép tính Turing-complete chỉ cần 3 thành phần: *Sequence*, *Conditional*, và *Loop* — liên hệ trực tiếp với quan điểm của Boris Cherny (Claude Code) và Peter Steinberger (OpenClaw) rằng *"thiết kế agent chính là thiết kế vòng lặp"* ([[Clippings/Why Agentic Systems Need Ontologies#^blk-loop-risks|Place ontology checks inside the agent loop]], [[_support/why AI need ontology.txt]] dòng 318–340; tham chiếu thêm mục *CS keeps rediscovering the loop* trong [[Clippings/Why Agentic Systems Need Ontologies#CS keeps rediscovering the loop]]).
+- **Nền tảng lý thuyết tính toán:** Định lý Böhm–Jacopini (1966) chứng minh mọi phép tính Turing-complete chỉ cần 3 thành phần: *Sequence*, *Conditional*, và *Loop* — liên hệ trực tiếp với quan điểm của Boris Cherny (Claude Code) và Peter Steinberger (OpenClaw) rằng *"thiết kế agent chính là thiết kế vòng lặp"* ([[Clippings/Why Agentic Systems Need Ontologies#Place ontology checks inside the agent loop|Place ontology checks inside the agent loop]], [[_support/why AI need ontology.txt]] dòng 318–340; tham chiếu thêm mục *CS keeps rediscovering the loop* trong [[Clippings/Why Agentic Systems Need Ontologies#CS keeps rediscovering the loop]]).
 - **Sự cố thực tế & ví dụ lỗi nghiệp vụ:**
   - Sự cố production năm 2026: *"An agent called a broken tool 400 times in five minutes"* ([[Clippings/Why Agentic Systems Need Ontologies#^blk-loop-breaks]]).
   - Các lỗi thương mại điện tử cụ thể: hoàn tiền lần 2 cho cùng một đơn hàng (`:refunded a owl:FunctionalProperty`), chuyển tiền cho nhân viên hỗ trợ thay vì người mua (`:Customer owl:disjointWith :SupportRep`), hoặc LLM tự bịa trạng thái `"probably shipped"` ngoài tập cho phép (`:Status owl:oneOf (paid shipped refunded)`) ([[Clippings/Why Agentic Systems Need Ontologies#^blk-owl-rules]], [[Clippings/Why Agentic Systems Need Ontologies#^blk-concrete-errors]], [[_support/why AI need ontology.txt]] dòng 471–493).
@@ -172,6 +172,6 @@ Những tiền đề ngầm mà lập luận của tác giả đang dựa vào:
 >   "inLanguage": "vi",
 >   "creativeWorkStatus": "growing",
 >   "dateCreated": "2026-12-09T13:41:00+07:00",
->   "dateModified": "2026-12-09T13:41:00+07:00"
+>   "dateModified": "2026-12-17T17:46:00+07:00"
 > }
 > ```

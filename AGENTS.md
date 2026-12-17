@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-17 (bản 3.2 — audit sau khi thêm 2 clipping Meadows + 4 tài liệu phụ trợ; chưa có note nội dung mới ở root)
+> **Cập nhật lần cuối:** 2026-12-17 (bản 3.3 — chưng cất 2 clipping Meadows + 2 transcript Turing Award thành 6 note mới, tạo MOC thứ 9, thêm block-ID cho 3 clipping, dọn nợ tags/identifier/broader-narrower)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -31,7 +31,7 @@ Khi AI làm việc với vault này, nó phải:
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại** (đo 2026-12-17, đếm cả `_system/`): **118 file `.md`**. Vùng nội dung sống: **59 note khái niệm Lớp 1, 20 tài liệu Lớp 2, 8 MOC, 1 dashboard**. Nguồn và phụ trợ: 12 bản gốc trong `_source/`, 4 clipping, 1 note trong `_support/` (tổng 8 file trong `_support/`), 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
+**Quy mô hiện tại** (đo 2026-12-17, đếm cả `_system/`): **130 file `.md`**. Vùng nội dung sống: **62 note khái niệm Lớp 1, 23 tài liệu Lớp 2, 9 MOC, 1 dashboard**. Nguồn và phụ trợ: 14 bản gốc trong `_source/`, 4 clipping (tất cả đã có block-ID `^blk-`), 1 note trong `_support/` (tổng 8 file trong `_support/`), 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
 
 ---
 
@@ -41,7 +41,7 @@ Khi AI làm việc với vault này, nó phải:
 
 Nút neo của đồ thị. Mỗi khái niệm là một file ở root, frontmatter theo `_system/templates/Schema-SKOS-Templater.md`.
 
-**59 khái niệm hiện có và quan hệ cha–con (rút gọn):**
+**62 khái niệm hiện có và quan hệ cha–con (rút gọn):**
 
 ```
 PHILOSOPHY
@@ -65,6 +65,7 @@ MATHEMATICS
 │   └── Giả định thế giới đóng     [inScheme: Computer Science]
 ├── Hệ thống hình thức
 │   ├── Máy trạng thái hữu hạn     [inScheme: Computer Science]
+│   │   └── Đồng thuận phân tán    [inScheme: Computer Science]
 │   └── Datalog                    [inScheme: Computer Science]
 │       └── Polonius của Rust Borrow checker
 ├── Lý thuyết tập hợp
@@ -73,8 +74,10 @@ MATHEMATICS
     ⇢ Lý thuyết tập hợp, CFG (Control Flow Graph), Datalog
 
 COMPUTER SCIENCE (phân tích chương trình; Đồ thị tri thức + họ RDF đã ở nhánh ONTOLOGY trên)
-└── CFG (Control Flow Graph)
-    ⇢ Polonius của Rust Borrow checker, Datalog, Máy trạng thái hữu hạn
+├── CFG (Control Flow Graph)
+│   ⇢ Polonius của Rust Borrow checker, Datalog, Máy trạng thái hữu hạn
+└── Cơ sở dữ liệu quan hệ          [top concept]
+    ⇢ Đồng thuận phân tán
 
 ARTIFICIAL INTELLIGENCE & LLM
 └── Trí tuệ nhân tạo
@@ -93,13 +96,14 @@ NEUROBIOLOGY
 
 DATA ANALYTICS & THINKING TOOLS
 └── Tư duy hệ thống
-    └── Động lực học hệ thống
-        ⇢ 12 điểm đòn bẩy của Donella Meadows
+    ├── Động lực học hệ thống
+    │   ⇢ 12 điểm đòn bẩy của Donella Meadows
+    ├── Lean                       [inScheme: Industrial Automation & Lean]
+    └── Mô hình tảng băng (Iceberg Model)
 
 INDUSTRIAL AUTOMATION & LEAN
-├── Lean
-├── PFMECA
-└── RPN-AP
+├── Lean → PFMECA → RPN-AP         (chuỗi broader nằm dưới Tư duy hệ thống)
+└── (các khái niệm điều khiển học xem MOC - Điều khiển học và Tự động hoá)
 
 ART & AESTHETICS
 └── Dòng chảy lịch sử nghệ thuật thế giới
@@ -130,6 +134,9 @@ ART & AESTHETICS
 | Triển khai guardrail ontology cho agent - từ slide tới code | TechArticle | Artificial Intelligence & LLM | growing |
 | PID_controller | TechArticle | Industrial Automation & Lean | growing |
 | Spec-Driven Development Guide v3 | TechArticle | Artificial Intelligence & LLM | evergreen |
+| Nhào lộn với hệ thống - Dancing With Systems | TechArticle | Data Analytics & Thinking Tools | growing |
+| Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres | TechArticle | Computer Science | growing |
+| Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra | TechArticle | Computer Science | growing |
 
 ### 3.3. Lớp điều hướng — MOC (`schema:CollectionPage`)
 
@@ -141,8 +148,9 @@ ART & AESTHETICS
 | `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp | 11 note |
 | `MOC - Nền tảng hình thức và Phân tích chương trình.md` | Tập hợp, phạm trù, logic/hệ hình thức, bất toàn; CFG, Datalog, Polonius, FSM, closed-world | 12 note |
 | `MOC - Điều khiển học và Tự động hoá.md` | Vòng phản hồi, hàm truyền/Laplace/Nyquist, PID, chỉnh định, PLC/DCS | 14 note |
-| `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống, 12 điểm đòn bẩy, phương pháp ghi chú | 5 note |
+| `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống, mô hình tảng băng, 12 điểm đòn bẩy, Dancing With Systems, phương pháp ghi chú | 7 note |
 | `MOC - Triết học và Nhận thức luận.md` | Triết học, bản thể học, nhận thức luận, ứng dụng Gödel | 4 note |
+| `MOC - Cơ sở dữ liệu và Hệ phân tán.md` | Cơ sở dữ liệu quan hệ, đồng thuận phân tán, máy trạng thái hữu hạn; 2 phỏng vấn Turing Award (Stonebraker, Lamport) | 5 note |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -409,9 +417,9 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - Note tác giả (`schema:Person`) vẫn có thể tạo nếu muốn truy vết theo tác giả; hiện không còn link gãy nào trỏ tới họ.
 
 ### 12.2. Khoảng trống khái niệm ưu tiên
-**Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`, `Ontology (tin học)`.
+**Đã lấp:** `AI Agent`, `Neurosymbolic AI`, `GraphRAG`, `Prompt Engineering`, `Spec-Driven Development`, `Lean`, `PFMECA`, `RPN/AP`, `RDF`, `RDFS`, `OWL`, `SHACL`, `Giả định thế giới đóng`, `Máy trạng thái hữu hạn`, `Ontology (tin học)`, `Cơ sở dữ liệu quan hệ`, `Đồng thuận phân tán`, `Mô hình tảng băng (Iceberg Model)` (3 khái niệm cuối thêm 2026-12-17).
 
-**Còn thiếu** (cập nhật sau audit 2026-12-15): `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`, `Lý thuyết đồ thị`, `Lý thuyết dàn (lattice)`, `Phân tích tĩnh (static analysis)`, `Lý thuyết kiểu`, `Vòng phản hồi (feedback loop)`, `Tồn lượng và dòng (stock and flow)`, `Quản lý tri thức cá nhân (PKM)`, `SCADA/HMI`, `Luân lý học`.
+**Còn thiếu** (cập nhật sau audit 2026-12-15 + đợt chưng cất 2026-12-17): `Independent Review`, `Human-in-the-loop`, `TBox/ABox`, `Event Sourcing`, `Vòng lặp Perceive–Decide–Act`, `AI Hallucination` (bản tiếng Anh), `Tư duy phản biện Paul-Elder`, `Giới hạn nhận thức`, `Nhất quán và đầy đủ`, `Worldbuilding`, `Complex Systems`, `Lý thuyết đồ thị`, `Lý thuyết dàn (lattice)`, `Phân tích tĩnh (static analysis)`, `Lý thuyết kiểu`, `Vòng phản hồi (feedback loop)`, `Tồn lượng và dòng (stock and flow)`, `Quản lý tri thức cá nhân (PKM)`, `SCADA/HMI`, `Luân lý học`; bổ sung từ 2 phỏng vấn Turing Award: `Giao dịch phân tán` (two-phase commit), `Mô hình nhất quán` (consistency models), `FLP impossibility`, `Lý thuyết CAP`, `Query optimizer`, `Chỉ mục (index / B-tree)`, `ACID`, `NoSQL / lakehouse`, `TLA+ / kiểm chứng mô hình`.
 
 ### 12.3. Việc chuyển đổi còn treo
 - 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
@@ -423,16 +431,18 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - `skos` trong `@context`: **đã chuẩn hoá 2026-12-13** toàn vault (77 note) về `http://www.w3.org/2004/02/skos/core#` bằng `--migrate-context --apply`. Note mới phải dùng IRI chuẩn này; `--migrate-context` idempotent nếu cần chạy lại.
 - Nhiều note legacy trộn tiếng Việt/Anh trong cùng frontmatter — không sao, miễn `inLanguage` đúng với thân bài chính.
 
-### 12.5. Nguyên liệu mới chưa chưng cất (2026-12-17)
-Đợt bổ sung sau commit `7c8d0b1` chỉ thêm file ngoài vùng sống (không có note Lớp 1/Lớp 2/MOC mới ở root):
+### 12.5. Nguyên liệu mới và tình trạng chưng cất (cập nhật 2026-12-17)
 
-- `Clippings/Dancing With Systems.md` — bài luận Donella Meadows (2002), bản dịch tiếng Việt, có frontmatter clipper, **0 block-ID `^blk-`**. Chưa có note Lớp 2 nào nhắc tới; chưa nằm trong MOC (khoảng trống của `MOC - Tư duy hệ thống và Công cụ tư duy`).
-- `Clippings/Leverage Points Places to Intervene in a System.md` — bản gốc tiếng Việt của bài luận 1999, có frontmatter clipper (CRLF), **0 block-ID `^blk-`**. Đây là nguồn gốc của note Lớp 2 `12 điểm đòn bẩy của Donella Meadows` (hiện `source` ghi URL ChatGPT) — nên bổ sung cạnh `CITES` tới clipping này.
-- `_support/Turing Award Winner_ Disagreeing with Google, Postgres, Future Problems _ Mike Stonebraker-en.srt` (3567 dòng thoại) và `_support/Turing Award Winner_ Thinking Clearly, Paxos vs Raft, Working With Dijkstra _ Leslie Lamport-en.txt` (4484 dòng) — transcript phỏng vấn chưa chưng cất; gợi ý chủ đề: cơ sở dữ liệu quan hệ/Postgres, đồng thuận phân tán (Paxos/Raft), hệ phân tán. Chưa có khái niệm Lớp 1 tương ứng.
-- `_support/ASC-Iceberg-Model.png` — ảnh mô hình tảng băng (Iceberg model); **không có note nào tham chiếu** (grep 0 kết quả).
-- `_support/Machine learning QA.txt` — hỏi–đáp về học sâu; file **UTF-16LE có BOM**, không phải UTF-8 (đọc bằng `utf-16`, nếu đọc UTF-8 sẽ ra ký tự rác).
+Đợt bổ sung sau commit `7c8d0b1` đã được chưng cất trong bản 3.3:
 
-Ghi chú chung: 3/4 clipping hiện có **không có `^blk-`** (`giá trị nội suy là gì`, `Dancing With Systems`, `Leverage Points`); chỉ `Why Agentic Systems Need Ontologies` có 18 block-ID. Vì `Clippings/` là vùng chỉ đọc, muốn trích dẫn theo block cần người dùng đồng ý bổ sung block-ID.
+- `Clippings/Dancing With Systems.md` — bài luận Donella Meadows (2002), bản dịch tiếng Việt; **đã có 18 block-ID** `^blk-dance-*` (gồm `^blk-dance-14` cho danh sách 14 nguyên tắc, `^blk-dance-illusion`, `^blk-dance-thesis`, …). Đã chưng cất thành note Lớp 2 [[Nhào lộn với hệ thống - Dancing With Systems]] và nằm trong `MOC - Tư duy hệ thống và Công cụ tư duy`.
+- `Clippings/Leverage Points Places to Intervene in a System.md` — bản gốc tiếng Việt của bài luận 1999 (CRLF); **đã có 17 block-ID** `^blk-leverage-*` (`^blk-leverage-12` … `^blk-leverage-1`, danh sách 9/12 mục, ví dụ bồn tắm/tồn lượng–dòng, cảnh báo cuối). Cạnh `CITES` đã nối vào [[12 điểm đòn bẩy của Donella Meadows]].
+- `_support/Turing Award Winner_ Disagreeing with Google, Postgres, Future Problems _ Mike Stonebraker-en.srt` (3567 dòng thoại) → đã chưng cất thành [[Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres]] + khái niệm Lớp 1 [[Cơ sở dữ liệu quan hệ]].
+- `_support/Turing Award Winner_ Thinking Clearly, Paxos vs Raft, Working With Dijkstra _ Leslie Lamport-en.txt` (4484 dòng) → đã chưng cất thành [[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]] + khái niệm Lớp 1 [[Đồng thuận phân tán]].
+- `_support/ASC-Iceberg-Model.png` — ảnh mô hình tảng băng; đã được dùng trong khái niệm Lớp 1 [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
+- `_support/Machine learning QA.txt` — hỏi–đáp về học sâu; file **UTF-16LE có BOM**, không phải UTF-8 (đọc bằng `utf-16`, nếu đọc UTF-8 sẽ ra ký tự rác). **Chưa chưng cất** — còn là nguyên liệu mở.
+
+Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** (`Why Agentic Systems Need Ontologies` 18 ID; `Dancing With Systems` 18 ID; `Leverage Points` 17 ID; `giá trị nội suy là gì` 9 ID). Vùng `Clippings/` vẫn là **chỉ đọc**; nếu cần thêm block-ID mới phải được người dùng đồng ý.
 
 ---
 
@@ -467,6 +477,7 @@ Ghi chú chung: 3/4 clipping hiện có **không có `^blk-`** (`giá trị nộ
 | 2026-12-15 | **Bản 3.0** — audit toàn vault + lấp khoảng trống MOC: (1) tạo 3 MOC cho các cụm trước đây không có MOC — `MOC - Điều khiển học và Tự động hoá` (14 note), `MOC - Tư duy hệ thống và Công cụ tư duy` (5 note), `MOC - Triết học và Nhận thức luận` (4 note); (2) nối `MOC - AI và Bản thể học` với `Prompt-Engineering`, `GraphRAG`, `spec_skos_schema_pipeline`, bỏ link nguồn `Clippings/` khỏi `hasPart`; (3) thêm `Spec-Driven-Development` (khái niệm) vào MOC SDD để hết mồ côi; (4) điền `isPartOf` cho 13 tài liệu Lớp 2 trước đây để trống, `about`/`mentions`/`keywords` cho 3 tài liệu legacy; (5) sửa link gãy `GraphRAG → Prompt-Engineering`, viết lại `skos:definition` placeholder và đổi `skos:inScheme` của GraphRAG sang AI & LLM; (6) `archived` bản Brandon Sanderson rút gọn (canonical là bản dài). Kết quả: **77/78 note nội dung thuộc ít nhất một MOC** — ngoại lệ duy nhất là note đã `archived`; 0 wikilink gãy; `vault_checker` không còn V-14/V-27. Quy mô: 115 file `.md`, 58 L1, 20 L2, 8 MOC. Tồn đọng ghi ở §12.2 (27 note `seed`, 7 lĩnh vực chưa dùng, `Ontology` chưa có note). |
 | 2026-12-17 | **Bản 3.2** — audit sau đợt thêm file mới (commit gần nhất `7c8d0b1`): không có note Lớp 1/Lớp 2/MOC mới ở root; thêm 2 clipping Meadows (`Clippings/Dancing With Systems.md`, `Clippings/Leverage Points Places to Intervene in a System.md`) và 4 file `_support/` (2 transcript Turing Award, `ASC-Iceberg-Model.png`, `Machine learning QA.txt` UTF-16). Kết quả kiểm tra: 59 L1, 20 L2, 8 MOC + dashboard; 0 wikilink gãy vùng sống; 0 note mồ côi MOC (trừ bản Brandon `archived`); 0 note thiếu `dateCreated`/`dateModified`; 0 scheme/genre sai; `broader/narrower` đối xứng 0 lỗi mới (8 cặp bất đối xứng cũ tồn tại); 118 file `.md`. Đã nối `12 điểm đòn bẩy của Donella Meadows` với clipping gốc (CITES) và ghi nguyên liệu mới chưa chưng cất ở §12.5 + gaps của `MOC - Tư duy hệ thống và Công cụ tư duy`. |
 | 2026-12-15 | **Bản 3.1** — tách hai nghĩa của "ontology": tạo note Lớp 1 `Ontology (tin học)` (`inScheme: Ontology`, top concept — `broader: []`, `narrower: [[Đồ thị tri thức]]`, `related: Bản thể học, RDF, RDFS, OWL, SHACL`); `Bản thể học` giữ `Philosophy` (nghĩa triết học), bỏ `narrower: Đồ thị tri thức`, chuyển sang `related` với note kỹ thuật. Cập nhật `Đồ thị tri thức` (broader → `Ontology (tin học)`), `RDF`/`RDFS`/`SHACL`/`GraphRAG`/`AI-Agent`/`Neurosymbolic-AI` (related + sửa `broader` sai của Neurosymbolic-AI về `Trí tuệ nhân tạo`), `about` của 2 tài liệu L2 (Phân tích Paul-Elder, Triển khai guardrail), `MOC - AI và Bản thể học` (25 note, callout phân biệt hai note), `MOC - Triết học và Nhận thức luận` (đóng gap lĩnh vực `Ontology`), template (nhãn lĩnh vực 7), `schemes.yaml` (prefLabel vi), AGENTS §3.1/§5/§8.2. Hết cảnh báo `V-30 ontology: 0 top concept`. Quy mô: 116 file `.md`, 59 L1, 20 L2, 8 MOC; 7 lĩnh vực chưa có khái niệm Lớp 1 (Linguistics, Cognitive Science & Thinking — có 1 tài liệu, Operations & Organization, Corporate Governance, Economics, Marketing, Finance & Investing). |
+| 2026-12-17 | **Bản 3.3** — chưng cất toàn bộ nguyên liệu mới: (1) tạo 3 khái niệm Lớp 1 — `Cơ sở dữ liệu quan hệ` (top concept CS), `Đồng thuận phân tán` (broader: `Máy trạng thái hữu hạn`), `Mô hình tảng băng (Iceberg Model)` (broader: `Tư duy hệ thống`, nhúng `_support/ASC-Iceberg-Model.png`); (2) tạo 3 tài liệu Lớp 2 — `Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres`, `Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra`, `Nhào lộn với hệ thống - Dancing With Systems` (trích dẫn block-ID clipping); (3) tạo MOC thứ 9 `MOC - Cơ sở dữ liệu và Hệ phân tán`; cập nhật `MOC - Tư duy hệ thống và Công cụ tư duy` (7 note) + các MOC liên quan; (4) thêm block-ID vào 3 clipping thiếu: Dancing 18 ID, Leverage Points 17 ID (giữ CRLF), `giá trị nội suy là gì` 9 ID → cả 4 clipping đều có block-ID; (5) dọn nợ: đồng bộ `tags` = `keywords` cho 6 note lệch; đổi `identifier` dashboard trùng note Brandon archived; bổ sung `skos:narrower` cho 8 cặp broader/narrower bất đối xứng cũ + cặp mới `Máy trạng thái hữu hạn` → `Đồng thuận phân tán` (sửa `Triết học`, `Trí tuệ nhân tạo`, `Đồ thị tri thức`, `Tư duy hệ thống`, `Lean`, `PFMECA`, `RPN/AP`, `Mô hình ngôn ngữ lớn`, `Máy trạng thái hữu hạn`) → 0 cặp bất đối xứng. Kiểm tra: 62 L1, 23 L2, 9 MOC + dashboard; 130 file `.md`; 0 wikilink gãy thực; 0 note mồ côi MOC (trừ bản Brandon `archived`); 0 trùng identifier; 0 scheme/genre sai; 0 `keywords != tags`; 0 asymmetric broader/narrower; `vault_checker` giữ nguyên 20 findings (không xấu đi). |
 
 ---
 

@@ -10,9 +10,14 @@ description: ["Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2p
 genre: "Cognitive Science & Thinking"
 inLanguage: "vi"
 dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+dateModified: "2026-12-17T17:37:00+07:00"
 creativeWorkStatus: "growing"
 keywords:
+  - pkm
+  - note-taking
+  - obsidian
+  - zettelkasten
+tags:
   - pkm
   - note-taking
   - obsidian
