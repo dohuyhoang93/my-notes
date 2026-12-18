@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-18T23:52:46+07:00`
+- Sinh lúc: `2026-12-19T00:24:30+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)

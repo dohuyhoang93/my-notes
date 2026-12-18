@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-18T23:52:46+07:00`
+- Sinh lúc: `2026-12-19T00:24:30+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -65,7 +65,7 @@
 | Bộ não thứ hai | Data Analytics & Thinking Tools | PKM | growing | 206 |
 | Bộ điều khiển trạng thái (state-space) | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | growing | 1436 |
 | CFG (Control Flow Graph) | Computer Science | Lý thuyết đồ thị | growing | 953 |
-| Chỉ mục (index, B-tree) | Computer Science | Cơ sở dữ liệu quan hệ | growing | 268 |
+| Chỉ mục (index, B-tree) | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | Chứng minh phân cấp | Mathematics | Logic toán học | growing | 1525 |
 | Column store | Computer Science | — | seed | 263 |
 | Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 255 |
@@ -136,7 +136,7 @@
 | Phục hưng | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 334 |
 | Polonius của Rust Borrow checker | Computer Science | Datalog | growing | 1067 |
 | Prompt-Engineering | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1523 |
-| Query optimizer | Computer Science | Cơ sở dữ liệu quan hệ | growing | 282 |
+| Query optimizer | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | RAG | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1354 |
 | RDF | Computer Science | Đồ thị tri thức | growing | 386 |
 | RDFS | Computer Science | RDF | growing | 414 |
@@ -156,7 +156,7 @@
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |
-| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1602 |
+| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 2168 |
 | Triết học | Philosophy | — | growing | 181 |
 | Trí tuệ nhân tạo | Artificial Intelligence & LLM | — | evergreen | 1631 |
 | Tìm kiếm vector | Artificial Intelligence & LLM | — | growing | 1469 |

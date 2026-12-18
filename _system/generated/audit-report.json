@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:56:35+07:00",
+  "generated_at": "2026-12-19T00:24:32+07:00",
   "vault": "D:\\Vault\\hoang's vault",
   "counts": {
     "root_md": 164,
@@ -86,11 +86,6 @@
       "rule": "Q-01",
       "file": "Bộ não thứ hai.md",
       "message": "Thân bài ngắn (206 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
-      "file": "Chỉ mục (index, B-tree).md",
-      "message": "Thân bài ngắn (268 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
     {
       "rule": "Q-01",
@@ -244,11 +239,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "Query optimizer.md",
-      "message": "Thân bài ngắn (282 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "RDF.md",
       "message": "Thân bài ngắn (386 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -330,8 +320,8 @@
   ],
   "summary": {
     "errors": 0,
-    "warnings": 63,
+    "warnings": 61,
     "broken_links": 0,
-    "shallow_concepts": 54
+    "shallow_concepts": 52
   }
 }

@@ -21,7 +21,7 @@ skos:related:
   - "[[Embedding]]"
   - "[[Sinh học thần kinh]]"
 dateCreated: "2026-12-17T18:00:37+07:00"
-dateModified: "2026-12-18T23:40:00+07:00"
+dateModified: "2026-12-19T08:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - transformer
@@ -70,6 +70,36 @@ Hãy tưởng tượng một **phòng họp** thay vì một cuộc trò chuyệ
 3. **Tổng trọng số value.** Vector mới của `ngồi` là tổng các value nhân trọng số, sau đó đi qua FFN và residual. Nhờ nhiều head, một head có thể chú ý quan hệ chủ–vị, head khác chú ý quan hệ vị trí.
 4. **Causal mask khi sinh.** Nếu mô hình đang sinh token sau `ngồi`, các token tương lai (`thảm` nếu chưa sinh) bị che, không được vào attention. Đây là điểm khác giữa encoder "nhìn hai chiều" và decoder "chỉ nhìn quá khứ".
 5. **Chi phí.** Với chuỗi dài *n*, mỗi token chấm điểm với *n* token nên chi phí attention tăng theo *n²*. Đó là lý do các biến thể sparse/linear attention ra đời và vì sao "cửa sổ dài hơn" không miễn phí.
+
+## Giải trừu tượng: từ attention xuống phép nhân ma trận
+
+Các khái niệm "chú ý", "hiểu ngữ cảnh" ở trên cuối cùng chỉ là **tensor và bốn phép toán**: chiếu tuyến tính, nhân ma trận, softmax, hàm phi tuyến. Xét một chuỗi `n` token, mỗi token một hàng của ma trận `X ∈ ℝ^{n×d_model}` (mỗi hàng là [[Embedding]] của token).
+
+**Bước 1 — Chiếu tuyến tính.** Ba ma trận trọng số học được tạo query/key/value:
+
+```
+Q = X·W_Q        K = X·W_K        V = X·W_V
+```
+
+với `W_Q, W_K ∈ ℝ^{d_model×d_k}`, `W_V ∈ ℝ^{d_model×d_v}`. Không có phi tuyến ở đây: mỗi hàng `q_i` chỉ là tổ hợp tuyến tính các chiều của embedding token *i*.
+
+**Bước 2 — Điểm tương đồng.** Ma trận điểm `S = Q·Kᵀ ∈ ℝ^{n×n}`, từng phần tử là tích vô hướng:
+
+```
+S_ij = q_i · k_j = Σ_{l=1..d_k} q_{i,l} · k_{j,l}
+```
+
+Chia cho `√d_k` vì nếu các chiều của q, k độc lập có phương sai ~1 thì `Var(q·k) ≈ d_k`; không chia thì điểm càng lớn theo chiều, softmax càng bão hoà và gradient tiêu biến.
+
+**Bước 3 — Softmax theo hàng.** `A_ij = exp(S_ij/√d_k) / Σ_t exp(S_it/√d_k)`. Đây là cách biến điểm thành **phân phối xác suất trên các vị trí**: mọi `A_ij ≥ 0` và mỗi hàng cộng lại bằng 1. Causal mask chỉ là đặt `S_ij = −∞` khi `j > i`, nên sau softmax các vị trí tương lai có trọng số đúng bằng 0.
+
+**Bước 4 — Trộn value.** `Z = A·V ∈ ℝ^{n×d_v}`, tức `Z_i = Σ_j A_ij · v_j`: biểu diễn mới của token *i* là trung bình có trọng số các value. Toàn bộ "attention" là hai phép nhân ma trận `QKᵀ` và `AV`, kẹp một softmax.
+
+**Bước 5 — Multi-head và các khối còn lại.** Mỗi head *h* dùng bộ `W_Q^h, W_K^h, W_V^h` riêng, rồi `MultiHead = Concat(head_1, …, head_H)·W_O`. FFN là `max(0, xW_1 + b_1)·W_2 + b_2` áp dụng độc lập từng vị trí; residual cộng đầu vào lại; LayerNorm chuẩn hoá theo chiều đặc trưng `(x − μ)/√(σ² + ε) · γ + β`. Positional encoding dạng sin/cos là `PE(pos, 2i) = sin(pos / 10000^{2i/d})`, `PE(pos, 2i+1) = cos(...)`; các biến thể mới dùng vị trí học được hoặc xoay (RoPE).
+
+**Bước 6 — Ví dụ số tối thiểu.** Cho `d_k = 2`, `q = (1, 0)`, hai key `k_1 = (1, 0)`, `k_2 = (0, 1)`. Điểm thô: `q·k_1 = 1`, `q·k_2 = 0`. Chia `√2`: `0.707` và `0`. Softmax: `exp(0.707) ≈ 2.028`, `exp(0) = 1`, tổng `3.028`, nên `A ≈ (0.670, 0.330)`. Kết quả `Z = 0.670·v_1 + 0.330·v_2`. Mọi "token này chú ý token kia" đều quy về phép tính như vậy, chỉ với số chiều và số head lớn hơn.
+
+**Bước 7 — Chi phí ở tầng số học.** `QKᵀ` tốn `O(n²·d_k)`, `AV` tốn `O(n²·d_v)` — đây là nguồn gốc *O(n²)*, không phải do softmax. FFN tốn `O(n·d_model·d_ff)`. Khi sinh từng token, **KV cache** lưu `K, V` của quá khứ: token mới chỉ cần một hàng `q` mới và một phép nhân với ma trận K/V đã cache, thay vì tính lại toàn bộ `X·W_K`, `X·W_V` cho mọi token. Như vậy từ tầng "kiến trúc" xuống tầng "phép toán", các tuyên bố như *song song khi train*, *O(n²)*, *cache khi sinh* đều là hệ quả trực tiếp của hình dạng ma trận.
 
 ## So sánh & phân biệt
 
