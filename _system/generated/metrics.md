@@ -1,6 +1,6 @@
 # Vault metrics (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-18T20:47:20+07:00`
+- Sinh lúc: `2026-12-18T23:53:19+07:00`
 - Script: `_system/scripts/vault_ops.py metrics` (nguồn: registry + quét vault)
 - AGENTS.md chỉ được trỏ tới file này, không chép số liệu viết tay.
 
@@ -34,16 +34,16 @@
 
 | # | Lĩnh vực (label) | tag | Số khái niệm | Từ TB | Min | Max |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Computer Science | `cs` | 37 | 978 | 144 | 2096 |
-| 2 | Programming & Software Engineering | `programming` | 4 | 206 | 147 | 230 |
-| 3 | Artificial Intelligence & LLM | `ai-llm` | 14 | 194 | 104 | 269 |
-| 4 | Data Analytics & Thinking Tools | `data-tools` | 12 | 269 | 206 | 590 |
+| 1 | Computer Science | `cs` | 37 | 1016 | 206 | 2096 |
+| 2 | Programming & Software Engineering | `programming` | 4 | 596 | 222 | 1706 |
+| 3 | Artificial Intelligence & LLM | `ai-llm` | 14 | 1384 | 236 | 1848 |
+| 4 | Data Analytics & Thinking Tools | `data-tools` | 12 | 1188 | 206 | 2099 |
 | 5 | Industrial Automation & Lean | `automation` | 26 | 948 | 160 | 1916 |
 | 6 | Philosophy | `philosophy` | 5 | 223 | 177 | 303 |
 | 7 | Ontology | `ontology` | 2 | 576 | 229 | 922 |
 | 8 | Mathematics | `math` | 11 | 1713 | 887 | 5262 |
 | 9 | Linguistics | `linguistics` | 0 | 0 | 0 | 0 |
-| 10 | Cognitive Science & Thinking | `thinking` | 2 | 265 | 250 | 280 |
+| 10 | Cognitive Science & Thinking | `thinking` | 2 | 1052 | 280 | 1824 |
 | 11 | Neurobiology | `neurobiology` | 1 | 185 | 185 | 185 |
 | 12 | Operations & Organization | `operations` | 0 | 0 | 0 | 0 |
 | 13 | Corporate Governance | `governance` | 0 | 0 | 0 | 0 |
@@ -78,17 +78,9 @@
 | Khái niệm | Từ | Lĩnh vực | Trạng thái |
 |---|---:|---|---|
 | Rủi ro ảo giác AI | 97 | Risk Management | seed |
-| Trí tuệ nhân tạo | 104 | Artificial Intelligence & LLM | evergreen |
-| Mô hình ngôn ngữ lớn | 105 | Artificial Intelligence & LLM | evergreen |
-| Neurosymbolic-AI | 115 | Artificial Intelligence & LLM | growing |
-| Prompt-Engineering | 127 | Artificial Intelligence & LLM | growing |
-| Đồ thị tri thức | 144 | Computer Science | evergreen |
-| Spec-Driven-Development | 147 | Programming & Software Engineering | evergreen |
 | DCS | 160 | Industrial Automation & Lean | seed |
-| AI-Agent | 167 | Artificial Intelligence & LLM | growing |
 | PLC | 167 | Industrial Automation & Lean | seed |
 | Nhận thức luận | 177 | Philosophy | growing |
-| GraphRAG | 179 | Artificial Intelligence & LLM | growing |
 | Triết học | 181 | Philosophy | growing |
 | Sinh học thần kinh | 185 | Neurobiology | growing |
 | RPN-AP | 189 | Risk Management | growing |
@@ -96,5 +88,13 @@
 | PFMECA | 198 | Industrial Automation & Lean | growing |
 | Bộ não thứ hai | 206 | Data Analytics & Thinking Tools | growing |
 | Lakehouse | 206 | Computer Science | seed |
-| Embedding | 212 | Artificial Intelligence & LLM | growing |
+| Zettelkasten | 215 | Data Analytics & Thinking Tools | growing |
+| Implementation Manifest | 222 | Programming & Software Engineering | growing |
+| Luân lý học | 223 | Philosophy | growing |
+| Independent Review | 227 | Programming & Software Engineering | growing |
+| Epistemic trust | 229 | Philosophy | growing |
+| TBox và ABox | 229 | Ontology | growing |
+| Gate và Approval | 230 | Programming & Software Engineering | growing |
+| PKM | 232 | Data Analytics & Thinking Tools | growing |
+| Biến tần (VFD) | 236 | Industrial Automation & Lean | seed |
 

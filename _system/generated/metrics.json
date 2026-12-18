@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:47:20+07:00",
+  "generated_at": "2026-12-18T23:53:19+07:00",
   "root_notes": 164,
   "layers": {
     "concept": 128,
@@ -39,33 +39,33 @@
       "label": "Computer Science",
       "tag": "cs",
       "count": 37,
-      "avg_words": 978,
-      "min_words": 144,
+      "avg_words": 1016,
+      "min_words": 206,
       "max_words": 2096
     },
     {
       "label": "Programming & Software Engineering",
       "tag": "programming",
       "count": 4,
-      "avg_words": 206,
-      "min_words": 147,
-      "max_words": 230
+      "avg_words": 596,
+      "min_words": 222,
+      "max_words": 1706
     },
     {
       "label": "Artificial Intelligence & LLM",
       "tag": "ai-llm",
       "count": 14,
-      "avg_words": 194,
-      "min_words": 104,
-      "max_words": 269
+      "avg_words": 1384,
+      "min_words": 236,
+      "max_words": 1848
     },
     {
       "label": "Data Analytics & Thinking Tools",
       "tag": "data-tools",
       "count": 12,
-      "avg_words": 269,
+      "avg_words": 1188,
       "min_words": 206,
-      "max_words": 590
+      "max_words": 2099
     },
     {
       "label": "Industrial Automation & Lean",
@@ -111,9 +111,9 @@
       "label": "Cognitive Science & Thinking",
       "tag": "thinking",
       "count": 2,
-      "avg_words": 265,
-      "min_words": 250,
-      "max_words": 280
+      "avg_words": 1052,
+      "min_words": 280,
+      "max_words": 1824
     },
     {
       "label": "Neurobiology",
@@ -196,52 +196,10 @@
       "status": "seed"
     },
     {
-      "name": "Trí tuệ nhân tạo",
-      "words": 104,
-      "scheme": "Artificial Intelligence & LLM",
-      "status": "evergreen"
-    },
-    {
-      "name": "Mô hình ngôn ngữ lớn",
-      "words": 105,
-      "scheme": "Artificial Intelligence & LLM",
-      "status": "evergreen"
-    },
-    {
-      "name": "Neurosymbolic-AI",
-      "words": 115,
-      "scheme": "Artificial Intelligence & LLM",
-      "status": "growing"
-    },
-    {
-      "name": "Prompt-Engineering",
-      "words": 127,
-      "scheme": "Artificial Intelligence & LLM",
-      "status": "growing"
-    },
-    {
-      "name": "Đồ thị tri thức",
-      "words": 144,
-      "scheme": "Computer Science",
-      "status": "evergreen"
-    },
-    {
-      "name": "Spec-Driven-Development",
-      "words": 147,
-      "scheme": "Programming & Software Engineering",
-      "status": "evergreen"
-    },
-    {
       "name": "DCS",
       "words": 160,
       "scheme": "Industrial Automation & Lean",
       "status": "seed"
-    },
-    {
-      "name": "AI-Agent",
-      "words": 167,
-      "scheme": "Artificial Intelligence & LLM",
-      "status": "growing"
     },
     {
       "name": "PLC",
@@ -253,12 +211,6 @@
       "name": "Nhận thức luận",
       "words": 177,
       "scheme": "Philosophy",
-      "status": "growing"
-    },
-    {
-      "name": "GraphRAG",
-      "words": 179,
-      "scheme": "Artificial Intelligence & LLM",
       "status": "growing"
     },
     {
@@ -304,10 +256,58 @@
       "status": "seed"
     },
     {
-      "name": "Embedding",
-      "words": 212,
-      "scheme": "Artificial Intelligence & LLM",
+      "name": "Zettelkasten",
+      "words": 215,
+      "scheme": "Data Analytics & Thinking Tools",
       "status": "growing"
+    },
+    {
+      "name": "Implementation Manifest",
+      "words": 222,
+      "scheme": "Programming & Software Engineering",
+      "status": "growing"
+    },
+    {
+      "name": "Luân lý học",
+      "words": 223,
+      "scheme": "Philosophy",
+      "status": "growing"
+    },
+    {
+      "name": "Independent Review",
+      "words": 227,
+      "scheme": "Programming & Software Engineering",
+      "status": "growing"
+    },
+    {
+      "name": "Epistemic trust",
+      "words": 229,
+      "scheme": "Philosophy",
+      "status": "growing"
+    },
+    {
+      "name": "TBox và ABox",
+      "words": 229,
+      "scheme": "Ontology",
+      "status": "growing"
+    },
+    {
+      "name": "Gate và Approval",
+      "words": 230,
+      "scheme": "Programming & Software Engineering",
+      "status": "growing"
+    },
+    {
+      "name": "PKM",
+      "words": 232,
+      "scheme": "Data Analytics & Thinking Tools",
+      "status": "growing"
+    },
+    {
+      "name": "Biến tần (VFD)",
+      "words": 236,
+      "scheme": "Industrial Automation & Lean",
+      "status": "seed"
     }
   ],
   "mocs": [

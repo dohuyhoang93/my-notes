@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-18T22:25:22+07:00`
+- Sinh lúc: `2026-12-18T23:52:46+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -50,12 +50,12 @@
 | Khái niệm | inScheme | broader | creativeWorkStatus | Từ |
 |---|---|---|---|---:|
 | ACID | Computer Science | Cơ sở dữ liệu quan hệ | growing | 279 |
-| AI Hallucination | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 245 |
-| AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 167 |
+| AI Hallucination | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1566 |
+| AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1469 |
 | Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2096 |
 | An toàn máy (interlock, emergency stop) | Industrial Automation & Lean | — | growing | 264 |
 | Anti-windup | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1794 |
-| Archetype hệ thống | Data Analytics & Thinking Tools | Động lực học hệ thống | seed | 251 |
+| Archetype hệ thống | Data Analytics & Thinking Tools | Động lực học hệ thống | seed | 2099 |
 | Bakery algorithm | Computer Science | — | seed | 1341 |
 | Baroque | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 294 |
 | Biến tần (VFD) | Industrial Automation & Lean | Cảm biến – cơ cấu chấp hành | seed | 236 |
@@ -75,7 +75,7 @@
 | Datalog | Computer Science | Hệ thống hình thức | growing | 932 |
 | Dead time | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | growing | 1652 |
 | Dòng chảy lịch sử nghệ thuật thế giới | Art & Aesthetics | Triết học | growing | 5117 |
-| Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 212 |
+| Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1554 |
 | Epistemic trust | Philosophy | Nhận thức luận | growing | 229 |
 | Event Sourcing | Computer Science | Máy trạng thái hữu hạn | growing | 248 |
 | FLP impossibility | Computer Science | — | growing | 1343 |
@@ -86,7 +86,7 @@
 | Giao dịch phân tán | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1590 |
 | Giả định thế giới đóng | Computer Science | Logic toán học | growing | 1974 |
 | Giới hạn nhận thức | Cognitive Science & Thinking | — | growing | 280 |
-| GraphRAG | Artificial Intelligence & LLM | Đồ thị tri thức | growing | 179 |
+| GraphRAG | Artificial Intelligence & LLM | Đồ thị tri thức | growing | 1586 |
 | Happens-before | Computer Science | — | growing | 1645 |
 | Hiện đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 307 |
 | Human-in-the-loop | Artificial Intelligence & LLM | AI-Agent | growing | 269 |
@@ -109,13 +109,13 @@
 | Lý thuyết tập hợp | Mathematics | — | growing | 887 |
 | Lý thuyết điều khiển cổ điển | Industrial Automation & Lean | — | seed | 1462 |
 | Lý thuyết đồ thị | Mathematics | — | growing | 1531 |
-| MCP (Model Context Protocol) | Artificial Intelligence & LLM | AI-Agent | growing | 212 |
+| MCP (Model Context Protocol) | Artificial Intelligence & LLM | AI-Agent | growing | 1631 |
 | Máy trạng thái hữu hạn | Computer Science | Hệ thống hình thức | growing | 1667 |
-| Mô hình ngôn ngữ lớn | Artificial Intelligence & LLM | Trí tuệ nhân tạo | evergreen | 105 |
+| Mô hình ngôn ngữ lớn | Artificial Intelligence & LLM | Trí tuệ nhân tạo | evergreen | 1642 |
 | Mô hình nhất quán | Computer Science | Cơ sở dữ liệu quan hệ | growing | 277 |
 | Mô hình tảng băng (Iceberg Model) | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 590 |
-| Mô thức tư duy | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 271 |
-| Neurosymbolic-AI | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 115 |
+| Mô thức tư duy | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 2040 |
+| Neurosymbolic-AI | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1848 |
 | Nghệ thuật Trung đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 304 |
 | Nghệ thuật tiền sử và Cổ đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 392 |
 | Nhất quán và đầy đủ | Mathematics | Logic toán học | growing | 1576 |
@@ -135,9 +135,9 @@
 | Phương pháp Ziegler–Nichols | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1531 |
 | Phục hưng | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 334 |
 | Polonius của Rust Borrow checker | Computer Science | Datalog | growing | 1067 |
-| Prompt-Engineering | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 127 |
+| Prompt-Engineering | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1523 |
 | Query optimizer | Computer Science | Cơ sở dữ liệu quan hệ | growing | 282 |
-| RAG | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 238 |
+| RAG | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1354 |
 | RDF | Computer Science | Đồ thị tri thức | growing | 386 |
 | RDFS | Computer Science | RDF | growing | 414 |
 | RPN-AP | Risk Management | PFMECA | growing | 189 |
@@ -149,31 +149,31 @@
 | SHACL | Computer Science | RDF | growing | 589 |
 | Sinh học thần kinh | Neurobiology | — | growing | 185 |
 | Smith predictor | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1639 |
-| Spec-Driven-Development | Programming & Software Engineering | — | evergreen | 147 |
+| Spec-Driven-Development | Programming & Software Engineering | — | evergreen | 1706 |
 | Stream processing | Computer Science | — | seed | 252 |
 | Số học Peano | Mathematics | Hệ tiên đề hình thức | growing | 1351 |
 | TBox và ABox | Ontology | Ontology (tin học) | growing | 229 |
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |
-| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 248 |
+| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1602 |
 | Triết học | Philosophy | — | growing | 181 |
-| Trí tuệ nhân tạo | Artificial Intelligence & LLM | — | evergreen | 104 |
-| Tìm kiếm vector | Artificial Intelligence & LLM | — | growing | 264 |
-| Tư duy hệ thống | Data Analytics & Thinking Tools | — | growing | 214 |
-| Tư duy phản biện Paul-Elder | Cognitive Science & Thinking | — | growing | 250 |
-| Tồn lượng và dòng | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 243 |
+| Trí tuệ nhân tạo | Artificial Intelligence & LLM | — | evergreen | 1631 |
+| Tìm kiếm vector | Artificial Intelligence & LLM | — | growing | 1469 |
+| Tư duy hệ thống | Data Analytics & Thinking Tools | — | growing | 1802 |
+| Tư duy phản biện Paul-Elder | Cognitive Science & Thinking | — | growing | 1824 |
+| Tồn lượng và dòng | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 1516 |
 | Vòng lặp Perceive–Decide–Act | Artificial Intelligence & LLM | AI-Agent | growing | 236 |
-| Vòng phản hồi | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 261 |
+| Vòng phản hồi | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 1593 |
 | Worldbuilding | Art & Aesthetics | — | growing | 281 |
 | Zettelkasten | Data Analytics & Thinking Tools | PKM | growing | 215 |
 | Điều khiển phản hồi | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1428 |
 | Điều khiển tầng (cascade control) | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1916 |
 | Đương đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 290 |
 | Định lý bất toàn - Godel | Mathematics | Logic toán học | growing | 5262 |
-| Đồ thị tri thức | Computer Science | Ontology (tin học) | evergreen | 144 |
+| Đồ thị tri thức | Computer Science | Ontology (tin học) | evergreen | 1565 |
 | Đồng hồ logic | Computer Science | — | growing | 1718 |
 | Đồng thuận phân tán | Computer Science | Máy trạng thái hữu hạn | growing | 858 |
-| Độ trễ | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 259 |
-| Động lực học hệ thống | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 230 |
+| Độ trễ | Data Analytics & Thinking Tools | Động lực học hệ thống | growing | 1775 |
+| Động lực học hệ thống | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 1929 |
 | Ấn tượng và Hậu ấn tượng | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 320 |
