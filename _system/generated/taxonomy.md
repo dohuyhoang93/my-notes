@@ -1,13 +1,13 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T00:48:14+07:00`
+- Sinh lúc: `2026-12-19T01:25:34+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
 
 - Bakery algorithm `[seed]`
 - Byzantine fault tolerance `[growing]`
-- Column store `[seed]`
+- Column store `[growing]`
 - Cơ sở dữ liệu quan hệ `[growing]`
   - ACID `[growing]`
   - Chỉ mục (index, B-tree) `[growing]`
@@ -23,7 +23,7 @@
 - NoSQL `[growing]`
 - Phân tích tĩnh (static analysis) `[growing]`
   - Abstract interpretation `[growing]`
-- Stream processing `[seed]`
+- Stream processing `[growing]`
 - Đồng hồ logic `[growing]`
 
 ## Programming & Software Engineering (programming)

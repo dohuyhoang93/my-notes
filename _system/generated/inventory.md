@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T00:48:14+07:00`
+- Sinh lúc: `2026-12-19T01:25:34+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -67,7 +67,7 @@
 | CFG (Control Flow Graph) | Computer Science | Lý thuyết đồ thị | growing | 953 |
 | Chỉ mục (index, B-tree) | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | Chứng minh phân cấp | Mathematics | Logic toán học | growing | 1525 |
-| Column store | Computer Science | — | seed | 263 |
+| Column store | Computer Science | — | growing | 1889 |
 | Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 255 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
@@ -120,7 +120,7 @@
 | Nghệ thuật tiền sử và Cổ đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 392 |
 | Nhất quán và đầy đủ | Mathematics | Logic toán học | growing | 1576 |
 | Nhận thức luận | Philosophy | Triết học | growing | 177 |
-| NoSQL | Computer Science | — | growing | 253 |
+| NoSQL | Computer Science | — | growing | 1918 |
 | Năng lực dây chuyền | Industrial Automation & Lean | Lean | seed | 243 |
 | OEE | Industrial Automation & Lean | Lean | seed | 246 |
 | OPC UA | Industrial Automation & Lean | SCADA và HMI | growing | 240 |
@@ -150,7 +150,7 @@
 | Sinh học thần kinh | Neurobiology | — | growing | 185 |
 | Smith predictor | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1639 |
 | Spec-Driven-Development | Programming & Software Engineering | — | evergreen | 1706 |
-| Stream processing | Computer Science | — | seed | 252 |
+| Stream processing | Computer Science | — | growing | 1919 |
 | Số học Peano | Mathematics | Hệ tiên đề hình thức | growing | 1351 |
 | TBox và ABox | Ontology | Ontology (tin học) | growing | 229 |
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
