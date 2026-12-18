@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T01:25:34+07:00`
+- Sinh lúc: `2026-12-19T01:42:05+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -96,7 +96,7 @@
 | Implementation Manifest | Programming & Software Engineering | — | growing | 222 |
 | Independent Review | Programming & Software Engineering | — | growing | 227 |
 | Integral windup | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1663 |
-| Lakehouse | Computer Science | — | seed | 206 |
+| Lakehouse | Computer Science | — | growing | 1740 |
 | Lean | Industrial Automation & Lean | Tư duy hệ thống | growing | 191 |
 | Logic toán học | Mathematics | — | growing | 1512 |
 | Luân lý học | Philosophy | Triết học | growing | 223 |
@@ -125,7 +125,7 @@
 | OEE | Industrial Automation & Lean | Lean | seed | 246 |
 | OPC UA | Industrial Automation & Lean | SCADA và HMI | growing | 240 |
 | OWL | Computer Science | RDF | growing | 536 |
-| One size fits all | Computer Science | Cơ sở dữ liệu quan hệ | seed | 257 |
+| One size fits all | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1845 |
 | Ontology (tin học) | Ontology | — | growing | 922 |
 | PFMECA | Industrial Automation & Lean | Lean | growing | 198 |
 | PKM | Data Analytics & Thinking Tools | — | growing | 232 |
@@ -152,7 +152,7 @@
 | Spec-Driven-Development | Programming & Software Engineering | — | evergreen | 1706 |
 | Stream processing | Computer Science | — | growing | 1919 |
 | Số học Peano | Mathematics | Hệ tiên đề hình thức | growing | 1351 |
-| TBox và ABox | Ontology | Ontology (tin học) | growing | 229 |
+| TBox và ABox | Ontology | Ontology (tin học) | growing | 1919 |
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |

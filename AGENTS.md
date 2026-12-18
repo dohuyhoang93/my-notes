@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-19 (bản 3.9 — viết sâu `Column store`, `Stream processing`, `NoSQL` theo chuẩn giải trừu tượng; còn 46 khái niệm dưới 450 từ)
+> **Cập nhật lần cuối:** 2026-12-19 (bản 3.10 — viết sâu `Lakehouse`, `One size fits all`, `TBox và ABox`; còn 43 khái niệm dưới 450 từ)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-19T01:25:34+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-19T01:42:05+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
 - File `.md` toàn vault: **200**; note ở root: **164**
 - Khái niệm Lớp 1: **128** · Tài liệu Lớp 2: **24** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=111, `seed`=36
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=113, `seed`=34
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 
@@ -393,7 +393,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - 8 bài HackerNoon/AWS trong `_source/` chưa chưng cất; `_support/Machine learning QA.txt` (UTF-16LE) chưa chưng cất.
 - Chưa có note Lớp 2 thực hành cho SDD (incident/bài học) và điều khiển (một vòng chỉnh định thật); chưa có benchmark OWL reasoner vs SHACL validator.
 
-**Nợ chất lượng còn lại (audit 2026-12-19):** còn **46 khái niệm dưới 450 từ** (cảnh báo `Q-01`), chủ yếu ở các cụm thiết bị/Lean, nghệ thuật và PKM. Đợt 2026-12-18 đã viết sâu **39 + 22 = 61 note**: 39 note Toán học nền/hệ phân tán/điều khiển học/CS hình thức và 22 note AI–LLM/SDD/tư duy hệ thống, đều theo chuẩn 1.200–2.100 từ với đầy đủ ẩn dụ, ví dụ, so sánh, tầng trừu tượng. Các note còn lại ưu tiên theo thứ tự độ ngắn trong `_system/generated/metrics.md` (mục "20 khái niệm ngắn nhất").
+**Nợ chất lượng còn lại (audit 2026-12-19):** còn **43 khái niệm dưới 450 từ** (cảnh báo `Q-01`), chủ yếu ở các cụm thiết bị/Lean, nghệ thuật và PKM. Đợt 2026-12-18 đã viết sâu **39 + 22 = 61 note**: 39 note Toán học nền/hệ phân tán/điều khiển học/CS hình thức và 22 note AI–LLM/SDD/tư duy hệ thống, đều theo chuẩn 1.200–2.100 từ với đầy đủ ẩn dụ, ví dụ, so sánh, tầng trừu tượng. Các note còn lại ưu tiên theo thứ tự độ ngắn trong `_system/generated/metrics.md` (mục "20 khái niệm ngắn nhất").
 
 ### 12.3. Việc chuyển đổi còn treo
 - 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
@@ -469,6 +469,7 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-19 | **Bản 3.7** — thêm chuẩn **giải trừu tượng** tại §3.5: khái niệm trừu tượng cao (lập trình/toán/khoa học) phải lặn xuống phép toán/cấu trúc cơ bản nhất kèm công thức và ví dụ số tối thiểu. Áp dụng ngay: (1) `Transformer` bổ sung mục "Giải trừu tượng: từ attention xuống phép nhân ma trận" — `Q = X·W_Q`, `S = QKᵀ/√d_k`, softmax, causal mask, multi-head, FFN, LayerNorm, PE, ví dụ số 2 chiều, chi phí `O(n²·d)` và KV cache; (2) viết sâu `Chỉ mục (index, B-tree)` — bất biến cây, fan-out 500 → 4 tầng cho 10⁹ khoá, page 8 KB/buffer pool/cache line/địa chỉ trang, tách nút và ví dụ chèn/tìm; (3) viết sâu `Query optimizer` — đại số quan hệ, selectivity `1/NDV`, chi phí nested loop/hash/merge join, quy hoạch động Selinger, ví dụ 10⁶ bộ và sai số ước lượng. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **54 → 52**; `P-03` giữ 9. |
 | 2026-12-19 | **Bản 3.8** — viết sâu 3 khái niệm CSDL theo chuẩn giải trừu tượng §3.5: `ACID` (mô hình `S: Khoá→Giá trị`, WAL với LSN/redo/undo, steal/no-force, đồ thị ưu tiên không chu trình ⇔ conflict-serializable, 2PL, MVCC snapshot, ví dụ chuyển khoản crash trước/sau commit); `Mô hình nhất quán` (lịch thao tác, thứ tự thời gian thực vs chương trình, đặc tả thanh ghi, linearizability → sequential → causal → eventual, happens-before, cạm bẫy `R+W>N`, 3 lịch ví dụ phân biệt từng mô hình); `Event Sourcing` (`S_{t+1} = δ(S_t, e_t)`, `fold(δ, S_0, log)`, tính xác định/đầy đủ của δ, snapshot + replay đuôi, idempotency/dedup, thứ tự theo partition, ví dụ tài khoản 0→100→70→120 và sự kiện bù). Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **52 → 49**; `P-03` giữ 9. |
 | 2026-12-19 | **Bản 3.9** — viết sâu 3 khái niệm dữ liệu theo chuẩn giải trừu tượng: `Column store` (layout cột, công thức I/O `N·S` vs `N·s_k` → 1 TB vs 48 GB cho 10⁹ hàng, dictionary/RLE/delta, zone map min/max, vectorised execution trên cache line/SIMD, delta store cho ghi); `Stream processing` (`S_{t+1}=δ(S_t,e_t)` theo khoá, gán cửa sổ tumbling/sliding/session, watermark `W = max_ts − Δ`, tổng hợp dần `(sum,count)` thay vì giữ avg, exactly-once = checkpoint + sink idempotent/2PC, ví dụ cảm biến có late event); `NoSQL` (bốn họ dưới dạng cấu trúc: hash map bền, cây JSON, sparse row + LSM-tree với WAL/memtable/SSTable/bloom filter/compaction, danh sách kề index-free adjacency; ví dụ 10 triệu đơn hàng và duyệt 3 bước). Nâng `Column store`, `Stream processing` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **49 → 46**; `P-03` giữ 9. |
+| 2026-12-19 | **Bản 3.10** — viết sâu 3 khái niệm theo chuẩn giải trừu tượng: `Lakehouse` (bảng = tập file Parquet + transaction log, snapshot là fold của log giống Event Sourcing, optimistic concurrency, file/block pruning bằng min-max, chi phí file nhỏ `bytes + c·số file`, time travel vs xoá vật lý); `One size fits all` (hàm chi phí `Cost_A(W) = Σ f_i·c_A(op_i)`, ví dụ số hai chiều tải đảo kết luận row/column, chi phí tách hệ = đồng bộ + vận hành, chuyên biệt thắng nhờ chênh bậc phép toán); `TBox và ABox` (interpretation `I = (Δ^I, ·^I)`, `C^I ⊆ Δ`, `r^I ⊆ Δ×Δ`, constructor `⊓/⊔/¬/∃/∀` theo tập hợp, tableau mở rộng, OWA vs CWA, ví dụ suy ra GrandParent và inconsistent). Nâng `Lakehouse`, `One size fits all` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **46 → 43**; `P-03` giữ 9. |
 
 ---
 

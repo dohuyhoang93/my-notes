@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T01:25:34+07:00`
+- Sinh lúc: `2026-12-19T01:42:05+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -13,12 +13,12 @@
   - Chỉ mục (index, B-tree) `[growing]`
   - Giao dịch phân tán `[growing]`
   - Mô hình nhất quán `[growing]`
-  - One size fits all `[seed]`
+  - One size fits all `[growing]`
   - Query optimizer `[growing]`
 - FLP impossibility `[growing]`
 - Fail-stop `[seed]`
 - Happens-before `[growing]`
-- Lakehouse `[seed]`
+- Lakehouse `[growing]`
 - Lý thuyết CAP `[growing]`
 - NoSQL `[growing]`
 - Phân tích tĩnh (static analysis) `[growing]`
