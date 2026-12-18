@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T00:24:30+07:00`
+- Sinh lúc: `2026-12-19T00:48:14+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -49,7 +49,7 @@
 
 | Khái niệm | inScheme | broader | creativeWorkStatus | Từ |
 |---|---|---|---|---:|
-| ACID | Computer Science | Cơ sở dữ liệu quan hệ | growing | 279 |
+| ACID | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1936 |
 | AI Hallucination | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1566 |
 | AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1469 |
 | Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2096 |
@@ -77,7 +77,7 @@
 | Dòng chảy lịch sử nghệ thuật thế giới | Art & Aesthetics | Triết học | growing | 5117 |
 | Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1554 |
 | Epistemic trust | Philosophy | Nhận thức luận | growing | 229 |
-| Event Sourcing | Computer Science | Máy trạng thái hữu hạn | growing | 248 |
+| Event Sourcing | Computer Science | Máy trạng thái hữu hạn | growing | 1823 |
 | FLP impossibility | Computer Science | — | growing | 1343 |
 | Fail-stop | Computer Science | — | seed | 1370 |
 | Feed forward | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1675 |
@@ -112,7 +112,7 @@
 | MCP (Model Context Protocol) | Artificial Intelligence & LLM | AI-Agent | growing | 1631 |
 | Máy trạng thái hữu hạn | Computer Science | Hệ thống hình thức | growing | 1667 |
 | Mô hình ngôn ngữ lớn | Artificial Intelligence & LLM | Trí tuệ nhân tạo | evergreen | 1642 |
-| Mô hình nhất quán | Computer Science | Cơ sở dữ liệu quan hệ | growing | 277 |
+| Mô hình nhất quán | Computer Science | Cơ sở dữ liệu quan hệ | growing | 2001 |
 | Mô hình tảng băng (Iceberg Model) | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 590 |
 | Mô thức tư duy | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 2040 |
 | Neurosymbolic-AI | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1848 |
