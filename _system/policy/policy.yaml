@@ -1,0 +1,86 @@
+version: 1
+updated: "2026-12-18"
+purpose: >-
+  Lớp chính sách cho vault cá nhân: ai (actor/role) được làm gì, hành động nào
+  cần phê duyệt (approval), và bằng chứng (evidence) nào phải tồn tại trước khi
+  thay đổi được chấp nhận. Vault cá nhân không copy nguyên mô hình reviewer của
+  hệ doanh nghiệp; đây là bản tối giản nhưng thực thi được bằng script.
+
+actors:
+  owner:
+    label: "Chủ vault (con người)"
+    authority: final
+    can_approve: true
+  agent:
+    label: "AI agent soạn/sửa nội dung"
+    authority: delegated
+    can_approve: false
+  reviewer:
+    label: "Người/phản biện rà soát (có thể là owner hoặc agent khác)"
+    authority: advisory
+    can_approve: true
+  audit:
+    label: "Script kiểm tra tự động (_system/scripts/vault_ops.py audit)"
+    authority: mechanical
+    can_approve: false
+
+roles:
+  owner: [owner]
+  editor: [agent, owner]
+  approver: [owner, reviewer]
+  enforcer: [audit]
+
+permissions:
+  create_or_expand_content_note:
+    allowed_roles: [editor]
+    requires_approval: owner_in_session
+    evidence: [audit_pass, changed_files]
+  edit_frontmatter_identifier:
+    allowed_roles: [owner]
+    requires_approval: explicit_owner
+    evidence: [audit_pass, rationale]
+  rename_move_delete_note:
+    allowed_roles: [owner]
+    requires_approval: explicit_owner
+    evidence: [audit_pass, link_update_report]
+  edit_registry_or_template:
+    allowed_roles: [owner, agent]
+    requires_approval: owner_in_session
+    evidence: [sync_ok, audit_pass]
+  edit_read_only_source:
+    allowed_roles: [owner]
+    requires_approval: explicit_owner
+    evidence: [rationale]
+  commit_and_push:
+    allowed_roles: [owner, agent]
+    requires_approval: owner_in_session
+    evidence: [audit_pass, tests_pass, commit_message]
+  mark_evergreen:
+    allowed_roles: [owner, agent]
+    requires_approval: owner_in_session
+    evidence: [source_or_review]
+
+evidence:
+  audit_report: "_system/generated/audit-report.json"
+  metrics: "_system/generated/metrics.md"
+  policy_report: "_system/generated/policy-report.json"
+  changelog: "_system/changelog.md"
+  optional_note_fields:
+    reviewedBy: "Tên/actor đã rà soát nội dung"
+    approvedBy: "Tên/actor đã phê duyệt thay đổi"
+    reviewDate: "Ngày rà soát (ISO 8601)"
+    evidence: "Danh sách nguồn/bằng chứng cho các khẳng định chính"
+
+hard_rules:
+  - id: P-01
+    rule: "Không agent nào được ghi vào protected_paths.read_only hoặc .obsidian khi chưa có yêu cầu rõ ràng của owner."
+    enforced_by: "vault_ops.py audit --check-protected"
+  - id: P-02
+    rule: "Mọi commit phải có audit exit code 0 và báo cáo audit-report.json mới."
+    enforced_by: "vault_ops.py commit-gate"
+  - id: P-03
+    rule: "Archived note phải có callout thông báo thay thế; evergreen phải có nguồn (source) hoặc review."
+    enforced_by: "vault_ops.py audit"
+  - id: P-04
+    rule: "Đổi identifier hoặc đổi tên file phải được owner duyệt và cập nhật toàn bộ wikilink (dùng vault_ops.py rename)."
+    enforced_by: "vault_ops.py rename"

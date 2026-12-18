@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-17 (bản 3.4 — bổ sung 66 khái niệm Lớp 1 còn thiếu: CSDL/hệ phân tán, tư duy hệ thống, AI/LLM, SDD, triết học, nền tảng hình thức, điều khiển học/thiết bị công nghiệp, PKM và worldbuilding; cập nhật toàn bộ 9 MOC)
+> **Cập nhật lần cuối:** 2026-12-18 (bản 3.5 — kiến trúc một nguồn sự thật: registry + policy + script thực thi; viết sâu 39 note Toán học/hệ phân tán/điều khiển/CS hình thức; chuẩn hóa `GraphRAG Zero`)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -27,11 +27,31 @@ Khi AI làm việc với vault này, nó phải:
 | Bản gốc nguồn | `_source/` | Nguyên văn bài báo/clipping/PDF, gần như bất biến | **Chỉ đọc**; không sửa, không định dạng lại |
 | Web clipping | `Clippings/` | Clipping song ngữ có block-ID `^blk-...` để trích dẫn | **Chỉ đọc** |
 | Tài liệu phụ trợ | `_support/` | Transcript, HTML, chữ ký email | **Chỉ đọc** |
-| Hệ thống mẫu | `_system/templates/` | Template + script Templater | Sửa khi **thay đổi quy chuẩn**, không sửa khi tạo note |
+| Hệ thống mẫu | `_system/templates/` | Template + script Templater (khối lĩnh vực sinh từ registry) | Sửa khi **thay đổi quy chuẩn**, không sửa khi tạo note |
+| Registry chuẩn | `_system/registry/vault.yaml` | Nguồn sự thật duy nhất: 18 lĩnh vực + Inbox, lớp, trạng thái, đường dẫn bảo vệ | Sửa khi đổi chuẩn; `vault_ops.py check-sync` kiểm đồng bộ |
+| Script vận hành | `_system/scripts/vault_ops.py` | `sync`, `check-sync`, `metrics`, `audit`, `gate`, `rename` | Chạy để sinh số liệu/kiểm luật; không sửa tay output |
+| Chính sách | `_system/policy/policy.yaml` | Actor/role/approval/evidence + luật cứng P-01..P-04 | Audit/gate thực thi; không tự báo "đã kiểm" bằng lời |
+| Output sinh tự động | `_system/generated/` | `metrics.md`, `taxonomy.md`, `inventory.md`, `audit-report.json`, `rename-log.json` | **Chỉ đọc** với AI; sinh lại bằng `vault_ops.py` |
 | Cấu hình ứng dụng | `.obsidian/` | Plugin: templater, dataview, editing-toolbar, regex-replace | **Không sửa** trừ khi được yêu cầu rõ ràng |
 | Lịch sử phiên bản | `.git/` | Repo git, remote `origin`/`github` | Không commit/push nếu người dùng không yêu cầu |
 
-**Quy mô hiện tại** (đo 2026-12-17, đếm cả `_system/`): **196 file `.md`**. Vùng nội dung sống: **128 note khái niệm Lớp 1, 23 tài liệu Lớp 2, 9 MOC, 1 dashboard**. Nguồn và phụ trợ: 14 bản gốc trong `_source/`, 4 clipping (tất cả đã có block-ID `^blk-`), 1 note trong `_support/` (tổng 8 file trong `_support/`), 1 template, 9 tài liệu pipeline (`_system/skos-pipeline/`). Còn lại: `AGENTS.md`, `handoff.md`, cấu hình agent.
+**Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
+
+<!-- BEGIN GENERATED:metrics -->
+**Số liệu sinh tự động lúc `2026-12-18T20:46:38+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+
+- File `.md` toàn vault: **200**; note ở root: **164**
+- Khái niệm Lớp 1: **128** · Tài liệu Lớp 2: **24** · MOC: **9** · Dashboard: **1**
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=109, `seed`=38
+- Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
+<!-- END GENERATED:metrics -->
+
+Chi tiết sinh tự động:
+- `_system/generated/metrics.md` — số liệu đầy đủ (file, lớp, trạng thái, phân bố lĩnh vực, MOC, note ngắn nhất).
+- `_system/generated/taxonomy.md` — cây SKOS đầy đủ sinh từ `skos:broader`/`skos:narrower`.
+- `_system/generated/inventory.md` — danh mục mọi note Lớp 1/Lớp 2/MOC.
+- `_system/generated/audit-report.json` — kết quả audit của `vault_ops.py audit`.
+- Nguồn sự thật duy nhất cho lĩnh vực/lớp/trạng thái: `_system/registry/vault.yaml`; cho actor/approval/evidence: `_system/policy/policy.yaml`.
 
 ---
 
@@ -41,196 +61,28 @@ Khi AI làm việc với vault này, nó phải:
 
 Nút neo của đồ thị. Mỗi khái niệm là một file ở root, frontmatter theo `_system/templates/Schema-SKOS-Templater.md`.
 
-**128 khái niệm hiện có và quan hệ cha–con (rút gọn):**
-
-```
-PHILOSOPHY
-└── Triết học
-    ├── Bản thể học                 ⇢ Ontology (tin học), Nhận thức luận, Trí tuệ nhân tạo
-    ├── Nhận thức luận              → Epistemic trust
-    └── Luân lý học
-
-ONTOLOGY (tin học — artifact kỹ thuật)
-└── Ontology (tin học)              [top concept của Ontology; related: Bản thể học, RDF, RDFS, OWL, SHACL]
-    ├── TBox và ABox                (TBox: khái niệm/lớp; ABox: khẳng định cá thể)
-    └── Đồ thị tri thức             [inScheme: Computer Science]
-        └── RDF                     [inScheme: Computer Science]
-            ├── RDFS
-            ├── OWL                 (related: Hệ tiên đề hình thức, SHACL)
-            └── SHACL               (related: Giả định thế giới đóng)
-        ⇢ GraphRAG
-
-MATHEMATICS
-├── Logic toán học
-│   ├── Hệ tiên đề hình thức
-│   │   └── Số học Peano
-│   ├── Định lý bất toàn - Godel   (name: Định lý bất toàn Gödel)
-│   ├── Giả định thế giới đóng     [inScheme: Computer Science]
-│   ├── Nhất quán và đầy đủ
-│   ├── Chứng minh phân cấp
-│   └── Lý thuyết kiểu (type theory) [inScheme: Computer Science]
-├── Hệ thống hình thức
-│   ├── Máy trạng thái hữu hạn     [inScheme: Computer Science]
-│   │   ├── Replicated state machine
-│   │   ├── Event Sourcing
-│   │   └── Đồng thuận phân tán    [inScheme: Computer Science]
-│   │       ├── Paxos
-│   │       └── Raft
-│   │       ⇢ Bakery algorithm, Byzantine fault tolerance, Fail-stop, Happens-before,
-│   │         Đồng hồ logic, FLP impossibility, Lý thuyết CAP
-│   ├── Datalog                    [inScheme: Computer Science]
-│   │   └── Polonius của Rust Borrow checker
-│   └── TLA+ (kiểm chứng mô hình)   [inScheme: Computer Science]
-├── Lý thuyết tập hợp
-│   ⇢ Lý thuyết phạm trù, Logic toán học, Datalog
-├── Lý thuyết phạm trù
-│   ⇢ Lý thuyết tập hợp, CFG (Control Flow Graph), Datalog
-├── Lý thuyết đồ thị
-│   └── CFG (Control Flow Graph)   [inScheme: Computer Science]
-└── Lý thuyết dàn (lattice)         (nền của điểm bất động, Abstract interpretation)
-
-COMPUTER SCIENCE (phân tích chương trình; Đồ thị tri thức + họ RDF đã ở nhánh ONTOLOGY trên)
-├── Cơ sở dữ liệu quan hệ          [top concept]
-│   ├── ACID
-│   ├── Giao dịch phân tán         (2PC, commit bằng đồng thuận)
-│   ├── Mô hình nhất quán          (linearizable → causal → eventual)
-│   ├── Query optimizer
-│   ├── Chỉ mục (index, B-tree)
-│   └── One size fits all
-├── Column store                    [top concept]
-├── Stream processing               [top concept]
-├── NoSQL                           [top concept]
-├── Lakehouse                       [top concept]
-├── Phân tích tĩnh (static analysis) [top concept]
-│   └── Abstract interpretation
-└── Bakery algorithm, Byzantine fault tolerance, Fail-stop, Happens-before,
-    Đồng hồ logic, FLP impossibility, Lý thuyết CAP   [top concepts, related tới Đồng thuận phân tán]
-
-ARTIFICIAL INTELLIGENCE & LLM
-└── Trí tuệ nhân tạo
-    ├── Mô hình ngôn ngữ lớn
-    │   ├── Transformer
-    │   ├── Embedding
-    │   ├── RAG
-    │   ├── AI Hallucination
-    │   └── Prompt-Engineering
-    ├── AI-Agent
-    │   ├── Human-in-the-loop
-    │   ├── Vòng lặp Perceive–Decide–Act
-    │   └── MCP (Model Context Protocol)
-    ├── Neurosymbolic AI
-    ├── GraphRAG
-    └── Spec-Driven Development
-Tìm kiếm vector                     [top concept; related: Embedding, RAG, GraphRAG]
-Rủi ro ảo giác AI                   [inScheme: Risk Management]
-    ⇢ Mô hình ngôn ngữ lớn, AI Hallucination
-
-NEUROBIOLOGY
-└── Sinh học thần kinh
-    ⇢ Trí tuệ nhân tạo, Mô hình ngôn ngữ lớn
-
-DATA ANALYTICS & THINKING TOOLS
-├── Tư duy hệ thống
-│   ├── Động lực học hệ thống
-│   │   ├── Vòng phản hồi
-│   │   ├── Tồn lượng và dòng
-│   │   ├── Độ trễ
-│   │   └── Archetype hệ thống
-│   │   ⇢ 12 điểm đòn bẩy của Donella Meadows
-│   ├── Lean                       [inScheme: Industrial Automation & Lean]
-│   │   ├── Lãng phí (Muda)
-│   │   ├── OEE
-│   │   ├── Năng lực dây chuyền
-│   │   └── PFMECA → RPN-AP
-│   ├── Mô hình tảng băng (Iceberg Model)
-│   ├── Mô thức tư duy
-│   └── Complex Systems
-└── PKM
-    ├── Zettelkasten
-    └── Bộ não thứ hai
-
-COGNITIVE SCIENCE & THINKING
-├── Tư duy phản biện Paul-Elder   [top concept]
-└── Giới hạn nhận thức             [top concept]
-
-INDUSTRIAL AUTOMATION & LEAN
-├── Lý thuyết điều khiển cổ điển
-│   ├── Điều khiển phản hồi
-│   │   ├── Integral windup
-│   │   ├── Anti-windup
-│   │   ├── Feed forward
-│   │   ├── Gain scheduling
-│   │   ├── Điều khiển tầng (cascade control)
-│   │   └── Phương pháp Ziegler–Nichols
-│   ├── Hàm truyền
-│   ├── Biến đổi Laplace
-│   ├── Tiêu chuẩn ổn định Nyquist
-│   ├── Smith predictor
-│   ├── Dead time
-│   └── Bộ điều khiển trạng thái (state-space)
-├── PLC, DCS                        [top concepts]
-├── SCADA và HMI
-│   └── OPC UA
-├── Cảm biến – cơ cấu chấp hành
-│   └── Biến tần (VFD)
-├── An toàn máy (interlock, emergency stop) [top concept]
-└── Lean → PFMECA → RPN-AP         (chuỗi broader nằm dưới Tư duy hệ thống)
-
-PROGRAMMING & SOFTWARE ENGINEERING
-├── Spec-Driven-Development         [top concept]
-├── Independent Review              [top concept]
-├── Gate và Approval                [top concept]
-└── Implementation Manifest         [top concept]
-
-ART & AESTHETICS
-├── Dòng chảy lịch sử nghệ thuật thế giới
-│   ├── Nghệ thuật tiền sử và Cổ đại
-│   ├── Nghệ thuật Trung đại
-│   ├── Phục hưng
-│   ├── Baroque
-│   ├── Rococo và Tân cổ điển
-│   ├── Lãng mạn và Hiện thực
-│   ├── Ấn tượng và Hậu ấn tượng
-│   ├── Hiện đại
-│   └── Đương đại
-├── Thiết kế công nghiệp           (related: Hiện đại, Máy trạng thái hữu hạn)
-└── Worldbuilding                   [top concept]
-```
-`⇢` = `skos:related`; `→` = `skos:narrower`.
-
-**Phân bố theo lĩnh vực (2026-12-17):** Computer Science 37, Industrial Automation & Lean 26, Artificial Intelligence & LLM 14, Art & Aesthetics 12, Data Analytics & Thinking Tools 12, Mathematics 11, Philosophy 5, Programming & Software Engineering 4, Cognitive Science & Thinking 2, Ontology 2, Risk Management 2, Neurobiology 1. Sáu lĩnh vực chưa có khái niệm Lớp 1: Linguistics, Operations & Organization, Corporate Governance, Economics, Marketing, Finance & Investing. Tổng: 128.
+Cây phân cấp đầy đủ và phân bố theo lĩnh vực được **sinh tự động** từ frontmatter thật (không chép tay ở đây):
+- `_system/generated/taxonomy.md` — cây `broader → narrower` theo từng lĩnh vực.
+- `_system/generated/metrics.md` — bảng phân bố, số từ, 20 note ngắn nhất.
+- Mẫu viết sâu để tham chiếu: [[Lý thuyết tập hợp]], [[Lý thuyết phạm trù]].
 
 ### 3.2. Lớp 2 — Tài liệu và tri thức ứng dụng (`schema:*Article`, `schema:HowTo`)
 
-| Ghi chú | `@type` | `genre` | Trạng thái |
-|---|---|---|---|
-| Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS | ScholarlyArticle | Artificial Intelligence & LLM | evergreen |
-| Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder | AnalysisNewsArticle | Artificial Intelligence & LLM | growing |
-| Cách khai thác bộ từ vựng Schema.org hiệu quả | HowTo | Data Analytics & Thinking Tools | seed |
-| Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa | AnalysisNewsArticle | Risk Management | seed |
-| Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa | HowTo | Industrial Automation & Lean | seed |
-| Tư duy hệ thống và Động lực học hệ thống | TechArticle | Data Analytics & Thinking Tools | growing |
-| 12 điểm đòn bẩy của Donella Meadows | TechArticle | Data Analytics & Thinking Tools | growing |
-| Triển khai guardrail ontology cho agent - từ slide tới code | TechArticle | Artificial Intelligence & LLM | growing |
-| PID_controller | TechArticle | Industrial Automation & Lean | growing |
-| Spec-Driven Development Guide v3 | TechArticle | Artificial Intelligence & LLM | evergreen |
-| Nhào lộn với hệ thống - Dancing With Systems | TechArticle | Data Analytics & Thinking Tools | growing |
-| Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres | TechArticle | Computer Science | growing |
-| Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra | TechArticle | Computer Science | growing |
+Bảng đầy đủ mọi tài liệu Lớp 2 (`@type`, `genre`, trạng thái, số từ) được **sinh tự động** tại `_system/generated/inventory.md`; tổng số và số từ nằm trong `_system/generated/metrics.md`. Không chép tay bảng ở đây để tránh lệch nguồn sự thật.
 
 ### 3.3. Lớp điều hướng — MOC (`schema:CollectionPage`)
 
-| MOC | Phủ cụm | `hasPart` |
+| MOC | Phủ cụm | Số thành viên |
 |---|---|---|
-| `MOC - AI và Bản thể học.md` | AI, LLM (Transformer, Embedding, RAG, vector search, hallucination), agent + HITL/MCP, ontology (triết học + tin học), TBox/ABox, Event Sourcing, knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | 35 note |
-| `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản), Independent Review, Gate/Approval, Implementation Manifest, Human-in-the-loop, LangGraph, guardrail ontology | 11 note |
-| `MOC - Tự động hóa và Lean.md` | Lean, Lãng phí (Muda), OEE, Năng lực dây chuyền, PFMECA/APN, trình tự lắp ráp | 11 note |
-| `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp, worldbuilding | 12 note |
-| `MOC - Nền tảng hình thức và Phân tích chương trình.md` | Tập hợp, phạm trù, đồ thị, dàn, logic/hệ hình thức, bất toàn, kiểu; CFG, Datalog, Polonius, FSM, closed-world; TLA+/chứng minh phân cấp; phân tích tĩnh, abstract interpretation | 20 note |
-| `MOC - Điều khiển học và Tự động hoá.md` | Vòng phản hồi, hàm truyền/Laplace/Nyquist, PID, chỉnh định, dead time, state-space, anti-windup, PLC/DCS/SCADA/OPC UA/VFD/cảm biến/an toàn máy | 22 note |
-| `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống (vòng phản hồi, tồn lượng–dòng, độ trễ, archetype), mô hình tảng băng, mô thức tư duy, complex systems, 12 điểm đòn bẩy, Dancing With Systems, PKM/Zettelkasten/Bộ não thứ hai | 16 note |
-| `MOC - Triết học và Nhận thức luận.md` | Triết học, bản thể học, nhận thức luận, luân lý học, epistemic trust, tư duy phản biện Paul-Elder, giới hạn nhận thức, nhất quán và đầy đủ, ứng dụng Gödel | 9 note |
-| `MOC - Cơ sở dữ liệu và Hệ phân tán.md` | Cơ sở dữ liệu quan hệ, ACID/optimizer/index, column store/stream/NoSQL/lakehouse/vector search, sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft, FLP, CAP), TLA+; 2 phỏng vấn Turing Award (Stonebraker, Lamport) | 29 note |
+| `MOC - AI và Bản thể học.md` | AI, LLM (Transformer, Embedding, RAG, vector search, hallucination), agent + HITL/MCP, ontology (triết học + tin học), TBox/ABox, Event Sourcing, knowledge graph, GraphRAG, chuẩn RDF/RDFS/OWL/SHACL | xem `metrics.md` |
+| `MOC - SDD và Điều phối tác nhân.md` | Spec-Driven Development (4 phiên bản), Independent Review, Gate/Approval, Implementation Manifest, Human-in-the-loop, LangGraph, guardrail ontology | xem `metrics.md` |
+| `MOC - Tự động hóa và Lean.md` | Lean, Lãng phí (Muda), OEE, Năng lực dây chuyền, PFMECA/APN, trình tự lắp ráp | xem `metrics.md` |
+| `MOC - Nghệ thuật và Văn hóa.md` | Lịch sử nghệ thuật thế giới, 9 thời kỳ, âm nhạc/hội họa/kiến trúc, thiết kế công nghiệp, worldbuilding | xem `metrics.md` |
+| `MOC - Nền tảng hình thức và Phân tích chương trình.md` | Tập hợp, phạm trù, đồ thị, dàn, logic/hệ hình thức, bất toàn, kiểu; CFG, Datalog, Polonius, FSM, closed-world; TLA+/chứng minh phân cấp; phân tích tĩnh, abstract interpretation | xem `metrics.md` |
+| `MOC - Điều khiển học và Tự động hoá.md` | Vòng phản hồi, hàm truyền/Laplace/Nyquist, PID, chỉnh định, dead time, state-space, anti-windup, PLC/DCS/SCADA/OPC UA/VFD/cảm biến/an toàn máy | xem `metrics.md` |
+| `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống (vòng phản hồi, tồn lượng–dòng, độ trễ, archetype), mô hình tảng băng, mô thức tư duy, complex systems, 12 điểm đòn bẩy, Dancing With Systems, PKM/Zettelkasten/Bộ não thứ hai | xem `metrics.md` |
+| `MOC - Triết học và Nhận thức luận.md` | Triết học, bản thể học, nhận thức luận, luân lý học, epistemic trust, tư duy phản biện Paul-Elder, giới hạn nhận thức, nhất quán và đầy đủ, ứng dụng Gödel | xem `metrics.md` |
+| `MOC - Cơ sở dữ liệu và Hệ phân tán.md` | Cơ sở dữ liệu quan hệ, ACID/optimizer/index, column store/stream/NoSQL/lakehouse/vector search, sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft, FLP, CAP), TLA+; 2 phỏng vấn Turing Award (Stonebraker, Lamport) | xem `metrics.md` |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -307,6 +159,8 @@ creativeWorkStatus: "growing"
 | `related` | note legacy | Tương đương `skos:related` / `mentions` nhưng là wikilink đơn |
 | `description` | MOC, dashboard | Tóm tắt 1–2 câu cho `CollectionPage` |
 | `hasPart` | MOC | Danh sách thành viên của MOC |
+| `reviewedBy`, `approvedBy`, `reviewDate` | note theo `_system/policy/policy.yaml` | Bằng chứng rà soát/phê duyệt (đặc biệt cho `evergreen`) |
+| `evidence` | note / registry / policy | Danh sách nguồn/bằng chứng cho các khẳng định chính |
 
 ### 4.4. Vòng đời trạng thái
 
@@ -323,28 +177,35 @@ creativeWorkStatus: "growing"
 
 ---
 
-## 5. 18 lĩnh vực chuẩn (`genre` / `skos:inScheme`)
+## 5. Các lĩnh vực chuẩn (`genre` / `skos:inScheme`)
 
-1. Computer Science — `cs`
-2. Programming & Software Engineering — `programming`
-3. Artificial Intelligence & LLM — `ai-llm`
-4. Data Analytics & Thinking Tools — `data-tools`
-5. Industrial Automation & Lean — `automation`
-6. Philosophy — `philosophy`
-7. Ontology — `ontology` (nghĩa kỹ thuật: ontology như artifact lớp/thuộc tính/ràng buộc; nghĩa triết học thuộc `Philosophy`)
-8. Mathematics — `math`
-9. Linguistics — `linguistics`
-10. Cognitive Science & Thinking — `thinking`
-11. Neurobiology — `neurobiology`
-12. Operations & Organization — `operations`
-13. Corporate Governance — `governance`
-14. Risk Management — `risk`
-15. Economics — `economics`
-16. Marketing — `marketing`
-17. Finance & Investing — `investing`
-18. Art & Aesthetics — `arts`
+<!-- BEGIN GENERATED:schemes -->
+| # | Lĩnh vực (`genre` / `skos:inScheme`) | Mã (`tag`) | ID registry |
+|---:|---|---|---|
+| 1 | Computer Science | `cs` | `computer-science` |
+| 2 | Programming & Software Engineering | `programming` | `programming` |
+| 3 | Artificial Intelligence & LLM | `ai-llm` | `ai-llm` |
+| 4 | Data Analytics & Thinking Tools | `data-tools` | `data-tools` |
+| 5 | Industrial Automation & Lean | `automation` | `automation` |
+| 6 | Philosophy | `philosophy` | `philosophy` |
+| 7 | Ontology | `ontology` | `ontology` |
+| 8 | Mathematics | `math` | `mathematics` |
+| 9 | Linguistics | `linguistics` | `linguistics` |
+| 10 | Cognitive Science & Thinking | `thinking` | `thinking` |
+| 11 | Neurobiology | `neurobiology` | `neurobiology` |
+| 12 | Operations & Organization | `operations` | `operations` |
+| 13 | Corporate Governance | `governance` | `governance` |
+| 14 | Risk Management | `risk` | `risk` |
+| 15 | Economics | `economics` | `economics` |
+| 16 | Marketing | `marketing` | `marketing` |
+| 17 | Finance & Investing | `investing` | `investing` |
+| 18 | Art & Aesthetics | `arts` | `arts` |
+| 0 | Inbox | `unclassified` | `inbox` |
 
-Ngoại lệ hợp lệ: `Inbox` (chưa phân loại). Danh sách này được định nghĩa cứng trong `_system/templates/Schema-SKOS-Templater.md` — nếu đổi, phải đổi ở cả 3 nơi: template, mục này, và `00 - Knowledge Dashboard.md` (tiêu đề mục 4).
+Nguồn duy nhất: `_system/registry/vault.yaml`. Không sửa tay danh sách này; chạy `sync`.
+<!-- END GENERATED:schemes -->
+
+Ngoại lệ hợp lệ: `Inbox` (chưa phân loại). Danh sách chuẩn định nghĩa **duy nhất** tại `_system/registry/vault.yaml`; `_system/scripts/vault_ops.py sync` sinh lại bảng này, template Templater và `_system/skos-pipeline/schemes.yaml`. Kiểm đồng bộ bằng `vault_ops.py check-sync` — không sửa tay danh sách ở nơi khác.
 
 ---
 
@@ -480,6 +341,7 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 8. **Không đổi tên file** trừ khi tên sai/không còn phản ánh nội dung, và phải cập nhật toàn bộ link trỏ tới.
 9. **Không tự commit/push git**, không tự chạy lệnh phá huỷ (`rm`, `git reset --hard`).
 10. **Giữ nguyên ngôn ngữ gốc** của nội dung; AI có thể trả lời tiếng Việt dù note tiếng Anh.
+11. **Luật do script thực thi:** trước khi báo hoàn tất phải chạy `vault_ops.py sync` và `vault_ops.py audit`/`gate`; dẫn mã thoát và số liệu sinh (`_system/generated/`). Không tự báo "0 lỗi/đã kiểm" bằng lời; không sửa tay số liệu hay file trong `_system/generated/`.
 
 ---
 
@@ -555,7 +417,12 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | Hàng tháng | Gộp tag/khái niệm trùng; kiểm tra MOC `hasPart` còn đúng; dọn "Khoảng trống cần lấp" |
 | Khi thêm nguồn mới | Luôn điền `source` + lưu bản gốc vào `_source/`/`Clippings/` trước khi viết note Lớp 2 |
 
-**Lệnh audit nhanh** (nếu có Node): quét toàn vault, liệt kê wikilink không có đích, note mồ côi, file lớn nhất. Script mẫu nằm ngoài vault (thư mục temp) — nếu cần, yêu cầu AI tạo lại.
+**Lệnh kiểm tra chuẩn** (chạy bằng script, không tự báo bằng lời):
+- `python -X utf8 _system/scripts/vault_ops.py sync` — sinh lại khối managed trong `AGENTS.md`, template, `schemes.yaml` pipeline và các file `_system/generated/`.
+- `python -X utf8 _system/scripts/vault_ops.py audit` — audit luật (mã thoát khác 0 nếu có lỗi), ghi `_system/generated/audit-report.json`.
+- `python -X utf8 _system/scripts/vault_ops.py gate` — cổng trước commit: `check-sync` + protected paths + `audit`.
+- `python -X utf8 _system/scripts/vault_ops.py metrics` — cập nhật `metrics.md` / `metrics.json`.
+- `python -X utf8 _system/scripts/vault_ops.py rename "Tên cũ" "Tên mới"` — đổi tên an toàn kèm ID ổn định + log + cập nhật wikilink.
 
 ---
 
@@ -579,6 +446,7 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-15 | **Bản 3.1** — tách hai nghĩa của "ontology": tạo note Lớp 1 `Ontology (tin học)` (`inScheme: Ontology`, top concept — `broader: []`, `narrower: [[Đồ thị tri thức]]`, `related: Bản thể học, RDF, RDFS, OWL, SHACL`); `Bản thể học` giữ `Philosophy` (nghĩa triết học), bỏ `narrower: Đồ thị tri thức`, chuyển sang `related` với note kỹ thuật. Cập nhật `Đồ thị tri thức` (broader → `Ontology (tin học)`), `RDF`/`RDFS`/`SHACL`/`GraphRAG`/`AI-Agent`/`Neurosymbolic-AI` (related + sửa `broader` sai của Neurosymbolic-AI về `Trí tuệ nhân tạo`), `about` của 2 tài liệu L2 (Phân tích Paul-Elder, Triển khai guardrail), `MOC - AI và Bản thể học` (25 note, callout phân biệt hai note), `MOC - Triết học và Nhận thức luận` (đóng gap lĩnh vực `Ontology`), template (nhãn lĩnh vực 7), `schemes.yaml` (prefLabel vi), AGENTS §3.1/§5/§8.2. Hết cảnh báo `V-30 ontology: 0 top concept`. Quy mô: 116 file `.md`, 59 L1, 20 L2, 8 MOC; 7 lĩnh vực chưa có khái niệm Lớp 1 (Linguistics, Cognitive Science & Thinking — có 1 tài liệu, Operations & Organization, Corporate Governance, Economics, Marketing, Finance & Investing). |
 | 2026-12-17 | **Bản 3.3** — chưng cất toàn bộ nguyên liệu mới: (1) tạo 3 khái niệm Lớp 1 — `Cơ sở dữ liệu quan hệ` (top concept CS), `Đồng thuận phân tán` (broader: `Máy trạng thái hữu hạn`), `Mô hình tảng băng (Iceberg Model)` (broader: `Tư duy hệ thống`, nhúng `_support/ASC-Iceberg-Model.png`); (2) tạo 3 tài liệu Lớp 2 — `Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres`, `Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra`, `Nhào lộn với hệ thống - Dancing With Systems` (trích dẫn block-ID clipping); (3) tạo MOC thứ 9 `MOC - Cơ sở dữ liệu và Hệ phân tán`; cập nhật `MOC - Tư duy hệ thống và Công cụ tư duy` (7 note) + các MOC liên quan; (4) thêm block-ID vào 3 clipping thiếu: Dancing 18 ID, Leverage Points 17 ID (giữ CRLF), `giá trị nội suy là gì` 9 ID → cả 4 clipping đều có block-ID; (5) dọn nợ: đồng bộ `tags` = `keywords` cho 6 note lệch; đổi `identifier` dashboard trùng note Brandon archived; bổ sung `skos:narrower` cho 8 cặp broader/narrower bất đối xứng cũ + cặp mới `Máy trạng thái hữu hạn` → `Đồng thuận phân tán` (sửa `Triết học`, `Trí tuệ nhân tạo`, `Đồ thị tri thức`, `Tư duy hệ thống`, `Lean`, `PFMECA`, `RPN/AP`, `Mô hình ngôn ngữ lớn`, `Máy trạng thái hữu hạn`) → 0 cặp bất đối xứng. Kiểm tra: 62 L1, 23 L2, 9 MOC + dashboard; 130 file `.md`; 0 wikilink gãy thực; 0 note mồ côi MOC (trừ bản Brandon `archived`); 0 trùng identifier; 0 scheme/genre sai; 0 `keywords != tags`; 0 asymmetric broader/narrower; `vault_checker` giữ nguyên 20 findings (không xấu đi). |
 | 2026-12-17 | **Bản 3.4** — bổ sung **66 khái niệm Lớp 1** còn thiếu (54 `growing`, 12 `seed`) theo 9 cụm: CSDL/truy vấn (ACID, Query optimizer, Chỉ mục, Giao dịch phân tán, Mô hình nhất quán, One size fits all, Column store, Stream processing, NoSQL, Lakehouse, Tìm kiếm vector); phân tán & hình thức (Paxos, Raft, Bakery algorithm, Byzantine fault tolerance, Replicated state machine, Fail-stop, Happens-before, Đồng hồ logic, FLP impossibility, Lý thuyết CAP, TLA+, Chứng minh phân cấp); tư duy hệ thống & Lean (Vòng phản hồi, Tồn lượng và dòng, Độ trễ, Archetype hệ thống, Mô thức tư duy, Lãng phí (Muda), Năng lực dây chuyền, OEE); AI (Transformer, Embedding, RAG, AI Hallucination, TBox và ABox, Event Sourcing, Human-in-the-loop, Vòng lặp Perceive–Decide–Act, MCP); SDD (Independent Review, Gate và Approval, Implementation Manifest); triết học/nhận thức (Luân lý học, Tư duy phản biện Paul-Elder, Giới hạn nhận thức, Nhất quán và đầy đủ, Epistemic trust); hình thức (Lý thuyết đồ thị, Lý thuyết dàn (lattice), Phân tích tĩnh (static analysis), Abstract interpretation, Lý thuyết kiểu (type theory)); điều khiển/thiết bị (An toàn máy, SCADA và HMI, OPC UA, Biến tần (VFD), Cảm biến – cơ cấu chấp hành, Dead time, Anti-windup, Bộ điều khiển trạng thái (state-space)); PKM (PKM, Zettelkasten, Bộ não thứ hai); Worldbuilding, Complex Systems. Đổi `CFG (Control Flow Graph)` broader → `Lý thuyết đồ thị`; thêm `skos:narrower` + dòng "Khái niệm hẹp hơn" cho 15 note cha; cập nhật 9 MOC (hasPart, bảng, about, tick toàn bộ gap tương ứng, thêm Worldbuilding vào MOC Nghệ thuật); cập nhật AGENTS §2, §3.1 (cây 128 khái niệm + phân bố lĩnh vực), §3.3, §8.2, §12.2. Kiểm tra: **128 L1, 23 L2, 9 MOC + dashboard; 196 file `.md`; 0 trùng identifier; 0 scheme/genre sai; 0 `keywords != tags`; 0 asymmetric broader/narrower; 0 note mồ côi MOC (trừ Brandon archived); 0 wikilink gãy thực (2 cảnh báo là ví dụ `[[...]]` trong inline code của `Cách ghi chú bằng Obsidian`)**. |
+| 2026-12-18 | **Bản 3.5** — kiến trúc vận hành một nguồn sự thật: thêm `_system/registry/vault.yaml` (18 lĩnh vực + Inbox, lớp, trạng thái, đường dẫn bảo vệ; ID ổn định), `_system/policy/policy.yaml` (actor/role/approval/evidence + luật P-01..P-04), `_system/scripts/vault_ops.py` (`sync`, `check-sync`, `metrics`, `audit`, `gate`, `rename`); `_system/generated/` là output chỉ đọc. AGENTS.md bỏ bảng/cây số liệu viết tay: §2 dùng managed block sinh metrics, §5 sinh bảng lĩnh vực, template `Schema-SKOS-Templater.md` sinh khối schemes, `schemes.yaml` sinh lại từ registry. Viết sâu **39 note** (1.200–2.100 từ/note, đủ bố cục Định nghĩa → Ẩn dụ → Tầng trừu tượng → Ví dụ → So sánh → Ứng dụng → Sai lầm thường gặp): 9 note Toán học/CS nền (Logic toán học, Hệ tiên đề hình thức, Hệ thống hình thức, Số học Peano, Nhất quán và đầy đủ, Chứng minh phân cấp, Lý thuyết đồ thị, Lý thuyết dàn, Lý thuyết kiểu) + 12 note hệ phân tán (Paxos, Raft, FLP, CAP, Happens-before, Đồng hồ logic, Bakery, BFT, Replicated state machine, Fail-stop, TLA+, Giao dịch phân tán) + 14 note điều khiển học (Biến đổi Laplace, Hàm truyền, Nyquist, Điều khiển phản hồi, Ziegler–Nichols, Smith predictor, Dead time, Integral windup, Anti-windup, Feed forward, Gain scheduling, Điều khiển tầng, Bộ điều khiển trạng thái, Lý thuyết điều khiển cổ điển) + 4 note CS hình thức (Máy trạng thái hữu hạn, Abstract interpretation, Phân tích tĩnh, Giả định thế giới đóng). Nâng `Chứng minh phân cấp` và `Điều khiển tầng` seed → growing. Chuẩn hóa `GraphRAG Zero` (L2 mới): sửa 19 `[[...]](url)` → `[...](url)`, ảnh `_support/...`, đồng bộ `keywords`/`tags`, thêm `mentions`, `isPartOf`, đưa vào `MOC - AI và Bản thể học`. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; còn 76 cảnh báo Q-01 (khái niệm <450 từ) và 9 P-03 (evergreen thiếu evidence). Quy mô sinh tự động: **200 file `.md`, 164 note root, 128 L1, 24 L2, 9 MOC, 1 dashboard**. |
 
 ---
 

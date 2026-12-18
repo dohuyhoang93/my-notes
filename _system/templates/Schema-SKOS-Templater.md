@@ -13,27 +13,31 @@ const selectedMode = await tp.system.suggester(
 );
 const isConcept = selectedMode && selectedMode.mode === "concept";
 
-// 2. Danh sách 18 lĩnh vực (khớp schemes.yaml và Dashboard §4)
+// 2. Danh sách lĩnh vực — SINH TỰ ĐỘNG từ _system/registry/vault.yaml
+// (đừng sửa tay; chạy: python -X utf8 _system/scripts/vault_ops.py sync)
+// BEGIN GENERATED:schemes
+// Sinh từ _system/registry/vault.yaml — KHÔNG sửa tay; chạy vault_ops.py sync
 const domains = [
   { label: "1. Khoa học máy tính", genre: "Computer Science", docType: "TechArticle", tag: "cs" },
-  { label: "2. Lập trình", genre: "Programming & Software Engineering", docType: "TechArticle", tag: "programming" },
-  { label: "3. AI, Trí tuệ nhân tạo, LLM", genre: "Artificial Intelligence & LLM", docType: "TechArticle", tag: "ai-llm" },
+  { label: "2. Lập trình & Kỹ nghệ phần mềm", genre: "Programming & Software Engineering", docType: "TechArticle", tag: "programming" },
+  { label: "3. Trí tuệ nhân tạo & LLM", genre: "Artificial Intelligence & LLM", docType: "TechArticle", tag: "ai-llm" },
   { label: "4. Phân tích dữ liệu & Công cụ tư duy", genre: "Data Analytics & Thinking Tools", docType: "HowTo", tag: "data-tools" },
-  { label: "5. Sản xuất công nghiệp & Tự động hóa", genre: "Industrial Automation & Lean", docType: "HowTo", tag: "automation" },
+  { label: "5. Tự động hóa công nghiệp & Lean", genre: "Industrial Automation & Lean", docType: "HowTo", tag: "automation" },
   { label: "6. Triết học", genre: "Philosophy", docType: "ScholarlyArticle", tag: "philosophy" },
   { label: "7. Ontology (tin học)", genre: "Ontology", docType: "ScholarlyArticle", tag: "ontology" },
   { label: "8. Toán học", genre: "Mathematics", docType: "ScholarlyArticle", tag: "math" },
   { label: "9. Ngôn ngữ học", genre: "Linguistics", docType: "ScholarlyArticle", tag: "linguistics" },
-  { label: "10. Tư duy & Nhận thức", genre: "Cognitive Science & Thinking", docType: "ScholarlyArticle", tag: "thinking" },
+  { label: "10. Khoa học nhận thức & Tư duy", genre: "Cognitive Science & Thinking", docType: "ScholarlyArticle", tag: "thinking" },
   { label: "11. Sinh học thần kinh", genre: "Neurobiology", docType: "ScholarlyArticle", tag: "neurobiology" },
-  { label: "12. Điều phối, Quản lý, Tổ chức", genre: "Operations & Organization", docType: "HowTo", tag: "operations" },
-  { label: "13. Quản trị (Governance)", genre: "Corporate Governance", docType: "Report", tag: "governance" },
-  { label: "14. Quản trị Rủi ro", genre: "Risk Management", docType: "AnalysisNewsArticle", tag: "risk" },
+  { label: "12. Vận hành & Tổ chức", genre: "Operations & Organization", docType: "HowTo", tag: "operations" },
+  { label: "13. Quản trị doanh nghiệp", genre: "Corporate Governance", docType: "Report", tag: "governance" },
+  { label: "14. Quản lý rủi ro", genre: "Risk Management", docType: "AnalysisNewsArticle", tag: "risk" },
   { label: "15. Kinh tế học", genre: "Economics", docType: "AnalysisNewsArticle", tag: "economics" },
   { label: "16. Marketing", genre: "Marketing", docType: "Article", tag: "marketing" },
-  { label: "17. Cổ phiếu, Chứng khoán, Đầu tư", genre: "Finance & Investing", docType: "AnalysisNewsArticle", tag: "investing" },
-  { label: "18. Nghệ thuật & Thẩm mỹ", genre: "Art & Aesthetics", docType: "ScholarlyArticle", tag: "arts" }
+  { label: "17. Tài chính & Đầu tư", genre: "Finance & Investing", docType: "AnalysisNewsArticle", tag: "investing" },
+  { label: "18. Nghệ thuật & Thẩm mỹ", genre: "Art & Aesthetics", docType: "ScholarlyArticle", tag: "arts" },
 ];
+// END GENERATED:schemes
 
 const selectedDomain = await tp.system.suggester(
   (item) => item.label,

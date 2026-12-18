@@ -1,0 +1,69 @@
+version: 1
+updated: "2026-12-18"
+canonical: true
+purpose: >-
+  Nguồn sự thật duy nhất (single source of truth) cho danh mục 18 lĩnh vực,
+  ánh xạ genre/skos:inScheme, tag, docType và các đường dẫn bảo vệ của vault.
+  Mọi bản sao khác (template Templater, AGENTS.md, skos-pipeline/schemes.yaml)
+  đều được script _system/scripts/vault_ops.py kiểm tra đồng bộ hoặc sinh lại.
+
+layers:
+  concept:
+    types: ["schema:DefinedTerm", "skos:Concept"]
+    dir: "."
+    required_fields:
+      - identifier
+      - name
+      - skos:prefLabel
+      - skos:definition
+      - skos:inScheme
+      - skos:broader
+      - skos:narrower
+      - skos:related
+      - dateCreated
+      - dateModified
+      - inLanguage
+      - keywords
+      - tags
+      - creativeWorkStatus
+    optional_fields: [source]
+  document:
+    types: ["schema:TechArticle", "schema:ScholarlyArticle", "schema:HowTo", "schema:AnalysisNewsArticle", "schema:Report", "schema:Article"]
+    dir: "."
+    required_fields: [identifier, name, genre, about, dateCreated, dateModified, inLanguage, keywords, tags, creativeWorkStatus]
+  moc:
+    types: ["schema:CollectionPage"]
+    dir: "."
+    required_fields: [identifier, name, description, about, hasPart, dateCreated, dateModified, inLanguage, keywords, tags, creativeWorkStatus]
+  dashboard:
+    types: ["schema:CollectionPage"]
+    match: "^00 - Knowledge Dashboard\\.md$"
+
+statuses: [seed, growing, evergreen, archived]
+default_status: seed
+
+protected_paths:
+  read_only: ["_source", "_support", "Clippings"]
+  system: ["_system"]
+  app_config: [".obsidian"]
+
+schemes:
+  - {index: 1, id: computer-science, label: "Computer Science", vi: "Khoa học máy tính", tag: "cs", docType: "TechArticle"}
+  - {index: 2, id: programming, label: "Programming & Software Engineering", vi: "Lập trình & Kỹ nghệ phần mềm", tag: "programming", docType: "TechArticle"}
+  - {index: 3, id: ai-llm, label: "Artificial Intelligence & LLM", vi: "Trí tuệ nhân tạo & LLM", tag: "ai-llm", docType: "TechArticle"}
+  - {index: 4, id: data-tools, label: "Data Analytics & Thinking Tools", vi: "Phân tích dữ liệu & Công cụ tư duy", tag: "data-tools", docType: "HowTo"}
+  - {index: 5, id: automation, label: "Industrial Automation & Lean", vi: "Tự động hóa công nghiệp & Lean", tag: "automation", docType: "HowTo"}
+  - {index: 6, id: philosophy, label: "Philosophy", vi: "Triết học", tag: "philosophy", docType: "ScholarlyArticle"}
+  - {index: 7, id: ontology, label: "Ontology", vi: "Ontology (tin học)", tag: "ontology", docType: "ScholarlyArticle"}
+  - {index: 8, id: mathematics, label: "Mathematics", vi: "Toán học", tag: "math", docType: "ScholarlyArticle"}
+  - {index: 9, id: linguistics, label: "Linguistics", vi: "Ngôn ngữ học", tag: "linguistics", docType: "ScholarlyArticle"}
+  - {index: 10, id: thinking, label: "Cognitive Science & Thinking", vi: "Khoa học nhận thức & Tư duy", tag: "thinking", docType: "ScholarlyArticle"}
+  - {index: 11, id: neurobiology, label: "Neurobiology", vi: "Sinh học thần kinh", tag: "neurobiology", docType: "ScholarlyArticle"}
+  - {index: 12, id: operations, label: "Operations & Organization", vi: "Vận hành & Tổ chức", tag: "operations", docType: "HowTo"}
+  - {index: 13, id: governance, label: "Corporate Governance", vi: "Quản trị doanh nghiệp", tag: "governance", docType: "Report"}
+  - {index: 14, id: risk, label: "Risk Management", vi: "Quản lý rủi ro", tag: "risk", docType: "AnalysisNewsArticle"}
+  - {index: 15, id: economics, label: "Economics", vi: "Kinh tế học", tag: "economics", docType: "AnalysisNewsArticle"}
+  - {index: 16, id: marketing, label: "Marketing", vi: "Marketing", tag: "marketing", docType: "Article"}
+  - {index: 17, id: investing, label: "Finance & Investing", vi: "Tài chính & Đầu tư", tag: "investing", docType: "AnalysisNewsArticle"}
+  - {index: 18, id: arts, label: "Art & Aesthetics", vi: "Nghệ thuật & Thẩm mỹ", tag: "arts", docType: "ScholarlyArticle"}
+  - {index: 0, id: inbox, label: "Inbox", vi: "Chưa phân loại", tag: "unclassified", docType: "DigitalDocument", exception: true}

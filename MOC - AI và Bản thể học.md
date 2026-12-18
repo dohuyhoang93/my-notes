@@ -67,8 +67,9 @@ hasPart:
   - "[[Human-in-the-loop]]"
   - "[[Vòng lặp Perceive–Decide–Act]]"
   - "[[MCP (Model Context Protocol)]]"
+  - "[[GraphRAG Zero]]"
 dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
+dateModified: "2026-12-18T12:05:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -138,6 +139,7 @@ creativeWorkStatus: "evergreen"
 | [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] | Quy trình chọn `@type`/`properties`, nạp JSON-LD vào ngữ cảnh LLM | seed |
 | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] | Điểm nghẽn và sai số khi đưa LLM vào dây chuyền quyết định | seed |
 | [[spec_skos_schema_pipeline]] | Đặc tả pipeline SKOS–Schema.org: Wikidata → frontmatter → JSON-LD → kiểm tra | growing |
+| [[GraphRAG Zero]] | Phân tích bài Microsoft Research về GraphRAG Zero, BenchmarkQED và vòng lặp cải tiến đánh giá | seed |
 
 ## 3. Nguồn gốc (không sửa, chỉ trích dẫn)
 * [[Clippings/Why Agentic Systems Need Ontologies]] — clipping song ngữ có block-ID (`^blk-...`) để trích dẫn chính xác.

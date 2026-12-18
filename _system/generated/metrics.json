@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-12-18T20:47:20+07:00",
+  "root_notes": 164,
+  "layers": {
+    "concept": 128,
+    "document": 24,
+    "moc": 9,
+    "dashboard": 1,
+    "meta": 2,
+    "unclassified": 0
+  },
+  "all_md": 200,
+  "dirs": {
+    "_source": {
+      "md": 12,
+      "all": 14
+    },
+    "_support": {
+      "md": 1,
+      "all": 11
+    },
+    "Clippings": {
+      "md": 4,
+      "all": 4
+    },
+    "_system": {
+      "md": 18,
+      "all": 1580
+    }
+  },
+  "statuses": {
+    "growing": 109,
+    "seed": 38,
+    "archived": 4,
+    "evergreen": 10
+  },
+  "schemes": [
+    {
+      "label": "Computer Science",
+      "tag": "cs",
+      "count": 37,
+      "avg_words": 978,
+      "min_words": 144,
+      "max_words": 2096
+    },
+    {
+      "label": "Programming & Software Engineering",
+      "tag": "programming",
+      "count": 4,
+      "avg_words": 206,
+      "min_words": 147,
+      "max_words": 230
+    },
+    {
+      "label": "Artificial Intelligence & LLM",
+      "tag": "ai-llm",
+      "count": 14,
+      "avg_words": 194,
+      "min_words": 104,
+      "max_words": 269
+    },
+    {
+      "label": "Data Analytics & Thinking Tools",
+      "tag": "data-tools",
+      "count": 12,
+      "avg_words": 269,
+      "min_words": 206,
+      "max_words": 590
+    },
+    {
+      "label": "Industrial Automation & Lean",
+      "tag": "automation",
+      "count": 26,
+      "avg_words": 948,
+      "min_words": 160,
+      "max_words": 1916
+    },
+    {
+      "label": "Philosophy",
+      "tag": "philosophy",
+      "count": 5,
+      "avg_words": 223,
+      "min_words": 177,
+      "max_words": 303
+    },
+    {
+      "label": "Ontology",
+      "tag": "ontology",
+      "count": 2,
+      "avg_words": 576,
+      "min_words": 229,
+      "max_words": 922
+    },
+    {
+      "label": "Mathematics",
+      "tag": "math",
+      "count": 11,
+      "avg_words": 1713,
+      "min_words": 887,
+      "max_words": 5262
+    },
+    {
+      "label": "Linguistics",
+      "tag": "linguistics",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Cognitive Science & Thinking",
+      "tag": "thinking",
+      "count": 2,
+      "avg_words": 265,
+      "min_words": 250,
+      "max_words": 280
+    },
+    {
+      "label": "Neurobiology",
+      "tag": "neurobiology",
+      "count": 1,
+      "avg_words": 185,
+      "min_words": 185,
+      "max_words": 185
+    },
+    {
+      "label": "Operations & Organization",
+      "tag": "operations",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Corporate Governance",
+      "tag": "governance",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Risk Management",
+      "tag": "risk",
+      "count": 2,
+      "avg_words": 143,
+      "min_words": 97,
+      "max_words": 189
+    },
+    {
+      "label": "Economics",
+      "tag": "economics",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Marketing",
+      "tag": "marketing",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Finance & Investing",
+      "tag": "investing",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Art & Aesthetics",
+      "tag": "arts",
+      "count": 12,
+      "avg_words": 709,
+      "min_words": 278,
+      "max_words": 5117
+    },
+    {
+      "label": "Inbox",
+      "tag": "unclassified",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    }
+  ],
+  "shortest": [
+    {
+      "name": "Rủi ro ảo giác AI",
+      "words": 97,
+      "scheme": "Risk Management",
+      "status": "seed"
+    },
+    {
+      "name": "Trí tuệ nhân tạo",
+      "words": 104,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "evergreen"
+    },
+    {
+      "name": "Mô hình ngôn ngữ lớn",
+      "words": 105,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "evergreen"
+    },
+    {
+      "name": "Neurosymbolic-AI",
+      "words": 115,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "growing"
+    },
+    {
+      "name": "Prompt-Engineering",
+      "words": 127,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "growing"
+    },
+    {
+      "name": "Đồ thị tri thức",
+      "words": 144,
+      "scheme": "Computer Science",
+      "status": "evergreen"
+    },
+    {
+      "name": "Spec-Driven-Development",
+      "words": 147,
+      "scheme": "Programming & Software Engineering",
+      "status": "evergreen"
+    },
+    {
+      "name": "DCS",
+      "words": 160,
+      "scheme": "Industrial Automation & Lean",
+      "status": "seed"
+    },
+    {
+      "name": "AI-Agent",
+      "words": 167,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "growing"
+    },
+    {
+      "name": "PLC",
+      "words": 167,
+      "scheme": "Industrial Automation & Lean",
+      "status": "seed"
+    },
+    {
+      "name": "Nhận thức luận",
+      "words": 177,
+      "scheme": "Philosophy",
+      "status": "growing"
+    },
+    {
+      "name": "GraphRAG",
+      "words": 179,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "growing"
+    },
+    {
+      "name": "Triết học",
+      "words": 181,
+      "scheme": "Philosophy",
+      "status": "growing"
+    },
+    {
+      "name": "Sinh học thần kinh",
+      "words": 185,
+      "scheme": "Neurobiology",
+      "status": "growing"
+    },
+    {
+      "name": "RPN-AP",
+      "words": 189,
+      "scheme": "Risk Management",
+      "status": "growing"
+    },
+    {
+      "name": "Lean",
+      "words": 191,
+      "scheme": "Industrial Automation & Lean",
+      "status": "growing"
+    },
+    {
+      "name": "PFMECA",
+      "words": 198,
+      "scheme": "Industrial Automation & Lean",
+      "status": "growing"
+    },
+    {
+      "name": "Bộ não thứ hai",
+      "words": 206,
+      "scheme": "Data Analytics & Thinking Tools",
+      "status": "growing"
+    },
+    {
+      "name": "Lakehouse",
+      "words": 206,
+      "scheme": "Computer Science",
+      "status": "seed"
+    },
+    {
+      "name": "Embedding",
+      "words": 212,
+      "scheme": "Artificial Intelligence & LLM",
+      "status": "growing"
+    }
+  ],
+  "mocs": [
+    {
+      "name": "MOC - AI và Bản thể học",
+      "hasPart": 36
+    },
+    {
+      "name": "MOC - Cơ sở dữ liệu và Hệ phân tán",
+      "hasPart": 29
+    },
+    {
+      "name": "MOC - Nghệ thuật và Văn hóa",
+      "hasPart": 12
+    },
+    {
+      "name": "MOC - Nền tảng hình thức và Phân tích chương trình",
+      "hasPart": 20
+    },
+    {
+      "name": "MOC - SDD và Điều phối tác nhân",
+      "hasPart": 11
+    },
+    {
+      "name": "MOC - Triết học và Nhận thức luận",
+      "hasPart": 9
+    },
+    {
+      "name": "MOC - Tư duy hệ thống và Công cụ tư duy",
+      "hasPart": 16
+    },
+    {
+      "name": "MOC - Tự động hóa và Lean",
+      "hasPart": 11
+    },
+    {
+      "name": "MOC - Điều khiển học và Tự động hoá",
+      "hasPart": 22
+    }
+  ],
+  "broken_links": [],
+  "not_in_moc": []
+}

@@ -9,7 +9,7 @@ cssclasses:
 creativeWorkStatus: "growing"
 keywords: []
 inLanguage: "vi"
-dateModified: "2026-12-17T17:37:00+07:00"
+dateModified: "2026-12-18T12:05:00+07:00"
 dateCreated: "2026-12-12T00:00:00+07:00"
 identifier: "20261217173700"
 ---
@@ -238,7 +238,7 @@ SORT file.frontmatter["skos:inScheme"] ASC, file.name ASC
 
 ---
 
-## 📚 4. Thống kê Tài liệu theo 18 Lĩnh vực (`schema:genre`)
+## 📚 4. Thống kê Tài liệu theo lĩnh vực (`schema:genre`)
 *Gom nhóm toàn bộ bài viết kỹ thuật, nghiên cứu, phân tích và quy trình theo từng chuyên ngành.*
 
 ```dataview

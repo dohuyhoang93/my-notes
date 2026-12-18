@@ -1,0 +1,447 @@
+{
+  "generated_at": "2026-12-18T20:49:29+07:00",
+  "vault": "D:\\Vault\\hoang's vault",
+  "counts": {
+    "root_md": 164,
+    "concepts": 128,
+    "documents": 24,
+    "mocs": 9,
+    "dashboard": 1,
+    "meta": 2,
+    "unclassified": 0
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "rule": "P-03",
+      "file": "Bản thể học.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "MOC - AI và Bản thể học.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "MOC - SDD và Điều phối tác nhân.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "MOC - Tự động hóa và Lean.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "Mô hình ngôn ngữ lớn.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "Spec-Driven Development Guide v3.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "Trí tuệ nhân tạo.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "P-03",
+      "file": "Đồ thị tri thức.md",
+      "message": "evergreen nhưng thiếu source/evidence/reviewedBy"
+    },
+    {
+      "rule": "Q-01",
+      "file": "ACID.md",
+      "message": "Thân bài ngắn (279 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "AI Hallucination.md",
+      "message": "Thân bài ngắn (245 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "AI-Agent.md",
+      "message": "Thân bài ngắn (167 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "An toàn máy (interlock, emergency stop).md",
+      "message": "Thân bài ngắn (264 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Archetype hệ thống.md",
+      "message": "Thân bài ngắn (251 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Baroque.md",
+      "message": "Thân bài ngắn (294 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Biến tần (VFD).md",
+      "message": "Thân bài ngắn (236 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Bản thể học.md",
+      "message": "Thân bài ngắn (303 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Bộ não thứ hai.md",
+      "message": "Thân bài ngắn (206 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Chỉ mục (index, B-tree).md",
+      "message": "Thân bài ngắn (268 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Column store.md",
+      "message": "Thân bài ngắn (263 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Complex Systems.md",
+      "message": "Thân bài ngắn (255 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Cảm biến – cơ cấu chấp hành.md",
+      "message": "Thân bài ngắn (237 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "DCS.md",
+      "message": "Thân bài ngắn (160 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Embedding.md",
+      "message": "Thân bài ngắn (212 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Epistemic trust.md",
+      "message": "Thân bài ngắn (229 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Event Sourcing.md",
+      "message": "Thân bài ngắn (248 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Gate và Approval.md",
+      "message": "Thân bài ngắn (230 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Giới hạn nhận thức.md",
+      "message": "Thân bài ngắn (280 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "GraphRAG.md",
+      "message": "Thân bài ngắn (179 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Hiện đại.md",
+      "message": "Thân bài ngắn (307 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Human-in-the-loop.md",
+      "message": "Thân bài ngắn (269 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Implementation Manifest.md",
+      "message": "Thân bài ngắn (222 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Independent Review.md",
+      "message": "Thân bài ngắn (227 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Lakehouse.md",
+      "message": "Thân bài ngắn (206 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Lean.md",
+      "message": "Thân bài ngắn (191 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Luân lý học.md",
+      "message": "Thân bài ngắn (223 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Lãng mạn và Hiện thực.md",
+      "message": "Thân bài ngắn (309 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Lãng phí (Muda).md",
+      "message": "Thân bài ngắn (245 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "MCP (Model Context Protocol).md",
+      "message": "Thân bài ngắn (212 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Mô hình ngôn ngữ lớn.md",
+      "message": "Thân bài ngắn (105 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Mô hình nhất quán.md",
+      "message": "Thân bài ngắn (277 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Mô thức tư duy.md",
+      "message": "Thân bài ngắn (271 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Neurosymbolic-AI.md",
+      "message": "Thân bài ngắn (115 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Nghệ thuật tiền sử và Cổ đại.md",
+      "message": "Thân bài ngắn (392 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Nghệ thuật Trung đại.md",
+      "message": "Thân bài ngắn (304 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Nhận thức luận.md",
+      "message": "Thân bài ngắn (177 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "NoSQL.md",
+      "message": "Thân bài ngắn (253 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Năng lực dây chuyền.md",
+      "message": "Thân bài ngắn (243 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "OEE.md",
+      "message": "Thân bài ngắn (246 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "One size fits all.md",
+      "message": "Thân bài ngắn (257 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "OPC UA.md",
+      "message": "Thân bài ngắn (240 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "PFMECA.md",
+      "message": "Thân bài ngắn (198 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Phục hưng.md",
+      "message": "Thân bài ngắn (334 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "PKM.md",
+      "message": "Thân bài ngắn (232 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "PLC.md",
+      "message": "Thân bài ngắn (167 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Prompt-Engineering.md",
+      "message": "Thân bài ngắn (127 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Query optimizer.md",
+      "message": "Thân bài ngắn (282 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "RAG.md",
+      "message": "Thân bài ngắn (238 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "RDF.md",
+      "message": "Thân bài ngắn (386 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "RDFS.md",
+      "message": "Thân bài ngắn (414 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Rococo và Tân cổ điển.md",
+      "message": "Thân bài ngắn (281 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "RPN-AP.md",
+      "message": "Thân bài ngắn (189 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Rủi ro ảo giác AI.md",
+      "message": "Thân bài ngắn (97 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "SCADA và HMI.md",
+      "message": "Thân bài ngắn (247 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Sinh học thần kinh.md",
+      "message": "Thân bài ngắn (185 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Spec-Driven-Development.md",
+      "message": "Thân bài ngắn (147 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Stream processing.md",
+      "message": "Thân bài ngắn (252 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "TBox và ABox.md",
+      "message": "Thân bài ngắn (229 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Thiết kế công nghiệp.md",
+      "message": "Thân bài ngắn (278 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Transformer.md",
+      "message": "Thân bài ngắn (248 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Triết học.md",
+      "message": "Thân bài ngắn (181 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Trí tuệ nhân tạo.md",
+      "message": "Thân bài ngắn (104 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Tìm kiếm vector.md",
+      "message": "Thân bài ngắn (264 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Tư duy hệ thống.md",
+      "message": "Thân bài ngắn (214 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Tư duy phản biện Paul-Elder.md",
+      "message": "Thân bài ngắn (250 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Tồn lượng và dòng.md",
+      "message": "Thân bài ngắn (243 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Vòng lặp Perceive–Decide–Act.md",
+      "message": "Thân bài ngắn (236 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Vòng phản hồi.md",
+      "message": "Thân bài ngắn (261 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Worldbuilding.md",
+      "message": "Thân bài ngắn (281 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Zettelkasten.md",
+      "message": "Thân bài ngắn (215 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Đương đại.md",
+      "message": "Thân bài ngắn (290 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Đồ thị tri thức.md",
+      "message": "Thân bài ngắn (144 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Độ trễ.md",
+      "message": "Thân bài ngắn (259 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Động lực học hệ thống.md",
+      "message": "Thân bài ngắn (230 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    },
+    {
+      "rule": "Q-01",
+      "file": "Ấn tượng và Hậu ấn tượng.md",
+      "message": "Thân bài ngắn (320 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 85,
+    "broken_links": 0,
+    "shallow_concepts": 76
+  }
+}
