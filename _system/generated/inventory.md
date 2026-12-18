@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T01:42:05+07:00`
+- Sinh lúc: `2026-12-19T03:07:55+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -156,7 +156,7 @@
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |
-| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 2168 |
+| Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 4172 |
 | Triết học | Philosophy | — | growing | 181 |
 | Trí tuệ nhân tạo | Artificial Intelligence & LLM | — | evergreen | 1631 |
 | Tìm kiếm vector | Artificial Intelligence & LLM | — | growing | 1469 |
