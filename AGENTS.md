@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-19 (bản 3.11 — nâng chuẩn §3.5: mỗi tầng trừu tượng là tiểu mục riêng + bóc tách 8 thành tố Paul–Elder; viết lại mẫu `Transformer`)
+> **Cập nhật lần cuối:** 2026-12-20 (bản 3.12 — viết sâu theo chuẩn Paul–Elder: `PLC`, `DCS`; còn 41 khái niệm dưới 450 từ)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-19T03:07:55+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-20T00:46:00+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
 - File `.md` toàn vault: **200**; note ở root: **164**
 - Khái niệm Lớp 1: **128** · Tài liệu Lớp 2: **24** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=113, `seed`=34
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=115, `seed`=32
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 
@@ -397,7 +397,7 @@ Còn lại **không phải link gãy** nhưng cần biết:
 - 8 bài HackerNoon/AWS trong `_source/` chưa chưng cất; `_support/Machine learning QA.txt` (UTF-16LE) chưa chưng cất.
 - Chưa có note Lớp 2 thực hành cho SDD (incident/bài học) và điều khiển (một vòng chỉnh định thật); chưa có benchmark OWL reasoner vs SHACL validator.
 
-**Nợ chất lượng còn lại (audit 2026-12-19):** còn **43 khái niệm dưới 450 từ** (cảnh báo `Q-01`), chủ yếu ở các cụm thiết bị/Lean, nghệ thuật và PKM. Đợt 2026-12-18 đã viết sâu **39 + 22 = 61 note**: 39 note Toán học nền/hệ phân tán/điều khiển học/CS hình thức và 22 note AI–LLM/SDD/tư duy hệ thống, đều theo chuẩn 1.200–2.100 từ với đầy đủ ẩn dụ, ví dụ, so sánh, tầng trừu tượng. Các note còn lại ưu tiên theo thứ tự độ ngắn trong `_system/generated/metrics.md` (mục "20 khái niệm ngắn nhất").
+**Nợ chất lượng còn lại (audit 2026-12-20):** còn **41 khái niệm dưới 450 từ** (cảnh báo `Q-01`), chủ yếu ở các cụm thiết bị/Lean, nghệ thuật và PKM. Đợt 2026-12-18 đã viết sâu **39 + 22 = 61 note**: 39 note Toán học nền/hệ phân tán/điều khiển học/CS hình thức và 22 note AI–LLM/SDD/tư duy hệ thống, đều theo chuẩn 1.200–2.100 từ với đầy đủ ẩn dụ, ví dụ, so sánh, tầng trừu tượng. Các note còn lại ưu tiên theo thứ tự độ ngắn trong `_system/generated/metrics.md` (mục "20 khái niệm ngắn nhất").
 
 ### 12.3. Việc chuyển đổi còn treo
 - 11 note legacy đã chuyển frontmatter Schema.org/SKOS. Nợ còn lại là **chuẩn hóa trọn vẹn**: thay `status` bằng `creativeWorkStatus`, bỏ `tags`/`aliases` legacy, thêm `about`/`mentions` cho các note Lớp 2 còn thiếu.
@@ -475,6 +475,7 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-19 | **Bản 3.9** — viết sâu 3 khái niệm dữ liệu theo chuẩn giải trừu tượng: `Column store` (layout cột, công thức I/O `N·S` vs `N·s_k` → 1 TB vs 48 GB cho 10⁹ hàng, dictionary/RLE/delta, zone map min/max, vectorised execution trên cache line/SIMD, delta store cho ghi); `Stream processing` (`S_{t+1}=δ(S_t,e_t)` theo khoá, gán cửa sổ tumbling/sliding/session, watermark `W = max_ts − Δ`, tổng hợp dần `(sum,count)` thay vì giữ avg, exactly-once = checkpoint + sink idempotent/2PC, ví dụ cảm biến có late event); `NoSQL` (bốn họ dưới dạng cấu trúc: hash map bền, cây JSON, sparse row + LSM-tree với WAL/memtable/SSTable/bloom filter/compaction, danh sách kề index-free adjacency; ví dụ 10 triệu đơn hàng và duyệt 3 bước). Nâng `Column store`, `Stream processing` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **49 → 46**; `P-03` giữ 9. |
 | 2026-12-19 | **Bản 3.10** — viết sâu 3 khái niệm theo chuẩn giải trừu tượng: `Lakehouse` (bảng = tập file Parquet + transaction log, snapshot là fold của log giống Event Sourcing, optimistic concurrency, file/block pruning bằng min-max, chi phí file nhỏ `bytes + c·số file`, time travel vs xoá vật lý); `One size fits all` (hàm chi phí `Cost_A(W) = Σ f_i·c_A(op_i)`, ví dụ số hai chiều tải đảo kết luận row/column, chi phí tách hệ = đồng bộ + vận hành, chuyên biệt thắng nhờ chênh bậc phép toán); `TBox và ABox` (interpretation `I = (Δ^I, ·^I)`, `C^I ⊆ Δ`, `r^I ⊆ Δ×Δ`, constructor `⊓/⊔/¬/∃/∀` theo tập hợp, tableau mở rộng, OWA vs CWA, ví dụ suy ra GrandParent và inconsistent). Nâng `Lakehouse`, `One size fits all` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **46 → 43**; `P-03` giữ 9. |
 | 2026-12-19 | **Bản 3.11** — sau phản hồi của owner rằng phần deep dive còn sơ sài/bảng từ khoá: nâng chuẩn §3.5. (1) Mục `Các tầng trừu tượng` không được chỉ là bảng; mỗi tầng là tiểu mục `### Tầng k — ...` và phải trả lời: giải quyết vấn đề gì ở tầng trên, cơ chế/công thức, đổi được gì–trả giá gì, ví dụ/phép tính nhỏ; không dùng thuật ngữ chưa định nghĩa. (2) Với khái niệm phức tạp thêm `## Bóc tách theo 8 thành tố Paul–Elder` (Purpose, Question, Information, Concepts, Assumptions, Inferences, Point of view, Implications). Áp dụng ngay cho `Transformer`: viết lại 5 tầng thành 5 tiểu mục giải thích (nén ngữ cảnh vs RNN, Q/K/V như tra cứu mềm, 3 tính chất đại số của attention, chi phí từ hình dạng ma trận/prefill–decode, từ kiến trúc tới hệ thống tri thức) + mục 8 thành tố Paul–Elder. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giữ 43; `P-03` giữ 9. |
+| 2026-12-20 | **Bản 3.12** — viết sâu 2 khái niệm điều khiển công nghiệp theo chuẩn Paul–Elder: `PLC` (vòng quét scan cycle: đọc đầu vào → thực thi chương trình → ghi đầu ra → housekeeping; IEC 61131-5 ngôn ngữ LD/ST/FBD/SFC/IL; cách ly quang, watchdog, scan time và chi phí từ hình dạng ma trận; ví dụ dây chuyền lắp ráp và so sánh PLC vs PC vs DCS) và `DCS` (kiến trúc 4 tầng: trường/điều khiển/điều phối/thông tin; tag database duy nhất; dự phòng nhiều cấp; sựu đồ nhiệt độ thùng đậu; so sánh DCS vs PLC vs SCADA). Nâng `PLC`, `DCS` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **43 → 41**; `P-03` giữ 9. |
 
 ---
 

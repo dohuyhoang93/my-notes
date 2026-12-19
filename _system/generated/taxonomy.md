@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T03:07:55+07:00`
+- Sinh lúc: `2026-12-20T00:46:00+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -75,7 +75,7 @@
 - An toàn máy (interlock, emergency stop) `[growing]`
 - Cảm biến – cơ cấu chấp hành `[seed]`
   - Biến tần (VFD) `[seed]`
-- DCS `[seed]`
+- DCS `[growing]`
 - Lý thuyết điều khiển cổ điển `[seed]`
   - Biến đổi Laplace `[seed]`
   - Bộ điều khiển trạng thái (state-space) `[growing]`
@@ -90,7 +90,7 @@
     - Integral windup `[seed]`
     - Phương pháp Ziegler–Nichols `[seed]`
     - Điều khiển tầng (cascade control) `[growing]`
-- PLC `[seed]`
+- PLC `[growing]`
 - SCADA và HMI `[growing]`
   - OPC UA `[growing]`
 

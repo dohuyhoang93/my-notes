@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-19T03:07:55+07:00`
+- Sinh lúc: `2026-12-20T00:46:00+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -71,7 +71,7 @@
 | Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 255 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
-| DCS | Industrial Automation & Lean | — | seed | 160 |
+| DCS | Industrial Automation & Lean | — | growing | 2082 |
 | Datalog | Computer Science | Hệ thống hình thức | growing | 932 |
 | Dead time | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | growing | 1652 |
 | Dòng chảy lịch sử nghệ thuật thế giới | Art & Aesthetics | Triết học | growing | 5117 |
@@ -129,7 +129,7 @@
 | Ontology (tin học) | Ontology | — | growing | 922 |
 | PFMECA | Industrial Automation & Lean | Lean | growing | 198 |
 | PKM | Data Analytics & Thinking Tools | — | growing | 232 |
-| PLC | Industrial Automation & Lean | — | seed | 167 |
+| PLC | Industrial Automation & Lean | — | growing | 1995 |
 | Paxos | Computer Science | Đồng thuận phân tán | growing | 1277 |
 | Phân tích tĩnh (static analysis) | Computer Science | — | growing | 1955 |
 | Phương pháp Ziegler–Nichols | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1531 |

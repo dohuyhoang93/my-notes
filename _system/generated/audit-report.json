@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:07:56+07:00",
+  "generated_at": "2026-12-20T00:46:01+07:00",
   "vault": "D:\\Vault\\hoang's vault",
   "counts": {
     "root_md": 164,
@@ -91,11 +91,6 @@
       "rule": "Q-01",
       "file": "Cảm biến – cơ cấu chấp hành.md",
       "message": "Thân bài ngắn (237 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
-      "file": "DCS.md",
-      "message": "Thân bài ngắn (160 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
     {
       "rule": "Q-01",
@@ -199,11 +194,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "PLC.md",
-      "message": "Thân bài ngắn (167 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "RDF.md",
       "message": "Thân bài ngắn (386 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -275,8 +265,8 @@
   ],
   "summary": {
     "errors": 0,
-    "warnings": 52,
+    "warnings": 50,
     "broken_links": 0,
-    "shallow_concepts": 43
+    "shallow_concepts": 41
   }
 }
