@@ -64,8 +64,8 @@ Vì vậy tôi đề xuất thay đổi mô hình SDDv2 hiện tại theo hướ
 10. Process 10: SPEC (nhấn mạnh: bao gồm các tiêu chuẩn cần đạt và cả các điều không được làm.
 11. Process 11: SPEC Review
 12. Process 12: Gate 4 approve
-13. Process 13: Unit & Intergrated Test Design
-14. Process 14: Unit & Intergrated Test Design Review
+13. Process 13: Unit & Integrated Test Design
+14. Process 14: Unit & Integrated Test Design Review
 15. Process 15: Gate 5 approve
 16. Process 16: Task Design
 17. Process 17: Task Design Review

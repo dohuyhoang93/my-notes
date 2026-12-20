@@ -40,7 +40,7 @@ creativeWorkStatus: "growing"
 
 ## Định nghĩa cốt lõi (Definition)
 
-**Đồng hồ logic** là cơ chế gán số (hoặc vector) cho các sự kiện trong hệ phân tán để **tôn trọng quan hệ [[Happens-before]]**: nếu `a → b` thì nhãn của `a` nhỏ hơn nhãn của `b`. Có hai họ hay dùng: **đồng hồ Lamport** (một số nguyên, 1978) — mỗi tiến trình tăng bộ đếm khi có sự kiện, khi nhận thông điệp lấy `max(bộ đếm cục bộ, nhãn thông điệp) + 1`; và **vector clock** (Fidge, Mattern, 1988) — mỗi nút giữ một vector đếm cho tất cả các nút, cho phép **phát hiện cả quan hệ nhân quả lẫn quan hệ đồng thời**. Cả hai **không đo thời gian vật lý**; chúng mã hoá *thông tin nhân quả* để lại trong hệ.
+**Đồng hồ logic** là cơ chế gán số (hoặc vector) cho các sự kiện trong hệ phân tán để **tôn trọng quan hệ [[Happens-before]]**: nếu `a → b` thì nhãn của `a` nhỏ hơn nhãn của `b`. Có hai họ hay dùng: **đồng hồ Lamport** (một số nguyên, 1978) — mỗi tiến trình tăng bộ đếm khi có sự kiện, khi nhận thông điệp lấy `max(bộ đếm cục bộ, nhãn thông điệp) + 1`; và **vector clock** (Fidge, Pattern, 1988) — mỗi nút giữ một vector đếm cho tất cả các nút, cho phép **phát hiện cả quan hệ nhân quả lẫn quan hệ đồng thời**. Cả hai **không đo thời gian vật lý**; chúng mã hoá *thông tin nhân quả* để lại trong hệ.
 
 ## Trực giác & ẩn dụ
 
@@ -136,6 +136,6 @@ WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
 ## Ghi nguồn
 
 - **Nguồn tham khảo:** <https://en.wikipedia.org/wiki/Lamport%27s_distributed_algorithm>
-- **Bài báo gốc:** L. Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System* (CACM 1978); C. Fidge / F. Mattern, *Vector clocks* (1988); S. Kulkarni et al., *Hybrid Logical Clocks* (2014).
+- **Bài báo gốc:** L. Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System* (CACM 1978); C. Fidge / F. Pattern, *Vector clocks* (1988); S. Kulkarni et al., *Hybrid Logical Clocks* (2014).
 - **Liên kết trong vault:** [[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]
 - **Liên kết trong vault:** [[Happens-before]]

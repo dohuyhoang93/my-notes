@@ -72,7 +72,7 @@ Lãng mạn và Hiện thực (khoảng 1800 – 1870): Lãng mạn đề cao c�
 
 ## Kiến trúc
 
-- **Gothic Revival:** Augustus Pugin, Charles Barry; Nhà Quốc hội Anh.
+- **Gothic Revival:** Augustus Plugin, Charles Barry; Nhà Quốc hội Anh.
 - **Neo-Renaissance và Eclecticism:** Opéra Garnier, Paris.
 - **Kiến trúc sắt kính:** Crystal Palace (Joseph Paxton) cho Triển lãm 1851.
 

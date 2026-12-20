@@ -38,7 +38,7 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-20T12:29:09+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-20T12:58:12+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
 - File `.md` toàn vault: **200**; note ở root: **164**
 - Khái niệm Lớp 1: **128** · Tài liệu Lớp 2: **24** · MOC: **9** · Dashboard: **1**
@@ -479,6 +479,7 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-20 | **Bản 3.13** — viết sâu `SCADA và HMI` theo chuẩn Paul–Elder: kiến trúc 4 tầng (hiện trường/tuyên truyền/trung tâm/giao diện), RTU/PLC, HMI, ưu tiên alarm, bảo mật; ví dụ hệ thống cấp nước thành phố với sự cố van kín; so sánh SCADA vs DCS vs PLC vs HMI. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **41 → 40**; `P-03` giữ 9. |
 | 2026-12-20 | **Bản 3.14** — viết sâu `Biến tần (VFD)` theo chuẩn Paul–Elder: cấu trúc rectifier → DC link → inverter, quan hệ V/f, affinity laws (công suất ∝ lập phương tốc độ), sóng hài/dv/dt và cable shielded, ví dụ bơm 15 kW (1500 → 750 vòng/phút, 15 kW → 1,9 kW), so sánh VFD vs van tiết lưu vs bật/tắt vs soft starter. Nâng `VFD` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **40 → 39**; `P-03` giữ 9. |
 | 2026-12-20 | **Bản 3.15** — viết sâu 3 khái niệm triết học theo chuẩn Paul–Elder: `Nhận thức luận` (ba điều kiện tri thức: niềm tin + chân lý + biệnciam; ba nguồn gốc: kinh nghiệm/lý tính/chứng thực trực tiếp; giới hạn tri thức; ví dụ thuốc giảm 90% triệu chứng; bóc tách 8 thành tố Paul–Elder), `Triết học` (bốn trụ cột: bản thể học, nhận thức luận, logic, luân lý học; phương pháp phân tích khái niệm và thử nghiệm suy nghĩ; vai trò tầng gốc trong vault; ví dụ AI Agent chẩn đoán y tế; bóc tách 8 thành tố Paul–Elder), `Luân lý học` (ba tầng: mô tả/chuẩn tắc/ứng dụng; ba truyền thống: hệ quả luận/nghĩa vụ luận/đức hạnh luận; ứng dụng vào AI Agent và guardrail ontology; ví dụ phân phối nguồn cấp cứu khủng hoảng; bóc tách 8 thành tố Paul–Elder). Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **39 → 36**; `P-03` giữ 9. |
+| 2026-12-20 | **Bản 3.16** — tích hợp kiểm tra chính tả codespell vào quy trình CI/CD: tạo `.codespell_ignore.txt` (danh sách từ tiếng Việt và tên riêng không phải lỗi), thêm lệnh `vault_ops.py spellcheck` và thêm bước `spellcheck` vào `gate`. Sửa 32 lỗi chính tả trong 13 file (Archiv→Archive, Implemetation→Implementation, Intergrated→Integrated, Pugin→Plugin, TRu→True, Whit→With, alle→all, falso→false, artic→arctic, Mattern→Pattern, Pease→Peace, momentos→moments). Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `spellcheck` **OK**; `gate` **PASS**; `Q-01` giữ 36; `P-03` giữ 9. |
 
 ---
 

@@ -69,7 +69,7 @@ Baroque (khoảng 1600 – 1750) tìm kiếm cảm xúc mãnh liệt, tương ph
 ## Kiến trúc
 
 - **Gian Lorenzo Bernini:** colonnade St. Peter's, *Apollo and Daphne*, kiến trúc và điêu khắc giao hòa.
-- **Francesco Borromini:** mặt tiền uốn lượn, hình học phức tạp, San Carlo alle Quattro Fontane.
+- **Francesco Borromini:** mặt tiền uốn lượn, hình học phức tạp, San Carlo all Quattro Fontane.
 - **Versailles:** cung điện và vườn cảnh biểu trưng quyền lực tuyệt đối.
 
 ## Liên kết tham khảo

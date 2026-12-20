@@ -77,10 +77,10 @@ Leslie Lamport — người đoạt Giải Turing nhờ các công trình về h
 ### Bài toán tướng Byzantine (1975–1982)
 
 - Sau bài *Time, Clocks*, Lamport nghĩ tới tình huống **có nút hỏng** — cho phép nút hỏng hành xử **bất kỳ điều gì** (arbitrary failure). Ông tìm ra thuật toán sao chép máy trạng thái dùng **chữ ký số**: nút hỏng không thể giả mạo chữ ký của nút khác.
-- Hoàn cảnh lịch sử: chữ ký số mới manh nha (Diffie–Helman, ~1975). Lamport kể mình đã viết thuật toán chữ ký số đầu tiên trên tờ giấy ăn sau khi nói chuyện với **Whit Diffie**, và biết nó vì tình cờ có Diffie làm bạn.
+- Hoàn cảnh lịch sử: chữ ký số mới manh nha (Diffie–Helman, ~1975). Lamport kể mình đã viết thuật toán chữ ký số đầu tiên trên tờ giấy ăn sau khi nói chuyện với **With Diffie**, và biết nó vì tình cờ có Diffie làm bạn.
 - Tại **SRI International** (lúc ông gia nhập), người ta đang giải cùng bài toán cho hệ thống nhiều máy bay. Họ có cách trừu tượng khác: thay vì thống nhất chuỗi lệnh, thống nhất **từng lệnh một** rồi lặp lại.
 - Kết quả kinh điển:
-  - **Không có chữ ký số:** cần **4 tiến trình** để chịu 1 nút hỏng; tổng quát cần **4n** tiến trình cho n tất cả. Marshall Pease là người tìm ra lời giải cho trường hợp nhiều lỗi — Lamport gọi đó là "thiên tài", và sau này ông tìm ra chứng minh quy nạp giản dị hơn.
+  - **Không có chữ ký số:** cần **4 tiến trình** để chịu 1 nút hỏng; tổng quát cần **4n** tiến trình cho n tất cả. Marshall Peace là người tìm ra lời giải cho trường hợp nhiều lỗi — Lamport gọi đó là "thiên tài", và sau này ông tìm ra chứng minh quy nạp giản dị hơn.
   - **Có chữ ký số:** chỉ cần **3n** tiến trình cho n lỗi.
 - **Chuyện đặt tên:** vấn đề tiền thân là "Chinese generals" của Jim Gray; Lamport ban đầu định gọi "Albanian generals" nhưng sếp góp ý Albanians vẫn tồn tại trên đời; và **Byzantine** thì không còn đế quốc Byzantine nào — "cái tên hoàn hảo". Ông cũng cần một câu chuyện có duyên (ham muốn học từ Dijkstra) để kết quả được chú ý.
 - Một lần ở Boeing có người đọc bài báo và phản ứng: "Ồ, vậy chúng ta cần bốn máy tính". Kết quả này quan trọng cho máy bay — vì khí động học bất ổn cần máy tính điều khiển, và lỗi tùy ý buộc phải có 4 máy chứ không phải 3. Chữ ký số khi đó bị coi là thứ xa xỉ nên nhánh chữ ký bị bỏ qua trong thực tế.
@@ -129,6 +129,6 @@ Leslie Lamport — người đoạt Giải Turing nhờ các công trình về h
 ## Ghi nguồn
 
 - **Transcript gốc:** [[_support/Turing Award Winner_ Thinking Clearly, Paxos vs Raft, Working With Dijkstra _ Leslie Lamport-en.txt]] — phỏng vấn Leslie Lamport, Giải Turing.
-- **Nhân vật:** Leslie Lamport (Berkeley, SRI, DEC, Compaq, Microsoft Research); Dijkstra; Butler Lampson; Whit Diffie.
-- **Công trình nhắc tới:** L. Lamport, *A New Solution of Dijkstra's Concurrent Programming Problem* (1974); *Time, Clocks, and the Ordering of Events in a Distributed System* (1978); Lamport–Shostak–Pease, *The Byzantine Generals Problem* (1982); *The Part-Time Parliament* (1998); LaTeX (1984).
+- **Nhân vật:** Leslie Lamport (Berkeley, SRI, DEC, Compaq, Microsoft Research); Dijkstra; Butler Lampson; With Diffie.
+- **Công trình nhắc tới:** L. Lamport, *A New Solution of Dijkstra's Concurrent Programming Problem* (1974); *Time, Clocks, and the Ordering of Events in a Distributed System* (1978); Lamport–Shostak–Peace, *The Byzantine Generals Problem* (1982); *The Part-Time Parliament* (1998); LaTeX (1984).
 - **Wikipedia:** [Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport), [Lamport's bakery algorithm](https://en.wikipedia.org/wiki/Lamport%27s_bakery_algorithm), [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)), [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm)).

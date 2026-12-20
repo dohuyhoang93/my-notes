@@ -50,14 +50,14 @@ creativeWorkStatus: "growing"
 Hai mô hình hỏng thường được phân biệt:
 
 - **Fail-stop (crash):** nút hỏng thì dừng hẳn. Đây là loại lỗi mà các hệ công nghiệp (Paxos, Raft) thường nhắm tới.
-- **Byzantine (arbitrary):** nút hỏng có thể làm **bất cứ điều gì** — gửi thông điệp sai, giả mạo, im lặng tùy ý. Bài toán Byzantine generals của Lamport, Shostak và Pease đặt nền cho lớp thuật toán chịu lỗi này.
+- **Byzantine (arbitrary):** nút hỏng có thể làm **bất cứ điều gì** — gửi thông điệp sai, giả mạo, im lặng tùy ý. Bài toán Byzantine generals của Lamport, Shostak và Peace đặt nền cho lớp thuật toán chịu lỗi này.
 
 ## Các thuật toán và mốc lịch sử
 
 | Thuật toán / Khái niệm | Vai trò | Ghi chú |
 |---|---|---|
 | **Bakery algorithm** (Lamport, 1974) | Loại trừ tương hỗ (mutual exclusion) cho tiến trình đồng thời | Lấy số thứ tự như quầy deli; không cần giả định ghi/đọc thanh ghi nguyên tử |
-| **Byzantine generals** (Lamport–Shostak–Pease, 1982) | Đồng thuận chịu lỗi tùy ý | Không chữ ký số: cần 4 tiến trình cho 1 lỗi (và 4n cho n lỗi); có chữ ký số: chỉ 3 (và 3n) |
+| **Byzantine generals** (Lamport–Shostak–Peace, 1982) | Đồng thuận chịu lỗi tùy ý | Không chữ ký số: cần 4 tiến trình cho 1 lỗi (và 4n cho n lỗi); có chữ ký số: chỉ 3 (và 3n) |
 | **Paxos** (Lamport, *The Part-Time Parliament*, 1998) | Đồng thuận fail-stop được công nghiệp dùng rộng rãi | Hai pha (bầu leader + nhân bản giá trị); pha đầu có thể làm một lần cho cả nhiệm kỳ leader |
 | **Raft** (2014) | Thuật toán đồng thuận dễ hiểu hơn | Mô tả trực quan quanh leader; có phiên bản từng "dễ hiểu" hơn lại chứa bug phát hiện sau này |
 
@@ -101,5 +101,5 @@ WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
 ## Ghi nguồn
 
 - **Nguồn trong vault:** [[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]; transcript gốc `_support/Turing Award Winner_ Thinking Clearly, Paxos vs Raft, Working With Dijkstra _ Leslie Lamport-en.txt`.
-- **Bài báo nền:** L. Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System* (1978); *The Part-Time Parliament* (1998); Lamport–Shostak–Pease, *The Byzantine Generals Problem* (1982).
+- **Bài báo nền:** L. Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System* (1978); *The Part-Time Parliament* (1998); Lamport–Shostak–Peace, *The Byzantine Generals Problem* (1982).
 - **Wikipedia:** [Consensus (computer science)](https://en.wikipedia.org/wiki/Consensus_(computer_science)), [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)), [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm)).

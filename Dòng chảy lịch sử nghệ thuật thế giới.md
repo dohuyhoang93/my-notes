@@ -271,7 +271,7 @@ Baroque tìm kiếm cảm xúc mãnh liệt, tương phản sáng tối, chuyể
 
 ### Âm nhạc
 
-- Tham khảo: [Baroque music - Britannica](https://www.britannica.com/art/Baroque-music), [Bach - Bach Archiv Leipzig](https://www.bacharchivleipzig.de/).
+- Tham khảo: [Baroque music - Britannica](https://www.britannica.com/art/Baroque-music), [Bach - Bach Archive Leipzig](https://www.bacharchivleipzig.de/).
 
 | Nhạc sĩ / chủ đề | Tác phẩm tiêu biểu & nghe |
 |:---:|---|
@@ -300,14 +300,14 @@ Baroque tìm kiếm cảm xúc mãnh liệt, tương phản sáng tối, chuyể
 ### Kiến trúc
 
 - **Gian Lorenzo Bernini:** colonnade St. Peter's, *Apollo and Daphne*, kiến trúc và điêu khắc giao hòa.
-- **Francesco Borromini:** mặt tiền uốn lượn, hình học phức tạp, San Carlo alle Quattro Fontane.
+- **Francesco Borromini:** mặt tiền uốn lượn, hình học phức tạp, San Carlo all Quattro Fontane.
 - **Versailles:** cung điện và vườn cảnh biểu trưng quyền lực tuyệt đối.
-- Link trực tiếp: [St. Peter's Square - Vatican](https://www.vatican.va/various/basiliche/san_pietro/index_en.htm), [San Carlo alle Quattro Fontane](https://www.borromini.it/), [Versailles](https://en.chateauversailles.fr/).
+- Link trực tiếp: [St. Peter's Square - Vatican](https://www.vatican.va/various/basiliche/san_pietro/index_en.htm), [San Carlo all Quattro Fontane](https://www.borromini.it/), [Versailles](https://en.chateauversailles.fr/).
 
 | Kiến trúc sư | Công trình tiêu biểu |
 |:---:|---|
 | ![Chân dung Gian Lorenzo Bernini](https://commons.wikimedia.org/wiki/Special:FilePath/Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg?width=160)<br>**Gian Lorenzo Bernini** | ![Quảng trường St. Peter](https://commons.wikimedia.org/wiki/Special:FilePath/St_Peter's_Square,_Vatican_City_-_April_2007.jpg?width=800)<br>Quảng trường St. Peter |
-| ![Chân dung Francesco Borromini](https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Borromini.jpg?width=160)<br>**Francesco Borromini** | ![San Carlo alle Quattro Fontane](https://commons.wikimedia.org/wiki/Special:FilePath/San_Carlo_alle_Quattro_Fontane_-_Front.jpg?width=800)<br>San Carlo alle Quattro Fontane |
+| ![Chân dung Francesco Borromini](https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Borromini.jpg?width=160)<br>**Francesco Borromini** | ![San Carlo all Quattro Fontane](https://commons.wikimedia.org/wiki/Special:FilePath/San_Carlo_alle_Quattro_Fontane_-_Front.jpg?width=800)<br>San Carlo all Quattro Fontane |
 
 ## 5. Rococo và Tân cổ điển (khoảng 1700 - 1800)
 
@@ -414,14 +414,14 @@ Lãng mạn đề cao cảm xúc, thiên nhiên, cá nhân và lịch sử dân 
 
 ### Kiến trúc
 
-- **Gothic Revival:** Augustus Pugin, Charles Barry; Nhà Quốc hội Anh.
+- **Gothic Revival:** Augustus Plugin, Charles Barry; Nhà Quốc hội Anh.
 - **Neo-Renaissance và Eclecticism:** Opéra Garnier, Paris.
 - **Kiến trúc sắt kính:** Crystal Palace (Joseph Paxton) cho Triển lãm 1851.
 - Link trực tiếp: [Palace of Westminster - UNESCO](https://whc.unesco.org/en/list/426/), [Opéra Garnier](https://www.operadeparis.fr/en/visit/opera-garnier), [Crystal Palace - V&A](https://www.vam.ac.uk/articles/the-crystal-palace).
 
 | Kiến trúc sư | Công trình tiêu biểu |
 |:---:|---|
-| ![Chân dung Augustus Pugin](https://commons.wikimedia.org/wiki/Special:FilePath/Augustus_Welby_Northmore_Pugin_from_NPG.jpg?width=160)<br>**Augustus Pugin** | ![Gothic Revival](https://commons.wikimedia.org/wiki/Special:FilePath/Scarisbrick_Hall,_April_2015.JPG?width=800)<br>Gothic Revival |
+| ![Chân dung Augustus Plugin](https://commons.wikimedia.org/wiki/Special:FilePath/Augustus_Welby_Northmore_Pugin_from_NPG.jpg?width=160)<br>**Augustus Plugin** | ![Gothic Revival](https://commons.wikimedia.org/wiki/Special:FilePath/Scarisbrick_Hall,_April_2015.JPG?width=800)<br>Gothic Revival |
 | ![Chân dung Charles Barry](https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Charles_Barry_by_John_Prescott_Knight.jpg?width=160)<br>**Charles Barry** | ![Palace of Westminster](https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg?width=800)<br>Palace of Westminster |
 | ![Chân dung Joseph Paxton](https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Paxton_by_Maull_&_Co,_c1860s.jpg?width=160)<br>**Joseph Paxton** | ![Crystal Palace](https://commons.wikimedia.org/wiki/Special:FilePath/Crystal_Palace_General_view_from_Water_Temple.jpg?width=800)<br>Crystal Palace |
 
@@ -459,7 +459,7 @@ Lãng mạn đề cao cảm xúc, thiên nhiên, cá nhân và lịch sử dân 
 - **Paul Cézanne:** *Mont Sainte-Victoire*, hình khối và cấu trúc tiền lập thể.
 - **Georges Seurat:** *A Sunday on La Grande Jatte*, pointillism.
 - **Paul Gauguin:** *Where Do We Come From? What Are We? Where Are We Going?*, màu sắc biểu tượng.
-- Tác phẩm trực tiếp: [Monet - Marmottan](https://www.marmottan.fr/en/collections/impression-sunrise/), [Renoir - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/bal-du-moulin-de-la-galette-7260), [Degas - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/la-classe-de-danse-7100), [Morisot - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/le-berceau-7170), [Van Gogh - MoMA](https://www.moma.org/collection/works/79802), [Cézanne - MoMA](https://www.moma.org/collection/works/78486), [Seurat - Art Institute Chicago](https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884), [Gauguin - MFA Boston](https://www.mfa.org/collections/object/where-do-we-come-from-what-are-we-what-are-we-going-to-33558).
+- Tác phẩm trực tiếp: [Monet - Marmottan](https://www.marmottan.fr/en/collections/impression-sunrise/), [Renoir - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/bal-du-moulin-de-la-galette-7260), [Degas - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/la-classe-de-danse-7100), [Morisot - Musée d'Orsay](https://www.musee-orsay.fr/en/artworks/le-berceau-7170), [Van Gogh - MoMA](https://www.moma.org/collection/works/79802), [Cézanne - MoMA](https://www.moma.org/collection/works/78486), [Seurat - Art Institute Chicago](https://www.arctic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884), [Gauguin - MFA Boston](https://www.mfa.org/collections/object/where-do-we-come-from-what-are-we-what-are-we-going-to-33558).
 
 | Họa sĩ | Tác phẩm tiêu biểu |
 |:---:|---|

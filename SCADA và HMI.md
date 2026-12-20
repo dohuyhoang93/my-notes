@@ -89,13 +89,13 @@ Thiết kế HMI kém là nguyên nhân trực tiếp của nhiều sự cố c�
 
 ### Tầng 4 — SCADA vs DCS vs PLC: ranh giới và vị trí
 
-| Tiêu chí | **SCADA** | **DCS** | **PLC** |
-|---|---|---|---|
-| Phạm vi | Đa trạm, trải rộng địa lý | Một nhà máy, quy trình liên tục lớn | Một dây chuyền / đơn mesin |
+| Tiêu chí        | **SCADA**                                    | **DCS**                                       | **PLC**                              |
+| --------------- | -------------------------------------------- | --------------------------------------------- | ------------------------------------ |
+| Phạm vi         | Đa trạm, trải rộng địa lý                    | Một nhà máy, quy trình liên tục lớn           | Một dây chuyền / đơn mesin           |
 | Đối tượng chính | Giám sát, thu thập dữ liệu, điều khiển từ xa | Điều khiển liên tục, nhiều vòng PID song song | Điều khiển rời rạc, trình tự bật/tắt |
-| Cơ sở dữ liệu | Lịch sử sự kiện, dữ liệu cảm biến | Tag database duy nhất toàn hệ thống | Biến cục bộ trong PLC |
-| Điểm mạnh | Khoảng cách xa, nhiều trạm | Đồng bộ chặt chẽ trong nhà máy | Ngắn gọn, rẻ, nhanh cho đơn máquina |
-| Ví dụ | Đường ống dầu khí, lưới điện, cấp nước | Nhà máy nhớt, hóa chất, điện lực | Dây chuyền lắp ráp xe hơi |
+| Cơ sở dữ liệu   | Lịch sử sự kiện, dữ liệu cảm biến            | Tag database duy nhất toàn hệ thống           | Biến cục bộ trong PLC                |
+| Điểm mạnh       | Khoảng cách xa, nhiều trạm                   | Đồng bộ chặt chẽ trong nhà máy                | Ngắn gọn, rẻ, nhanh cho đơn máy      |
+| Ví dụ           | Đường ống dầu khí, lưới điện, cấp nước       | Nhà máy nhớt, hóa chất, điện lực              | Dây chuyền lắp ráp xe hơi            |
 
 SCADA không thay thế DCS: SCADA tối ưu cho giám sát và điều khiển từ xa ở phạm vi địa lý rộng; DCS tối ưu cho điều khiển liên tục chặt chẽ trong một nhà máy. PLC thường là thiết bị cấp đáy của cả hai: SCADA thu thập từ PLC/RTU, DCS điều khiển bằng các node phân tán trong nhà máy.
 

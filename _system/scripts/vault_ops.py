@@ -756,8 +756,28 @@ def rename(old: str, new: str):
     return 0
 
 
+def spellcheck():
+    """Kiểm tra chính tả bằng codespell trên các file .md ở root (bỏ qua AGENTS.md - file chứa changelog lịch sử)."""
+    import subprocess
+    from pathlib import Path as _P
+    CODESPELL = _P(r"C:\Users\dohoang\AppData\Roaming\Python\Python314\Scripts\codespell.exe")
+    IGNORE = VAULT / ".codespell_ignore.txt"
+    if not CODESPELL.exists():
+        print("spellcheck: codespell không tìm thấy, bỏ qua")
+        return 0
+    files = [p for p in sorted(VAULT.glob("*.md")) if p.name != "AGENTS.md"]
+    cmd = [str(CODESPELL), "-I", str(IGNORE), "-q", "3", "-S"] + [str(p) for p in files]
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode == 0:
+        print("spellcheck: OK (không tìm thấy lỗi chính tả)")
+        return 0
+    print("spellcheck: LỖI chính tả:")
+    print(r.stdout[:3000])
+    return 1
+
+
 def gate():
-    """Cổng kiểm tra trước commit: policy + đồng bộ + audit (lỗi = fail)."""
+    """Cổng kiểm tra trước commit: policy + đồng bộ + audit + spellcheck (lỗi = fail)."""
     ok = True
     print("== gate: check-sync ==")
     if check_sync() != 0:
@@ -770,6 +790,9 @@ def gate():
             print(f"  FAIL [{item['area']}] {item['file']} (protected path có thay đổi nội dung)")
     else:
         print("  OK (không có thay đổi nội dung ở _source/_support/Clippings/.obsidian)")
+    print("== gate: spellcheck ==")
+    if spellcheck() != 0:
+        ok = False
     print("== gate: audit ==")
     if audit(strict=False) != 0:
         ok = False
@@ -789,6 +812,7 @@ def main(argv=None):
     p_audit = sub.add_parser("audit")
     p_audit.add_argument("--strict", action="store_true", help="coi warnings là lỗi (mã thoát 1)")
     sub.add_parser("check-sync")
+    sub.add_parser("spellcheck")
     p_ren = sub.add_parser("rename")
     p_ren.add_argument("old")
     p_ren.add_argument("new")
@@ -804,6 +828,8 @@ def main(argv=None):
         return audit(strict=args.strict)
     if args.cmd == "check-sync":
         return check_sync()
+    if args.cmd == "spellcheck":
+        return spellcheck()
     if args.cmd == "rename":
         return rename(args.old, args.new)
     return 2

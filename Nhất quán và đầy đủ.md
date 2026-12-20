@@ -67,7 +67,7 @@ Hãy hình dung **một tấm bản đồ lãnh thổ**. *Nhất quán* là tấ
 
 ## Ví dụ dẫn chứng (worked example)
 
-**Ví dụ 1 — nhất quán và bùng nổ.** Giả sử hệ có cả `P` và `¬P`. Từ `P` và luật `P → (Q → P)`... đơn giản hơn: trong logic cổ điển, từ `P` và `¬P` ta suy ra `P ∨ Q` (vì `P` đúng thì `P ∨ Q` đúng), rồi từ `P ∨ Q` và `¬P` suy ra `Q` (tam đoạn luận tuyển). `Q` là bất kỳ câu nào. Vậy **một mâu thuẫn làm hệ chứng minh mọi câu** — gọi là *nguyên lý bùng nổ (ex falso quodlibet)*. Đó là lý do "nhất quán" không phải tính chất làm đẹp lý thuyết, mà là điều kiện để lý thuyết có nội dung.
+**Ví dụ 1 — nhất quán và bùng nổ.** Giả sử hệ có cả `P` và `¬P`. Từ `P` và luật `P → (Q → P)`... đơn giản hơn: trong logic cổ điển, từ `P` và `¬P` ta suy ra `P ∨ Q` (vì `P` đúng thì `P ∨ Q` đúng), rồi từ `P ∨ Q` và `¬P` suy ra `Q` (tam đoạn luận tuyển). `Q` là bất kỳ câu nào. Vậy **một mâu thuẫn làm hệ chứng minh mọi câu** — gọi là *nguyên lý bùng nổ (ex false quodlibet)*. Đó là lý do "nhất quán" không phải tính chất làm đẹp lý thuyết, mà là điều kiện để lý thuyết có nội dung.
 
 **Ví dụ 2 — câu Gödel.** PA mã hoá được phát biểu `Con(PA)` = "không có chứng minh nào của `0 = 1` trong PA" (nhờ mã hoá Gödel). Câu này tương đương với một câu `G` nói "tôi không chứng minh được trong PA". Nếu PA nhất quán: `G` đúng nhưng `¬G` không thể chứng minh (vì `¬G` nói "G chứng minh được" — mâu thuẫn với việc PA nhất quán). Vậy PA không chứng minh được `G` và cũng không chứng minh được `¬G`: **không đầy đủ** theo nghĩa lý thuyết. Và định lý thứ hai: PA không chứng minh được `Con(PA)`.
 

@@ -61,7 +61,7 @@ Vì sao khớp: tương lai hệ tuyến tính chỉ phụ thuộc $x(t)$ và $u
 |---|---|---|
 | Toán | ODE ma trận bậc một; nghiệm $x(t)=e^{At}x(0)+\int_0^t e^{A(t-\tau)}Bu(\tau)d\tau$; trị riêng của $A$ là cực | $G(s)=C(sI-A)^{-1}B+D$ |
 | Cấu trúc | Điều khiển được $\operatorname{rank}[B, AB, \dots, A^{n-1}B]=n$; quan sát được qua ma trận $[C; CA; \dots]$ | Đặt cực tuỳ ý khi và chỉ khi điều khiển được |
-| Thiết kế | Hồi tiếp $u=-Kx$; observer/Kalman; LQR với chi phí $\int_0^\infty (x^TQx + u^TRu)\,dt$; nguyên lý tách | $K=R^{-1}B^TP$, $P$ giải phương trình Riccati |
+| Thiết kế | Hồi tiếp $u=-Kx$; observer/Kalman; LQR với chi phí $\int_0^\infty (x^TQx + u^True)\,dt$; nguyên lý tách | $K=R^{-1}B^TP$, $P$ giải phương trình Riccati |
 | Hệ thật | Con lắc ngược, cánh tay robot, drone, động cơ servo, hệ treo chủ động | Ước lượng trạng thái từ cảm biến vị trí |
 | Trong vault | [[Lý thuyết điều khiển cổ điển]] → **Bộ điều khiển trạng thái (state-space)** | [[MOC - Điều khiển học và Tự động hoá]] |
 

@@ -172,7 +172,7 @@ creativeWorkStatus: "growing"
 - **Bài báo nền:**
   - E. F. Codd — *A Relational Model of Data for Large Shared Data Banks* (1970)
   - L. Lamport — *Time, Clocks, and the Ordering of Events in a Distributed System* (1978)
-  - Lamport, Shostak, Pease — *The Byzantine Generals Problem* (1982)
+  - Lamport, Shostak, Peace — *The Byzantine Generals Problem* (1982)
   - L. Lamport — *The Part-Time Parliament* (1998)
   - Stonebraker & DeWitt — *One Size Fits All* (2004/2005)
 - **Wikipedia:** [Relational database](https://en.wikipedia.org/wiki/Relational_database), [Distributed consensus](https://en.wikipedia.org/wiki/Consensus_(computer_science)), [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)), [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm)), [State machine replication](https://en.wikipedia.org/wiki/State_machine_replication).

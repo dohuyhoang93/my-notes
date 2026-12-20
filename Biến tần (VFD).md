@@ -61,7 +61,7 @@ Hãy hình dung một **vòi nước trong bếp**. Cách truyền thống (van 
 
 ### Tầng 1 — Bài toán: làm sao điều khiển tốc độ động cơ một cách linh hoạt và tiết kiệm
 
-Trước VFD, cách duy nhất điều chỉnh công suất bơm/quạt là dùng **van tiết lưu** hoặc **bật/tắt động cơ** (thủ công hoặc qua tách biệt). Cả hai đều kém hiệu quả: van tiết lưu xả năng lượng vào giảm áp, bật/tắt gây sốc nước (water hammer) và khô thông nhịp. Bài toán mà VFD giải quyết là: *làm sao thay đổi tốc độ động cơ mượt mà, trong phạm vi rộng, đồng thời giữ được momentos quay và không làm quá nóng động cơ?*
+Trước VFD, cách duy nhất điều chỉnh công suất bơm/quạt là dùng **van tiết lưu** hoặc **bật/tắt động cơ** (thủ công hoặc qua tách biệt). Cả hai đều kém hiệu quả: van tiết lưu xả năng lượng vào giảm áp, bật/tắt gây sốc nước (water hammer) và khô thông nhịp. Bài toán mà VFD giải quyết là: *làm sao thay đổi tốc độ động cơ mượt mà, trong phạm vi rộng, đồng thời giữ được moments quay và không làm quá nóng động cơ?*
 
 ### Tầng 2 — Cấu trúc điện: rectifier → DC link → inverter
 
@@ -71,9 +71,9 @@ Một VFD điển hình gồm ba khối:
 2. **DC link (đường liên kết DC):** gồm điện dung khử sóng và manchmal dòng chokes, làm mịn dòng DC và ổn định điện thế trung gian.
 3. **Inverter (nghịch lưu):** dùng các khoá IGBT bật/tắt nhanh theo kỹ thuật **PWM** (Pulse Width Modulation) để tạo ra sóng AC tần số thay đổi từ điện thế DC trung gian.
 
-Khi thay đổi tần số đầu ra, VFD cũng phải thay đổi điện áp theo tỷ lệ **V/f** (điện áp trên tần số) để giữ từ thông trong चुMB từ của động cơ gần như không đổi. Nếu tần số giảm nhưng điện áp không giảm tương ứng, từ thông bão hoá, động cơ nóng và hỏng; nếu điện áp giảm quá mạnh, momentos quay kém, động cơ bị khựng.
+Khi thay đổi tần số đầu ra, VFD cũng phải thay đổi điện áp theo tỷ lệ **V/f** (điện áp trên tần số) để giữ từ thông trong चुMB từ của động cơ gần như không đổi. Nếu tần số giảm nhưng điện áp không giảm tương ứng, từ thông bão hoá, động cơ nóng và hỏng; nếu điện áp giảm quá mạnh, moments quay kém, động cơ bị khựng.
 
-### Tầng 3 — Điều khiển tốc độ và momentos quay
+### Tầng 3 — Điều khiển tốc độ và moments quay
 
 Hai chiến lược phổ biến:
 

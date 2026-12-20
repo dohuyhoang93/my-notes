@@ -12,7 +12,7 @@ skos:altLabel:
   - "BFT"
   - "Byzantine generals"
   - "Byzantine fault-tolerant"
-skos:definition: "Khả năng của hệ phân tán tiếp tục hoạt động đúng khi một số nút hỏng tuỳ ý (gửi thông điệp sai, giả mạo, im lặng có chủ đích), xuất phát từ bài toán Byzantine generals của Lamport, Shostak và Pease (1982)."
+skos:definition: "Khả năng của hệ phân tán tiếp tục hoạt động đúng khi một số nút hỏng tuỳ ý (gửi thông điệp sai, giả mạo, im lặng có chủ đích), xuất phát từ bài toán Byzantine generals của Lamport, Shostak và Peace (1982)."
 skos:inScheme: "Computer Science"
 skos:broader: []
 skos:narrower: []
@@ -41,7 +41,7 @@ creativeWorkStatus: "growing"
 
 ## Định nghĩa cốt lõi (Definition)
 
-**Byzantine fault tolerance (BFT)** là năng lực của hệ phân tán chịu được lỗi **tuỳ ý** (Byzantine): nút hỏng có thể im lặng, gửi thông điệp sai, gửi thông điệp mâu thuẫn cho các nút khác nhau hoặc giả mạo nguồn gửi, thay vì chỉ dừng hẳn như [[Fail-stop]]. Giao thức BFT phải giữ được ba tính chất: **thoả thuận** (mọi nút trung thực chốt cùng một quyết định), **hợp lệ** (nếu chỉ huy trung thực thì quyết định đúng là lệnh của chỉ huy) và **kết thúc** (các nút trung thực cuối cùng ra quyết định). Khái niệm xuất phát từ bài toán *Byzantine Generals* của Lamport, Shostak và Pease (1982), và ngày nay là nền của PBFT, Tendermint/HotStuff, blockchain BFT và các hệ điều khiển chịu lỗi phần cứng.
+**Byzantine fault tolerance (BFT)** là năng lực của hệ phân tán chịu được lỗi **tuỳ ý** (Byzantine): nút hỏng có thể im lặng, gửi thông điệp sai, gửi thông điệp mâu thuẫn cho các nút khác nhau hoặc giả mạo nguồn gửi, thay vì chỉ dừng hẳn như [[Fail-stop]]. Giao thức BFT phải giữ được ba tính chất: **thoả thuận** (mọi nút trung thực chốt cùng một quyết định), **hợp lệ** (nếu chỉ huy trung thực thì quyết định đúng là lệnh của chỉ huy) và **kết thúc** (các nút trung thực cuối cùng ra quyết định). Khái niệm xuất phát từ bài toán *Byzantine Generals* của Lamport, Shostak và Peace (1982), và ngày nay là nền của PBFT, Tendermint/HotStuff, blockchain BFT và các hệ điều khiển chịu lỗi phần cứng.
 
 ## Trực giác & ẩn dụ
 
@@ -121,6 +121,6 @@ WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
 ## Ghi nguồn
 
 - **Nguồn tham khảo:** <https://en.wikipedia.org/wiki/Byzantine_fault>
-- **Bài báo gốc:** L. Lamport, R. Shostak, M. Pease, *The Byzantine Generals Problem*, ACM TOPLAS 4(3), 1982 — <https://doi.org/10.1145/357172.357176>
+- **Bài báo gốc:** L. Lamport, R. Shostak, M. Peace, *The Byzantine Generals Problem*, ACM TOPLAS 4(3), 1982 — <https://doi.org/10.1145/357172.357176>
 - **Liên kết trong vault:** [[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]
 - **Liên kết trong vault:** [[Đồng thuận phân tán]]

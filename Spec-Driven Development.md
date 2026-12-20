@@ -74,7 +74,7 @@ Từ bài học trong dự án Theus. Tác nhân Gemini/Claude tự xây dựng 
 | Assertion          | Điều kiện so sánh Expected và Actual            |
 | Evidence           | Log, giá trị, trạng thái hoặc kết quả thực thi  |
 | Test Status        | Pass / Fail / Blocked / Invalid                 |
-| Implemetation File | Trỏ đến file mã nguồn chứa case test + hàm test |
+| Implementation File | Trỏ đến file mã nguồn chứa case test + hàm test |
 ```yaml
 test_id: TX-ROLLBACK-EDGE-003
 

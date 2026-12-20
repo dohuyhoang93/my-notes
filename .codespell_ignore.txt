@@ -1,0 +1,20 @@
+# Codespell ignore list for Vietnamese words and proper names/technical terms
+# Vietnamese words flagged as English typos
+thay
+Thay
+thi
+Thi
+tham
+Tham
+tung
+Tung
+vai
+Vai
+nam
+Nam
+
+# Proper names and technical terms (not typos)
+Bu
+Handel
+disjointness
+Nam

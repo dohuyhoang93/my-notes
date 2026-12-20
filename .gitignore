@@ -16,5 +16,9 @@ __pycache__/
 .skos-cache/
 _generated/
 
+# ===== Artifact tạm thời =====
+*.base
+Untitled.base
+
 # ===== Artifact nén / bản phát hành (bỏ comment nếu muốn ignore) =====
 # *.zip
