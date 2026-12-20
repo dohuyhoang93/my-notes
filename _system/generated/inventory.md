@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-20T12:11:30+07:00`
+- Sinh lúc: `2026-12-20T12:29:09+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -99,7 +99,7 @@
 | Lakehouse | Computer Science | — | growing | 1740 |
 | Lean | Industrial Automation & Lean | Tư duy hệ thống | growing | 191 |
 | Logic toán học | Mathematics | — | growing | 1512 |
-| Luân lý học | Philosophy | Triết học | growing | 223 |
+| Luân lý học | Philosophy | Triết học | growing | 2343 |
 | Lãng mạn và Hiện thực | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 309 |
 | Lãng phí (Muda) | Industrial Automation & Lean | Lean | growing | 245 |
 | Lý thuyết CAP | Computer Science | — | growing | 1495 |
@@ -119,7 +119,7 @@
 | Nghệ thuật Trung đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 304 |
 | Nghệ thuật tiền sử và Cổ đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 392 |
 | Nhất quán và đầy đủ | Mathematics | Logic toán học | growing | 1576 |
-| Nhận thức luận | Philosophy | Triết học | growing | 177 |
+| Nhận thức luận | Philosophy | Triết học | growing | 2534 |
 | NoSQL | Computer Science | — | growing | 1918 |
 | Năng lực dây chuyền | Industrial Automation & Lean | Lean | seed | 243 |
 | OEE | Industrial Automation & Lean | Lean | seed | 246 |
@@ -157,7 +157,7 @@
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |
 | Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 4172 |
-| Triết học | Philosophy | — | growing | 181 |
+| Triết học | Philosophy | — | growing | 2476 |
 | Trí tuệ nhân tạo | Artificial Intelligence & LLM | — | evergreen | 1631 |
 | Tìm kiếm vector | Artificial Intelligence & LLM | — | growing | 1469 |
 | Tư duy hệ thống | Data Analytics & Thinking Tools | — | growing | 1802 |

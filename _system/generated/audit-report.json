@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:12:59+07:00",
+  "generated_at": "2026-12-20T12:28:52+07:00",
   "vault": "D:\\Vault\\hoang's vault",
   "counts": {
     "root_md": 164,
@@ -129,11 +129,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "Luân lý học.md",
-      "message": "Thân bài ngắn (223 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "Lãng mạn và Hiện thực.md",
       "message": "Thân bài ngắn (309 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -151,11 +146,6 @@
       "rule": "Q-01",
       "file": "Nghệ thuật Trung đại.md",
       "message": "Thân bài ngắn (304 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
-      "file": "Nhận thức luận.md",
-      "message": "Thân bài ngắn (177 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
     {
       "rule": "Q-01",
@@ -224,11 +214,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "Triết học.md",
-      "message": "Thân bài ngắn (181 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "Vòng lặp Perceive–Decide–Act.md",
       "message": "Thân bài ngắn (236 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -255,8 +240,8 @@
   ],
   "summary": {
     "errors": 0,
-    "warnings": 48,
+    "warnings": 45,
     "broken_links": 0,
-    "shallow_concepts": 39
+    "shallow_concepts": 36
   }
 }
