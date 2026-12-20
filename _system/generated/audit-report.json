@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:46:01+07:00",
+  "generated_at": "2026-12-20T08:25:42+07:00",
   "vault": "D:\\Vault\\hoang's vault",
   "counts": {
     "root_md": 164,
@@ -219,11 +219,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "SCADA và HMI.md",
-      "message": "Thân bài ngắn (247 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "Sinh học thần kinh.md",
       "message": "Thân bài ngắn (185 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -265,8 +260,8 @@
   ],
   "summary": {
     "errors": 0,
-    "warnings": 50,
+    "warnings": 49,
     "broken_links": 0,
-    "shallow_concepts": 41
+    "shallow_concepts": 40
   }
 }

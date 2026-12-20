@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-20T00:46:00+07:00`
+- Sinh lúc: `2026-12-20T08:25:40+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -145,7 +145,7 @@
 | Replicated state machine | Computer Science | Máy trạng thái hữu hạn | growing | 1439 |
 | Rococo và Tân cổ điển | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 281 |
 | Rủi ro ảo giác AI | Risk Management | — | seed | 97 |
-| SCADA và HMI | Industrial Automation & Lean | — | growing | 247 |
+| SCADA và HMI | Industrial Automation & Lean | — | growing | 2517 |
 | SHACL | Computer Science | RDF | growing | 589 |
 | Sinh học thần kinh | Neurobiology | — | growing | 185 |
 | Smith predictor | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1639 |
