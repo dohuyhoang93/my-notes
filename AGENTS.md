@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-20 (bản 3.13 — viết sâu `SCADA và HMI` theo chuẩn Paul–Elder; còn 40 khái niệm dưới 450 từ)
+> **Cập nhật lần cuối:** 2026-12-20 (bản 3.14 — viết sâu `Biến tần (VFD)` theo chuẩn Paul–Elder; còn 39 khái niệm dưới 450 từ)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-20T08:25:40+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-20T12:11:30+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
 - File `.md` toàn vault: **200**; note ở root: **164**
 - Khái niệm Lớp 1: **128** · Tài liệu Lớp 2: **24** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=115, `seed`=32
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=116, `seed`=31
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 
@@ -476,6 +476,8 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-19 | **Bản 3.10** — viết sâu 3 khái niệm theo chuẩn giải trừu tượng: `Lakehouse` (bảng = tập file Parquet + transaction log, snapshot là fold của log giống Event Sourcing, optimistic concurrency, file/block pruning bằng min-max, chi phí file nhỏ `bytes + c·số file`, time travel vs xoá vật lý); `One size fits all` (hàm chi phí `Cost_A(W) = Σ f_i·c_A(op_i)`, ví dụ số hai chiều tải đảo kết luận row/column, chi phí tách hệ = đồng bộ + vận hành, chuyên biệt thắng nhờ chênh bậc phép toán); `TBox và ABox` (interpretation `I = (Δ^I, ·^I)`, `C^I ⊆ Δ`, `r^I ⊆ Δ×Δ`, constructor `⊓/⊔/¬/∃/∀` theo tập hợp, tableau mở rộng, OWA vs CWA, ví dụ suy ra GrandParent và inconsistent). Nâng `Lakehouse`, `One size fits all` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` **46 → 43**; `P-03` giữ 9. |
 | 2026-12-19 | **Bản 3.11** — sau phản hồi của owner rằng phần deep dive còn sơ sài/bảng từ khoá: nâng chuẩn §3.5. (1) Mục `Các tầng trừu tượng` không được chỉ là bảng; mỗi tầng là tiểu mục `### Tầng k — ...` và phải trả lời: giải quyết vấn đề gì ở tầng trên, cơ chế/công thức, đổi được gì–trả giá gì, ví dụ/phép tính nhỏ; không dùng thuật ngữ chưa định nghĩa. (2) Với khái niệm phức tạp thêm `## Bóc tách theo 8 thành tố Paul–Elder` (Purpose, Question, Information, Concepts, Assumptions, Inferences, Point of view, Implications). Áp dụng ngay cho `Transformer`: viết lại 5 tầng thành 5 tiểu mục giải thích (nén ngữ cảnh vs RNN, Q/K/V như tra cứu mềm, 3 tính chất đại số của attention, chi phí từ hình dạng ma trận/prefill–decode, từ kiến trúc tới hệ thống tri thức) + mục 8 thành tố Paul–Elder. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giữ 43; `P-03` giữ 9. |
 | 2026-12-20 | **Bản 3.12** — viết sâu 2 khái niệm điều khiển công nghiệp theo chuẩn Paul–Elder: `PLC` (vòng quét scan cycle: đọc đầu vào → thực thi chương trình → ghi đầu ra → housekeeping; IEC 61131-5 ngôn ngữ LD/ST/FBD/SFC/IL; cách ly quang, watchdog, scan time và chi phí từ hình dạng ma trận; ví dụ dây chuyền lắp ráp và so sánh PLC vs PC vs DCS) và `DCS` (kiến trúc 4 tầng: trường/điều khiển/điều phối/thông tin; tag database duy nhất; dự phòng nhiều cấp; sựu đồ nhiệt độ thùng đậu; so sánh DCS vs PLC vs SCADA). Nâng `PLC`, `DCS` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **43 → 41**; `P-03` giữ 9. |
+| 2026-12-20 | **Bản 3.13** — viết sâu `SCADA và HMI` theo chuẩn Paul–Elder: kiến trúc 4 tầng (hiện trường/tuyên truyền/trung tâm/giao diện), RTU/PLC, HMI, ưu tiên alarm, bảo mật; ví dụ hệ thống cấp nước thành phố với sự cố van kín; so sánh SCADA vs DCS vs PLC vs HMI. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **41 → 40**; `P-03` giữ 9. |
+| 2026-12-20 | **Bản 3.14** — viết sâu `Biến tần (VFD)` theo chuẩn Paul–Elder: cấu trúc rectifier → DC link → inverter, quan hệ V/f, affinity laws (công suất ∝ lập phương tốc độ), sóng hài/dv/dt và cable shielded, ví dụ bơm 15 kW (1500 → 750 vòng/phút, 15 kW → 1,9 kW), so sánh VFD vs van tiết lưu vs bật/tắt vs soft starter. Nâng `VFD` seed → growing. Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `Q-01` giảm **40 → 39**; `P-03` giữ 9. |
 
 ---
 

@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-20T08:25:40+07:00`
+- Sinh lúc: `2026-12-20T12:11:30+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -58,7 +58,7 @@
 | Archetype hệ thống | Data Analytics & Thinking Tools | Động lực học hệ thống | seed | 2099 |
 | Bakery algorithm | Computer Science | — | seed | 1341 |
 | Baroque | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 294 |
-| Biến tần (VFD) | Industrial Automation & Lean | Cảm biến – cơ cấu chấp hành | seed | 236 |
+| Biến tần (VFD) | Industrial Automation & Lean | Cảm biến – cơ cấu chấp hành | growing | 1996 |
 | Biến đổi Laplace | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1250 |
 | Byzantine fault tolerance | Computer Science | — | growing | 1661 |
 | Bản thể học | Philosophy | Triết học | evergreen | 303 |
@@ -145,7 +145,7 @@
 | Replicated state machine | Computer Science | Máy trạng thái hữu hạn | growing | 1439 |
 | Rococo và Tân cổ điển | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 281 |
 | Rủi ro ảo giác AI | Risk Management | — | seed | 97 |
-| SCADA và HMI | Industrial Automation & Lean | — | growing | 2517 |
+| SCADA và HMI | Industrial Automation & Lean | — | growing | 2525 |
 | SHACL | Computer Science | RDF | growing | 589 |
 | Sinh học thần kinh | Neurobiology | — | growing | 185 |
 | Smith predictor | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1639 |

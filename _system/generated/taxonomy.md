@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-20T08:25:40+07:00`
+- Sinh lúc: `2026-12-20T12:11:30+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -74,7 +74,7 @@
 
 - An toàn máy (interlock, emergency stop) `[growing]`
 - Cảm biến – cơ cấu chấp hành `[seed]`
-  - Biến tần (VFD) `[seed]`
+  - Biến tần (VFD) `[growing]`
 - DCS `[growing]`
 - Lý thuyết điều khiển cổ điển `[seed]`
   - Biến đổi Laplace `[seed]`
