@@ -1,0 +1,416 @@
+[0:00] Problem Solving with Abstraction
+[0:12] I want to talk a bit more about abstractions.
+[0:15] In fact, I want to talk so much about them
+that I've had to split it into three parts,
+[0:20] three separate videos, of which this is the first.
+[0:25] You will have to watch all three in order to 
+get the full story. But I also want you to take breaks in between.
+[0:32] Breaks that are long enough for you to digest all the information in each part,
+[0:36] but not so long that you start forgetting.
+[0:38] Because everything is connected.
+[0:42] Of course, you can take as many or as few breaks as you like.
+[0:45] Watch one chapter a day or binge it all in 
+one sitting. That's the beauty of this medium.
+[0:52] Anyways, in my first video on abstractions, I talked about the word "abstract", abstract art in classical art as well as in comics,
+[1:02] abstractions in language, where I introduced you to Hayakawa's ladder of abstraction with Bessie the cow.
+[1:11] And finally, how you could make code much easier to understand by making it more abstract.
+[1:18] With a bit of help from the intermediate programmer and through one of the rare visits from our senior programmer,
+[1:25] I understood what was actually going on in this asteroids game
+[1:30] and was able to reorganize it into 
+better named functions and variables,
+[1:35] making it easier for everyone to understand.
+[1:38] In this video, I'm going to show how you can use abstractions to solve problems.
+[1:43] How actively moving up and down the abstraction ladder 
+can help you not only understand existing code,
+[1:50] but also implement new functionality.
+[1:53] There is going to be a lot of focus on programming, but I'll also keep referring to art and language.
+[1:59] So, make sure you have seen that first video before continuing.
+[2:03] There's a link up there
+- and in the description.
+[2:07] The problem I'll solve is this one.
+[2:10] Adding a new feature to the 
+game so the spaceship can shoot the asteroids.
+[2:15] But before diving into the programming, I want to revisit Hayakawa's ladder
+[2:20] and use that to solve a problem with Bessie the cow.
+[2:26] Bessie, like any living organism, is a very complex creature
+[2:30] and no one can perceive everything that goes on
+[2:34] at the lowest level of abstraction, the Process Level.
+[2:38] Every time the farmer meets with Bessie, he or rather his senses
+[2:44] filter out a lot of details and create an experience in his mind
+[2:49] that isn't the totality of Process Bessie but an abstraction -
+which is what he knows as Bessie.
+[2:58] And when he talks about "Bessie" using words, 
+he abstracts further, climbs up the ladder.
+[3:06] And we've seen how different words
+give several different levels of abstraction.
+[3:12] Hayakawa only really describes 
+the ladder as going in one direction.
+[3:16] We climb up the ladder every time we abstract 
+away some details of Bessie to focus on others.
+[3:23] But I want to illustrate how climbing 
+up and down can help us solve problems.
+[3:29] So this is my own little example.
+[3:31] Let's imagine that Bessie gets sick.
+[3:35] Something happens deep down on the process level that changes her so much that the farmer notices.
+[3:41] He perceives it on his level of abstraction.
+[3:45] Then he goes to tell his 
+wife that Bessie is sick
+[3:50] and to talk about "Bessie" they both climb up a level.
+[3:55] They decide to call the vet who deals with all sorts of livestock.
+[4:01] So initially they are all on that higher level before specifying that it is one of their cows who is sick
+[4:08] thus moving down a level.
+[4:11] They also realize that this will cost them something.
+[4:14] They will lose some assets - 
+up here on this level.
+[4:19] The vet arrives and examines Bessie
+who she's never met before.
+[4:24] But she uses her memory of other cows and how her senses perceive Bessie in comparison to them
+[4:30] to diagnose what might be going on down at the process level.
+[4:35] She then administers some medicine
+[4:37] which will work on process Bessie or 
+at least as far down as the vet understands.
+[4:43] And it works. Bessie gets better and the farmer and his wife notices on their level of abstraction.
+[4:52] They mention to each other that "Bessie" is getting better
+[4:56] and she continues to be an asset to the farm and contribute to their overall 
+wealth.
+[5:03] Note that neither the farmer nor his wife knew exactly what went wrong inside Process Bessie.
+[5:10] But they noticed something behaving unexpectedly on their perception's level of abstraction
+[5:16] and got the help of an expert who knew of even more levels between the Perceived and the Process Bessie.
+[5:24] So it's not like there's this fixed number of levels.
+[5:28] You can always add more above, below or between 
+depending on which details you want to focus on.
+[5:37] And that is another reason why I like 
+the Diver better than the Ladder.
+[5:43] You can always swim a bit further up or sink a bit deeper down. There aren't fixed levels in the water.
+[5:58] When we talk about problem solving in relation to programming, 
+we don't mean fixing the problems that are in our code.
+[6:05] That is called debugging.
+[6:07] No, we mean writing programs to solve
+problems that exists in the real world.
+[6:13] And I illustrate that with this diver - 
+that is us, the programmer -
+[6:18] who can move up and down between the surface and the bottom.
+[6:24] The surface is the real world, the only part that is also visible to non-divers, non-programmers.
+[6:31] This is where problems exist - 
+like the problem of needing to shoot the asteroids.
+[6:38] Hence, we call it the Problem Domain.
+[6:41] The water is the code we write to solve that problem. 
+So, we call it the Solution Domain.
+[6:48] It is hidden below the surface 
+and only accessible to us divers or programmers.
+[6:55] We can swim around in it and dive all the way
+from the surface to the bottom.
+[7:00] And the bottom is the platform, the programming language or framework we are writing code for.
+[7:06] This is the lowest level of abstraction we can go. But we do accept that some experts are able to go even below that.
+[7:15] When we are close to the surface, the code mimics the world above.
+[7:20] Objects and functions have names 
+like they would in the real world:
+[7:24] Asteroids, spaceships, and isColliding
+[7:27] are all concepts that even the non-programmers 
+above the surface can understand.
+[7:33] But as we dive deeper, entering those functions, the abstractions become less like the real world
+[7:40] and more codelike.
+[7:42] isColliding is now a calculation of whether the distance between two objects are less than their combined size.
+[7:50] And when we dive even deeper, we learn that the distance is calculated using Pythagoras.
+[7:56] And going still deeper, we see that that calculation is performed by some square root and power operations of a math library.
+[8:05] And now we are reaching the bottom. It is no longer our code, but part of the platform, the programming language.
+[8:14] So when we get a new task, when we are asked to make the program do something,
+[8:19] we are presented with a problem that is expressed 
+on a level of abstraction just above the surface.
+[8:25] It uses terms from the world outside of the program rather than describing the code we have to write.
+[8:33] Kind of like constructivist art inspires us to do some changes to the world without specifying exactly what or how
+[8:43] the problem description is on a much higher level 
+of abstraction than the actual work required.
+[8:51] Not exact instructions to follow, but an inspiration that can have many different concrete implementations.
+[9:00] So our jobs as programmers 
+is to interpret this abstract problem,
+[9:06] dive into the solution domain 
+and write the code that will solve it.
+[9:11] We start just below the surface
+[9:13] using the same abstract terms as in 
+the problem domain - like shots and asteroids
+[9:19] and gradually dive deeper and deeper becoming less and less abstract
+[9:24] until we have solved the problem.
+[9:26] So let's try it. Let's implement this new feature 
+and make it possible to shoot the asteroids.
+[9:39] Even though it probably is pretty obvious what is meant by this,
+[9:45] we want to be absolutely sure that we understand the problem correctly.
+[9:49] So, we'll take a closer look at it. Not diving deep into the water!
+[9:54] Just wading around in the shallow part - 
+like children with their inflatable flotation devices.
+[10:01] So without even thinking about code, let's look at the program from the user's perspective.
+[10:09] To make it easier to visualize what should happen, 
+I'm going to take a screenshot
+[10:14] and then edit that on the fly.
+[10:17] So here we have the spaceship and 
+some asteroids. One of them is already colliding,
+[10:23] but the user can move the spaceship around by pressing some keys.
+[10:27] And if they press the fire key, the spaceship 
+should fire a shot like uh this one here.
+[10:34] And that shot then moves from the spaceship 
+and up the screen.
+[10:40] And if it hits an asteroid, then that asteroid is removed!
+[10:46] And so is the shot. It has been spent.
+[10:50] And uh oh, yeah. This shouldn't just be the one shot.
+[10:53] Of course, the spaceship should be able to shoot continuously 
+to destroy all the asteroids.
+[11:00] Now, we know exactly what is meant 
+by shooting the asteroids.
+[11:05] And we've discovered a small but important detail, there needs to be more than one shot.
+[11:11] So, um just to be absolutely sure that we are all in agreement, let's write it down in detail.
+[11:19] When the user presses a key, 
+the spaceship fires a new shot
+[11:31] and those shots move continually up the screen.
+[11:40] And if an asteroid collide with a 
+shot, then they are both destroyed.
+[11:55] You're probably impatiently saying or maybe even shouting,
+[11:59] "Yeah, that is kind of what being able
+to shoot the asteroids means."
+[12:04] Because you're thinking like a programmer and subconsciously
+you are already interpreting the abstract problem
+[12:10] into something more concrete that can be solved by a program.
+[12:15] But I'll argue that it's important to do this part consciously,
+[12:19] like when viewing Picasso's paintings, and 
+actually be aware of what you're thinking.
+[12:25] This is extra important when working with other programmers 
+to ensure that everyone's in agreement
+[12:31] or when working for someone else to check 
+that they actually know what it is they want.
+[12:36] Also, even when just doing work by yourself,
+[12:39] you'll often find that writing these things down 
+makes you look at them from a different perspective
+[12:45] and maybe even discover some details you overlooked.
+[12:48] Some of you might even notice that I actually 
+forgot one small detail. We'll get back to that.
+[12:54] For now, let's just try and write some code on 
+this level of abstraction just below the surface.
+[13:01] First, when a user presses a key, the spaceship should fire a shot.
+[13:06] So, in here, we add a check. If key equals - we forgot to agree
+on which key to use for firing shots, but I'll just use space.
+[13:20] And if that is pressed, we call the function fireShot.
+[13:25] That function doesn't exist yet, but 
+we are in our constructivist mind.
+[13:30] So we write code as we wish it would be 
+on the highest level of abstraction
+[13:35] and then we expect someone else to construct the lower level details afterwards
+[13:40] even when that someone else will be our own future selves.
+[13:45] We can help them a tiny bit though and create the function but 
+don't actually implement any functionality.
+[13:52] We'll create the function fireShot and just let it output something like "Not Implemented".
+[14:07] So the program will still run although not work as expected.
+[14:12] That was the first part of the task.
+[14:14] The next part is moving the shots. 
+So, let's get back inside the code.
+[14:20] All the way down here where we move the spaceship and the asteroids, we also add a call to moveShots ...
+[14:31] Like fireShot, that is a function that doesn't exist yet. So, we'll just declare one
+[14:37] way up here together with the other one, fireShot.
+[14:41] Function moveShots. And just like the other one, that'll say not implemented.
+[14:52] Then we have to check if any of the shots 
+collide with any of the asteroids.
+[14:58] But now we've hit a bit of a snag. 
+There isn't a function to check collisions,
+[15:02] only this loop that checks every asteroid 
+and asks if it is colliding with the spaceship.
+[15:09] And since that is a lot more detailed than a simple function call, 
+it must also be on a lower level of abstraction,
+[15:16] a level we don't yet know how to implement. 
+So we can't really get any further.
+[15:22] Well, that wasn't very impressive. We just got all of our diving gear on 
+and jumped into the ocean only to realize we don't know where to go.  
+[15:32] So now we sit here at the edge of the water,
+[15:36] watching the reflections of sunlight 
+glimmering on the surface between the waves,
+[15:41] wondering if we should give up on diving and go back to our flotation devices,
+[15:46] and then it hits us.
+[15:49] If the surface we look at is the Problem Domain 
+and the water we dive into the Solution Domain,
+[15:57] then what's all this up here above the surface?
+[16:07] I know said that there can always be more 
+abstractions above as well as below,
+[16:11] but our diver surely can't move up above the surface, right?
+[16:18] Well, what do you know? That kind of doesn't make sense now, does it?
+[16:23] I mean, it does make sense to abstract further up when trying to solve problems.
+[16:29] That is what the vet did when she examined Bessie.
+[16:33] She abstracted her to a cow, ignored 
+all of the details that made her Bessie,
+[16:41] all of her "Bessie-ness", so to speak, 
+and focused only on her "cow-ness".
+[16:47] And it helped her compare Bessie to other cows.
+[16:50] And you kind of did the same. When I first talked about Bessie,
+you had no idea what I meant by the word "Bessie".
+[16:58] until I told you that Bessie was a cow.
+[17:01] In a sense, I took you by the hand and together we 
+climbed the ladder of abstraction up to the concept of cow
+[17:09] and then you climbed down your own ladder to your own 
+experiences with other cows, say Daisy or Rosie.
+[17:17] And by copying those experiences to this unknown entity
+of "Bessie", you understood what I was talking about
+[17:25] and you solved the problem of 
+understanding my use of the word "Bessie".
+[17:30] So to solve a problem it often helps if we can abstract it to something
+[17:35] and even if we don't have a solution for that abstraction,
+[17:39] we might have a solution for something else that can also be abstracted to the same
+[17:44] and sometimes we have to abstract above the surface -
+above what we know to exist in the real world.
+[17:52] I mean, Bessie is a cow and cows do exist,
+[17:57] but the farmer didn't call the cow doctor. He called the veterinarian.
+[18:01] And in some languages, a veterinarian 
+is literally called an "animal doctor".
+[18:07] So, by abstracting Bessie to a cow and further on to an animal, 
+the farmer knew to call the animal doctor!
+[18:15] But there's no such thing as an animal. 
+I mean, it only exists as an abstract concept.
+[18:22] A cow exists. You can draw a picture of a cow
+and everyone would recognize it as such.
+[18:28] But how would you draw an animal? What would it even look like?
+[18:34] So even if the diver can't actually swim above the 
+surface and the abstractions up there don't really exist,
+[18:44] we can probably still imagine some abstract concepts 
+that can group some of the things in the problem domain.
+[18:52] And if we can imagine something that could
+group shots with asteroids or spaceships,
+[18:57] maybe we can use our knowledge of those
+to solve the problem we have with the shots.
+[19:04] So, is there some abstract abstraction that groups them?
+[19:10] Well, they are all things that fly around in space and can collide.
+[19:15] Quite the abstract concept. 
+So abstract that doesn't even seem to be a name for it.
+[19:20] Certainly way above the surface up here in the clouds.
+[19:26] But it is something they all have in common!
+[19:28] The spaceship flies where the user directs it. The asteroid fly from the top of the screen towards the bottom
+[19:34] and the shots fly towards the top.
+[19:37] So in a sense shots are just like asteroids just turned upside down 
+- and of course with different graphics
+[19:48] and they are also like the spaceship in that they can collide with the asteroids.
+[19:53] This is very valuable knowledge because it tells
+us a lot about how we can implement these shots.
+[20:00] We can do even more than simply copy our understanding. 
+We can literally copy the asteroids' code to the shots.
+[20:09] We only need to change the details where they differ 
+to ignore their "asteroid-ness", so to speak.
+[20:15] So, let's do that.
+[20:22] As usual, I want to write down my 
+plan before jumping into the code,
+[20:27] mostly to make sure we can all see what I'm thinking, including myself.
+[20:32] So, we've just created two new functions that need implementing.
+[20:37] fireShot and moveShots.
+[20:42] And we know that we also need some code to check for collisions between shots and asteroids.
+[20:50] In the last video, I worked on the collision between the spaceship and asteroids.
+[20:57] And in the extended companion video, I added the two functions createAsteroids and moveAsteroids.
+[21:06] I guess we can copy moveAsteroids directly to moveShots.
+[21:14] And the code for checking collisions between spaceship and asteroids can probably also be copied and changed to shots and asteroids.
+[21:28] But is create really the same as fire? 
+Let's look at it again from the user's perspective.
+[21:35] When they fire a shot, the new shot appears 
+at the spaceship's position before moving up the screen.
+[21:42] So yeah, fireShot should create a new shot. 
+They basically mean the same.
+[21:49] So that can also be copied directly.
+[21:55] Now we can jump into the actual code.
+[21:58] We notice on this high level of abstraction that it is called createAsteroids
+[22:05] with an S meaning that it creates more than one asteroid.
+[22:10] That is not what we want for shots. We only want to create a single shot.
+[22:14] So before copying the entire function, we dive into it.
+[22:19] There is this loop that repeats 10 times.
+[22:22] So without even looking at the code inside the loop, I'm just going to assume that it creates a single asteroid,
+[22:31] I'll just pretend that I can't see this as anything else but a big blob. 
+And that is what we copy to fireShot.
+[22:42] If we run the code as it is now, meaning if we swim up to the surface and take a look at the game,
+[22:50] we can see that when I fire a shot, it just creates more asteroids, which is to be expected.
+[22:57] So, that's actually a good thing. So, we can swim down again and deeper inside the function.
+[23:05] We don't need to understand all the details, just enough to change it from asteroids to shots.
+[23:11] For instance, here it says asteroid. So, let's just change that to shot.
+[23:17] And down here, it pushes an object to a list of asteroids.
+[23:25] Okay, so we need a list of shots instead. So, let's just copy the entire list of asteroids to up here and make a list of shots.
+[23:38] And then remember to push to that list.
+[23:42] And this OBJ here, that must be as shot. So let's just rename it to shot.
+[23:49] Let's check if that was enough.
+[23:54] Well, there's a new shot appearing up here in the corner.
+[23:58] It should really appear at the position of the spaceship, but we haven't written anything to say that.
+[24:05] So let's dive back into the function to take 
+a closer look at this shot object.
+[24:10] It has a bunch of single letter properties. X, Y, W, H, and S. 
+X and Y are probably the X and Y coordinates.
+[24:19] And since the shot should appear at the position of the spaceship,
+[24:23] let's just try to put spaceship.x and spaceship.y
+to see if that does any change.
+[24:34] No, nothing.
+[24:38] It feels like it should work, but the fact that there was 
+no change at all makes me think the problem isn't here.
+[24:47] So, we leave the function as is, swim out of it
+and towards the next one, moveShots.
+[24:54] And this time, both function names are plural, asteroids and shots.
+[25:01] So I'll just blindly copy the entirety of moveAsteroids into moveShots
+[25:07] and then change every asteroid to shot.
+[25:10] There is this for loop that goes through the list of asteroids 
+and it should go through the list of shots instead
+[25:18] and every object would then be a shot and not an asteroid.
+[25:21] But be careful with the automatic renaming when doing this kind of copy-paste coding!
+[25:26] Because when we have a reference to the list of asteroids, we don't want to rename it to shots
+[25:34] because that would rename the actual list.
+[25:37] Instead, we want to replace it. So, we just type the new name here.
+[25:43] But then this asteroid here, that's a local variable that doesn't reference anything outside. So that one we can rename to shot.
+[25:53] Cool. Now we'll dive a bit deeper into the loop
+and see what it actually does. Let's just zoom in.
+[26:04] First, it adds something to the y-coordinate of each shot. 
+Adding means moving down and we want to move up.
+[26:14] So we just change this plus to a minus.
+[26:17] Then it checks if this y-coordinate is greater than some value.
+[26:22] Why does it do that? And what happens if it is?
+[26:25] Let's dive a bit deeper and learn what 
+happens inside the if statement.
+[26:31] It sets these two properties here, Y to minus 30 and X to something 
+random. What's the deal with that? And where have I seen that before?
+[26:41] So, oh wait, wait a second. 
+It was in create asteroids. It did the same.
+[26:47] It sets X to something random and Y to minus 30.
+So these are the initial values of a new asteroid.
+[26:54] So it kind of ... this restarts the asteroid from the top once it has reached the bottom.
+[27:01] That really could have been abstracted into a function called restartAsteroid. But is that actually what we want?
+[27:09] This was what we forgot in the plan. 
+What should happen to the shots when they leave the screen?
+[27:14] But I don't think it makes sense that they restart. They should really just disappear, be removed, and no longer exist.
+[27:21] And since the shots don't reach the bottom of the screen, but the top, I'll change this 'if' to check if Y is less than zero.
+[27:32] And if it is, we don't call restartAsteroid, but removeShot - with that shot.
+[27:40] That function doesn't exist yet, and we don't know how to implement it.
+[27:44] So we will just create another one of these not implemented functions.
+[27:49] removeShot with the shot and just console warn "Not implemented".
+[28:00] At some point we do need to swim deeper into that function. 
+But first, let's go to the surface and check out the result.
+[28:13] Still doesn't work, but the shot is there. And 
+if I inspect it, I can see that there's a lot of shots.
+[28:24] And oh, the not implemented function gets called all the time.
+[28:30] And I can watch this my list of shots here.
+Let's just say the first one.
+[28:40] And it changes the y-coordinate. 
+So the code does work at the lowest level of abstraction.
+[28:51] It changes the values as it should and it calls the remove function. 
+It's just that nothing happens on the screen.
+[29:00] This is both bad and good news. Of course, it's 
+bad that the program doesn't seem to work,
+[29:07] but it's actually good that nothing changes 
+no matter what we do to the code
+[29:12] because that means that the problem lies somewhere else. But where?
+[29:18] We only have these three parts. Create, move, 
+and check for collisions.
+[29:24] We don't check for collisions yet, but that can 
+hardly be the reason the shots aren't moving,
+[29:29] and nothing really stands out as being the part with a problem.
+[29:34] There aren't any clues as to where we should dive deeper.
+[29:38] I know I began by explaining that problem solving was about 
+solving problems with code and not solving problems in code.
+[29:48] But right now our problem is that we don't understand what is happening or rather isn't happening in the code.
+[29:57] In the last video, we saw how we could make code easier to understand by making it more abstract.
+[30:04] And we've just seen how we can find solutions to some problems by finding an abstraction they have in common.
+[30:11] So clearly there's something to be gained from moving up and down between levels of abstraction.
+[30:17] But what exactly are we going to do?
+[30:20] Maybe we need to abstract the problem itself
+[30:25] look beyond programming and learn how moving 
+between levels of abstraction are used elsewhere.
+[30:30] Maybe we'll find a solution somewhere else, 
+something we can abstract and copy.
+[30:36] It is going to be a bit of a trip. So, this might
+be an excellent time to take a break
+[30:42] or at least make sure you have
+provisions for the journey ... 
+[30:50] Stay tuned for the next episode ...

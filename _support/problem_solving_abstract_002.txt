@@ -1,0 +1,287 @@
+[0:02] Problem Solving with Abstraction - part 2
+[0:13] Welcome to part two of problem solving with abstractions.
+[0:17] In part one, we saw how the farmer and his wife got the assistance of the vet
+[0:22] to cure their cow Bessie of an illness.
+[0:25] And we learned how we could use abstractions to solve problems
+[0:29] by copying both experiences and code from one part to another
+[0:34] even if we sometimes had to abstract above the surface.
+[0:39] Unfortunately, we got stuck when there were no more abstractions to copy.
+[0:43] So in this episode, we will have to abstract problem solving itself
+[0:48] and learn what actually happens when we move from one level of abstraction to another
+[0:55] First we should try to get an overview of how we - how our code here
+[1:01] moves between different levels of abstraction.
+[1:04] I mean, um, last time we did this nice for loop with collisions
+[1:10] and we added these also very nice functions to move the spaceship and the asteroids
+[1:16] and they seemed to help us a lot when we created the moveShots function
+[1:21] both in telling us that we needed one and giving us something to copy.
+[1:26] Of course, the delta calculation up here isn't abstracted at all.
+[1:32] In fact, it seems very technical and awfully close to the platform.
+[1:37] I mean, the user probably doesn't know what Delta is. And um ...
+[1:42] ... honestly, I'm not too sure I do either.
+[1:44] We can think of functions and variables with names from the problem domain as a very high level of abstraction.
+[1:53] and code that deals directly with the platform as a very low level.
+[1:58] or put in another way
+[2:00] The harder it would be for a non-programmer to understand the words we use,
+[2:05] the lower the level.
+[2:07] With that in mind, let's try to get an overview of all the different levels used in this code,
+[2:15] like a graph of how deep our diver has to go for each line.
+[2:20] We begin at the very bottom with the delta calculation
+[2:24] and then immediately go to the top just below the surface with the move functions.
+[2:30] And provided we don't dive into them, we stay near the surface until this for-loop
+[2:36] which is a bit deeper
+[2:38] and then we go even deeper by diving into it.
+[2:41] Unlike the functions, we can't just skip code that is actually there.
+[2:47] But just like the if statement, it's only calling some other functions,
+[2:52] rather high-level ones at that. So we don't dive too deep.
+[2:57] Then we have all these abstracted functions.
+[3:01] They're just defined here. We don't actually need to read them,
+[3:05] but they are bit in the way like seaweed in front of our diver. Something we just need to swim through.
+[3:13] And finally, here's something to do with a visual spaceship and some translate calculation.
+[3:20] It seems like something very close to the platform,
+[3:25] but it's also something visual that the user will see. So, it might be at the surface.
+[3:30] And the same goes for the next for-loop here.
+[3:34] The loop itself isn't as close to the platform, but the inside of it is.
+[3:42] That is quite a lot of swimming up and down.
+[3:45] I know I did say that programmers should be able to move quickly up and down between levels of abstraction,
+[3:52] but this seems a bit much.
+[3:54] It's like our diver is almost expected to teleport between the bottom and the surface and back again.
+[4:01] And if you know anything about diving, you know that it can be dangerous to rise too quickly
+[4:06] and almost impossible to dive down that fast.
+[4:09] In some ways, this reminds me of those people telling stories that seem to be all over the place.
+[4:15] You know, where they talk in very specific details about whether something happens on a Wednesday or Thursday
+[4:22] and whether something was said by John or Jane, people you don't even know,
+[4:27] only to suddenly become extremely vague about what actually happened,
+[4:31] and then ending with a conclusion that seems entirely disconnected to everything else they told.
+[4:37] Like if we had met the farmer down at the pub
+[4:40] and with no knowledge of his favorite cow being sick asked him why he looked so sad.
+[4:46] If he answered, "Oh, I'm afraid some leukocytes have entered the mammary gland"
+[4:51] "and Mr. Johnson might end up taking the farm away from us."
+[4:54] We would have no idea what he was talking about.
+[4:57] We'd have to ask a lot of questions, get him to explain some things in more detail, other things more abstract.
+[5:05] Had he instead said, "Oh, it's hard times indeed."
+[5:09] "The bank has a tight hold on our assets, and our favorite cow, Bessie, has come down with some sort of sickness."
+[5:16] "I'm not sure if we can afford to lose her, but the vet isn't cheap either."
+[5:20] He would still move quickly up and down between levels of abstraction,
+[5:25] but he guides us by talking about the bank before mentioning assets
+[5:29] and reminding us that Bessie is a cow
+[5:32] before going all the way up to assets again with the problem of paying the vet.
+[5:37] A true roller coaster ride in abstractions and emotions, but not difficult to follow or understand.
+[5:44] When Hayakawa said that a good communicator
+[5:48] should be able to move quickly up and down the abstraction ladder,
+[5:51] the full quote was, "Operate on all levels of the abstraction ladder,"
+[5:56] "moving quickly and gracefully and in orderly fashion from higher to lower, from lower to higher,"
+[6:04] "with minds as lithe and deft and beautiful as monkeys in a tree."
+[6:10] Note the "in orderly fashion" and the "beautiful as monkeys in a tree."
+[6:16] Monkeys don't usually drop from the top of the tree to the bottom.
+[6:21] If they do, something bad has happened and they'll get hurt.
+[6:24] And they certainly don't teleport back up again. They are monkeys, not cats.
+[6:30] A good storyteller guides us through the levels of abstractions while telling their story.
+[6:35] They still move up and down between them, but they don't leave us confused
+[6:40] and make us ask a lot of questions just to follow along.
+[6:43] And in programming, we can't even ask. The code certainly won't answer.
+[6:48] And even if we can get a hold of the original programmer, they might not be able to remember
+[6:54] or even know why they wrote it the way they did.
+[6:57] Heck, it might even be our own past selves who wrote it.
+[7:02] So, we'd like the code itself to guide us,
+[7:04] not force us on wild trips like this one, but somehow provide a smooth ride.
+[7:13] To get some ideas on how to do that, let's focus on how we move as a diver.
+[7:19] We can go up, down, left, right, anywhere we please between the surface and the ocean floor.
+[7:26] But that's only because we are in the open ocean.
+[7:31] What if we swam into a cave?
+[7:34] Suddenly, we would be much more restricted in our movements,
+[7:38] and we would need to be a lot more careful not to get stuck or lost.
+[7:44] In some ways, entering a function is a lot like entering a cave.
+[7:49] From the outside, you don't know exactly what to expect.
+[7:53] And once you're inside, you would like it to be fairly straightforward to navigate,
+[7:58] not throwing you into loops, dead ends, or too narrow spaces.
+[8:02] And at all times, you want a clear idea of how to exit to get back outside.
+[8:10] Real life divers lay lines.
+[8:13] Basically, they carry a reel of string and connect one end to something outside the cave before entering.
+[8:21] That way, they can always find their way back by following the line.
+[8:27] Caves that get a lot of visits can have permanently installed lines
+[8:32] so that divers only need to tie their own line from the outside and onto this common line
+[8:40] and then follow that through the cave and back out.
+[8:43] Of course, there are complex cave systems with a lot of interconnected caves going in different directions.
+[8:52] In those cases, each "subcave" will have their own line installed.
+[8:58] And when a diver leaves the common line for one of these sublines,
+[9:02] they'll tie a bit of their own line between the two, making a jump from one to the other.
+[9:08] The idea is that you at all times keep a complete line back to the entrance, never allowing yourself to get lost.
+[9:17] Caves are usually created entirely without plan or structure by whatever natural forces have occurred throughout the years.
+[9:25] But when we write our functions, we kind of design the caves that future programmers will explore.
+[9:33] And in the absence of lines, we should try to make them as easy to navigate as possible,
+[9:40] making them straight without sudden changes in the depth, - the level of abstraction -
+[9:46] and with optional subcaves as function calls that divers ...
+[9:52]  ... programmers can choose to skip over or enter as they please.
+[9:58] We must remember that unlike cave divers, programmers that visit our code aren't there for the excitement,
+[10:05] they are probably trying to understand and fix some problem - like we are now.
+[10:10] And therefore, we should make it as easy for them as possible.
+[10:14] It might even be our own future selves.
+[10:19] Levels of abstraction in art styles
+[10:23] Even though watching a painting isn't nearly as dangerous as diving into a cave,
+[10:28] good art actually also tries to guide us, even if we aren't aware that it does.
+[10:34] Remember how Picasso claimed that any art, no matter how realistic or abstract,
+[10:40] would always require the viewer to interpret it.
+[10:44] His reason for going more abstract with cubism was to make the viewer aware that they were doing this interpretation
+[10:51] to force them to acknowledge that they were doing some work.
+[10:56] And we've seen that different kinds of art, different art styles are also at different levels of abstraction.
+[11:04] Those close to the real world don't require much conscious interpretation.
+[11:09] But the more abstract, the further from the real world it becomes, the more the viewer has to work.
+[11:17] But when it comes to a single piece of art, a single painting, everything is on the same level,
+[11:24] consider "Closing the Gates at Hougoumont" ...
+[11:29] "Beat the Whites with the Red Wedge" ...
+[11:33] and "Yellow, Red, Blue" ...
+[11:37] They are each at very different levels of abstraction.
+[11:42] But when looking at them individually, each one is in a single art style - at a single level of abstraction.
+[11:51] To better understand this, here's a painting that isn't.
+[11:56] Even without any knowledge of the art styles used, you probably notice that something is a bit ... um ... off.
+[12:05] There's these realistic roses and daisies and a sunflower, but then there's also this!
+[12:13] What's going on with these blue and yellow flames?
+Are they also supposed to be flowers or maybe leaves?
+[12:22] I'll bet that they suddenly take a lot of your attention
+[12:26] and you become very aware that you aren't just looking at the painting, you are actively interpreting it.
+[12:33] And you may even feel inclined to ask questions about it, like "Why are those blue and yellow things there?"
+[12:40] Even if you somehow manage to ignore that part,
+[12:44] you notice that some of the other flowers also look a bit different.
+[12:50] I mean, what's going on here? That looks more like a failed watercolor experiment than any of the other flowers.
+[12:57] How are they supposed to fit in?
+[13:00] And even if you succeeded in also ignoring those ...
+[13:05] you notice that these hortensias don't look quite as realistic as the other flowers.
+[13:13] When you look closer, they look a bit rushed, as if the artist was going for more of an impressionistic style.
+[13:21] And you wonder, "Why?"
+[13:24] The art styles are so different - on so many different levels of abstraction
+[13:31] that you end up spending most of your energy changing between those levels.
+[13:38] Climbing up and down the ladder becomes the work you put into interpreting the painting.
+[13:45] And thus you automatically think that there must be a reason for this.
+[13:49] The different styles must be the important part of the artwork, more important than um the picture itself, right?
+[13:58] Well, in this case, it is. I intentionally created this painting - or asked an AI to produce it -
+[14:04] to have all these different art styles, different levels of abstraction.
+[14:10] But it could be that the artist was inexperienced, accidentally changed between styles,
+[14:16] spent too much time on some of the details, and rushed through others.
+[14:21] Or maybe it was a collaboration between different artists who hadn't agreed on a style.
+[14:26] This sometime happens with movies or games where experience or quality control is a bit lackluster.
+[14:34] But most of the time, experienced artists actually work very hard
+[14:39] to make sure they keep their artworks in a single style on a single level of abstraction.
+[14:45] Of course, they might be experimenting with creating new styles.
+[14:48] I mean, Cubo-Futurism literally mixes Cubism and Futurism.
+[14:55] Or they might have another reason for intentionally mixing different styles.
+[15:00] They might actually want the viewer to be confused,
+[15:03] want their artwork to induce this feeling of things being a bit off.
+[15:09] Here is a rather famous example by Danish artist Asger Jorn, called "The Disquieting Duckling"
+[15:18] where he took an existing painting by some other artist,
+done in a rather realistic style,
+[15:25] and painted this very abstract um duckling on top of it.
+[15:32] The title is of course a play on Hans Christian Andersen's "The Ugly Duckling."
+[15:37] But the clash of styles between the duckling and the background makes it much more than ugly.
+[15:45] It is in fact disquieting and uh much more so than if it had just been the abstract duckling on its own.
+[15:55] By the way, the painting gathered even more fame a few years ago when a third artist vandalized it
+[16:02] by trying to add yet another layer on top,
+[16:05] claiming that it now was their creation like Jorn made the painting his by adding the duckling.
+[16:12] Personally, I think this is missing the point a bit.
+[16:15] The interesting thing about this painting isn't the layering of different artists.
+[16:20] It's the layering of different styles and how the viewing experience is dominated by the change in style, the change in levels of abstraction.
+[16:30] It is supposed to feel confusing or rather disquieting!
+[16:37] This uh clashing of styles is also often used in movies
+[16:43] either subtly to emphasize how a character has moved from one world to another
+[16:48] like in The Wizard of Oz or The Matrix where one world is in sepia tones or a greenish tint
+[16:55] and the other more exciting world is in vivid natural colors.
+[17:00] Or it can be even more exaggerated
+[17:02] as in Who Framed Roger Rabbit where some characters are animated cartoons and others are real life humans.
+[17:09] And having a single character appear in a different style draws our attention to them
+[17:15] and we immediately feel that they are different. They don't fit in for some reason.
+[17:21] The difference is the main focus for the interpretation.
+[17:25] In comics, all the characters are often very abstract.
+[17:29] As Scott McCloud argued, the more abstract a character is, the more relatable it becomes.
+[17:38] But he also notes how backgrounds are often drawn in a different, less abstract style than the characters.
+[17:45] He uses Tintin as an example with its very realistic backgrounds.
+[17:52] Still drawn with sharply defined lines, but as if the artist were referencing the real world.
+[18:00] In contrast with the characters who are very stylized,
+[18:04] especially their faces with big round noses and small black dots for eyes, much more cartoonish than the backgrounds.
+[18:13] The idea is that we relate more to the abstract character than the realistic background.
+[18:20] We identify with the characters and imagine that we are them
+[18:25] experiencing the same adventures with the background just being ... well ... background.
+[18:32] McCloud has this wonderful expression,
+"One set of lines to see, another set of lines to be."
+[18:39] Two different levels of abstraction at the same time,
+[18:43] and we don't have to spend energy climbing up and down between them.
+[18:47] We stay at one level and ignore the other.
+[18:51] The difference in style assist us. It helps us understand that "there's no need to focus on that part."
+[18:59] Levels of abstraction in programming
+[19:04] In programming, even though it might accidentally happen more often than not,
+[19:09] we don't usually intend for others to feel confused, scared, or disquieted when they read our code.
+[19:17] And we rarely want to draw attention to something not fitting in.
+[19:23] But when it comes to user interface code, we often have to mix two very different levels of abstraction.
+[19:30] I mean something as simple as a print statement
+[19:33] is at the same time both at a very low level of abstraction
+[19:38] with the print statement itself being part of the platform
+[19:41] and at a very high level
+[19:43] with what is printed being something the user understands and thus up at the surface.
+[19:50] We are so used to this that we don't even notice it.
+[19:53] We just ignore whatever is inside the quotes when we are in deep programming mode
+[19:59] and everything outside the text when we are in the shallow waters trying to think like a user.
+[20:06] We even have the editor helping us by using different colors.
+[20:10] So we get a foreground background experience much like in the Tintin albums.
+[20:16] This works particularly well with programming languages that have some sort of template strings
+[20:22] that allows for mixing text with variables and expressions.
+[20:26] Like in this example that prints the number of items in your shopping basket.
+[20:31] "You have 'this many' products in your basket."
+[20:35] It's very easy to shift focus between foreground and background - text and code.
+[20:42] You don't have to spend energy climbing up and down the ladder of abstraction.
+[20:47] You can simply stay at one level and concentrate fully on your work completely ignoring the other.
+[20:54] We can even use complicated expressions inside the template without hurting readability
+[21:02] like the otherwise somewhat feared ternary operator - the question mark and colon.
+[21:09] It's nothing more than an if-else statement, but written using symbols instead of words.
+[21:15] So, more or less impossible to read aloud like our junior programmer otherwise would.
+[21:23] But when used inside a template like this,
+[21:27] you can simply ignore it, focus on the text, and read it as:
+[21:32] "you have 'this many' product - or products if there's more than one - in your basket."
+[21:38] This idea has been taken even further in modern user interface frameworks
+[21:43] where you can mix high level components like a search bar or a product table directly with lower level programming.
+[21:50] The actual implementations aren't as clean as the template strings, but the idea is there.
+[21:57] You ignore one level of abstraction while working on the other.
+[22:01] You don't have to read the low-level code to understand the high-level user interface.
+[22:07] Like you don't have to look at the detailed backgrounds in your Tintin album to understand the story.
+[22:15] But we aren't doing modern user interface programming here.
+[22:18] And there are more direct ways of separating different levels of abstraction.
+[22:24] There is a principle in programming called Single Level of Abstraction.
+[22:28] It isn't a very strict or well-defined rule, but just the idea that
+[22:33] everything inside of a function should be on the same level of abstraction,
+[22:38] just like everything in a single painting is in the same art style,
+[22:43] or like there's only a single common divers line in a cave.
+[22:47] There shouldn't be any confusion to the viewer, the visitor, or the other programmers reading.
+[22:54] They shouldn't be required to do their own abstraction or to "unabstract" parts of the code
+[23:00] to understand what is going on.
+[23:03] In some ways, this feels contrary to what Hayakawa suggests about good communicators
+[23:10] that they should be able to move quickly up and down
+[23:13] and more like what he called Dead Level Abstracting,
+where speakers stays put on ... well ... a single level.
+[23:23] As he quotes another author one Wendell Johnson.
+[23:28] "The low-level speaker frustrates you because he leaves you with no directions"
+[23:34] "as to what to do with the basket full of information he has given you."
+[23:38] "The high-level speaker frustrates you because he simply doesn't tell you what he's talking about."
+[23:44] Just like the speaker or the writer or author of a story, we programmers should guide our readers.
+[23:53] So surely we should take them on a bit of a roller coaster ride like our friend the farmer down at the pub, right?
+[24:01] Well, yes, but actually no.
+[24:04] See, the difference is that when we tell a story, we control everything.
+[24:09] We sort of "force" our listener to follow along
+- up and down the ladder for the entire trip.
+[24:16] But when we write a program, only the computer is "forced" to follow it line by line.
+[24:23] The reader can choose to skip function calls - like we did when we swam through the tick function to draw this graph.
+[24:31] So our readers are more like divers in a complex cave system.
+[24:36] They can choose to explore every nook and cranny
+[24:39] or they can stay with the common line and only explore a few of the sub-caves - and only if they want to.
+[24:49] We don't force them on a roller coaster with us.
+We give them the option to design their own ride.
+[24:56] If forced to deal with too many changing levels of abstraction,
+[25:00] they become exhausted and confused - forgetting the actual point because they focus so much on the change itself.
+[25:08] Like we did with this painting.
+[25:12] But by giving them the choice, we let them focus on what is important - important to them - and ignore the rest.
+[25:19] Just like we were able to ignore the backgrounds or the characters when reading Tintin.
+[25:26] So with all that knowledge about levels of abstraction, we should be ready to clean up this code
+[25:33] and hopefully make it easy enough to understand
+[25:37] so that we can fix whatever problems it had
+[25:40] and finally implement this new feature.
+[25:47] But this has been a bit of a trip through all these levels of abstraction.
+[25:53] Hopefully not confusing, but perhaps somewhat exhausting.
+[25:57] So this might be an excellent time for another break
+[26:01] and once again replenish provisions before continuing the journey.
+[26:14] Stay tuned for the next episode ...

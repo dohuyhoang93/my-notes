@@ -1,0 +1,619 @@
+[0:14] Welcome to part three of problem solving with abstractions.
+[0:18] In the first part, we ended up getting stuck 
+with implementing a new feature in our code.
+[0:24] But in the second part, we learned a lot about levels of abstraction,
+[0:28] how using too many at once could be scary, unsettling, or disquieting,
+[0:34] and that artists, divers, and programmers all strive 
+to keep things at a single level of abstraction.
+[0:43] So, in this episode, we will take that to heart 
+and combined with the lessons from part one,
+[0:49] perhaps we can finally solve the problem.
+[0:52] We have found that this code is on
+several different levels of abstraction.
+[0:58] And of course, we want to keep those levels
+but isolate them in functions of their own
+[1:04] making sure that each function is only a single level of abstraction.
+[1:09] So, um let's get to it.
+[1:14] First of all, it doesn't really help that our abstract functions 
+from last time are right here in the middle of the function.
+[1:22] The whole idea of abstraction is that we don't
+have to look at all the details all the time.
+[1:29] So, let's move them out of the function out of sight.
+[1:34] Down here they go.
+[1:37] Now, we can see the entire function and it is a bit of a mess.
+So let's begin cleaning it up.
+[1:44] First the delta calculation.
+It is something technical very close to the platform
+[1:49] and not really part of the problem domain that the user understands.
+[1:54] So it'll never fit in with the rest of the abstractions.
+[1:57] And you could argue that we should leave it
+as is as something that doesn't belong.
+[2:02] So it has to be on a different level of abstraction.
+[2:06] But we don't really want or even need to draw attention to it.
+[2:10] So, we'll treat it the same as everything else
+and abstract all of it into a function.
+[2:16] Most editors have built-in tools for doing these kind of changes
+[2:20] where we move code around without changing what it does.
+[2:23] It is called "Refactoring".
+[2:26] And the specific operation we want to perform is extract to function.
+[2:32] And the reason it's called "extract" and not abstract
+[2:36] is that we could use it to simply move code
+around without making it more abstract.
+[2:41] We just take it out of one function and put it into another.
+[2:45] But let's extract this and it's done.
+[2:48] But it shouldn't be called newFunction.
+[2:51] Um we use it to calculate delta. 
+So that's what it should be called.
+[2:56] Calculate delta.
+[2:59] Our move functions here ...
+they can be left as they are.
+[3:02] But this for loop, last time I didn't want to
+put it into a function, but it really should.
+[3:08] So, let's abstract that as well.
+[3:12] And it checks collisions between the asteroids and the spaceship.
+So, in a sense, it ought to be called that.
+[3:20] Check collisions between asteroids and spaceship,
+[3:33] but that's a bit of a mouthful. 
+So, let's settle for checkCollisions.
+[3:41] Then there is this visual spaceship thingy here.
+[3:46] It does something with the visual spaceship. 
+Translates it to uh the X and Y of the spaceship coordinates.
+[3:57] Um, you know, I think it displays the spaceship at the correct position.
+[4:03] So, let's extract all of that to a function called displaySpaceship.
+[4:14] And this loop, it does something similar but for the asteroids.
+[4:21] We could either create a function for the inner code,
+this part here, and call it displayAsteroid,
+[4:27] but we already have a moveAsteroids function.
+[4:31] So let's just take the entire loop and extract it to displayAsteroids.
+[4:44] And then these two lines here at the bottom ...
+[4:47] well they also seem to display something.
+[4:50] This one displays the score or the points. 
+Wonder what the difference is?
+[4:57] But let's just rename it. Extract to function
+and let's call that displayScore.
+[5:06] And the last one that displays the health.
+[5:19] It looks much nicer now, doesn't it?
+[5:23] I mean, even if you hadn't just learned about single level of abstraction,
+[5:28] and how mixing different levels could be unnecessarily confusing,
+[5:32] you can almost feel the calm in this function.
+[5:36] How every single line is expressed as something
+someone close to the surface would understand.
+[5:43] First, we move the spaceship, then the asteroids, and then the shots.
+[5:48] After that, we check for collisions
+[5:50] and then we display the spaceship and the asteroids
+probably at the new position they were moved to.
+[5:56] And finally, we display the score and the health.
+[6:00] This is something that even the user 
+the player of the game would agree with. 
+Yes, that is what is happening.
+[6:07] And it also makes it obvious what went wrong earlier, 
+why our code didn't work as expected ...
+[6:19] See, we had createAsteroids and createShot or fireShot as we called it
+[6:26] and moveAsteroids as well as moveShots.
+[6:31] But now there's also displayAsteroids, 
+but we are missing displayShots!
+[6:39] So there truly is value in making the inside of 
+a function stay on a single level of abstraction.
+[6:46] Now we understand everything that goes on at that level
+and where we need to dive deeper
+[6:54] - which "subcave" to swim into so to speak.
+[6:58] So uh let's do that now and create the missing display shots function.
+[7:03] First we make sure that we actually call it 
+even though it doesn't exist yet. displayShots.
+[7:13] and then we go to displayAsteroids and copy it in its entirety.
+[7:19] Put it up here and remember to rename it to shots
+[7:26] and loop through the list of shots 
+and everything inside it is a shot.
+[7:33] Notice how we still have more than one level inside the function.
+[7:37] First is the loop that goes through our list of shots. 
+That's a fairly high level.
+[7:43] Then for each of those objects, 
+we do something to the visual shot.
+[7:48] That's part of the platform and thus a very low level.
+[7:51] But in that low level, we mix some of
+the higher level properties of the shot
+[7:58] together with some code we might not understand.
+[8:01] So we have this foreground background thing going on.
+[8:04] We can choose to ignore the platform
+dependent code and focus on our shots
+[8:10] or we can ignore the shot and only focus on the platform code.
+[8:15] For now, we can probably ignore all of it.
+[8:18] So, let's swim up again all the way to the surface and check if it works.
+[8:26] It does!!
+[8:28] It does go a bit slow and sometimes seem to fire more than one shot
+[8:34] and they shouldn't really be on top of the spaceship
+[8:38] and they're also a bit too far to one side.
+[8:42] But that's details. We can fix those later.
+[8:45] Let's just celebrate that it works 
+and continue implementing the missing features.
+[8:51] Meaning that we have to dive deeper into this function here, removeShot.
+[8:56] What does it mean to remove a shot?
+[9:00] There isn't anything else in the program that gets removed.
+[9:04] So, we don't have any other abstraction, higher or lower, 
+that we could take inspiration from, let alone copy.
+[9:12] So we are a bit on our own and 
+we have to analyze the problem of
+[9:18] "the abstract idea of removing a shot"
+[9:21] and figure out the concrete implementation 
+that will result in that happening.
+[9:27] And that means that we have to understand all the levels 
+between the surface where the user can see the visual shot
+[9:35] and the platform where it exists as some sort of object.
+[9:40] Shouldn't be that hard work, but still a bit of a challenge.
+[9:44] Would be nice to at least get a hint. 
+Maybe from our senior programmer.
+[9:50] [crickets]
+[9:53] Hm, guess he's not available. 
+Probably in a meeting.
+[9:58] But uh now that I think about it,
+[10:00] remember how we imagined the shot being the same as the asteroids
+- only turned upside down?
+[10:08] And isn't removing a shot the same as creating a shot
+- only the other way around?
+[10:14] Shouldn't remove shot simply do the opposite of createShot?
+I uh mean fireShot.
+[10:21] Maybe if we dive into that function, 
+we'll understand what needs to be done.
+[10:27] Let's see. First, it creates a div - 
+that is something very close to the platform.
+[10:35] And then it adds a class to that div 
+[10:38] and it inserts it somewhere in the document
+- meaning displaying on the screen.
+[10:46] After that it creates a shot object 
+with all of these properties here
+[10:51] where we at least understood X and Y
+[10:54] and visual turns out to be the link to the div. Okay.
+[10:59] And then that object is pushed to the list of shots.
+[11:04] Okay, I clearly see two different things going on here
+at two different levels of abstraction.
+[11:10] The platform and our shot object.
+[11:15] So in order to make this entire function a single level of abstraction,
+[11:19] we need to extract the code into two separate functions.
+[11:23] These three lines, they create the visual 
+part of the shot and adds it to the screen.
+[11:29] So, let's extract them into a function called
+um addShotToScreen for lack of a better name.
+[11:41] And then the rest they create the data object and add it to the list.
+So, extract that to um addShotToList!
+[11:56] and it even receives the div we just created
+so it can be stored as visual. Cool!
+[12:04] Now the fireShot function is very clearly
+telling us that it does two things:
+[12:09] It adds a visual shot to the screen and 
+then adds a shot object to the list of shots.
+[12:16] That means that removeShot should do the opposite.
+[12:20] Call removeShotFromScreen to remove the visual shot
+[12:24] and then call removeShotFromList to remove the shot object.
+[12:30] Okay, easy. Let's code that.
+[12:34] Get rid of the "Not implemented!" and instead 
+call the two still non-existing functions
+[12:40] removeShotFromScreen, receive the shot, and removeShotFromList
+[12:53] and both of them should receive the shot 
+so they know which shot is to be removed.
+[12:59] Then we create these two functions 
+and make them say "Not implemented!"
+[13:04] function remove shot from list
+[13:17] from screen ... like this.
+[13:24] Now you might immediately argue that we 
+aren't any closer to solving the problem.
+[13:29] In fact, we now have two "Not implemented!" functions.
+[13:34] So you could say that we are twice as far from a solution.
+[13:38] But we have moved to a lower level of abstraction.
+[13:42] And since there's always more details on the lower levels,
+after all, abstracting is about removing or ignoring those details,
+[13:50] it makes sense that there are also more details to implement.
+[13:53] So I wouldn't worry at all but just dive into the functions one at a time.
+[14:00] Remove shot from screen should be the opposite of add shot to screen.
+[14:06] And as we discovered earlier, that created
+a div element and added it to the screen.
+[14:14] So we need to remove a div element from the screen.
+[14:18] That sounds very close to the platform which is great
+[14:22] because that means that if we don't know 
+how to do it, someone else does
+[14:26] and we can simply search for the answer.
+[14:29] So just say remove div
+[14:32] and
+[14:34] turns out there is a .remove() method that we 
+can use if we have the element - and we do
+[14:42] that was stored as the visual property in our shot object.
+[14:45] So removeShot should simply be: shot dot visual dot remove
+[14:56] Nice and simple.
+[14:59] Now for the remove shot from list 
+that is the opposite of add shot to list
+[15:04] that created an object and pushed it to a list.
+[15:09] That is also an abstraction very close to the platform
+- the JavaScript programming language.
+[15:15] So uh let's search for how we remove something from a list.
+[15:19] JavaScript remove item from list.
+[15:26] And I'll skip the AI answer and go straight for Stack Overflow.
+[15:30] And here it says:
+[15:32] find the index of the array element you want to remove using .indexOf()
+[15:37] and then remove that index with .splice()
+[15:42] Okay. And here's an example. We have an array
+[15:45] and then we find the index of the element called 5
+[15:51] and for us that would be shot
+[15:53] and then there's an if statement for safety but we ignore that
+[15:58] and then we just splice the array with the index and the number one.
+[16:03] Okay, so let's try that.
+[16:07] removeShotFromList()
+[16:10] We find the index: it is the shots indexOf shot
+[16:19] and then we splice shots with that index and the number one.
+[16:28] Cool. Let's try it.
+[16:31] I fire some shots and when they reach
+the top they disappear ... I think.
+[16:40] Let's see. They are no longer on the screen. 
+And they are no longer in the list.
+[16:51] Very, very cool. Now, we only need one last thing.
+[16:56] The entire reason for everything we've done so far, 
+checking if those shots collide with the asteroids.
+[17:04] Completing the feature
+[17:09] It is a bit disheartening that we've now spent um 
+more than an hour working on this feature
+[17:18] and so far we've only solved the smaller sub problems 
+of firing shots and making them move up the screen.
+[17:26] We haven't even looked at the main problem:
+making it possible to actually destroy the asteroids.
+[17:33] There is this joke in software development that the 
+first 90% of the code takes the first 90% of the time
+[17:40] and the remaining 10% takes another 90%.
+[17:45] This is both a joke about every software project being delayed,
+taking almost twice as long as initially expected,
+[17:53] and about programmers being overly optimistic, 
+always thinking that they are nearly done.
+[17:59] When they know the solution to a problem, 
+they tend to see the entire ocean:
+[18:04] with every level of abstraction
+[18:07] and know exactly what to do and how long it will take.
+[18:10] But when they don't know the solution,
+they only see the abstract surface
+[18:15] and forget that there might be an entire unexplored ocean below.
+[18:21] Thus, the well-known bits, the easy part, looks huge,
+but the hard part seems small in comparison.
+[18:30] And as the project progresses, it turns out to be the other way around.
+[18:36] But for us, it turned out that the initial simple stuff,
+making the shots move on the screen,
+[18:41] took much more work than anticipated.
+[18:44] So, um, can we expect the last part, actually checking for
+collisions between shots and asteroids, to take even longer?
+[18:52] Have we done 10, 30, or 90% of the work?
+[18:56] Well, I like to think that we have done a lot of 
+preparatory work that will make the job easier.
+[19:02] Like when painting a room,
+[19:04] all the annoyingly time consuming work with 
+covering up panels, doors, windows, etc.
+[19:10] If you don't do a proper job with the preparation, you 
+end up with splotches of paint in all the wrong places.
+[19:17] But when done properly, the actual painting is 
+extremely easy and takes hardly any time at all.
+[19:24] My hope is that all the work we have done:
+[19:27] using correct abstractions and making sure that everything 
+inside each function is at the same single level of abstraction,
+[19:35] that all that work is the annoying prep work and that it 
+will help us make solving the problem much much easier.
+[19:44] Because when you think about it, most of the work we have done 
+has been about improving the abstractions of the original code.
+[19:52] Every time we hit a bump in the road, 
+it was because we needed more abstractions
+[19:57] and it sometimes took a bit of work to figure out how.
+[20:01] But the actual features we implemented took almost no time.
+[20:05] So let's see if it has done the same for our final part here:
+[20:11] Checking if shots collide with asteroids.
+[20:16] It's going to be inside our check collisions function. 
+So let's dive into that.
+[20:22] That loops through all the asteroids and for each one
+check if it is colliding with the spaceship.
+[20:30] That's fine as it is. So let's keep that and add some more.
+[20:37] In addition to checking for collisions with the spaceship, 
+we also want to check for a collision with a shot.
+[20:43] So if is colliding the asteroid with this shot,
+[20:53] But there's more than one shot.
+[20:56] So we need to loop through the list of shots 
+and for each one check if that one collides.
+[21:02] So we write for const shot of shots - and 
+move the if statement inside the for loop.
+[21:12] And if they are colliding, then what?
+[21:15] [voice from the past:]
+"Then they are both destroyed"
+[21:18] Oh yeah, that's right. We should remove both of them.
+[21:21] The shot since it has been spent.
+[21:25] And we should also remove the asteroid because it dies.
+[21:33] Remove shot we already have from before,
+[21:37] but remove asteroid does not exist yet.
+[21:40] But remember how we copied 
+everything else from asteroid to shot?
+[21:45] Surely we can do the same again 
+just the other way around.
+[21:49] So let's copy removeShot and all of its' 
+related functions down here to removeAsteroid.
+[21:59] So now we just change shot to asteroid.
+[22:02] And when you have to edit a lot of different places at the 
+same time, like this shot and this shot and this shot,
+[22:09] the easy thing is to use multiple cursors.
+[22:11] You simply click the first one and then hold down alt 
+or option or whatever the key is for your editor
+[22:18] and click the next one and the next and the next and the next.
+[22:24] And then you mark the shot and write asteroid like this.
+[22:31] And for the inside of the functions, 
+this shot is now an asteroid.
+[22:38] And the same is this.
+[22:42] And the same is this.
+[22:48] And I just need to remember to also change shots. And not rename 
+it this time, but just change it from shots to asteroid.
+[22:59] and this one.
+[23:02] So now we have remove asteroid, remove asteroid from screen, 
+remove asteroid from list.
+[23:07] Let's try it out.
+[23:12] And it works.
+[23:16] Wow, that took like no time at all.
+[23:19] So it truly did help.
+[23:21] All that annoying prep work did manage to make 
+the actual solving of the problem extremely easy.
+[23:29] By making all of these abstractions, we created 
+some building blocks that we could reuse later.
+[23:35] And by keeping the inside of functions
+at a single level of abstraction,
+[23:39] we made it much much easier to copy from one abstraction to another.
+[23:45] "How to solve problems with abstractions"
+[23:50] It has been a bit of a trip though, 
+like diving in a very complex cave system.
+[23:56] So, let me try to recap it into something like a guideline,
+[24:01] a step by step list of how to solve problems with abstractions.
+[24:06] We always begin at the surface and try to 
+understand the problem from the user's point of view.
+[24:13] We do think like a programmer and try to 
+break the problem into as small bits as we can,
+[24:19] but we stay at this high level of abstraction 
+using the same words as the user would.
+[24:26] We do not dive into the water - into the code - yet!
+[24:30] When we do dive into the code, we don't go too deep.
+[24:35] We continue to use the same abstractions. We create variables 
+and functions with names that the user would recognize.
+[24:41] And at first we don't worry too much about 
+what is supposed to be inside the functions.
+[24:46] We just create them and make them say "Not implemented!"
+[24:51] Then we dive further down and actually implement the functions.
+[24:54] Gradually go to lower and lower levels of abstractions 
+until we hit the bottom - the platform.
+[25:01] Because even when we don't know how to do something, 
+we can probably express it a bit less abstract.
+[25:08] And when we do hit the bottom, we can easily search or ask for a solution.
+[25:13] A solution that works for anyone using the same platform and 
+doesn't care one bit about our many levels of abstractions above.
+[25:22] If we're lucky, we can swim all the way from the surface 
+down through the abstractions all the way to the platform
+[25:29] and implement everything as we go along.
+[25:32] Usually we're not that lucky though.
+[25:34] Not that programmers are particularly unlucky. 
+It's just that there's always something unexpected,
+[25:41] some detail that we couldn't foresee when uh we were at the surface.
+[25:47] If you're new to programming, this might frustrate you
+[25:50] but as you gain experience, you'll realize that 
+there's nothing that can be done to prevent it
+[25:55] and that a big part of being a programmer
+is dealing with unexpected problems.
+[26:01] One thing we can do though is to look for solutions already in the code.
+[26:05] If we can find another abstraction - not on another level
+- but another thing on the same level
+[26:12] where a similar problem has already been solved 
+then maybe we can copy that solution.
+[26:18] To find that - the thing - we first have to abstract our 
+"thing with a problem" to a higher level of abstraction
+[26:25] like the vet abstracted Bessie to a cow to compare 
+her with other cows she cured of similar diseases.
+[26:33] Sometimes we do have to go above the surface to find some
+truly abstract fluffy concept that the things have in common.
+[26:42] But when we succeed, we don't simply copy memories or experiences.
+[26:46] We can literally copy the code from one thing to another.
+[26:50] If we don't find anything to copy directly, but we do find 
+something that does the exact opposite of what we want,
+[26:57] then we might be able to turn the code upside down and 
+write new code that does the opposite of the opposite.
+[27:07] It can be as simple as moving up instead of down 
+or more complex like removing instead of creating.
+[27:13] And it really helps if the functions we are copying or turning 
+limit themselves to a single level of abstraction
+[27:23] and use additional functions for the lower level details.
+[27:26] It's easier to imagine the opposite 
+of the abstract addShotToScreen 
+[27:32] than the platform specific document query
+selector insert adjacent something.
+[27:39] And if you aren't sure if you're using
+more than a single level of abstraction,
+[27:44] just look at the code.
+[27:46] Does something seem a bit off or does part of it not fit in?
+[27:51] Then abstract that part into a function. 
+It doesn't have to be an exact science.
+[27:56] So this is the guide. It sure looks simple enough.
+[28:00] Just remember that you will have to swim up and down a lot.
+[28:05] It is hardly ever going to be a straight line from surface to bottom.
+[28:09] You will probably have to retrace your steps, 
+maybe revisit the same code over and over.
+[28:16] And often you can't finish solving one problem 
+before you have to solve another.
+[28:20] And that then requires yet a third problem to be 
+solved first, and they just keep stacking up.
+[28:27] It's hardly ever going to be a smooth ride all the way down.
+[28:32] But that's all part of the fun.
+[28:34] You get to know this cave system that 
+the collection of functions create.
+[28:39] And by refactoring them into better abstractions as you go along, 
+you make the ride much smoother for the next visitor.
+[28:47] Who knows, it might be your own future self.
+[28:51] You can download this guide from a link
+in the description if you want a copy,
+[28:55] but you might not need it. 
+[28:57] As said, it isn't an exact science, 
+just some abstract ideas.
+[29:03] Closing remarks
+[29:08] Maybe you feel like it was all a bit too easy. 
+Like uh everything turned out all right.
+[29:14] If not right away, then at least as soon
+as we had abstracted it a bit more,
+[29:19] almost like it was planned in advance.
+[29:23] Well, I did actually cut a few mistakes from the video, 
+but uh otherwise, you're right.
+[29:29] It was a surprisingly smooth ride. 
+Even with all the ups and downs through levels of abstractions.
+[29:36] I mean, apart from wrapping some of the original code 
+in better named functions, we hardly had to change any of it.
+[29:42] And if we don't fire any shots, the code that 
+the computer runs is exactly the same as before.
+[29:50] Because as it turns out, our senior programmer did 
+actually use abstractions when he wrote the original code.
+[29:57] He even suggested as much 
+when we asked him about the collisions:
+[30:01] "... and they can all be interpreted 
+   as circles with the width as the ..."
+[30:06] He had abstracted the spaceship and the asteroids all the way to circles
+[30:11] a truly abstract concept
+[30:13] I mean there is no such thing
+as a circle in real life
+[30:18] it only exists as a mathematical model
+ - an idea of a perfect round thing.
+[30:24] But when abstracting to circles you can use
+Pythagoras to check if they intersect or overlap.
+[30:30] And that is how he probably originally solved the problem 
+of checking if the spaceship and the asteroid collide.
+[30:39] He abstracted way above the surface.
+[30:43] He just didn't tell anyone about it - or his code certainly didn't.
+[30:47] So he might have been thinking in abstractions more than using them.
+[30:52] He wasn't doing abstractions in a way that we were able to see.
+[30:57] We kind of did the same when we abstracted asteroids 
+and shots to things that fly around in space.
+[31:05] We thought about them in that way and it helped us solve the problem,
+[31:11] but we never wrote anything about it in the code.
+[31:15] All the other abstractions 
+we did use all the time though
+[31:19] we wrote functions called addShotToScreen
+and addShotToList and so on.
+[31:25] Come to think of it that part was actually fairly easy to abstract.
+[31:29] All we had to do was cut the code to create a
+single asteroid out of the loop that made several.
+[31:35] And in that cut code, the first couple of lines 
+created the visual part and added it to the screen,
+[31:42] and the rest created the object and added that to the list.
+[31:46] So our senior programmer probably was thinking 
+on the same high level of abstraction as us,
+[31:54] but he only wrote code on the lowest possible level.
+[31:59] In a sense, he was like Picasso before cubism.
+[32:02] Remember how he claimed that all art 
+is an interpretation - or actually two.
+[32:08] First, the artist interprets what they see in 
+the real world and puts it into the painting.
+[32:14] And then we interpret what we see in the painting.
+[32:18] And all artists, no matter how 
+realistic or abstract their art,
+[32:23] interprets the world as geometric
+shapes and patterns of light.
+[32:27] If you've ever taken a drawing class, you've no doubt learned to draw
+the human body as a collection of cylinders, boxes, and spheres.
+[32:36] Though usually you hide them or limit them to your sketches
+or simply keep them in your mind.
+[32:43] But Picasso chose to highlight those in his cubist works
+[32:49] to draw attention to the exact interpretation
+that he was making while painting.
+[32:54] He was doing abstraction.
+[32:57] And you should do the same. 
+Let the code show your abstractions.
+[33:02] Be like Picasso and let the code 
+explain how it should be interpreted.
+[33:07] Make the viewer know what you were thinking when you wrote it.
+[33:11] Don't limit yourself to only think in abstractions, or only 
+use them at the lowest levels like our senior programmer.
+[33:20] Use all the levels, at least all the way
+between the platform and the surface.
+[33:25] Flying too high might end up hurting you ...
+[33:28] But try it! Use them. Let them solve problems for you.
+[33:33] Let your code speak for you.
+[33:37] That was Problem Solving with Abstractions.
+[33:40] At least all I had to say about it.
+[33:43] I hope that you learned something useful,
+[33:45] that it has been the optimal blend of theory 
+and practice - of abstract and concrete,
+[33:51] and that you have been able to focus 
+on some things and ignore others.
+[33:58] There is of course a lot more to abstractions
+that I haven't even touched upon.
+[34:03] When we find a higher level of abstraction that 
+is shared by several things in our program
+[34:09] like our thing that flies in space
+[34:12] that is called a "Generalization".
+[34:15] And Generalization is another huge topic in programming 
+that I'll definitely make a video about at some point.
+[34:24] And then there's also the somewhat opposite
+"Separation of Concerns"
+[34:29] about how you should separate parts of the code
+that doesn't abstract to anywhere near the same thing
+[34:35] like we did with the visual shot and the shot object.
+[34:39] That is also a huge topic for another future video.
+[34:44] And then of course there's the whole 
+world of "Object-Oriented Programming"
+[34:48] that introduces a rather
+wonderful idea of abstraction
+[34:51] where each object - in our case
+spaceship, asteroid, and shot -
+[34:56] deal directly with each other on a very high level of abstraction
+- more or less hiding all the lower levels of code.
+[35:04] And speaking of hiding, I have been careful 
+to always talk about LEVELS of abstraction.
+[35:11] But there is also this thing called LAYERS of abstraction
+[35:15] where you deliberately write your code so that 
+it isolates the different levels of abstraction.
+[35:21] So other programmers can't - or at least
+shouldn't swim any further up or down.
+[35:27] They are trapped at a certain depth in a layer.
+[35:31] That is a huge topic in larger systems, but also 
+in the way we use modern programming languages
+[35:38] and the many advanced platforms we have.
+[35:41] It does solve some problems, but of course, it also comes with 
+its own possibilities for new problems and misunderstandings.
+[35:50] In fact, um so does object-oriented programming,
+[35:53] especially when working with the somewhat
+controversial idea of inheritance and abstract objects.
+[36:00] It can sometimes cause more problems than it apparently solves
+[36:04] and has demonstrated that using too many abstractions 
+can make the code harder to understand.
+[36:10] Quite the opposite of what we want.
+[36:13] The same can happen when we rely too 
+much on Single Level of Abstraction
+[36:18] because we end up with so many functions that we 
+create a complex of caves where you actually do get lost.
+[36:26] And don't even get me started on the problems 
+that occur when you go too far above the surface.
+[36:33] But I wanted this video to be purely positive
+[36:36] and demonstrate all the good that abstractions can do for us.
+[36:39] And of course, like any good thing, it can be overdone or misused.
+[36:44] I will have to make another video about 
+problem creation with abstractions,
+[36:48] which of course won't be a guide like this one, more like 
+a collection of warnings and discussions of what not to do.
+[36:57] But you don't need to know any of that now.
+[37:00] There's still a lot to do in the game.
+[37:02] The rest of the code, 
+the parts we haven't visited yet,
+[37:06] could probably also benefit from being
+refactored into single levels of abstraction.
+[37:13] And then there's all the details with the shots 
+being too slow, too far to one side, and so on.
+[37:18] And the collisions could probably also be a bit tighter.
+[37:22] I think you should try to do some of that now.
+[37:25] And since you know how to use abstractions to solve problems, 
+it should be easy for you to solve those on your own.
+[37:32] Maybe you can even add more features like 
+scoring points or collecting health boosts.
+[37:38] I've put my own work in an accompanying video 
+together with all the code work done so far.
+[37:44] There isn't going to be any new information 
+in it, so you don't have to watch it,
+[37:48] but if you want to, there's a link up here
+and in the description.
+[37:54] At some point in the future, I will make the 
+video about creating problems with abstractions.
+[38:00] When I have, there will be a link to it here:
+[38:04] And also at some point there will be a link 
+to a video about layers of abstraction here:
+[38:12] But for now, take a break from watching videos 
+and go ahead and solve problems in projects,
+[38:18] preferably your own, but you can
+take a copy of mine for some practice.
+[38:23] It should be easy. After all, we are 90% done.

@@ -22,6 +22,9 @@ about:
   - "TLA+ (kiểm chứng mô hình)"
   - "Chứng minh phân cấp"
   - "Nhất quán và đầy đủ"
+  - "Abstraction"
+  - "Problem Solving"
+  - "Programming"
 hasPart:
   - "[[Lý thuyết tập hợp]]"
   - "[[Lý thuyết phạm trù]]"
@@ -43,8 +46,13 @@ hasPart:
   - "[[TLA+ (kiểm chứng mô hình)]]"
   - "[[Chứng minh phân cấp]]"
   - "[[Nhất quán và đầy đủ]]"
+  - "[[Abstraction]]"
+  - "[[Problem Solving]]"
+  - "[[Programming]]"
+  - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
+  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
+dateModified: "2026-12-21T23:55:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
