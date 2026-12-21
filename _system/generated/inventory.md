@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-21T23:06:12+07:00`
+- Sinh lúc: `2026-12-22T00:58:39+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -11,8 +11,9 @@
 | Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel | schema:TechArticle | Philosophy | growing | 3291 |
 | Cách ghi chú bằng Obsidian | schema:HowTo | Cognitive Science & Thinking | growing | 2868 |
 | Cách khai thác bộ từ vựng Schema.org hiệu quả | schema:HowTo | Data Analytics & Thinking Tools | seed | 487 |
-| Giải quyết vấn đề bằng sự trừu tượng | schema:TechArticle | Programming & Software Engineering | growing | 1624 |
-| Giải quyết vấn đề bằng sự trừu tượng - phần 2 | schema:TechArticle | Programming & Software Engineering | growing | 2493 |
+| Giải quyết vấn đề bằng sự trừu tượng | schema:TechArticle | Programming & Software Engineering | growing | 2084 |
+| Giải quyết vấn đề bằng sự trừu tượng - phần 2 | schema:TechArticle | Programming & Software Engineering | growing | 3047 |
+| Giải quyết vấn đề bằng sự trừu tượng - phần 3 | schema:TechArticle | Programming & Software Engineering | growing | 2606 |
 | GraphRAG Zero | schema:TechArticle | Artificial Intelligence & LLM | seed | 6880 |
 | Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS | schema:ScholarlyArticle | Artificial Intelligence & LLM | evergreen | 1534 |
 | Nhào lộn với hệ thống - Dancing With Systems | schema:TechArticle | Data Analytics & Thinking Tools | growing | 1701 |
@@ -40,7 +41,7 @@
 | MOC - AI và Bản thể học | 36 | evergreen |
 | MOC - Cơ sở dữ liệu và Hệ phân tán | 29 | growing |
 | MOC - Nghệ thuật và Văn hóa | 12 | growing |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 25 | growing |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 26 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
 | MOC - Tư duy hệ thống và Công cụ tư duy | 16 | growing |
