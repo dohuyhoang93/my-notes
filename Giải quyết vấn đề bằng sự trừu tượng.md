@@ -19,7 +19,7 @@ mentions:
   - "[[Problem Solving]]"
   - "[[Programming]]"
 dateCreated: "2026-12-21T00:00:00+07:00"
-dateModified: "2026-12-21T23:30:00+07:00"
+dateModified: "2026-12-22T09:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstraction
@@ -53,6 +53,106 @@ Tài liệu gốc là transcript video **"Problem Solving with Abstraction"** �
 - **Quy trình thực hành:** (1) Viết kế hoạch trước, nhìn từ góc độ người dùng, phát hiện chi tiết bị sót (cần nhiều shot, không phải một). (2) Viết code ở tầng gần mặt nước với tên từ Problem Domain (`fireShot`, `moveShots`), thân hàm để "Not Implemented". (3) Tách phần kiểm tra va chạm thành hàm riêng. (4) Kẹt: không có hàm kiểm tra va chạm sẵn dùng → cần ý tưởng mới.
 - **Khoảnh khắc đột phá:** Nếu Problem Domain là mặt nước và Solution Domain là nước, thì những gì phía trên mặt nước là gì? Có thể trừu tượng hóa **lên trên** mặt nước: từ "Bessie" lên "cow" rồi lên "animal" — ngay cả khi "animal" không tồn tại như một vật thể cụ thể. Shots, asteroids và spaceship đều là "cái bay trong không gian và có thể va chạm" — một khái niệm trừu tượng cao.
 - **Kết quả:** Nhờ nhận ra shots giống asteroids (chỉ khác hướng bay và hình ảnh), có thể sao chép code của asteroids sang shots, chỉnh sửa nơi khác nhau: đổi `asteroid` thành `shot`, đổi dấu `+` thành `-` (đi ngược hướng), đổi logic khởi động lại thành xóa shot khi ra khỏi màn hình (`removeShot`).
+
+---
+
+## 1b. Minh họa trực quan
+
+### Sơ đồ 1 — Thang trùu tính Hayakawa với Bessie
+
+```
+ TẦNG CAO
+    ▲
+    │   "animal" (động vật)      ← không tồn tại như vật thể cụ thể,
+    │                              nhưng giúp gọi đúng "thú bác sĩ"
+    │   "cow" (con bò)            ← khái niệm chung cho mọi con bò
+    │   "Bessie" (từ ngữ)         ← tên riêng khi nói chuyện
+    │   Bessie như nông dân       ← trải nghiệm đã lọc bớt chi tiết
+    │   cảm nhận
+    │   Process Bessie            ← con bò thật: tế bào, sinh hóa...
+    ▼                              không ai cảm nhận trọn vẹn
+ TẦNG THẤP
+```
+
+### Sơ đồ 2 — Mô hình người lặn (Diver)
+
+```
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ MẶT NƯỚC ~~~~~
+   PROBLEM DOMAIN — thế giới thực, người thường cũng thấy
+   Vấn đề: "tàu phải bắn được asteroid"
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~┬~~~~~~~~~~~~~~~~~~~~~~~
+                            │  (lặn xuống)
+   SOLUTION DOMAIN — code   ▼
+   ┌──────────────────────────────────────────────┐
+   │ GẦN MẶT NƯỚC:                                │
+   │   spaceship, asteroid, isColliding(),        │
+   │   fireShot(), moveShots()                    │
+   │        ▼                                     │
+   │ CODE-LIKE:                                   │
+   │   isColliding = khoảng cách 2 điểm           │
+   │                < tổng kích thước             │
+   │        ▼                                     │
+   │   Pythagoras: sqrt(dx² + dy²)                │
+   │        ▼                                     │
+   │ ĐÁY — PLATFORM:                              │
+   │   math.sqrt, math.pow (thư viện ngôn ngữ)    │
+   └──────────────────────────────────────────────┘
+```
+
+### Sơ đồ 3 — Quy trình giải quyết vấn đề
+
+```
+ [Vấn đề trên mặt nước]  "tàu bắn asteroid"
+          │
+          ▼
+ [Viết kế hoạch]  nhìn từ góc độ người dùng
+          │       → phát hiện chi tiết sót: cần NHIỀU shot
+          ▼
+ [Viết code tầng cao]  fireShot(), moveShots()
+          │             thân = "Not Implemented"
+          ▼
+ [BẮT TẮC]  cần kiểm tra va chạm shot↔asteroid
+          │  nhưng chưa có hàm nào tương tự để copy
+          ▼
+ [Trừu tượng hóa LÊN TRÊN]  shots, asteroids, spaceship
+          │                   đều "bay và va chạm"
+          ▼
+ [Copy code asteroid → shot]  chỉnh nơi khác biệt:
+          │   • đổi tên asteroid → shot
+          │   • đổi dấu + thành - (bay ngược)
+          │   • đổi restart → removeShot
+          ▼
+ [Bơi lên kiểm tra]  shot xuất hiện, bay đúng, tự xóa ✓
+```
+
+### Mã minh họa — từ "Not Implemented" đến chạy được
+
+```javascript
+// Bước 1: viết ở tầng cao, thân hàm chưa triển khai
+function fireShot() {
+    console.warn("Not Implemented");
+}
+
+// Bước 2: copy logic createAsteroids, chỉnh khác biệt
+function fireShot() {
+    const shot = { x: spaceship.x, y: spaceship.y, w: 4, h: 4, s: -8 };
+    shots.push(shot);               // danh sách riêng cho shots
+}
+
+function moveShots() {
+    for (const shot of shots) {
+        shot.y += shot.s;           // s âm → bay lên (ngược asteroid)
+        if (shot.y < 0) {
+            removeShot(shot);       // ra khỏi màn hình → biến mất,
+        }                           // KHÔNG restart như asteroid
+    }
+}
+
+function removeShot(shot) {
+    const i = shots.indexOf(shot);
+    if (i >= 0) shots.splice(i, 1);
+}
+```
 
 ---
 

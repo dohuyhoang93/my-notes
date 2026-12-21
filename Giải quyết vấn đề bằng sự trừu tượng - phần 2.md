@@ -21,7 +21,7 @@ mentions:
   - "[[Programming]]"
   - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
 dateCreated: "2026-12-21T00:00:00+07:00"
-dateModified: "2026-12-21T23:35:00+07:00"
+dateModified: "2026-12-22T09:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstraction
@@ -61,6 +61,94 @@ Tài liệu gốc là transcript video **"Problem Solving with Abstraction - par
 - **Nguyên tắc Single Level of Abstraction (SLA):** Mọi thứ bên trong một hàm nên ở cùng một tầng trừu tượng — giống mọi thứ trong một bức tranh nằm trong cùng phong cách, hoặc chỉ có một dây chỉ chung trong hang. Người đọc không phải tự trừu tượng hóa hay "bỏ trừu tượng hóa" để hiểu.
 - **Khác với "Dead Level Abstracting":** Hayakawa trích Wendell Johnson: "Người nói cấp thấp làm bạn frustrate vì không chỉ dẫn cách dùng giỏ thông tin họ đưa; người nói cấp cao làm bạn frustrate vì không nói rõ họ đang nói về cái gì." Vậy sao không đưa người đọc đi tàu lượn như nông dân ở quán rượu? Có — nhưng thực ra **không**: kể chuyện, ta kiểm soát mọi thứ và ép người nghe theo suốt hành trình; viết code, chỉ máy tính bị ép đọc từng dòng, còn người đọc tự chọn bỏ qua lời gọi hàm. Họ giống thợ lặn trong hệ hang phức tạp: tự chọn khám phá mọi ngóc ngách hay đi theo dây chung.
 - **Kết luận:** Nếu bị ép xử lý quá nhiều tầng thay đổi, người đọc kiệt sức và quên mất vấn đề gốc. Cho họ quyền lựa chọn, họ tập trung vào cái quan trọng *với họ* và bỏ qua phần còn lại — như ta bỏ qua nền hay nhân vật khi đọc Tintin. Giờ đây, với kiến thức về các tầng trừu tượng, ta sẵn sàng dọn dẹp code, sửa lỗi và hoàn thiện tính năng mới.
+
+---
+
+## 1b. Minh họa trực quan
+
+### Sơ đồ 1 — Đồ thị độ sâu khi đọc code (phát hiện "teleport")
+
+```
+ TẦNG CAO
+    ▲
+    │   moveSpaceship(); moveAsteroids();   ← gần mặt nước
+    │   moveShots();
+    │   for (const asteroid of asteroids)   ← giữa (vòng lặp)
+    │       if (isColliding(...)) {...}     ← giữa (gọi hàm cao)
+    │   function moveSpaceship() {...}      ← "rừng tảo": định nghĩa sẵn,
+    │   function moveAsteroids() {...}         bơi xuyên qua, không cần đọc
+    │   const delta = ...                   ← ĐÁY: kỹ thuật, gần platform
+    │   translate(spaceship.x, ...)         ← MƠ HỒ: gần platform nhưng
+    ▼                                          người dùng lại nhìn thấy
+ TẦNG THẤP
+```
+
+### Sơ đồ 2 — Dây chỉ trong hang động (guide line)
+
+```
+ LỐI VÀO ──●══════════════●══════════════●── (dây CHUNG: thân hàm chính)
+           │              │              │
+        ┌──▼───┐      ┌───▼────┐    ┌────▼──┐
+        │hàm A │      │ hàm B  │    │ hàm C │   (dây CON: "hang con")
+        │người │      │ người  │    │ người │    đọc TỰ CHỌN vào
+        │đọc có│      │ đọc có │    │ đọc có│    hoặc bỏ qua
+        │thể vào│     │thể vào │    │thể vào│
+        └──────┘      └────────┘    └───────┘
+ Quy tắc: mọi lúc phải giữ một đường liên tục về LỐI VÀO.
+```
+
+### Mã minh họa 1 — Vi phạm SLA vs tuân thủ SLA
+
+```javascript
+// ❌ VI PHẠM SLA: một hàm trộn 3 tầng trừu tượng
+function tick() {
+    const delta = (Date.now() - lastTime) / 1000;  // tầng PLATFORM
+    moveAsteroids();                                // tầng PROBLEM DOMAIN
+    for (let i = 0; i < asteroids.length; i++) {   // tầng GIỮA
+        if (asteroids[i].x > spaceship.x - 16 &&   // chi tiết cứng
+            asteroids[i].x < spaceship.x + 16) {   // (phép so khớp tọa độ)
+            // xử lý va chạm...
+        }
+    }
+}
+
+// ✓ TUÂN THỦ SLA: mỗi hàm một tầng; chi tiết cứng được tách ra
+function tick() {
+    moveSpaceship();
+    moveAsteroids();
+    moveShots();
+    checkCollisions();      // hang con: người đọc tự chọn đi vào
+}
+```
+
+### Mã minh họa 2 — Trộn hai tầng vô hại nhờ template string
+
+```javascript
+// Như Tintin: "One set of lines to see, another set of lines to be"
+// NỀN (text — tầng user): đọc được như tiếng người
+// NHÂN VẬT (code trong ${}): bỏ qua khi đọc ở tầng user
+console.log(
+    `You have ${count} ${count === 1 ? "product" : "products"} in your basket.`
+);
+// Tầng user đọc thành: "You have 3 products in your basket."
+// Tầng code lo số ít/số nhiều bằng ternary — người đọc tầng user
+// KHÔNG cần leo lên xuống thang trùu tính.
+```
+
+### Sơ đồ 3 — Trộn phong cách vs một phong cách (bài học từ hội họa)
+
+```
+ MỘT PHONG CÁCH (SLA)              TRỘN PHONG CÁCH (vi phạm SLA)
+ ┌──────────────────┐              ┌──────────────────┐
+ │ ○ ○ ○ ○ ○ ○ ○ ○ │              │ ○ ○ ○ ▲▲▲ ○ ○ ○ │
+ │ ○ ○ ○ ○ ○ ○ ○ ○ │              │ ○ ○ ~~~ ○ ○ ▓▓ │
+ │ ○ ○ ○ ○ ○ ○ ○ ○ │              │ ○ ○ ○ ○ ▒▒ ○ ○ │
+ │ người đọc đi một  │              │ người đọc bị BUỘC │
+ │ tầng, thư thả     │              │ nhảy tầng liên tục│
+ └──────────────────┘              └──────────────────┘
+   "The Disquieting Duckling": trộn phong cách CÓ CHỦ ĐÍCH
+   → tạo cảm giác bất an; trong code, điều đó chỉ gây mệt mỏi.
+```
 
 ---
 
