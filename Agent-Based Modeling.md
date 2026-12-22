@@ -22,8 +22,10 @@ skos:related:
   - "[[Genetic Algorithms]]"
   - "[[Discrete Event Simulation]]"
   - "[[Digital Twin]]"
+  - "[[Emergence]]"
+  - "[[Cellular Automata]]"
 dateCreated: "2026-12-22T11:00:00+07:00"
-dateModified: "2026-12-22T11:05:00+07:00"
+dateModified: "2026-12-22T13:05:00+07:00"
 inLanguage: "vi"
 keywords:
   - abm

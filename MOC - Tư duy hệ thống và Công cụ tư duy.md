@@ -29,6 +29,7 @@ about:
   - "Digital Twin"
   - "Data Assimilation"
   - "Genetic Algorithms"
+  - "Emergence"
 hasPart:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
@@ -54,8 +55,9 @@ hasPart:
   - "[[Digital Twin]]"
   - "[[Data Assimilation]]"
   - "[[Genetic Algorithms]]"
+  - "[[Emergence]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-22T12:20:00+07:00"
+dateModified: "2026-12-22T13:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc

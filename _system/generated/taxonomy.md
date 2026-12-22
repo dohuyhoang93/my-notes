@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T17:01:18+07:00`
+- Sinh lúc: `2026-12-22T18:39:48+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -35,6 +35,9 @@
 - Independent Review `[growing]`
 - Problem Solving `[growing]`
 - Programming `[growing]`
+  - Problem Domain và Solution Domain `[growing]`
+  - Refactoring `[growing]`
+  - Separation of Concerns `[growing]`
 - Spec-Driven-Development `[evergreen]`
 
 ## Artificial Intelligence & LLM (ai-llm)
@@ -65,6 +68,8 @@
 - Tư duy hệ thống `[growing]`
   - Complex Systems `[growing]`
     - Agent-Based Modeling `[growing]`
+    - Cellular Automata `[growing]`
+    - Emergence `[growing]`
     - Genetic Algorithms `[growing]`
   - Lean `[growing]`
     - Lãng phí (Muda) `[growing]`
@@ -161,6 +166,7 @@
 
 ## Linguistics (linguistics)
 
+- Thang trùu tính Hayakawa `[growing]`
 
 ## Cognitive Science & Thinking (thinking)
 

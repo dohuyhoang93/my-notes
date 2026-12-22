@@ -53,8 +53,13 @@ hasPart:
   - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]"
   - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]"
   - "[[Data-Oriented Design]]"
+  - "[[Thang trùu tính Hayakawa]]"
+  - "[[Problem Domain và Solution Domain]]"
+  - "[[Refactoring]]"
+  - "[[Separation of Concerns]]"
+  - "[[Cellular Automata]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-22T12:25:00+07:00"
+dateModified: "2026-12-22T13:15:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc

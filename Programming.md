@@ -15,12 +15,15 @@ skos:altLabel:
 skos:definition: "Hoạt động viết mã nguồn để máy tính thực thi một tác vụ; về mặt nhận thức, là quá trình dịch một mô tả vấn đề từ Problem Domain (ngôn ngữ con người) xuống Solution Domain (code) và cuối cùng xuống Platform (ngôn ngữ máy)."
 skos:inScheme: "Programming & Software Engineering"
 skos:broader: []
-skos:narrower: []
+skos:narrower:
+  - "[[Problem Domain và Solution Domain]]"
+  - "[[Refactoring]]"
+  - "[[Separation of Concerns]]"
 skos:related:
   - "[[Abstraction]]"
   - "[[Problem Solving]]"
 dateCreated: "2026-12-21T10:10:00+07:00"
-dateModified: "2026-12-21T23:50:00+07:00"
+dateModified: "2026-12-22T13:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - programming
@@ -58,7 +61,7 @@ Trong game asteroid, một hàm `tick` chứa: phép tính delta (sát đáy), l
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** — (top concept)
-* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm hẹp hơn (Narrower):** [[Problem Domain và Solution Domain]], [[Refactoring]], [[Separation of Concerns]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Abstraction]], [[Problem Solving]]
 
 ## Liên kết trong vault

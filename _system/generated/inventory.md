@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T17:01:18+07:00`
+- Sinh lúc: `2026-12-22T18:39:48+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -43,10 +43,10 @@
 | MOC - AI và Bản thể học | 36 | evergreen |
 | MOC - Cơ sở dữ liệu và Hệ phân tán | 29 | growing |
 | MOC - Nghệ thuật và Văn hóa | 12 | growing |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 27 | growing |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 32 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 24 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 25 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 
@@ -72,10 +72,11 @@
 | Bộ não thứ hai | Data Analytics & Thinking Tools | PKM | growing | 206 |
 | Bộ điều khiển trạng thái (state-space) | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | growing | 1436 |
 | CFG (Control Flow Graph) | Computer Science | Lý thuyết đồ thị | growing | 953 |
+| Cellular Automata | Computer Science | Complex Systems | growing | 1123 |
 | Chỉ mục (index, B-tree) | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | Chứng minh phân cấp | Mathematics | Logic toán học | growing | 1525 |
 | Column store | Computer Science | — | growing | 1889 |
-| Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 258 |
+| Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 261 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
 | DCS | Industrial Automation & Lean | — | growing | 2082 |
@@ -87,6 +88,7 @@
 | Discrete Event Simulation | Data Analytics & Thinking Tools | — | growing | 1038 |
 | Dòng chảy lịch sử nghệ thuật thế giới | Art & Aesthetics | Triết học | growing | 5117 |
 | Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1554 |
+| Emergence | Data Analytics & Thinking Tools | Complex Systems | growing | 1139 |
 | Epistemic trust | Philosophy | Nhận thức luận | growing | 229 |
 | Event Sourcing | Computer Science | Máy trạng thái hữu hạn | growing | 1823 |
 | FLP impossibility | Computer Science | — | growing | 1343 |
@@ -148,8 +150,9 @@
 | Phương pháp Ziegler–Nichols | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1531 |
 | Phục hưng | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 334 |
 | Polonius của Rust Borrow checker | Computer Science | Datalog | growing | 1067 |
+| Problem Domain và Solution Domain | Programming & Software Engineering | Programming | growing | 1154 |
 | Problem Solving | Programming & Software Engineering | — | growing | 532 |
-| Programming | Programming & Software Engineering | — | growing | 508 |
+| Programming | Programming & Software Engineering | — | growing | 516 |
 | Prompt-Engineering | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1523 |
 | Query optimizer | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | RAG | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1354 |
@@ -157,11 +160,13 @@
 | RDFS | Computer Science | RDF | growing | 414 |
 | RPN-AP | Risk Management | PFMECA | growing | 189 |
 | Raft | Computer Science | Đồng thuận phân tán | growing | 1319 |
+| Refactoring | Programming & Software Engineering | Programming | growing | 1141 |
 | Replicated state machine | Computer Science | Máy trạng thái hữu hạn | growing | 1439 |
 | Rococo và Tân cổ điển | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 281 |
 | Rủi ro ảo giác AI | Risk Management | — | seed | 97 |
 | SCADA và HMI | Industrial Automation & Lean | — | growing | 2525 |
 | SHACL | Computer Science | RDF | growing | 589 |
+| Separation of Concerns | Programming & Software Engineering | Programming | growing | 1041 |
 | Sinh học thần kinh | Neurobiology | — | growing | 185 |
 | Smith predictor | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1639 |
 | Spec-Driven-Development | Programming & Software Engineering | — | evergreen | 1706 |
@@ -169,6 +174,7 @@
 | Số học Peano | Mathematics | Hệ tiên đề hình thức | growing | 1351 |
 | TBox và ABox | Ontology | Ontology (tin học) | growing | 1919 |
 | TLA+ (kiểm chứng mô hình) | Computer Science | Hệ thống hình thức | growing | 1616 |
+| Thang trùu tính Hayakawa | Linguistics | — | growing | 1240 |
 | Thiết kế công nghiệp | Art & Aesthetics | — | seed | 278 |
 | Tiêu chuẩn ổn định Nyquist | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | seed | 1367 |
 | Transformer | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 4172 |

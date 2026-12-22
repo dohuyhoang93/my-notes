@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T17:01:21+07:00",
+  "generated_at": "2026-12-22T18:39:51+07:00",
   "vault": "D:\\Vault\\hoang's vault",
   "counts": {
-    "root_md": 179,
-    "concepts": 138,
+    "root_md": 185,
+    "concepts": 144,
     "documents": 29,
     "mocs": 9,
     "dashboard": 1,
@@ -80,7 +80,7 @@
     {
       "rule": "Q-01",
       "file": "Complex Systems.md",
-      "message": "Thân bài ngắn (258 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
+      "message": "Thân bài ngắn (261 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
     {
       "rule": "Q-01",
