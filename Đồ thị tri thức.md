@@ -22,8 +22,9 @@ skos:related:
   - "[[Bản thể học]]"
   - "[[Mô hình ngôn ngữ lớn]]"
   - "[[SHACL]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-08T13:44:03+07:00"
-dateModified: "2026-12-18T23:15:00+07:00"
+dateModified: "2026-12-22T14:47:00+07:00"
 inLanguage: "vi"
 keywords:
   - cs

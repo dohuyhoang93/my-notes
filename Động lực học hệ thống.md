@@ -23,8 +23,9 @@ skos:narrower:
 skos:related:
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
   - "[[Tư duy hệ thống và Động lực học hệ thống]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-09T14:00:09+07:00"
-dateModified: "2026-12-18T23:42:00+07:00"
+dateModified: "2026-12-22T14:48:00+07:00"
 inLanguage: "vi"
 keywords:
   - data-tools

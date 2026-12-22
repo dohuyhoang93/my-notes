@@ -20,8 +20,9 @@ skos:related:
   - "[[Mô thức tư duy]]"
   - "[[Giới hạn nhận thức]]"
   - "[[Nhận thức luận]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-17T18:00:45+07:00"
-dateModified: "2026-12-18T23:16:00+07:00"
+dateModified: "2026-12-22T14:45:00+07:00"
 inLanguage: "vi"
 keywords:
   - critical-thinking

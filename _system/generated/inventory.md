@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T18:46:20+07:00`
+- Sinh lúc: `2026-12-22T19:18:54+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -35,6 +35,7 @@
 | Từ System Dynamics đến Complexity Theory | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2592 |
 | spec_skos_schema_pipeline | schema:TechArticle | Computer Science | growing | 3233 |
 | Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa | schema:AnalysisNewsArticle | Risk Management | seed | 129 |
+| Đồ thị khai báo và đồ thị đột sinh | schema:TechArticle | Data Analytics & Thinking Tools | growing | 4000 |
 
 ## MOC
 
@@ -46,7 +47,7 @@
 | MOC - Nền tảng hình thức và Phân tích chương trình | 32 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 25 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 26 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 

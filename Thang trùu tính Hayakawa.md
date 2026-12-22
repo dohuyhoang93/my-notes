@@ -20,6 +20,7 @@ skos:related:
   - "[[Abstraction]]"
   - "[[Problem Solving]]"
   - "[[Programming]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-22T12:10:00+07:00"
 dateModified: "2026-12-22T12:10:00+07:00"
 inLanguage: "vi"

@@ -30,6 +30,7 @@ about:
   - "Data Assimilation"
   - "Genetic Algorithms"
   - "Emergence"
+  - "Đồ thị khai báo và đồ thị đột sinh"
 hasPart:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
@@ -56,8 +57,9 @@ hasPart:
   - "[[Data Assimilation]]"
   - "[[Genetic Algorithms]]"
   - "[[Emergence]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-22T13:10:00+07:00"
+dateModified: "2026-12-22T14:40:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -112,6 +114,7 @@ creativeWorkStatus: "growing"
 | [[12 điểm đòn bẩy của Donella Meadows]] | Thang 12 tầng can thiệp: từ tham số (yếu) tới mô hình tư duy (mạnh) | growing |
 | [[Nhào lộn với hệ thống - Dancing With Systems]] | 14 nguyên tắc thực hành khi làm việc cùng hệ thống: không kiểm soát được, chỉ có thể "nhảy cùng"; tư duy hệ thống biết ≠ làm | growing |
 | [[Cách ghi chú bằng Obsidian]] | Hệ thống ghi chú nghiên cứu kiểu "Wikipedia cá nhân": chủ đề, liên kết, truy vết nguồn | growing |
+| [[Đồ thị khai báo và đồ thị đột sinh]] | Vì sao `gate` PASS + 0 errors vẫn không thấy liên hệ ngữ nghĩa: đồ thị khai báo (hữu hạn, kiểm được) vs đồ thị đột sinh (vô hạn, phải diễn giải); chẩn đoán bằng System Dynamics (thiếu vòng R1, Shifting the Burden, Ashby) + Paul–Elder (3/8 phẩm chất) | growing |
 
 ## 3. Đường đọc gợi ý
 
@@ -121,6 +124,7 @@ creativeWorkStatus: "growing"
 4. **Tư thế thực hành:** [[Nhào lộn với hệ thống - Dancing With Systems]] — 14 nguyên tắc đứng khi đi trên địa hình đòn bẩy; đọc cùng [[Mô hình tảng băng (Iceberg Model)]].
 5. **Giữ tri thức dùng lại được:** [[Cách ghi chú bằng Obsidian]] → áp trực tiếp vào vault này (xem `AGENTS.md`).
 6. **Áp vào vận hành:** [[MOC - Tự động hóa và Lean]] — Lean/PFMECA thực chất can thiệp ở cấp 5–10 của thang đòn bẩy.
+7. **Biết giới hạn của công cụ:** [[Đồ thị khai báo và đồ thị đột sinh]] — đọc trước khi tin vào "0 errors"; nó chỉ ra vòng phản hồi nào đang thiếu trong chính vault này.
 
 ## 4. Khoảng trống cần lấp
 
@@ -128,7 +132,7 @@ creativeWorkStatus: "growing"
 - [x] Đã có khái niệm [[PKM]], [[Zettelkasten]], [[Bộ não thứ hai]] — nền khái niệm để so sánh các phương pháp ghi chú — 2026-12-17.
 - [ ] [[Cách ghi chú bằng Obsidian]] là note legacy: `about`/`mentions` trống, `keywords` trống, `description` là list thay vì chuỗi — cần chuẩn hoá khi có thời gian.
 - [ ] Chưa có note về **phản hồi trong tổ chức** (quy trình, KPI sinh hành vi sai) dù vault có nhiều ghi chú vận hành.
-- [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.
+- [x] **Đã nối hai khung (2026-12-22):** [[Đồ thị khai báo và đồ thị đột sinh]] chấm chính pipeline của vault bằng **cả** System Dynamics (thiếu vòng tăng cường R1, archetype Shifting the Burden, Ashby requisite variety) **và** Paul–Elder (8 thành tố, 9 chuẩn, 3/8 phẩm chất). Vẫn còn thiếu một note so sánh **phương pháp luận** thuần giữa hai khung (khi nào dùng cái nào), nhưng cầu thực hành đã có.
 - [x] Nguyên liệu mới (2026-12-17) đã chưng cất: [[Clippings/Dancing With Systems]] → [[Nhào lộn với hệ thống - Dancing With Systems]]; [[Clippings/Leverage Points Places to Intervene in a System]] đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]; cả hai clipping đã có block-ID `^blk-` (`^blk-dance-*`, `^blk-leverage-*`).
 - [x] `_support/ASC-Iceberg-Model.png` đã có note sử dụng: [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
 - [x] **6 khái niệm ứng viên từ 2 tài liệu mô phỏng (2026-12-22) đã được xử lý:** tạo [[Agent-Based Modeling]], [[Discrete Event Simulation]] (+ hẹp hơn: [[Parallel Discrete Event Simulation]]), [[Digital Twin]], [[Data Assimilation]], [[Genetic Algorithms]]; riêng Complex Adaptive Systems (CAS) **không tạo note riêng** vì [[Complex Systems]] đã phủ (altLabel "Complex adaptive systems") — tránh trùng lặp. Còn ứng viên chờ nguồn: Neural ODEs/SciML, Causal Inference, Cellular Automata.

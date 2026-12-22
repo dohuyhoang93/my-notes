@@ -22,8 +22,9 @@ skos:related:
   - "[[Abstraction]]"
   - "[[Problem Solving]]"
   - "[[Thang trùu tính Hayakawa]]"
+  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
 dateCreated: "2026-12-17T18:00:52+07:00"
-dateModified: "2026-12-22T14:05:00+07:00"
+dateModified: "2026-12-22T14:46:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstract-interpretation
