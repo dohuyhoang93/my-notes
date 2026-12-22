@@ -18,9 +18,13 @@ mentions:
   - "[[Programming]]"
   - "[[Abstraction]]"
   - "[[Từ System Dynamics đến Complexity Theory]]"
+  - "[[Agent-Based Modeling]]"
+  - "[[Discrete Event Simulation]]"
+  - "[[Genetic Algorithms]]"
+  - "[[Data-Oriented Design]]"
   - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
 dateCreated: "2026-12-22T00:00:00+07:00"
-dateModified: "2026-12-22T11:00:00+07:00"
+dateModified: "2026-12-22T12:35:00+07:00"
 inLanguage: "vi"
 keywords:
   - abm
@@ -261,6 +265,10 @@ while event_queue:
 - [[Complex Systems]]
 - [[Programming]]
 - [[Abstraction]]
+- [[Agent-Based Modeling]]
+- [[Discrete Event Simulation]]
+- [[Genetic Algorithms]]
+- [[Data-Oriented Design]]
 - [[Từ System Dynamics đến Complexity Theory]]
 - [[MOC - Tư duy hệ thống và Công cụ tư duy]]
 

@@ -52,8 +52,9 @@ hasPart:
   - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
   - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]"
   - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]"
+  - "[[Data-Oriented Design]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-22T09:30:00+07:00"
+dateModified: "2026-12-22T12:25:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc

@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T16:47:47+07:00`
+- Sinh lúc: `2026-12-22T17:01:18+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -29,6 +29,7 @@
 ## Programming & Software Engineering (programming)
 
 - Abstraction `[growing]`
+- Data-Oriented Design `[growing]`
 - Gate và Approval `[growing]`
 - Implementation Manifest `[growing]`
 - Independent Review `[growing]`
@@ -54,11 +55,17 @@
 
 ## Data Analytics & Thinking Tools (data-tools)
 
+- Data Assimilation `[growing]`
+- Digital Twin `[growing]`
+- Discrete Event Simulation `[growing]`
+  - Parallel Discrete Event Simulation `[growing]`
 - PKM `[growing]`
   - Bộ não thứ hai `[growing]`
   - Zettelkasten `[growing]`
 - Tư duy hệ thống `[growing]`
   - Complex Systems `[growing]`
+    - Agent-Based Modeling `[growing]`
+    - Genetic Algorithms `[growing]`
   - Lean `[growing]`
     - Lãng phí (Muda) `[growing]`
     - Năng lực dây chuyền `[seed]`

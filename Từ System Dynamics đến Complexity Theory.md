@@ -25,9 +25,14 @@ mentions:
   - "[[Độ trễ]]"
   - "[[Archetype hệ thống]]"
   - "[[12 điểm đòn bẩy của Donella Meadows]]"
+  - "[[Agent-Based Modeling]]"
+  - "[[Discrete Event Simulation]]"
+  - "[[Digital Twin]]"
+  - "[[Data Assimilation]]"
+  - "[[Genetic Algorithms]]"
   - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
 dateCreated: "2026-12-22T00:00:00+07:00"
-dateModified: "2026-12-22T10:00:00+07:00"
+dateModified: "2026-12-22T12:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - system-dynamics
@@ -254,6 +259,11 @@ P = (I - K @ H) @ P                 # thu hẹp độ không chắc chắn
 - [[Độ trễ]]
 - [[Archetype hệ thống]]
 - [[12 điểm đòn bẩy của Donella Meadows]]
+- [[Agent-Based Modeling]]
+- [[Discrete Event Simulation]]
+- [[Digital Twin]]
+- [[Data Assimilation]]
+- [[Genetic Algorithms]]
 - [[MOC - Tư duy hệ thống và Công cụ tư duy]]
 
 ## 8. Các tài liệu nhắc đến khái niệm này

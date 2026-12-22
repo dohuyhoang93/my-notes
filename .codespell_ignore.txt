@@ -12,6 +12,7 @@ vai
 Vai
 nam
 Nam
+OT
 
 # Proper names and technical terms (not typos)
 Bu

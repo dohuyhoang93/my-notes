@@ -24,6 +24,11 @@ about:
   - "Cách ghi chú bằng Obsidian"
   - "System Dynamics"
   - "Complexity Theory"
+  - "Agent-Based Modeling"
+  - "Discrete Event Simulation"
+  - "Digital Twin"
+  - "Data Assimilation"
+  - "Genetic Algorithms"
 hasPart:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
@@ -43,8 +48,14 @@ hasPart:
   - "[[Cách ghi chú bằng Obsidian]]"
   - "[[Từ System Dynamics đến Complexity Theory]]"
   - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
+  - "[[Agent-Based Modeling]]"
+  - "[[Discrete Event Simulation]]"
+  - "[[Parallel Discrete Event Simulation]]"
+  - "[[Digital Twin]]"
+  - "[[Data Assimilation]]"
+  - "[[Genetic Algorithms]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-22T11:30:00+07:00"
+dateModified: "2026-12-22T12:20:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -118,7 +129,7 @@ creativeWorkStatus: "growing"
 - [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.
 - [x] Nguyên liệu mới (2026-12-17) đã chưng cất: [[Clippings/Dancing With Systems]] → [[Nhào lộn với hệ thống - Dancing With Systems]]; [[Clippings/Leverage Points Places to Intervene in a System]] đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]; cả hai clipping đã có block-ID `^blk-` (`^blk-dance-*`, `^blk-leverage-*`).
 - [x] `_support/ASC-Iceberg-Model.png` đã có note sử dụng: [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
-- [ ] Tài liệu [[Từ System Dynamics đến Complexity Theory]] (2026-12-22) mở ra **6 khái niệm Lớp 1 ứng viên**: Agent-Based Modeling (ABM), Discrete Event Simulation (DES), Digital Twin, Data Assimilation, Genetic Algorithms, Complex Adaptive Systems (CAS) — chưa tạo để tránh phình cụm; cân nhắc tạo khi có tài liệu nguồn chuyên sâu cho từng khái niệm. Tài liệu thứ hai [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]] (2026-12-22) cung cấp thêm nguồn cho ABM, GA và PDES.
+- [x] **6 khái niệm ứng viên từ 2 tài liệu mô phỏng (2026-12-22) đã được xử lý:** tạo [[Agent-Based Modeling]], [[Discrete Event Simulation]] (+ hẹp hơn: [[Parallel Discrete Event Simulation]]), [[Digital Twin]], [[Data Assimilation]], [[Genetic Algorithms]]; riêng Complex Adaptive Systems (CAS) **không tạo note riêng** vì [[Complex Systems]] đã phủ (altLabel "Complex adaptive systems") — tránh trùng lặp. Còn ứng viên chờ nguồn: Neural ODEs/SciML, Causal Inference, Cellular Automata.
 
 ## Ghi nguồn tham khảo
 

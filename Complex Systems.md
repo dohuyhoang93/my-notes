@@ -16,13 +16,15 @@ skos:definition: "Hệ thống gồm nhiều thành phần tương tác phi tuy�
 skos:inScheme: "Data Analytics & Thinking Tools"
 skos:broader:
   - "[[Tư duy hệ thống]]"
-skos:narrower: []
+skos:narrower:
+  - "[[Agent-Based Modeling]]"
+  - "[[Genetic Algorithms]]"
 skos:related:
   - "[[Tư duy hệ thống]]"
   - "[[Động lực học hệ thống]]"
   - "[[Archetype hệ thống]]"
 dateCreated: "2026-12-17T18:01:06+07:00"
-dateModified: "2026-12-17T18:01:06+07:00"
+dateModified: "2026-12-22T12:15:00+07:00"
 inLanguage: "vi"
 keywords:
   - complex-systems
@@ -54,7 +56,7 @@ Hệ thống gồm nhiều thành phần tương tác phi tuyến, tạo ra hàn
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** [[Tư duy hệ thống]]
-* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm hẹp hơn (Narrower):** [[Agent-Based Modeling]], [[Genetic Algorithms]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Tư duy hệ thống]], [[Động lực học hệ thống]], [[Archetype hệ thống]]
 
 ## Liên kết trong vault

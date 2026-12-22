@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T16:47:47+07:00`
+- Sinh lúc: `2026-12-22T17:01:18+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -15,7 +15,7 @@
 | Giải quyết vấn đề bằng sự trừu tượng - phần 2 | schema:TechArticle | Programming & Software Engineering | growing | 3047 |
 | Giải quyết vấn đề bằng sự trừu tượng - phần 3 | schema:TechArticle | Programming & Software Engineering | growing | 2606 |
 | GraphRAG Zero | schema:TechArticle | Artificial Intelligence & LLM | seed | 6880 |
-| Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2885 |
+| Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2898 |
 | Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS | schema:ScholarlyArticle | Artificial Intelligence & LLM | evergreen | 1534 |
 | Nhào lộn với hệ thống - Dancing With Systems | schema:TechArticle | Data Analytics & Thinking Tools | growing | 1701 |
 | PFMECA - RPN - APN | schema:HowTo | Industrial Automation & Lean | growing | 655 |
@@ -32,7 +32,7 @@
 | Triển khai guardrail ontology cho agent - từ slide tới code | schema:TechArticle | Artificial Intelligence & LLM | growing | 1831 |
 | Trình tự lắp ráp - sản xuất tự động | schema:HowTo | Industrial Automation & Lean | growing | 1518 |
 | Tư duy hệ thống và Động lực học hệ thống | schema:TechArticle | Data Analytics & Thinking Tools | growing | 1497 |
-| Từ System Dynamics đến Complexity Theory | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2576 |
+| Từ System Dynamics đến Complexity Theory | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2592 |
 | spec_skos_schema_pipeline | schema:TechArticle | Computer Science | growing | 3233 |
 | Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa | schema:AnalysisNewsArticle | Risk Management | seed | 129 |
 
@@ -43,10 +43,10 @@
 | MOC - AI và Bản thể học | 36 | evergreen |
 | MOC - Cơ sở dữ liệu và Hệ phân tán | 29 | growing |
 | MOC - Nghệ thuật và Văn hóa | 12 | growing |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 26 | growing |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 27 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 18 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 24 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 
@@ -59,6 +59,7 @@
 | AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1469 |
 | Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2096 |
 | Abstraction | Programming & Software Engineering | — | growing | 555 |
+| Agent-Based Modeling | Data Analytics & Thinking Tools | Complex Systems | growing | 1106 |
 | An toàn máy (interlock, emergency stop) | Industrial Automation & Lean | — | growing | 264 |
 | Anti-windup | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1794 |
 | Archetype hệ thống | Data Analytics & Thinking Tools | Động lực học hệ thống | seed | 2099 |
@@ -74,12 +75,16 @@
 | Chỉ mục (index, B-tree) | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1860 |
 | Chứng minh phân cấp | Mathematics | Logic toán học | growing | 1525 |
 | Column store | Computer Science | — | growing | 1889 |
-| Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 255 |
+| Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 258 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
 | DCS | Industrial Automation & Lean | — | growing | 2082 |
+| Data Assimilation | Data Analytics & Thinking Tools | — | growing | 1090 |
+| Data-Oriented Design | Programming & Software Engineering | — | growing | 1080 |
 | Datalog | Computer Science | Hệ thống hình thức | growing | 932 |
 | Dead time | Industrial Automation & Lean | Lý thuyết điều khiển cổ điển | growing | 1652 |
+| Digital Twin | Data Analytics & Thinking Tools | — | growing | 1082 |
+| Discrete Event Simulation | Data Analytics & Thinking Tools | — | growing | 1038 |
 | Dòng chảy lịch sử nghệ thuật thế giới | Art & Aesthetics | Triết học | growing | 5117 |
 | Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1554 |
 | Epistemic trust | Philosophy | Nhận thức luận | growing | 229 |
@@ -89,6 +94,7 @@
 | Feed forward | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1675 |
 | Gain scheduling | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1811 |
 | Gate và Approval | Programming & Software Engineering | — | growing | 230 |
+| Genetic Algorithms | Data Analytics & Thinking Tools | Complex Systems | growing | 1155 |
 | Giao dịch phân tán | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1590 |
 | Giả định thế giới đóng | Computer Science | Logic toán học | growing | 1974 |
 | Giới hạn nhận thức | Cognitive Science & Thinking | — | growing | 280 |
@@ -136,6 +142,7 @@
 | PFMECA | Industrial Automation & Lean | Lean | growing | 198 |
 | PKM | Data Analytics & Thinking Tools | — | growing | 232 |
 | PLC | Industrial Automation & Lean | — | growing | 1995 |
+| Parallel Discrete Event Simulation | Data Analytics & Thinking Tools | Discrete Event Simulation | growing | 1048 |
 | Paxos | Computer Science | Đồng thuận phân tán | growing | 1277 |
 | Phân tích tĩnh (static analysis) | Computer Science | — | growing | 1955 |
 | Phương pháp Ziegler–Nichols | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1531 |
