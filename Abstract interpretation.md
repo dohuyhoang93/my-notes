@@ -19,8 +19,11 @@ skos:related:
   - "[[Phân tích tĩnh (static analysis)]]"
   - "[[Lý thuyết dàn (lattice)]]"
   - "[[CFG (Control Flow Graph)]]"
+  - "[[Abstraction]]"
+  - "[[Problem Solving]]"
+  - "[[Thang trùu tính Hayakawa]]"
 dateCreated: "2026-12-17T18:00:52+07:00"
-dateModified: "2026-12-18T09:51:00+07:00"
+dateModified: "2026-12-22T14:05:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstract-interpretation
@@ -103,6 +106,7 @@ Hai hiểu lầm phổ biến. **"Kết quả analyzer là con số chính xác"
 - **Công cụ an toàn cao:** Astrée là ví dụ kinh điển — phân tích mã C nhúng theo miền trừu tượng để chứng minh không có lỗi runtime; Polyspace công nghiệp hoá cùng ý tưởng. Trong compiler hiện đại, phân tích khoảng và lan truyền hằng số dùng biến thể rẻ hơn của cùng khung.
 - **Quan hệ với Datalog/Polonius:** [[Datalog]] tính điểm bất động nhỏ nhất trên dàn tập sự kiện — cùng khuôn "hàm đơn điệu + lặp từ `⊥`" nhưng miền trừu tượng là chính các quan hệ; [[Polonius của Rust Borrow checker]] dùng khuôn đó để xấp xỉ vùng sống của loan trên CFG.
 - **Vì sao đáng học trong vault:** đây là cây cầu giữa [[Lý thuyết dàn (lattice)|lý thuyết dàn]] trừu tượng và kỹ thuật đảm bảo chất lượng phần mềm thực dụng; đọc abstract interpretation là cách thấy một định lý toán học trở thành một analyzer chạy được.
+- **Cầu nối với [[Problem Solving]] và [[Abstraction]]:** abstract interpretation là phiên bản **hình thức hóa toán học** của việc "bỏ chi tiết một cách có kiểm soát" mà problem solving làm trực giác — thang trùu tính ([[Thang trùu tính Hayakawa]]) cho biết *có những tầng nào*, còn cặp ánh xạ α/γ và tính sound cho biết *bỏ chi tiết thế nào là an toàn* (chỉ rộng ra, không hẹp hơn sự thật). Giá phải trả cũng được hình thức hóa: imprecision = báo động giả, đúng như abstraction sai trong giải vấn đề dẫn người đi lạc.
 - **Đọc tiếp:** [[MOC - Nền tảng hình thức và Phân tích chương trình]] gom các note nền tảng và phân tích chương trình liên quan.
 
 ## Sai lầm thường gặp & câu hỏi tự kiểm

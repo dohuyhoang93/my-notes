@@ -38,7 +38,7 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-22T18:39:48+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-22T18:46:20+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
 - File `.md` toàn vault: **223**; note ở root: **185**
 - Khái niệm Lớp 1: **144** · Tài liệu Lớp 2: **29** · MOC: **9** · Dashboard: **1**

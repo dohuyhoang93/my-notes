@@ -18,8 +18,11 @@ skos:narrower: []
 skos:related:
   - "[[Abstraction]]"
   - "[[Programming]]"
+  - "[[Abstract interpretation]]"
+  - "[[Thang trùu tính Hayakawa]]"
+  - "[[Problem Domain và Solution Domain]]"
 dateCreated: "2026-12-21T10:05:00+07:00"
-dateModified: "2026-12-21T23:45:00+07:00"
+dateModified: "2026-12-22T14:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - problem-solving

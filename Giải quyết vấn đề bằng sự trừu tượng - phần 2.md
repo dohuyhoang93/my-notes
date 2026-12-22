@@ -20,8 +20,10 @@ mentions:
   - "[[Problem Solving]]"
   - "[[Programming]]"
   - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
+  - "[[Hiện đại]]"
+  - "[[Thang trùu tính Hayakawa]]"
 dateCreated: "2026-12-21T00:00:00+07:00"
-dateModified: "2026-12-22T09:10:00+07:00"
+dateModified: "2026-12-22T14:15:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstraction

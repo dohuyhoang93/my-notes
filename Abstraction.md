@@ -18,8 +18,11 @@ skos:narrower: []
 skos:related:
   - "[[Problem Solving]]"
   - "[[Programming]]"
+  - "[[Abstract interpretation]]"
+  - "[[Thang trùu tính Hayakawa]]"
+  - "[[Problem Domain và Solution Domain]]"
 dateCreated: "2026-12-21T10:00:00+07:00"
-dateModified: "2026-12-21T23:40:00+07:00"
+dateModified: "2026-12-22T14:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstraction
@@ -71,6 +74,9 @@ Trong game asteroid: `spaceship`, `asteroid` và `shot` là ba đối tượng k
 
 - [[Problem Solving]]
 - [[Programming]]
+- [[Abstract interpretation]] — phiên bản **hình thức hóa toán học**: bỏ chi tiết một cách AN TOÀN (sound — chỉ rộng ra, không hẹp hơn sự thật) qua cặp ánh xạ α/γ trên dàn; thang Hayakawa trực giác, abstract interpretation chứng minh
+- [[Thang trùu tính Hayakawa]] — thang bậc ngôn ngữ học: mỗi bậc là một phép mở rộng tập hợp
+- [[Problem Domain và Solution Domain]] — hai đầu của cùng phép trừu tượng hóa
 - [[Giải quyết vấn đề bằng sự trừu tượng]]
 - [[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]
 - [[MOC - Nền tảng hình thức và Phân tích chương trình]]

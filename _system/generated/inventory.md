@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T18:39:48+07:00`
+- Sinh lúc: `2026-12-22T18:46:20+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -57,8 +57,8 @@
 | ACID | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1936 |
 | AI Hallucination | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1566 |
 | AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1469 |
-| Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2096 |
-| Abstraction | Programming & Software Engineering | — | growing | 555 |
+| Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2195 |
+| Abstraction | Programming & Software Engineering | — | growing | 633 |
 | Agent-Based Modeling | Data Analytics & Thinking Tools | Complex Systems | growing | 1106 |
 | An toàn máy (interlock, emergency stop) | Industrial Automation & Lean | — | growing | 264 |
 | Anti-windup | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1794 |
