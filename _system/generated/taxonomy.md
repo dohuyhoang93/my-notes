@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T19:18:54+07:00`
+- Sinh lúc: `2026-12-22T20:57:50+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Computer Science (cs)
@@ -29,6 +29,7 @@
 ## Programming & Software Engineering (programming)
 
 - Abstraction `[growing]`
+  - Cầu Kandinsky-Cousot `[growing]`
 - Data-Oriented Design `[growing]`
 - Gate và Approval `[growing]`
 - Implementation Manifest `[growing]`

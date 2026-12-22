@@ -21,8 +21,9 @@ skos:related:
   - "[[Problem Solving]]"
   - "[[Programming]]"
   - "[[Đồ thị khai báo và đồ thị đột sinh]]"
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-22T12:10:00+07:00"
-dateModified: "2026-12-22T12:10:00+07:00"
+dateModified: "2026-12-22T16:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - hayakawa

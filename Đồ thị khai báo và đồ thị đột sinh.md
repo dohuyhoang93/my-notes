@@ -27,8 +27,9 @@ mentions:
   - "[[Vòng phản hồi]]"
   - "[[Archetype hệ thống]]"
   - "[[Giới hạn nhận thức]]"
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-22T14:30:00+07:00"
-dateModified: "2026-12-22T14:30:00+07:00"
+dateModified: "2026-12-22T16:10:00+07:00"
 inLanguage: "vi"
 keywords:
   - declared-graph

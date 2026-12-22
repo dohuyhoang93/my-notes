@@ -15,9 +15,10 @@ skos:inScheme: "Art & Aesthetics"
 skos:broader:
   - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
 skos:narrower: []
-skos:related: []
+skos:related:
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+dateModified: "2026-12-22T15:55:00+07:00"
 inLanguage: "vi"
 keywords:
   - hien-dai

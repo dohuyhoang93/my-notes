@@ -58,8 +58,9 @@ hasPart:
   - "[[Refactoring]]"
   - "[[Separation of Concerns]]"
   - "[[Cellular Automata]]"
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-22T13:15:00+07:00"
+dateModified: "2026-12-22T15:50:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc

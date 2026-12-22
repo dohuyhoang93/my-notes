@@ -23,8 +23,9 @@ skos:related:
   - "[[Problem Solving]]"
   - "[[Thang trùu tính Hayakawa]]"
   - "[[Đồ thị khai báo và đồ thị đột sinh]]"
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-17T18:00:52+07:00"
-dateModified: "2026-12-22T14:46:00+07:00"
+dateModified: "2026-12-22T15:55:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstract-interpretation

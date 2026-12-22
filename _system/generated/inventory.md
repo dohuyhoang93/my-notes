@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T19:18:54+07:00`
+- Sinh lúc: `2026-12-22T20:57:50+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -43,8 +43,8 @@
 |---|---:|---|
 | MOC - AI và Bản thể học | 36 | evergreen |
 | MOC - Cơ sở dữ liệu và Hệ phân tán | 29 | growing |
-| MOC - Nghệ thuật và Văn hóa | 12 | growing |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 32 | growing |
+| MOC - Nghệ thuật và Văn hóa | 13 | growing |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 33 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
 | MOC - Tư duy hệ thống và Công cụ tư duy | 26 | growing |
@@ -59,7 +59,7 @@
 | AI Hallucination | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1566 |
 | AI-Agent | Artificial Intelligence & LLM | Trí tuệ nhân tạo | growing | 1469 |
 | Abstract interpretation | Computer Science | Phân tích tĩnh (static analysis) | growing | 2195 |
-| Abstraction | Programming & Software Engineering | — | growing | 633 |
+| Abstraction | Programming & Software Engineering | — | growing | 634 |
 | Agent-Based Modeling | Data Analytics & Thinking Tools | Complex Systems | growing | 1106 |
 | An toàn máy (interlock, emergency stop) | Industrial Automation & Lean | — | growing | 264 |
 | Anti-windup | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1794 |
@@ -80,6 +80,7 @@
 | Complex Systems | Data Analytics & Thinking Tools | Tư duy hệ thống | growing | 261 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
+| Cầu Kandinsky-Cousot | Cognitive Science & Thinking | Abstraction | growing | 2184 |
 | DCS | Industrial Automation & Lean | — | growing | 2082 |
 | Data Assimilation | Data Analytics & Thinking Tools | — | growing | 1090 |
 | Data-Oriented Design | Programming & Software Engineering | — | growing | 1080 |

@@ -14,15 +14,17 @@ skos:altLabel:
 skos:definition: "Quá trình loại bỏ chi tiết để tập trung vào những đặc điểm thiết yếu của một đối tượng, hệ thống hoặc vấn đề; cho phép di chuyển giữa các tầng biểu diễn — từ mô tả thế giới thực đến mã máy — mà không mất ý nghĩa cốt lõi."
 skos:inScheme: "Programming & Software Engineering"
 skos:broader: []
-skos:narrower: []
+skos:narrower:
+  - "[[Cầu Kandinsky-Cousot]]"
 skos:related:
   - "[[Problem Solving]]"
   - "[[Programming]]"
   - "[[Abstract interpretation]]"
   - "[[Thang trùu tính Hayakawa]]"
   - "[[Problem Domain và Solution Domain]]"
+  - "[[Cầu Kandinsky-Cousot]]"
 dateCreated: "2026-12-21T10:00:00+07:00"
-dateModified: "2026-12-22T14:00:00+07:00"
+dateModified: "2026-12-22T16:00:00+07:00"
 inLanguage: "vi"
 keywords:
   - abstraction
@@ -67,7 +69,7 @@ Trong game asteroid: `spaceship`, `asteroid` và `shot` là ba đối tượng k
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
 * **Khái niệm rộng hơn (Broader):** — (top concept)
-* **Khái niệm hẹp hơn (Narrower):** —
+* **Khái niệm hẹp hơn (Narrower):** [[Cầu Kandinsky-Cousot]]
 * **Khái niệm liên quan ngang hàng (Related):** [[Problem Solving]], [[Programming]]
 
 ## Liên kết trong vault
