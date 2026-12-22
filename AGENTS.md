@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-22T00:58:39+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-22T14:54:09+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
-- File `.md` toàn vault: **206**; note ở root: **170**
-- Khái niệm Lớp 1: **131** · Tài liệu Lớp 2: **27** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=122, `seed`=31
+- File `.md` toàn vault: **208**; note ở root: **171**
+- Khái niệm Lớp 1: **131** · Tài liệu Lớp 2: **28** · MOC: **9** · Dashboard: **1**
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=123, `seed`=31
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 

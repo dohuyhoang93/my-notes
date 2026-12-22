@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T00:58:39+07:00`
+- Sinh lúc: `2026-12-22T14:54:09+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -31,6 +31,7 @@
 | Triển khai guardrail ontology cho agent - từ slide tới code | schema:TechArticle | Artificial Intelligence & LLM | growing | 1831 |
 | Trình tự lắp ráp - sản xuất tự động | schema:HowTo | Industrial Automation & Lean | growing | 1518 |
 | Tư duy hệ thống và Động lực học hệ thống | schema:TechArticle | Data Analytics & Thinking Tools | growing | 1497 |
+| Từ System Dynamics đến Complexity Theory | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2576 |
 | spec_skos_schema_pipeline | schema:TechArticle | Computer Science | growing | 3233 |
 | Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa | schema:AnalysisNewsArticle | Risk Management | seed | 129 |
 
@@ -44,7 +45,7 @@
 | MOC - Nền tảng hình thức và Phân tích chương trình | 26 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 16 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 17 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 
