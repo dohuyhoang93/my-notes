@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T14:54:09+07:00`
+- Sinh lúc: `2026-12-22T16:47:47+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -15,6 +15,7 @@
 | Giải quyết vấn đề bằng sự trừu tượng - phần 2 | schema:TechArticle | Programming & Software Engineering | growing | 3047 |
 | Giải quyết vấn đề bằng sự trừu tượng - phần 3 | schema:TechArticle | Programming & Software Engineering | growing | 2606 |
 | GraphRAG Zero | schema:TechArticle | Artificial Intelligence & LLM | seed | 6880 |
+| Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2885 |
 | Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS | schema:ScholarlyArticle | Artificial Intelligence & LLM | evergreen | 1534 |
 | Nhào lộn với hệ thống - Dancing With Systems | schema:TechArticle | Data Analytics & Thinking Tools | growing | 1701 |
 | PFMECA - RPN - APN | schema:HowTo | Industrial Automation & Lean | growing | 655 |
@@ -45,7 +46,7 @@
 | MOC - Nền tảng hình thức và Phân tích chương trình | 26 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Triết học và Nhận thức luận | 9 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 17 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 18 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 

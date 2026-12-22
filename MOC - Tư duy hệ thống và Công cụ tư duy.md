@@ -42,8 +42,9 @@ hasPart:
   - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
   - "[[Cách ghi chú bằng Obsidian]]"
   - "[[Từ System Dynamics đến Complexity Theory]]"
+  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
 dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-22T10:30:00+07:00"
+dateModified: "2026-12-22T11:30:00+07:00"
 inLanguage: "vi"
 keywords:
   - moc
@@ -92,6 +93,7 @@ creativeWorkStatus: "growing"
 | Note | Nội dung cốt lõi | Trạng thái |
 |---|---|---|
 | [[Từ System Dynamics đến Complexity Theory]] | Lộ trình 3 trục sau SD: ABM/DES/Hybrid, Digital Twin + Data Assimilation + SciML, CAS/CST; cẩm nang chọn công cụ mô phỏng hệ phức tạp | growing |
+| [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]] | HPC cho ABM+GA quy mô 1 tỷ: SoA/ECS vs AoS, GPU tick đồng bộ sinh đột sinh giả, PDES/Time Warp, tam giác Fidelity–Scale–Speed | growing |
 |---|---|---|
 | [[Tư duy hệ thống và Động lực học hệ thống]] | Bảng so sánh hai khái niệm, ví dụ nhà máy, vì sao phải đọc cùng nhau | growing |
 | [[12 điểm đòn bẩy của Donella Meadows]] | Thang 12 tầng can thiệp: từ tham số (yếu) tới mô hình tư duy (mạnh) | growing |
@@ -116,7 +118,7 @@ creativeWorkStatus: "growing"
 - [ ] Chưa có note so sánh **tư duy hệ thống vs tư duy phản biện Paul-Elder** — hai khung đang được dùng ở hai cụm khác nhau mà không nối.
 - [x] Nguyên liệu mới (2026-12-17) đã chưng cất: [[Clippings/Dancing With Systems]] → [[Nhào lộn với hệ thống - Dancing With Systems]]; [[Clippings/Leverage Points Places to Intervene in a System]] đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]; cả hai clipping đã có block-ID `^blk-` (`^blk-dance-*`, `^blk-leverage-*`).
 - [x] `_support/ASC-Iceberg-Model.png` đã có note sử dụng: [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
-- [ ] Tài liệu [[Từ System Dynamics đến Complexity Theory]] (2026-12-22) mở ra **6 khái niệm Lớp 1 ứng viên**: Agent-Based Modeling (ABM), Discrete Event Simulation (DES), Digital Twin, Data Assimilation, Genetic Algorithms, Complex Adaptive Systems (CAS) — chưa tạo để tránh phình cụm; cân nhắc tạo khi có tài liệu nguồn chuyên sâu cho từng khái niệm.
+- [ ] Tài liệu [[Từ System Dynamics đến Complexity Theory]] (2026-12-22) mở ra **6 khái niệm Lớp 1 ứng viên**: Agent-Based Modeling (ABM), Discrete Event Simulation (DES), Digital Twin, Data Assimilation, Genetic Algorithms, Complex Adaptive Systems (CAS) — chưa tạo để tránh phình cụm; cân nhắc tạo khi có tài liệu nguồn chuyên sâu cho từng khái niệm. Tài liệu thứ hai [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]] (2026-12-22) cung cấp thêm nguồn cho ABM, GA và PDES.
 
 ## Ghi nguồn tham khảo
 
