@@ -1,0 +1,12 @@
+# Chuẩn hóa kết thúc dòng: repo luôn lưu LF; git tự nhận diện file nhị phân.
+* text=auto eol=lf
+
+# Ngoại lệ: file này đang lưu CRLF trong repo (vùng chỉ đọc), giữ nguyên byte gốc.
+_support/signature.html -text
+
+# Nhị phân tường minh.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
