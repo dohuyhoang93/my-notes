@@ -1,13 +1,13 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T13:22:33+07:00`
+- Sinh lúc: `2026-12-23T13:30:46+07:00`
 
 ## Tài liệu Lớp 2
 
 | Ghi chú | @type | genre | Trạng thái | Từ |
 |---|---|---|---|---:|
 | 12 điểm đòn bẩy của Donella Meadows | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2441 |
-| AGI là vấn đề triết học - Phân tích David Deutsch | schema:ScholarlyArticle | Artificial Intelligence & LLM | growing | 2794 |
+| AGI là vấn đề triết học - Phân tích David Deutsch | schema:ScholarlyArticle | Artificial Intelligence & LLM | growing | 5153 |
 | Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel | schema:TechArticle | Art & Aesthetics | archived | 1484 |
 | Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel | schema:TechArticle | Philosophy | growing | 3291 |
 | Cách ghi chú bằng Obsidian | schema:HowTo | Cognitive Science & Thinking | growing | 2868 |
