@@ -888,8 +888,131 @@ def spellcheck():
     return 1
 
 
-def gate():
-    """Cổng kiểm tra trước commit: policy + đồng bộ + audit + spellcheck (lỗi = fail)."""
+PIPELINE_DIR = VAULT / "_system" / "skos-pipeline"
+# Vùng chỉ đọc / không phải nội dung sống: pipeline không quét (V-00 của _support/Signature.md là lỗi đã biết, vùng protected).
+PIPELINE_EXCLUDE = ("_source", "_support", "Clippings", "_system")
+# Quy tắc V-xx đã được A-xx của audit thực thi (nguồn sự thật duy nhất = audit) -> bỏ để không báo trùng.
+PIPELINE_DEDUP = {"V-22": "A-02", "V-23": "A-07", "V-29": "A-06"}
+PIPELINE_SKIPPED = False
+
+
+def pipeline_check():
+    """Chạy kiểm tra cấu trúc của skos-pipeline OFFLINE trong cùng tiến trình + kiểm export JSON-LD.
+
+    Không bao giờ gọi mạng (align Wikidata/DBpedia là thao tác chủ động, cần người duyệt). Lỗi (Error) làm gate fail;
+    Warning/Info chỉ in. Thiếu rdflib -> báo rõ BỎ QUA phần export, không im lặng.
+    """
+    global PIPELINE_SKIPPED
+    sys.path.insert(0, str(PIPELINE_DIR))
+    try:
+        from skospipe.vault_checker import CheckConfig, check_vault, scan_vault
+        from skospipe.iri import load_scheme_registry
+    except Exception as exc:  # noqa: BLE001
+        PIPELINE_SKIPPED = True
+        print(f"  BỎ QUA pipeline: không nạp được skospipe ({type(exc).__name__}: {exc}); cấu trúc SKOS CHƯA được kiểm")
+        return 0
+    cfg = CheckConfig(registry=load_scheme_registry(PIPELINE_DIR / "schemes.yaml"), exclude=PIPELINE_EXCLUDE)
+    res = check_vault(scan_vault(VAULT, cfg), cfg)
+    kept = [f for f in res.findings if f.rule not in PIPELINE_DEDUP]
+    sev = collections.Counter(f.severity for f in kept)
+    print(f"pipeline (offline): {sev.get('Error', 0)} errors, {sev.get('Warning', 0)} warnings, {sev.get('Info', 0)} info "
+          f"[bỏ trùng với audit: {', '.join(f'{k}->{v}' for k, v in PIPELINE_DEDUP.items())}]")
+    for f in kept:
+        if f.severity in ("Error", "Warning"):
+            print(f"  {f.severity.upper():7} [{f.rule}] {f.note}: {f.message}")
+    rc = 1 if sev.get("Error") else 0
+    export = {"ran": False}
+    try:
+        import rdflib  # noqa: F401
+        from skospipe import cli as pcli
+        from skospipe.config import Settings
+        from skospipe.vault_exporter import build_export, verify_export
+        st = Settings(vault=str(VAULT))
+        doc, stats = build_export(pcli._scan_classified(VAULT, False), pcli._resolve_registry(VAULT, st),
+                                  st.iri_base, st.documents, st.top_concepts_max)
+        verify_export(doc, stats["concepts"], stats["schemes"], stats["collections"])
+        why = collections.Counter(u.get("reason", "?")[:48] for u in stats["unresolved"])
+        print(f"export JSON-LD: OK ({stats['concepts']} concept, {stats['schemes']} scheme; nạp lại bằng rdflib khớp). "
+              f"Cạnh bị bỏ: {len(stats['unresolved'])} " + "; ".join(f"{n}x {r}" for r, n in why.most_common()))
+        export = {"ran": True, "concepts": stats["concepts"], "schemes": stats["schemes"],
+                  "unresolved": len(stats["unresolved"])}
+    except ImportError:
+        PIPELINE_SKIPPED = True
+        print("  BỎ QUA export JSON-LD: thiếu rdflib (pip install rdflib); đồ thị RDF CHƯA được kiểm")
+    except Exception as exc:  # noqa: BLE001 - export hỏng là lỗi thật của vault, không được nuốt
+        print(f"  ERROR export JSON-LD: {type(exc).__name__}: {exc}")
+        rc = 1
+    rep = GENERATED / "audit-report.json"
+    if rep.exists():
+        data = json.loads(rep.read_text(encoding="utf-8"))
+        data["pipeline"] = {"errors": sev.get("Error", 0), "warnings": sev.get("Warning", 0), "info": sev.get("Info", 0),
+                            "findings": [{"rule": f.rule, "severity": f.severity, "note": f.note, "message": f.message}
+                                         for f in kept if f.severity != "Info"], "export": export}
+        rep.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    return rc
+
+
+ONLINE_SOURCES = ["wikidata"]   # DBpedia: máy chủ reset TLS (kiểm bằng curl, không phải lỗi mã) nên không bật mặc định
+ONLINE_MIN_INTERVAL = 1.0       # giây giữa hai yêu cầu; Wikidata trả 429 khi gửi dồn
+ONLINE_CACHE = PIPELINE_DIR / ".skos-cache"   # đã gitignore; chạy lại gần như không tốn mạng
+
+
+def online_check(limit=None, http=None):
+    """Bước MẠNG (chỉ chạy khi `gate --online`): đối chiếu khái niệm với Wikidata, chỉ đề xuất, không bao giờ ghi note.
+
+    Kết quả là cảnh báo/đề xuất để người duyệt; lỗi mạng KHÔNG làm gate fail (mạng không phải lỗi của vault) nhưng
+    được đếm và in rõ. Trả về (mã thoát luôn 0, tóm tắt).
+    """
+    sys.path.insert(0, str(PIPELINE_DIR))
+    try:
+        import requests  # noqa: F401
+        from skospipe import cli as pcli
+        from skospipe.aligner import align_concepts
+        from skospipe.cache import Cache
+        from skospipe.http import HttpClient
+        from skospipe.sources import SourceConfig, make_sources
+    except Exception as exc:  # noqa: BLE001
+        print(f"  BỎ QUA align: không nạp được ({type(exc).__name__}: {exc}); đối chiếu ngoài CHƯA chạy")
+        return 0, None
+    concepts = [c.model for c in pcli._scan_classified(VAULT, False)
+                if c.role == "concept" and (c.model.status or "") != "archived"]
+    concepts.sort(key=lambda m: m.name)
+    if limit:
+        concepts = concepts[:limit]
+    print(f"  THÔNG BÁO: gửi {len(concepts)} tên khái niệm tới {', '.join(ONLINE_SOURCES)} (không gửi nội dung note, "
+          f"định danh hay thông tin cá nhân). Bộ nhớ đệm: {ONLINE_CACHE.name}/")
+    http = http or HttpClient(cache=Cache(ONLINE_CACHE, ttl_days=30), min_interval=ONLINE_MIN_INTERVAL)
+    sources = make_sources(ONLINE_SOURCES, SourceConfig(http=http, langs=("vi", "en")))
+    findings = align_concepts(concepts, sources, "vi")
+    # Lượt 2: nhãn không có ở tiếng Việt thì thử tiếng Anh (nhiều thuật ngữ kỹ thuật chỉ có nhãn Anh).
+    none_names = {f["note"] for f in findings if f["rule"] == "ALIGN-NONE"}
+    if none_names and not any(f["rule"] == "ALIGN-ABORT" for f in findings):
+        second = align_concepts([m for m in concepts if m.name in none_names], sources, "en")
+        findings = [f for f in findings if not (f["rule"] == "ALIGN-NONE" and f["note"] in none_names)] + second
+    findings = [f for f in findings if f["rule"] != "ALIGN-SUMMARY"]
+    cnt = collections.Counter(f["rule"] for f in findings)
+    st = getattr(http, "stats", None)
+    print("align: " + ", ".join(f"{k}={v}" for k, v in sorted(cnt.items()) if k != "ALIGN-SUMMARY")
+          + (f" | mạng={st.network_calls}, cache={st.cache_hits}, bị 429={st.rate_limited}" if st else ""))
+    for f in findings:
+        if f["rule"] in ("ALIGN-EXACT", "ALIGN-CONFLICT", "ALIGN-ABORT", "ALIGN-FAIL"):
+            print(f"  {f['severity'].upper():7} [{f['rule']}] {f['note']}: {f['message']}")
+    summary = {"counts": dict(cnt), "sent": len(concepts),
+               "network_calls": getattr(st, "network_calls", None), "rate_limited": getattr(st, "rate_limited", None),
+               "findings": [{"rule": f["rule"], "severity": f["severity"], "note": f["note"], "message": f["message"],
+                             "reason": f["evidence"].get("reason"), "id": f["evidence"].get("id"),
+                             "candidates": f["evidence"].get("candidates")}
+                            for f in findings if f["rule"] not in ("ALIGN-NONE", "ALIGN-SUMMARY")]}
+    rep = GENERATED / "audit-report.json"
+    if rep.exists():
+        data = json.loads(rep.read_text(encoding="utf-8"))
+        data["align"] = summary
+        rep.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    return 0, summary
+
+
+def gate(online=False):
+    """Cổng DUY NHẤT trước commit: đồng bộ + protected + spellcheck + audit (A-xx) + pipeline SKOS offline (V-xx) + export JSON-LD."""
     ok = True
     print("== gate: check-sync ==")
     if check_sync() != 0:
@@ -908,8 +1031,18 @@ def gate():
     print("== gate: audit ==")
     if audit(strict=False) != 0:
         ok = False
+    print("== gate: pipeline SKOS (offline) ==")
+    if pipeline_check() != 0:
+        ok = False
+    if online:
+        print("== gate: align qua mạng (--online; chỉ đề xuất, không làm fail gate) ==")
+        online_check()
     if ok:
-        skipped = " [LƯU Ý: spellcheck BỊ BỎ QUA, chính tả chưa được kiểm]" if SPELLCHECK_SKIPPED else ""
+        skipped = ""
+        if SPELLCHECK_SKIPPED:
+            skipped += " [LƯU Ý: spellcheck BỊ BỎ QUA, chính tả chưa được kiểm]"
+        if PIPELINE_SKIPPED:
+            skipped += " [LƯU Ý: một phần pipeline BỊ BỎ QUA, xem dòng BỎ QUA phía trên]"
         print("GATE: PASS — đủ điều kiện commit (theo _system/policy/policy.yaml P-02/P-03)" + skipped)
         return 0
     print("GATE: FAIL — xem lỗi phía trên")
@@ -921,7 +1054,9 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("sync")
     sub.add_parser("metrics")
-    sub.add_parser("gate")
+    for name in ("gate", "commit-gate"):
+        pg = sub.add_parser(name, help="cổng trước commit" + ("" if name == "gate" else " (bí danh của gate)"))
+        pg.add_argument("--online", action="store_true", help="thêm bước đối chiếu Wikidata qua mạng (gửi tên khái niệm; chỉ đề xuất)")
     p_audit = sub.add_parser("audit")
     p_audit.add_argument("--strict", action="store_true", help="coi warnings là lỗi (mã thoát 1)")
     sub.add_parser("check-sync")
@@ -930,8 +1065,8 @@ def main(argv=None):
     p_ren.add_argument("old")
     p_ren.add_argument("new")
     args = ap.parse_args(argv)
-    if args.cmd == "gate":
-        return gate()
+    if args.cmd in ("gate", "commit-gate"):
+        return gate(online=args.online)
     if args.cmd == "sync":
         return sync()
     if args.cmd == "metrics":

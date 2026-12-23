@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T15:55:57+07:00`
+- Sinh lúc: `2026-12-23T16:50:00+07:00`
 
 ## Tài liệu Lớp 2
 

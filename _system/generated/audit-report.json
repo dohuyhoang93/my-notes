@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:57:22+07:00",
+  "generated_at": "2026-12-23T16:50:20+07:00",
   "vault": "/mnt/d/Vault/hoang's vault",
   "counts": {
     "root_md": 342,
@@ -744,5 +744,24 @@
     "broken_links": 0,
     "frontmatter_broken_links": 0,
     "shallow_concepts": 136
+  },
+  "pipeline": {
+    "errors": 0,
+    "warnings": 1,
+    "info": 16,
+    "findings": [
+      {
+        "rule": "V-30",
+        "severity": "Warning",
+        "note": "(scheme)concurrency",
+        "message": "Scheme `concurrency` có 4 khái niệm nhưng 0 top concept (mọi khái niệm đều có `broader`)"
+      }
+    ],
+    "export": {
+      "ran": true,
+      "concepts": 294,
+      "schemes": 26,
+      "unresolved": 500
+    }
   }
 }

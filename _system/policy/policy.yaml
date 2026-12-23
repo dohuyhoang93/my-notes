@@ -74,10 +74,10 @@ evidence:
 hard_rules:
   - id: P-01
     rule: "Không agent nào được ghi vào protected_paths.read_only hoặc .obsidian khi chưa có yêu cầu rõ ràng của owner."
-    enforced_by: "vault_ops.py audit --check-protected"
+    enforced_by: "vault_ops.py gate (bước protected paths)"
   - id: P-02
     rule: "Mọi commit phải có audit exit code 0 và báo cáo audit-report.json mới."
-    enforced_by: "vault_ops.py commit-gate"
+    enforced_by: "vault_ops.py gate (bí danh: commit-gate)"
   - id: P-03
     rule: "Archived note phải có callout thông báo thay thế; evergreen phải có nguồn (source) hoặc review."
     enforced_by: "vault_ops.py audit"
