@@ -1,51 +1,54 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261217172502"
-name: "Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261217172502'
+name: Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra
 alternateName:
-  - "Turing Award Winner: Thinking Clearly, Paxos vs Raft, Working With Dijkstra (Leslie Lamport)"
-  - "Phỏng vấn Leslie Lamport"
-genre: "Computer Science"
+- 'Turing Award Winner: Thinking Clearly, Paxos vs Raft, Working With Dijkstra (Leslie
+  Lamport)'
+- Phỏng vấn Leslie Lamport
+genre: Computer Science
 about:
-  - "Đồng thuận phân tán"
-  - "Máy trạng thái hữu hạn"
+- Đồng thuận phân tán
+- Máy trạng thái hữu hạn
 isPartOf:
-  - "[[MOC - Cơ sở dữ liệu và Hệ phân tán]]"
+- '[[MOC - Cơ sở dữ liệu và Hệ phân tán]]'
 mentions:
-  - "[[Đồng thuận phân tán]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Hệ thống hình thức]]"
-  - "[[Cơ sở dữ liệu quan hệ]]"
-dateCreated: "2026-12-17T17:25:02+07:00"
-dateModified: "2026-12-17T17:25:02+07:00"
-inLanguage: "vi"
+- '[[Đồng thuận phân tán]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Hệ thống hình thức]]'
+- '[[Cơ sở dữ liệu quan hệ]]'
+dateCreated: '2026-12-17T17:25:02+07:00'
+dateModified: '2026-12-17T17:25:02+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - distributed-systems
-  - consensus
-  - bakery-algorithm
-  - happens-before
-  - byzantine-generals
-  - paxos
-  - raft
-  - state-machine
-  - formal-proof
+- cs
+- distributed-systems
+- consensus
+- bakery-algorithm
+- happens-before
+- byzantine-generals
+- paxos
+- raft
+- state-machine
+- formal-proof
 tags:
-  - cs
-  - distributed-systems
-  - consensus
-  - bakery-algorithm
-  - happens-before
-  - byzantine-generals
-  - paxos
-  - raft
-  - state-machine
-  - formal-proof
-creativeWorkStatus: "growing"
+- cs
+- distributed-systems
+- consensus
+- bakery-algorithm
+- happens-before
+- byzantine-generals
+- paxos
+- raft
+- state-machine
+- formal-proof
+creativeWorkStatus: growing
 ---
+
+
 
 # Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra
 

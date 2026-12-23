@@ -1,42 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120004"
-name: "Refactoring"
-skos:prefLabel: "Refactoring"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120004'
+name: Refactoring
+skos:prefLabel: Refactoring
 skos:altLabel:
-  - "Tái cấu trúc mã nguồn"
-  - "Tái cấu trúc code"
-skos:definition: "Thay đổi cấu trúc nội bộ của mã nguồn (đặt lại tên, tách hàm, di chuyển code, đổi cách tổ chức dữ liệu) mà không thay đổi hành vi quan sát được từ bên ngoài — do Martin Fowler hệ thống hóa — nhằm nâng cao khả năng đọc, bảo trì và mở rộng."
-skos:inScheme: "Programming & Software Engineering"
+- Tái cấu trúc mã nguồn
+- Tái cấu trúc code
+skos:definition: Thay đổi cấu trúc nội bộ của mã nguồn (đặt lại tên, tách hàm, di
+  chuyển code, đổi cách tổ chức dữ liệu) mà không thay đổi hành vi quan sát được từ
+  bên ngoài — do Martin Fowler hệ thống hóa — nhằm nâng cao khả năng đọc, bảo trì
+  và mở rộng.
+skos:inScheme: Programming & Software Engineering
 skos:broader:
-  - "[[Programming]]"
+- '[[Programming]]'
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Separation of Concerns]]"
-  - "[[Data-Oriented Design]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]"
-dateCreated: "2026-12-22T12:30:00+07:00"
-dateModified: "2026-12-22T12:30:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Separation of Concerns]]'
+- '[[Data-Oriented Design]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]'
+dateCreated: '2026-12-22T12:30:00+07:00'
+dateModified: '2026-12-22T12:30:00+07:00'
+inLanguage: vi
 keywords:
-  - refactoring
-  - extract-function
-  - clean-code
-  - programming
+- refactoring
+- extract-function
+- clean-code
+- programming
 tags:
-  - refactoring
-  - extract-function
-  - clean-code
-  - programming
-source: "_source/problem_solving_abstract_003.txt"
-creativeWorkStatus: "growing"
+- refactoring
+- extract-function
+- clean-code
+- programming
+source: _source/problem_solving_abstract_003.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Refactoring
 

@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140002"
-name: "Logic toán học"
-skos:prefLabel: "Logic toán học"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140002'
+name: Logic toán học
+skos:prefLabel: Logic toán học
 skos:altLabel:
-  - "Mathematical Logic"
-  - "Logic hình thức"
-skos:definition: "Nhánh nghiên cứu hệ thống hình thức của suy luận hợp lệ: cú pháp ngôn ngữ hình thức, ngữ nghĩa (mô hình), hệ tiên đề và quan hệ chứng minh – hệ quả logic."
-skos:inScheme: "Mathematics"
+- Mathematical Logic
+- Logic hình thức
+skos:definition: 'Nhánh nghiên cứu hệ thống hình thức của suy luận hợp lệ: cú pháp
+  ngôn ngữ hình thức, ngữ nghĩa (mô hình), hệ tiên đề và quan hệ chứng minh – hệ quả
+  logic.'
+skos:inScheme: Mathematics
 skos:broader: []
 skos:narrower:
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Giả định thế giới đóng]]"
-  - "[[Chứng minh phân cấp]]"
-  - "[[Lý thuyết kiểu (type theory)]]"
-  - "[[Nhất quán và đầy đủ]]"
+- '[[Hệ tiên đề hình thức]]'
+- '[[Định lý bất toàn - Godel]]'
+- '[[Giả định thế giới đóng]]'
+- '[[Chứng minh phân cấp]]'
+- '[[Lý thuyết kiểu (type theory)]]'
+- '[[Nhất quán và đầy đủ]]'
 skos:related:
-  - "[[Triết học]]"
-  - "[[Hệ thống hình thức]]"
-dateCreated: "2026-12-09T14:00:02+07:00"
-dateModified: "2026-12-18T10:00:00+07:00"
-inLanguage: "vi"
+- '[[Triết học]]'
+- '[[Hệ thống hình thức]]'
+dateCreated: '2026-12-09T14:00:02+07:00'
+dateModified: '2026-12-18T10:00:00+07:00'
+inLanguage: vi
 keywords:
-  - math
-  - logic
+- math
+- logic
 tags:
-  - math
-  - logic
-creativeWorkStatus: "growing"
+- math
+- logic
+creativeWorkStatus: growing
 ---
+
+
 
 # Logic toán học
 

@@ -1,48 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000017"
-name: "Ấn tượng và Hậu ấn tượng"
-skos:prefLabel: "Ấn tượng và Hậu ấn tượng"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000017'
+name: Ấn tượng và Hậu ấn tượng
+skos:prefLabel: Ấn tượng và Hậu ấn tượng
 skos:altLabel:
-  - "Impressionism and Post-Impressionism"
-skos:definition: "Khoảng 1860 – 1900, Ấn tượng tập trung vào ánh sáng, màu sắc và khoảnh khắc; Hậu ấn tượng mở rộng cấu trúc, biểu cảm và biểu tượng. Âm nhạc đi tìm màu sắc hòa âm mới, tiến tới hiện đại."
-skos:inScheme: "Art & Aesthetics"
+- Impressionism and Post-Impressionism
+skos:definition: Khoảng 1860 – 1900, Ấn tượng tập trung vào ánh sáng, màu sắc và khoảnh
+  khắc; Hậu ấn tượng mở rộng cấu trúc, biểu cảm và biểu tượng. Âm nhạc đi tìm màu
+  sắc hòa âm mới, tiến tới hiện đại.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - an-tuong
-  - hau-an-tuong
-  - impressionism
-  - post-impressionism
-  - monet
-  - van-gogh
+- an-tuong
+- hau-an-tuong
+- impressionism
+- post-impressionism
+- monet
+- van-gogh
 tags:
-  - an-tuong
-  - hau-an-tuong
-  - impressionism
-  - post-impressionism
-  - monet
-  - van-gogh
-genre: "Art & Aesthetics"
+- an-tuong
+- hau-an-tuong
+- impressionism
+- post-impressionism
+- monet
+- van-gogh
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Ấn tượng và Hậu ấn tượng
 

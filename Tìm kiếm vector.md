@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180018"
-name: "Tìm kiếm vector"
-skos:prefLabel: "Tìm kiếm vector"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180018'
+name: Tìm kiếm vector
+skos:prefLabel: Tìm kiếm vector
 skos:altLabel:
-  - "Vector search"
-  - "Similarity search"
-  - "Tìm kiếm tương đồng"
-skos:definition: "Truy hồi các mục gần nhất theo độ tương đồng trong không gian vector (thường cosine hoặc tích vô hướng), dùng chỉ mục xấp xỉ (ANN) như HNSW, IVF để tránh quét toàn bộ."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Vector search
+- Similarity search
+- Tìm kiếm tương đồng
+skos:definition: Truy hồi các mục gần nhất theo độ tương đồng trong không gian vector
+  (thường cosine hoặc tích vô hướng), dùng chỉ mục xấp xỉ (ANN) như HNSW, IVF để tránh
+  quét toàn bộ.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Embedding]]"
-  - "[[RAG]]"
-  - "[[GraphRAG]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-dateCreated: "2026-12-17T18:00:18+07:00"
-dateModified: "2026-12-18T23:14:00+07:00"
-inLanguage: "vi"
+- '[[Embedding]]'
+- '[[RAG]]'
+- '[[GraphRAG]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+dateCreated: '2026-12-17T18:00:18+07:00'
+dateModified: '2026-12-18T23:14:00+07:00'
+inLanguage: vi
 keywords:
-  - vector-search
-  - ann
-  - embedding
-  - similarity-search
+- vector-search
+- ann
+- embedding
+- similarity-search
 tags:
-  - vector-search
-  - ann
-  - embedding
-  - similarity-search
-source: "https://en.wikipedia.org/wiki/Nearest_neighbor_search"
-creativeWorkStatus: "growing"
+- vector-search
+- ann
+- embedding
+- similarity-search
+source: https://en.wikipedia.org/wiki/Nearest_neighbor_search
+creativeWorkStatus: growing
 ---
+
+
 
 # Tìm kiếm vector
 

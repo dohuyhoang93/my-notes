@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180005"
-name: "Raft"
-skos:prefLabel: "Raft"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180005'
+name: Raft
+skos:prefLabel: Raft
 skos:altLabel:
-  - "Raft consensus algorithm"
-skos:definition: "Thuật toán đồng thuận của Diego Ongaro và John Ousterhout (2014), chia bài toán thành bầu leader, sao chép log và bảo đảm an toàn, được thiết kế để dễ hiểu hơn Paxos."
-skos:inScheme: "Computer Science"
+- Raft consensus algorithm
+skos:definition: Thuật toán đồng thuận của Diego Ongaro và John Ousterhout (2014),
+  chia bài toán thành bầu leader, sao chép log và bảo đảm an toàn, được thiết kế để
+  dễ hiểu hơn Paxos.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Đồng thuận phân tán]]"
+- '[[Đồng thuận phân tán]]'
 skos:narrower: []
 skos:related:
-  - "[[Paxos]]"
-  - "[[Replicated state machine]]"
-  - "[[Đồng thuận phân tán]]"
-dateCreated: "2026-12-17T18:00:05+07:00"
-dateModified: "2026-12-18T09:11:00+07:00"
-inLanguage: "vi"
+- '[[Paxos]]'
+- '[[Replicated state machine]]'
+- '[[Đồng thuận phân tán]]'
+dateCreated: '2026-12-17T18:00:05+07:00'
+dateModified: '2026-12-18T09:11:00+07:00'
+inLanguage: vi
 keywords:
-  - raft
-  - consensus
-  - leader-election
-  - log-replication
+- raft
+- consensus
+- leader-election
+- log-replication
 tags:
-  - raft
-  - consensus
-  - leader-election
-  - log-replication
-source: "https://en.wikipedia.org/wiki/Raft_(algorithm)"
-creativeWorkStatus: "growing"
+- raft
+- consensus
+- leader-election
+- log-replication
+source: https://en.wikipedia.org/wiki/Raft_(algorithm)
+creativeWorkStatus: growing
 ---
+
+
 
 # Raft
 

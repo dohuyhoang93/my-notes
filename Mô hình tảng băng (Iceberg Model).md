@@ -1,41 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217172003"
-name: "Mô hình tảng băng (Iceberg Model)"
-skos:prefLabel: "Mô hình tảng băng (Iceberg Model)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217172003'
+name: Mô hình tảng băng (Iceberg Model)
+skos:prefLabel: Mô hình tảng băng (Iceberg Model)
 skos:altLabel:
-  - "Iceberg Model"
-  - "Iceberg Model of Systems Thinking"
-  - "Mô hình tảng băng"
-skos:definition: "Khung tư duy hệ thống mô tả một hiện tượng theo bốn tầng từ nổi đến chìm: sự kiện (event) → khuôn mẫu hành vi (pattern) → cấu trúc hệ thống (structure) → mô thức tư duy (mental model). Phần sự kiện chỉ là chóp nổi; thay đổi bền vững phải chạm tới cấu trúc và mô thức bên dưới."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Iceberg Model
+- Iceberg Model of Systems Thinking
+- Mô hình tảng băng
+skos:definition: 'Khung tư duy hệ thống mô tả một hiện tượng theo bốn tầng từ nổi
+  đến chìm: sự kiện (event) → khuôn mẫu hành vi (pattern) → cấu trúc hệ thống (structure)
+  → mô thức tư duy (mental model). Phần sự kiện chỉ là chóp nổi; thay đổi bền vững
+  phải chạm tới cấu trúc và mô thức bên dưới.'
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Tư duy hệ thống]]"
+- '[[Tư duy hệ thống]]'
 skos:narrower: []
 skos:related:
-  - "[[Động lực học hệ thống]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
-dateCreated: "2026-12-17T17:20:03+07:00"
-dateModified: "2026-12-17T17:20:03+07:00"
-inLanguage: "vi"
+- '[[Động lực học hệ thống]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Nhào lộn với hệ thống - Dancing With Systems]]'
+dateCreated: '2026-12-17T17:20:03+07:00'
+dateModified: '2026-12-17T17:20:03+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - systems-thinking
-  - iceberg-model
-  - mental-models
+- data-tools
+- systems-thinking
+- iceberg-model
+- mental-models
 tags:
-  - data-tools
-  - systems-thinking
-  - iceberg-model
-  - mental-models
-creativeWorkStatus: "growing"
+- data-tools
+- systems-thinking
+- iceberg-model
+- mental-models
+creativeWorkStatus: growing
 ---
+
+
 
 # Mô hình tảng băng (Iceberg Model)
 

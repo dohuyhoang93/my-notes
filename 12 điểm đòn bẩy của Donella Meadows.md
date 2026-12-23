@@ -1,43 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209140101"
-name: "12 điểm đòn bẩy của Donella Meadows"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209140101'
+name: 12 điểm đòn bẩy của Donella Meadows
 alternateName:
-  - "12 Leverage Points"
-  - "Leverage Points: Places to Intervene in a System"
-genre: "Data Analytics & Thinking Tools"
+- 12 Leverage Points
+- 'Leverage Points: Places to Intervene in a System'
+genre: Data Analytics & Thinking Tools
 about:
-  - "Điểm đòn bẩy"
-  - "Động lực học hệ thống"
-  - "Tư duy hệ thống"
+- Điểm đòn bẩy
+- Động lực học hệ thống
+- Tư duy hệ thống
 isPartOf:
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
-  - "[[MOC - Tự động hóa và Lean]]"
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
+- '[[MOC - Tự động hóa và Lean]]'
 mentions:
-  - "[[Tư duy hệ thống]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[Tư duy hệ thống và Động lực học hệ thống]]"
-  - "[[Mô hình tảng băng (Iceberg Model)]]"
-  - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
-dateCreated: "2026-12-09T14:01:01+07:00"
-dateModified: "2026-12-17T17:35:00+07:00"
-inLanguage: "vi"
+- '[[Tư duy hệ thống]]'
+- '[[Động lực học hệ thống]]'
+- '[[Tư duy hệ thống và Động lực học hệ thống]]'
+- '[[Mô hình tảng băng (Iceberg Model)]]'
+- '[[Nhào lộn với hệ thống - Dancing With Systems]]'
+dateCreated: '2026-12-09T14:01:01+07:00'
+dateModified: '2026-12-17T17:35:00+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - system-dynamics
-  - leverage-points
-  - donella-meadows
+- data-tools
+- system-dynamics
+- leverage-points
+- donella-meadows
 tags:
-  - data-tools
-  - system-dynamics
-  - leverage-points
-  - donella-meadows
-source: "https://chatgpt.com/c/6b13e378-7b5c-83ec-a88d-0fed9effa0a3"
-creativeWorkStatus: "growing"
+- data-tools
+- system-dynamics
+- leverage-points
+- donella-meadows
+source: https://chatgpt.com/c/6b13e378-7b5c-83ec-a88d-0fed9effa0a3
+creativeWorkStatus: growing
 ---
+
+
 
 # 12 điểm đòn bẩy của Donella Meadows
 

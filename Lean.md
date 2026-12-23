@@ -1,44 +1,47 @@
 ---
-"@context":
+'@context':
   schema: https://schema.org
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - schema:DefinedTerm
-  - skos:Concept
-identifier: "20261209150005"
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150005'
 name: Lean
 skos:prefLabel: Lean
 skos:altLabel:
-  - The Lean Movement
-skos:definition: Definition of Lean in the context of knowledge management and Industrial Automation & Lean.
+- The Lean Movement
+skos:definition: Definition of Lean in the context of knowledge management and Industrial
+  Automation & Lean.
 skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Tư duy hệ thống]]"
+- '[[Tư duy hệ thống]]'
 skos:narrower:
-  - "[[PFMECA]]"
-  - "[[Lãng phí (Muda)]]"
-  - "[[Năng lực dây chuyền]]"
-  - "[[OEE]]"
+- '[[PFMECA]]'
+- '[[Lãng phí (Muda)]]'
+- '[[Năng lực dây chuyền]]'
+- '[[OEE]]'
 skos:related:
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[PFMECA]]"
-  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
-dateCreated: 2026-12-09T14:52:38+07:00
-dateModified: "2026-12-17T19:00:00+07:00"
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[PFMECA]]'
+- '[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]'
+dateCreated: 2026-12-09 14:52:38+07:00
+dateModified: '2026-12-17T19:00:00+07:00'
 inLanguage: vi
 keywords:
-  - lean
-  - manufacturing
-  - waste-reduction
-  - continuous-improvement
+- lean
+- manufacturing
+- waste-reduction
+- continuous-improvement
 tags:
-  - lean
-  - manufacturing
-  - waste-reduction
-  - continuous-improvement
+- lean
+- manufacturing
+- waste-reduction
+- continuous-improvement
 source: https://vi.wikipedia.org/wiki/Lean_manufacturing
 creativeWorkStatus: growing
 ---
+
+
 
 # Lean
 

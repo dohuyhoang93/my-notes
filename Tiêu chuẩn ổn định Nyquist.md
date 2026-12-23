@@ -1,37 +1,40 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261211000006"
-name: "Tiêu chuẩn ổn định Nyquist"
-skos:prefLabel: "Tiêu chuẩn ổn định Nyquist"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261211000006'
+name: Tiêu chuẩn ổn định Nyquist
+skos:prefLabel: Tiêu chuẩn ổn định Nyquist
 skos:altLabel:
-  - "Nyquist stability criterion"
-skos:definition: "Tiêu chuẩn xác định ổn định vòng kín từ đường cong Nyquist của hàm truyền vòng hở và số cực không ổn định, dựa trên nguyên lý argument."
-skos:inScheme: "Industrial Automation & Lean"
+- Nyquist stability criterion
+skos:definition: Tiêu chuẩn xác định ổn định vòng kín từ đường cong Nyquist của hàm
+  truyền vòng hở và số cực không ổn định, dựa trên nguyên lý argument.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-  - "[[Điều khiển phản hồi]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-18T09:10:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+- '[[Điều khiển phản hồi]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-18T09:10:00+07:00'
+inLanguage: vi
 keywords:
-  - nyquist
-  - stability
-  - frequency-response
+- nyquist
+- stability
+- frequency-response
 tags:
-  - nyquist
-  - stability
-  - frequency-response
-source: "https://en.wikipedia.org/wiki/Nyquist_stability_criterion"
-creativeWorkStatus: "seed"
+- nyquist
+- stability
+- frequency-response
+source: https://en.wikipedia.org/wiki/Nyquist_stability_criterion
+creativeWorkStatus: seed
 ---
+
+
 
 # Tiêu chuẩn ổn định Nyquist
 

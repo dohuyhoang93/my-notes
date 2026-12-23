@@ -1,41 +1,58 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261221100003"
-name: "Programming"
-skos:prefLabel: "Programming"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261221100003'
+name: Programming
+skos:prefLabel: Programming
 skos:altLabel:
-  - "Lập trình"
-  - "Coding"
-  - "Software development"
-skos:definition: "Hoạt động viết mã nguồn để máy tính thực thi một tác vụ; về mặt nhận thức, là quá trình dịch một mô tả vấn đề từ Problem Domain (ngôn ngữ con người) xuống Solution Domain (code) và cuối cùng xuống Platform (ngôn ngữ máy)."
-skos:inScheme: "Programming & Software Engineering"
+- Lập trình
+- Coding
+- Software development
+skos:definition: Hoạt động viết mã nguồn để máy tính thực thi một tác vụ; về mặt nhận
+  thức, là quá trình dịch một mô tả vấn đề từ Problem Domain (ngôn ngữ con người)
+  xuống Solution Domain (code) và cuối cùng xuống Platform (ngôn ngữ máy).
+skos:inScheme: Programming & Software Engineering
 skos:broader: []
 skos:narrower:
-  - "[[Problem Domain và Solution Domain]]"
-  - "[[Refactoring]]"
-  - "[[Separation of Concerns]]"
+- '[[Abstraction]]'
+- '[[Problem Domain và Solution Domain]]'
+- '[[Refactoring]]'
+- '[[Separation of Concerns]]'
+- '[[Data-Oriented Design]]'
+- '[[Live Programming]]'
+- '[[Lập trình hướng đối tượng]]'
+- '[[Object-Oriented Programming]]'
+- '[[Polymorphism]]'
+- '[[Design by Contract]]'
+- '[[Developer Experience]]'
+- '[[Performance Engineering]]'
+- '[[Scala]]'
+- '[[Software Design]]'
+- '[[gRPC]]'
+- '[[JVM]]'
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-dateCreated: "2026-12-21T10:10:00+07:00"
-dateModified: "2026-12-22T13:20:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+dateCreated: '2026-12-21T10:10:00+07:00'
+dateModified: '2026-12-22T13:20:00+07:00'
+inLanguage: vi
 keywords:
-  - programming
-  - abstraction
-  - software
+- programming
+- abstraction
+- software
 tags:
-  - programming
-  - abstraction
-  - software
-source: "https://en.wikipedia.org/wiki/Computer_programming"
-creativeWorkStatus: "growing"
+- programming
+- abstraction
+- software
+source: https://en.wikipedia.org/wiki/Computer_programming
+creativeWorkStatus: growing
 ---
+
+
 
 # Programming
 

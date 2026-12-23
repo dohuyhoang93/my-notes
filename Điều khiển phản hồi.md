@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261211000003"
-name: "Điều khiển phản hồi"
-skos:prefLabel: "Điều khiển phản hồi"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261211000003'
+name: Điều khiển phản hồi
+skos:prefLabel: Điều khiển phản hồi
 skos:altLabel:
-  - "Feedback control"
-  - "Điều khiển vòng kín"
-skos:definition: "Sơ đồ điều khiển vòng kín dùng giá trị đo của đầu ra để tính sai số so với giá trị đặt và tạo tín hiệu điều chỉnh, nhằm giảm ảnh hưởng của nhiễu và sai lệch mô hình."
-skos:inScheme: "Industrial Automation & Lean"
+- Feedback control
+- Điều khiển vòng kín
+skos:definition: Sơ đồ điều khiển vòng kín dùng giá trị đo của đầu ra để tính sai
+  số so với giá trị đặt và tạo tín hiệu điều chỉnh, nhằm giảm ảnh hưởng của nhiễu
+  và sai lệch mô hình.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower:
-  - "[[Integral windup]]"
-  - "[[Feed forward]]"
-  - "[[Gain scheduling]]"
-  - "[[Điều khiển tầng (cascade control)]]"
-  - "[[Phương pháp Ziegler–Nichols]]"
-  - "[[Anti-windup]]"
+- '[[Integral windup]]'
+- '[[Feed forward]]'
+- '[[Gain scheduling]]'
+- '[[Điều khiển tầng (cascade control)]]'
+- '[[Phương pháp Ziegler–Nichols]]'
+- '[[Anti-windup]]'
 skos:related:
-  - "[[PLC]]"
-  - "[[DCS]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-18T09:15:00+07:00"
-inLanguage: "vi"
+- '[[PLC]]'
+- '[[DCS]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-18T09:15:00+07:00'
+inLanguage: vi
 keywords:
-  - feedback
-  - closed-loop
-  - control
+- feedback
+- closed-loop
+- control
 tags:
-  - feedback
-  - closed-loop
-  - control
-source: "https://en.wikipedia.org/wiki/Control_theory"
-creativeWorkStatus: "seed"
+- feedback
+- closed-loop
+- control
+source: https://en.wikipedia.org/wiki/Control_theory
+creativeWorkStatus: seed
 ---
+
+
 
 # Điều khiển phản hồi
 

@@ -1,44 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110007"
-name: "Parallel Discrete Event Simulation"
-skos:prefLabel: "Parallel Discrete Event Simulation"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110007'
+name: Parallel Discrete Event Simulation
+skos:prefLabel: Parallel Discrete Event Simulation
 skos:altLabel:
-  - "PDES"
-  - "Mô phỏng sự kiện rời rạc song song"
-  - "Virtual Time"
-  - "Time Warp"
-skos:definition: "Kỹ thuật chạy Discrete Event Simulation trên nhiều nút tính toán song song bằng cách gán mỗi nút một đồng hồ thời gian ảo (virtual time) riêng; dùng đồng bộ bảo thủ (chờ) hoặc lạc quan Time Warp (tua ngược rollback khi sự kiện quá khứ đến muộn) để bảo toàn trật tự nhân quả của sự kiện."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- PDES
+- Mô phỏng sự kiện rời rạc song song
+- Virtual Time
+- Time Warp
+skos:definition: Kỹ thuật chạy Discrete Event Simulation trên nhiều nút tính toán
+  song song bằng cách gán mỗi nút một đồng hồ thời gian ảo (virtual time) riêng; dùng
+  đồng bộ bảo thủ (chờ) hoặc lạc quan Time Warp (tua ngược rollback khi sự kiện quá
+  khứ đến muộn) để bảo toàn trật tự nhân quả của sự kiện.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Discrete Event Simulation]]"
+- '[[Discrete Event Simulation]]'
 skos:narrower: []
 skos:related:
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-  - "[[Agent-Based Modeling]]"
-dateCreated: "2026-12-22T11:20:00+07:00"
-dateModified: "2026-12-22T11:25:00+07:00"
-inLanguage: "vi"
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+- '[[Agent-Based Modeling]]'
+dateCreated: '2026-12-22T11:20:00+07:00'
+dateModified: '2026-12-22T11:25:00+07:00'
+inLanguage: vi
 keywords:
-  - pdes
-  - time-warp
-  - virtual-time
-  - rollback
-  - hpc
+- pdes
+- time-warp
+- virtual-time
+- rollback
+- hpc
 tags:
-  - pdes
-  - time-warp
-  - virtual-time
-  - rollback
-  - hpc
-source: "_source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md"
-creativeWorkStatus: "growing"
+- pdes
+- time-warp
+- virtual-time
+- rollback
+- hpc
+source: _source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Parallel Discrete Event Simulation
 

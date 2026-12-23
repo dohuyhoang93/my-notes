@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180023"
-name: "Chứng minh phân cấp"
-skos:prefLabel: "Chứng minh phân cấp"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180023'
+name: Chứng minh phân cấp
+skos:prefLabel: Chứng minh phân cấp
 skos:altLabel:
-  - "Hierarchical proof"
-  - "Structured proof"
-  - "Chứng minh có cấu trúc"
-skos:definition: "Cách viết chứng minh có cấu trúc nhiều tầng của Lamport: mỗi bước được chứng minh bằng các bước con ở tầng thấp hơn, cho phép kiểm tra cục bộ mà không phải đọc toàn bộ lập luận."
-skos:inScheme: "Mathematics"
+- Hierarchical proof
+- Structured proof
+- Chứng minh có cấu trúc
+skos:definition: 'Cách viết chứng minh có cấu trúc nhiều tầng của Lamport: mỗi bước
+  được chứng minh bằng các bước con ở tầng thấp hơn, cho phép kiểm tra cục bộ mà không
+  phải đọc toàn bộ lập luận.'
+skos:inScheme: Mathematics
 skos:broader:
-  - "[[Logic toán học]]"
+- '[[Logic toán học]]'
 skos:narrower: []
 skos:related:
-  - "[[TLA+ (kiểm chứng mô hình)]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Logic toán học]]"
-dateCreated: "2026-12-17T18:00:23+07:00"
-dateModified: "2026-12-18T10:05:00+07:00"
-inLanguage: "vi"
+- '[[TLA+ (kiểm chứng mô hình)]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Logic toán học]]'
+dateCreated: '2026-12-17T18:00:23+07:00'
+dateModified: '2026-12-18T10:05:00+07:00'
+inLanguage: vi
 keywords:
-  - structured-proof
-  - hierarchical-proof
-  - lamport
-  - formal-proof
+- structured-proof
+- hierarchical-proof
+- lamport
+- formal-proof
 tags:
-  - structured-proof
-  - hierarchical-proof
-  - lamport
-  - formal-proof
-source: "https://lamport.azurewebsites.net/pubs/proof.pdf"
-creativeWorkStatus: "growing"
+- structured-proof
+- hierarchical-proof
+- lamport
+- formal-proof
+source: https://lamport.azurewebsites.net/pubs/proof.pdf
+creativeWorkStatus: growing
 ---
+
+
 
 # Chứng minh phân cấp
 

@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180054"
-name: "An toàn máy (interlock, emergency stop)"
-skos:prefLabel: "An toàn máy (interlock, emergency stop)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180054'
+name: An toàn máy (interlock, emergency stop)
+skos:prefLabel: An toàn máy (interlock, emergency stop)
 skos:altLabel:
-  - "Machine safety"
-  - "Interlock"
-  - "Emergency stop"
-  - "An toàn máy"
-skos:definition: "Tập chức năng bảo vệ con người và thiết bị khỏi chuyển động/năng lượng nguy hiểm: nút dừng khẩn cấp, khoá liên động (interlock), hàng rào và relay an toàn — được thiết kế theo mức độ rủi ro (PL/SIL)."
-skos:inScheme: "Industrial Automation & Lean"
+- Machine safety
+- Interlock
+- Emergency stop
+- An toàn máy
+skos:definition: 'Tập chức năng bảo vệ con người và thiết bị khỏi chuyển động/năng
+  lượng nguy hiểm: nút dừng khẩn cấp, khoá liên động (interlock), hàng rào và relay
+  an toàn — được thiết kế theo mức độ rủi ro (PL/SIL).'
+skos:inScheme: Industrial Automation & Lean
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[PLC]]"
-  - "[[DCS]]"
-  - "[[Cảm biến – cơ cấu chấp hành]]"
-dateCreated: "2026-12-17T18:00:54+07:00"
-dateModified: "2026-12-17T18:00:54+07:00"
-inLanguage: "vi"
+- '[[PLC]]'
+- '[[DCS]]'
+- '[[Cảm biến – cơ cấu chấp hành]]'
+dateCreated: '2026-12-17T18:00:54+07:00'
+dateModified: '2026-12-17T18:00:54+07:00'
+inLanguage: vi
 keywords:
-  - machine-safety
-  - interlock
-  - emergency-stop
-  - sil
-  - pl
+- machine-safety
+- interlock
+- emergency-stop
+- sil
+- pl
 tags:
-  - machine-safety
-  - interlock
-  - emergency-stop
-  - sil
-  - pl
-source: "https://en.wikipedia.org/wiki/Machine_safety"
-creativeWorkStatus: "growing"
+- machine-safety
+- interlock
+- emergency-stop
+- sil
+- pl
+source: https://en.wikipedia.org/wiki/Machine_safety
+creativeWorkStatus: growing
 ---
+
+
 
 # An toàn máy (interlock, emergency stop)
 

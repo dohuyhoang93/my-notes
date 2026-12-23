@@ -1,52 +1,54 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261217172501"
-name: "Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261217172501'
+name: Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres
 alternateName:
-  - "Turing Award Winner: Disagreeing with Google, Postgres, Future Problems (Mike Stonebraker)"
-  - "Phỏng vấn Mike Stonebraker"
-genre: "Computer Science"
+- 'Turing Award Winner: Disagreeing with Google, Postgres, Future Problems (Mike Stonebraker)'
+- Phỏng vấn Mike Stonebraker
+genre: Computer Science
 about:
-  - "Cơ sở dữ liệu quan hệ"
-  - "Đồng thuận phân tán"
+- Cơ sở dữ liệu quan hệ
+- Đồng thuận phân tán
 isPartOf:
-  - "[[MOC - Cơ sở dữ liệu và Hệ phân tán]]"
+- '[[MOC - Cơ sở dữ liệu và Hệ phân tán]]'
 mentions:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Máy trạng thái hữu hạn]]"
-dateCreated: "2026-12-17T17:25:01+07:00"
-dateModified: "2026-12-17T17:25:01+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[Đồng thuận phân tán]]'
+- '[[Đồ thị tri thức]]'
+- '[[Ontology (tin học)]]'
+- '[[Máy trạng thái hữu hạn]]'
+dateCreated: '2026-12-17T17:25:01+07:00'
+dateModified: '2026-12-17T17:25:01+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - database
-  - relational-database
-  - postgres
-  - ingres
-  - query-optimizer
-  - mapreduce
-  - eventual-consistency
-  - dbos
-  - text-to-sql
+- cs
+- database
+- relational-database
+- postgres
+- ingres
+- query-optimizer
+- mapreduce
+- eventual-consistency
+- dbos
+- text-to-sql
 tags:
-  - cs
-  - database
-  - relational-database
-  - postgres
-  - ingres
-  - query-optimizer
-  - mapreduce
-  - eventual-consistency
-  - dbos
-  - text-to-sql
-creativeWorkStatus: "growing"
+- cs
+- database
+- relational-database
+- postgres
+- ingres
+- query-optimizer
+- mapreduce
+- eventual-consistency
+- dbos
+- text-to-sql
+creativeWorkStatus: growing
 ---
+
+
 
 # Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres
 

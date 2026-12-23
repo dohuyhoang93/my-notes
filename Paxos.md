@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180004"
-name: "Paxos"
-skos:prefLabel: "Paxos"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180004'
+name: Paxos
+skos:prefLabel: Paxos
 skos:altLabel:
-  - "The Part-Time Parliament"
-skos:definition: "Họ giao thức đồng thuận của Leslie Lamport (1998) đưa các acceptor về một giá trị thống nhất qua hai pha prepare/accept với đa số (quorum), chịu được lỗi fail-stop và mất thông điệp."
-skos:inScheme: "Computer Science"
+- The Part-Time Parliament
+skos:definition: Họ giao thức đồng thuận của Leslie Lamport (1998) đưa các acceptor
+  về một giá trị thống nhất qua hai pha prepare/accept với đa số (quorum), chịu được
+  lỗi fail-stop và mất thông điệp.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Đồng thuận phân tán]]"
+- '[[Đồng thuận phân tán]]'
 skos:narrower: []
 skos:related:
-  - "[[Raft]]"
-  - "[[Replicated state machine]]"
-  - "[[FLP impossibility]]"
-  - "[[Đồng thuận phân tán]]"
-dateCreated: "2026-12-17T18:00:04+07:00"
-dateModified: "2026-12-18T09:10:00+07:00"
-inLanguage: "vi"
+- '[[Raft]]'
+- '[[Replicated state machine]]'
+- '[[FLP impossibility]]'
+- '[[Đồng thuận phân tán]]'
+dateCreated: '2026-12-17T18:00:04+07:00'
+dateModified: '2026-12-18T09:10:00+07:00'
+inLanguage: vi
 keywords:
-  - paxos
-  - consensus
-  - quorum
-  - distributed-systems
+- paxos
+- consensus
+- quorum
+- distributed-systems
 tags:
-  - paxos
-  - consensus
-  - quorum
-  - distributed-systems
-source: "https://en.wikipedia.org/wiki/Paxos_(computer_science)"
-creativeWorkStatus: "growing"
+- paxos
+- consensus
+- quorum
+- distributed-systems
+source: https://en.wikipedia.org/wiki/Paxos_(computer_science)
+creativeWorkStatus: growing
 ---
+
+
 
 # Paxos
 

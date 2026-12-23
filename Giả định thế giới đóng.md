@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160005"
-name: "Giả định thế giới đóng"
-skos:prefLabel: "Giả định thế giới đóng"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160005'
+name: Giả định thế giới đóng
+skos:prefLabel: Giả định thế giới đóng
 skos:altLabel:
-  - "Closed-World Assumption"
-  - "CWA"
-skos:definition: "Giả định ngữ nghĩa rằng mọi mệnh đề không được khai báo là đúng thì được coi là sai hoặc không tồn tại; đối lập với giả định thế giới mở của RDF/OWL, là nền tảng cho việc kiểm tra dữ liệu thiếu."
-skos:inScheme: "Computer Science"
+- Closed-World Assumption
+- CWA
+skos:definition: Giả định ngữ nghĩa rằng mọi mệnh đề không được khai báo là đúng thì
+  được coi là sai hoặc không tồn tại; đối lập với giả định thế giới mở của RDF/OWL,
+  là nền tảng cho việc kiểm tra dữ liệu thiếu.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Logic toán học]]"
+- '[[Logic toán học]]'
 skos:narrower: []
 skos:related:
-  - "[[SHACL]]"
-  - "[[OWL]]"
-  - "[[RDF]]"
-  - "[[Hệ thống hình thức]]"
-dateCreated: "2026-12-09T16:04:00+07:00"
-dateModified: "2026-12-18T09:53:00+07:00"
-inLanguage: "vi"
+- '[[SHACL]]'
+- '[[OWL]]'
+- '[[RDF]]'
+- '[[Hệ thống hình thức]]'
+dateCreated: '2026-12-09T16:04:00+07:00'
+dateModified: '2026-12-18T09:53:00+07:00'
+inLanguage: vi
 keywords:
-  - closed-world
-  - open-world
-  - cwa
-  - validation
+- closed-world
+- open-world
+- cwa
+- validation
 tags:
-  - closed-world
-  - open-world
-  - cwa
-  - validation
-source: "https://en.wikipedia.org/wiki/Closed-world_assumption"
-creativeWorkStatus: "growing"
+- closed-world
+- open-world
+- cwa
+- validation
+source: https://en.wikipedia.org/wiki/Closed-world_assumption
+creativeWorkStatus: growing
 ---
+
+
 
 # Giả định thế giới đóng
 

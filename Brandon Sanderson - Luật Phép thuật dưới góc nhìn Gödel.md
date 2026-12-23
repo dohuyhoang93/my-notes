@@ -1,39 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261212000000"
-name: "Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261212000000'
+name: Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel
 alternateName:
-  - "Sanderson Laws of Magic & Gödel"
-  - "Phép thuật Sanderson và Bất toàn Gödel"
-genre: "Art & Aesthetics"
+- Sanderson Laws of Magic & Gödel
+- Phép thuật Sanderson và Bất toàn Gödel
+genre: Art & Aesthetics
 about: []
 mentions: []
 isPartOf: []
 related:
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-15T14:12:00+07:00"
-inLanguage: "vi"
+- '[[Định lý bất toàn - Godel]]'
+- '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
+  định lý bất toàn Gödel]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-15T14:12:00+07:00'
+inLanguage: vi
 keywords:
-  - worldbuilding
-  - magic-systems
-  - brandon-sanderson
-  - godel
-  - philosophy
-  - fantasy-writing
+- worldbuilding
+- magic-systems
+- brandon-sanderson
+- godel
+- philosophy
+- fantasy-writing
 tags:
-  - worldbuilding
-  - magic-systems
-  - brandon-sanderson
-  - godel
-  - philosophy
-  - fantasy-writing
-creativeWorkStatus: "archived"
+- worldbuilding
+- magic-systems
+- brandon-sanderson
+- godel
+- philosophy
+- fantasy-writing
+creativeWorkStatus: archived
 ---
+
+
 
 > [!warning] Bản rút gọn — đã được mở rộng
 > Đây là bản tóm tắt đầu tiên của luận điểm "hệ thống phép thuật là hệ hình thức". Bản **đầy đủ và chuẩn** là [[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]] (10 mục, có phần phản biện giới hạn của phép liên hệ). Giữ file này như bản tóm tắt nhanh; **không mở rộng thêm ở đây**.

@@ -1,42 +1,55 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261221100001"
-name: "Abstraction"
-skos:prefLabel: "Abstraction"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261221100001'
+name: Abstraction
+skos:prefLabel: Abstraction
 skos:altLabel:
-  - "Sự trừu tượng"
-  - "Trừu tượng hóa"
-skos:definition: "Quá trình loại bỏ chi tiết để tập trung vào những đặc điểm thiết yếu của một đối tượng, hệ thống hoặc vấn đề; cho phép di chuyển giữa các tầng biểu diễn — từ mô tả thế giới thực đến mã máy — mà không mất ý nghĩa cốt lõi."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
+- Sự trừu tượng
+- Trừu tượng hóa
+skos:definition: Quá trình loại bỏ chi tiết để tập trung vào những đặc điểm thiết
+  yếu của một đối tượng, hệ thống hoặc vấn đề; cho phép di chuyển giữa các tầng biểu
+  diễn — từ mô tả thế giới thực đến mã máy — mà không mất ý nghĩa cốt lõi.
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Programming]]'
 skos:narrower:
-  - "[[Cầu Kandinsky-Cousot]]"
+- '[[Cầu Kandinsky-Cousot]]'
+- '[[Data-Oriented Design]]'
+- '[[Gate và Approval]]'
+- '[[Implementation Manifest]]'
+- '[[Independent Review]]'
+- '[[Problem Solving]]'
+- '[[Problem Domain và Solution Domain]]'
+- '[[Refactoring]]'
+- '[[Separation of Concerns]]'
 skos:related:
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-  - "[[Abstract interpretation]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Problem Domain và Solution Domain]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-21T10:00:00+07:00"
-dateModified: "2026-12-22T16:00:00+07:00"
-inLanguage: "vi"
+- '[[Problem Solving]]'
+- '[[Programming]]'
+- '[[Abstract interpretation]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Problem Domain và Solution Domain]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-21T10:00:00+07:00'
+dateModified: '2026-12-22T16:00:00+07:00'
+inLanguage: vi
 keywords:
-  - abstraction
-  - programming
-  - design
+- abstraction
+- programming
+- design
 tags:
-  - abstraction
-  - programming
-  - design
-source: "https://en.wikipedia.org/wiki/Abstraction_(computer_science)"
-creativeWorkStatus: "growing"
+- abstraction
+- programming
+- design
+source: https://en.wikipedia.org/wiki/Abstraction_(computer_science)
+creativeWorkStatus: growing
 ---
+
+
 
 # Abstraction
 

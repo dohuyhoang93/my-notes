@@ -1,37 +1,38 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209000001"
-name: "Spec-Driven Development Guide v2"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209000001'
+name: Spec-Driven Development Guide v2
 alternateName:
-  - "SDD Guide v2"
-genre: "Artificial Intelligence & LLM"
+- SDD Guide v2
+genre: Artificial Intelligence & LLM
 about:
-  - "Spec-Driven Development"
+- Spec-Driven Development
 mentions:
-  - "[[Spec-Driven Development Guide v3]]"
+- '[[Spec-Driven Development Guide v3]]'
 isPartOf:
-  - "[[MOC - SDD và Điều phối tác nhân]]"
+- '[[MOC - SDD và Điều phối tác nhân]]'
 canonical: false
-creativeWorkStatus: "archived"
-dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-09T16:20:00+07:00"
+creativeWorkStatus: archived
+dateCreated: '2026-11-09T00:00:00+07:00'
+dateModified: '2026-12-09T16:20:00+07:00'
 tag:
-  - AI
-  - LLM
-  - programming
-  - software
-  - SDD
-  - Spec-Driven Development Guide v2
+- AI
+- LLM
+- programming
+- software
+- SDD
+- Spec-Driven Development Guide v2
 related:
-  - "[[Spec-Driven Development]]"
-  - "[[Spec-Driven Development RFC]]"
+- '[[Spec-Driven Development]]'
+- '[[Spec-Driven Development RFC]]'
 keywords: []
-inLanguage: "vi"
+inLanguage: vi
 ---
+
+
 
 
 > [!warning] Phiên bản 2 — đã được thay thế

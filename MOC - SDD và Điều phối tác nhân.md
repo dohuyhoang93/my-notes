@@ -1,46 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261209140202"
-name: "MOC - SDD và Điều phối tác nhân"
-description: "Bản đồ nội dung cho cụm Spec-Driven Development (v1 → v3) và điều phối đa tác nhân: bản chuẩn nào còn hiệu lực, bản nào đã lưu trữ, và các khoảng trống kiến trúc."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261209140202'
+name: MOC - SDD và Điều phối tác nhân
+description: 'Bản đồ nội dung cho cụm Spec-Driven Development (v1 → v3) và điều phối
+  đa tác nhân: bản chuẩn nào còn hiệu lực, bản nào đã lưu trữ, và các khoảng trống
+  kiến trúc.'
 about:
-  - "Spec-Driven Development"
-  - "Quy trình phát triển phần mềm"
-  - "Điều phối đa tác nhân"
-  - "Human-in-the-loop"
-  - "Independent Review"
-  - "Gate và Approval"
-  - "Implementation Manifest"
+- Spec-Driven Development
+- Quy trình phát triển phần mềm
+- Điều phối đa tác nhân
+- Human-in-the-loop
+- Independent Review
+- Gate và Approval
+- Implementation Manifest
 hasPart:
-  - "[[Spec-Driven Development Guide v3]]"
-  - "[[Spec-Driven Development Guide v2]]"
-  - "[[Spec-Driven Development RFC]]"
-  - "[[Spec-Driven Development]]"
-  - "[[Spec-Driven-Development]]"
-  - "[[Human-in-the-loop]]"
-  - "[[Independent Review]]"
-  - "[[Gate và Approval]]"
-  - "[[Implementation Manifest]]"
-  - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
-  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
-dateCreated: "2026-12-09T14:02:02+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
-inLanguage: "vi"
+- '[[Spec-Driven Development Guide v3]]'
+- '[[Spec-Driven Development Guide v2]]'
+- '[[Spec-Driven Development RFC]]'
+- '[[Spec-Driven Development]]'
+- '[[Spec-Driven-Development]]'
+- '[[Human-in-the-loop]]'
+- '[[Independent Review]]'
+- '[[Gate và Approval]]'
+- '[[Implementation Manifest]]'
+- '[[Sử dụng LangGraph để điều phối các tác nhân]]'
+- '[[Triển khai guardrail ontology cho agent - từ slide tới code]]'
+dateCreated: '2026-12-09T14:02:02+07:00'
+dateModified: '2026-12-17T19:30:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - sdd
-  - agent-orchestration
-  - process-engineering
+- moc
+- sdd
+- agent-orchestration
+- process-engineering
 tags:
-  - moc
-  - sdd
-  - agent-orchestration
-  - process-engineering
-creativeWorkStatus: "evergreen"
+- moc
+- sdd
+- agent-orchestration
+- process-engineering
+creativeWorkStatus: evergreen
 ---
+
+
 
 # MOC - SDD và Điều phối tác nhân
 

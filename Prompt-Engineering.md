@@ -1,39 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209150003"
-name: "Prompt Engineering"
-skos:prefLabel: "Prompt Engineering"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150003'
+name: Prompt Engineering
+skos:prefLabel: Prompt Engineering
 skos:altLabel:
-  - "LLM Prompt Design"
-skos:definition: "Definition of Prompt Engineering in the context of knowledge management and Artificial Intelligence & LLM."
-skos:inScheme: "Artificial Intelligence & LLM"
+- LLM Prompt Design
+skos:definition: Definition of Prompt Engineering in the context of knowledge management
+  and Artificial Intelligence & LLM.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Mô hình ngôn ngữ lớn]]"
+- '[[Mô hình ngôn ngữ lớn]]'
 skos:related:
-  - "[[Neurosymbolic-AI]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Spec-Driven Development]]"
-dateCreated: "2026-12-09T14:52:36+07:00"
-dateModified: "2026-12-18T23:14:00+07:00"
-inLanguage: "vi"
+- '[[Neurosymbolic-AI]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Spec-Driven Development]]'
+dateCreated: '2026-12-09T14:52:36+07:00'
+dateModified: '2026-12-18T23:14:00+07:00'
+inLanguage: vi
 keywords:
-  - prompt-engineering
-  - llm-prompt
-  - prompt-design
-  - token-management
+- prompt-engineering
+- llm-prompt
+- prompt-design
+- token-management
 tags:
-  - prompt-engineering
-  - llm-prompt
-  - prompt-design
-  - token-management
-source: "https://vi.wikipedia.org/wiki/Prompt_Engineering"
-creativeWorkStatus: "growing"
+- prompt-engineering
+- llm-prompt
+- prompt-design
+- token-management
+source: https://vi.wikipedia.org/wiki/Prompt_Engineering
+creativeWorkStatus: growing
 ---
+
+
 
 # Prompt-Engineering
 

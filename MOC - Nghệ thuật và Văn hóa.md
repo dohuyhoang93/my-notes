@@ -1,47 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261212000020"
-name: "MOC - Nghệ thuật và Văn hóa"
-description: "Bản đồ nội dung cho cụm lịch sử nghệ thuật thế giới: từ tiền sử đến đương đại, bao gồm âm nhạc, hội họa và kiến trúc. Neo vào lĩnh vực Art & Aesthetics."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261212000020'
+name: MOC - Nghệ thuật và Văn hóa
+description: 'Bản đồ nội dung cho cụm lịch sử nghệ thuật thế giới: từ tiền sử đến
+  đương đại, bao gồm âm nhạc, hội họa và kiến trúc. Neo vào lĩnh vực Art & Aesthetics.'
 about:
-  - "Art & Aesthetics"
-  - "Lịch sử nghệ thuật"
-  - "Âm nhạc"
-  - "Hội họa"
-  - "Kiến trúc"
-  - "Worldbuilding"
+- Art & Aesthetics
+- Lịch sử nghệ thuật
+- Âm nhạc
+- Hội họa
+- Kiến trúc
+- Worldbuilding
 hasPart:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
-  - "[[Nghệ thuật tiền sử và Cổ đại]]"
-  - "[[Nghệ thuật Trung đại]]"
-  - "[[Phục hưng]]"
-  - "[[Baroque]]"
-  - "[[Rococo và Tân cổ điển]]"
-  - "[[Lãng mạn và Hiện thực]]"
-  - "[[Ấn tượng và Hậu ấn tượng]]"
-  - "[[Hiện đại]]"
-  - "[[Đương đại]]"
-  - "[[Thiết kế công nghiệp]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-  - "[[Worldbuilding]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-22T15:45:00+07:00"
-inLanguage: "vi"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
+- '[[Nghệ thuật tiền sử và Cổ đại]]'
+- '[[Nghệ thuật Trung đại]]'
+- '[[Phục hưng]]'
+- '[[Baroque]]'
+- '[[Rococo và Tân cổ điển]]'
+- '[[Lãng mạn và Hiện thực]]'
+- '[[Ấn tượng và Hậu ấn tượng]]'
+- '[[Hiện đại]]'
+- '[[Đương đại]]'
+- '[[Thiết kế công nghiệp]]'
+- '[[Cầu Kandinsky-Cousot]]'
+- '[[Worldbuilding]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-22T15:45:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - art
-  - aesthetics
-  - art-history
+- moc
+- art
+- aesthetics
+- art-history
 tags:
-  - moc
-  - art
-  - aesthetics
-  - art-history
-creativeWorkStatus: "growing"
+- moc
+- art
+- aesthetics
+- art-history
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Nghệ thuật và Văn hóa
 

@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180047"
-name: "Nhất quán và đầy đủ"
-skos:prefLabel: "Nhất quán và đầy đủ"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180047'
+name: Nhất quán và đầy đủ
+skos:prefLabel: Nhất quán và đầy đủ
 skos:altLabel:
-  - "Consistency and completeness"
-  - "Nhất quán"
-  - "Đầy đủ"
-skos:definition: "Hai tính chất nền của hệ hình thức: nhất quán (không chứng minh được cả P lẫn ¬P) và đầy đủ (mọi câu đúng trong mô hình đều chứng minh được); Gödel chỉ ra không hệ nào đủ mạnh lại vừa nhất quán vừa đầy đủ."
-skos:inScheme: "Mathematics"
+- Consistency and completeness
+- Nhất quán
+- Đầy đủ
+skos:definition: 'Hai tính chất nền của hệ hình thức: nhất quán (không chứng minh
+  được cả P lẫn ¬P) và đầy đủ (mọi câu đúng trong mô hình đều chứng minh được); Gödel
+  chỉ ra không hệ nào đủ mạnh lại vừa nhất quán vừa đầy đủ.'
+skos:inScheme: Mathematics
 skos:broader:
-  - "[[Logic toán học]]"
+- '[[Logic toán học]]'
 skos:narrower: []
 skos:related:
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Logic toán học]]"
-dateCreated: "2026-12-17T18:00:47+07:00"
-dateModified: "2026-12-18T10:04:00+07:00"
-inLanguage: "vi"
+- '[[Định lý bất toàn - Godel]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Logic toán học]]'
+dateCreated: '2026-12-17T18:00:47+07:00'
+dateModified: '2026-12-18T10:04:00+07:00'
+inLanguage: vi
 keywords:
-  - consistency
-  - completeness
-  - logic
-  - metalogic
+- consistency
+- completeness
+- logic
+- metalogic
 tags:
-  - consistency
-  - completeness
-  - logic
-  - metalogic
-source: "https://en.wikipedia.org/wiki/Consistency"
-creativeWorkStatus: "growing"
+- consistency
+- completeness
+- logic
+- metalogic
+source: https://en.wikipedia.org/wiki/Consistency
+creativeWorkStatus: growing
 ---
+
+
 
 # Nhất quán và đầy đủ
 

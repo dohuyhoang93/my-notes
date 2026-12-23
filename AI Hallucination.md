@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180040"
-name: "AI Hallucination"
-skos:prefLabel: "AI Hallucination"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180040'
+name: AI Hallucination
+skos:prefLabel: AI Hallucination
 skos:altLabel:
-  - "Hallucination"
-  - "Ảo giác AI"
-  - "Confabulation"
-skos:definition: "Hiện tượng mô hình ngôn ngữ tạo ra nội dung trôi chảy nhưng sai sự thật hoặc không có căn cứ, thường do tối ưu xác suất chuỗi token thay vì kiểm chứng nguồn."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Hallucination
+- Ảo giác AI
+- Confabulation
+skos:definition: Hiện tượng mô hình ngôn ngữ tạo ra nội dung trôi chảy nhưng sai sự
+  thật hoặc không có căn cứ, thường do tối ưu xác suất chuỗi token thay vì kiểm chứng
+  nguồn.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Mô hình ngôn ngữ lớn]]"
+- '[[Mô hình ngôn ngữ lớn]]'
 skos:narrower: []
 skos:related:
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[RAG]]"
-  - "[[Nhận thức luận]]"
-  - "[[Human-in-the-loop]]"
-dateCreated: "2026-12-17T18:00:40+07:00"
-dateModified: "2026-12-18T23:16:00+07:00"
-inLanguage: "vi"
+- '[[Rủi ro ảo giác AI]]'
+- '[[RAG]]'
+- '[[Nhận thức luận]]'
+- '[[Human-in-the-loop]]'
+dateCreated: '2026-12-17T18:00:40+07:00'
+dateModified: '2026-12-18T23:16:00+07:00'
+inLanguage: vi
 keywords:
-  - hallucination
-  - llm
-  - factuality
-  - reliability
+- hallucination
+- llm
+- factuality
+- reliability
 tags:
-  - hallucination
-  - llm
-  - factuality
-  - reliability
-source: "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
-creativeWorkStatus: "growing"
+- hallucination
+- llm
+- factuality
+- reliability
+source: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
+creativeWorkStatus: growing
 ---
+
+
 
 # AI Hallucination
 

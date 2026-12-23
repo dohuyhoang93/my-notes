@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180028"
-name: "Mô thức tư duy"
-skos:prefLabel: "Mô thức tư duy"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180028'
+name: Mô thức tư duy
+skos:prefLabel: Mô thức tư duy
 skos:altLabel:
-  - "Mental model"
-  - "Mô hình tư duy"
-  - "Worldview"
-skos:definition: "Tập giả định, niềm tin và cách nhìn ăn sâu chi phối cách ta diễn giải sự kiện và hành động; là tầng sâu nhất trong mô hình tảng băng và là nơi can thiệp có đòn bẩy cao nhất."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Mental model
+- Mô hình tư duy
+- Worldview
+skos:definition: Tập giả định, niềm tin và cách nhìn ăn sâu chi phối cách ta diễn
+  giải sự kiện và hành động; là tầng sâu nhất trong mô hình tảng băng và là nơi can
+  thiệp có đòn bẩy cao nhất.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Tư duy hệ thống]]"
+- '[[Tư duy hệ thống]]'
 skos:narrower: []
 skos:related:
-  - "[[Mô hình tảng băng (Iceberg Model)]]"
-  - "[[Giới hạn nhận thức]]"
-  - "[[Tư duy phản biện Paul-Elder]]"
-dateCreated: "2026-12-17T18:00:28+07:00"
-dateModified: "2026-12-18T23:18:00+07:00"
-inLanguage: "vi"
+- '[[Mô hình tảng băng (Iceberg Model)]]'
+- '[[Giới hạn nhận thức]]'
+- '[[Tư duy phản biện Paul-Elder]]'
+dateCreated: '2026-12-17T18:00:28+07:00'
+dateModified: '2026-12-18T23:18:00+07:00'
+inLanguage: vi
 keywords:
-  - mental-model
-  - worldview
-  - assumptions
-  - systems-thinking
+- mental-model
+- worldview
+- assumptions
+- systems-thinking
 tags:
-  - mental-model
-  - worldview
-  - assumptions
-  - systems-thinking
-source: "https://en.wikipedia.org/wiki/Mental_model"
-creativeWorkStatus: "growing"
+- mental-model
+- worldview
+- assumptions
+- systems-thinking
+source: https://en.wikipedia.org/wiki/Mental_model
+creativeWorkStatus: growing
 ---
+
+
 
 # Mô thức tư duy
 

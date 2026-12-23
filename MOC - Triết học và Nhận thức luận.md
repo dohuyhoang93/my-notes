@@ -1,46 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261215140552"
-name: "MOC - Triết học và Nhận thức luận"
-description: "Bản đồ nội dung cho cụm triết học trong vault: tầng gốc (Triết học), hai nhánh được dùng nhiều nhất trong kỹ thuật (Bản thể học, Nhận thức luận) và một ứng dụng về giới hạn nhận thức của hệ thống hình thức."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261215140552'
+name: MOC - Triết học và Nhận thức luận
+description: 'Bản đồ nội dung cho cụm triết học trong vault: tầng gốc (Triết học),
+  hai nhánh được dùng nhiều nhất trong kỹ thuật (Bản thể học, Nhận thức luận) và một
+  ứng dụng về giới hạn nhận thức của hệ thống hình thức.'
 about:
-  - "Triết học"
-  - "Bản thể học"
-  - "Nhận thức luận"
-  - "Luân lý học"
-  - "Tư duy phản biện Paul-Elder"
-  - "Giới hạn nhận thức"
-  - "Nhất quán và đầy đủ"
-  - "Epistemic trust"
-  - "Định lý bất toàn - Godel"
+- Triết học
+- Bản thể học
+- Nhận thức luận
+- Luân lý học
+- Tư duy phản biện Paul-Elder
+- Giới hạn nhận thức
+- Nhất quán và đầy đủ
+- Epistemic trust
+- Định lý bất toàn - Godel
 hasPart:
-  - "[[Triết học]]"
-  - "[[Bản thể học]]"
-  - "[[Nhận thức luận]]"
-  - "[[Luân lý học]]"
-  - "[[Tư duy phản biện Paul-Elder]]"
-  - "[[Giới hạn nhận thức]]"
-  - "[[Nhất quán và đầy đủ]]"
-  - "[[Epistemic trust]]"
-  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
-dateCreated: "2026-12-15T14:05:52+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
-inLanguage: "vi"
+- '[[Triết học]]'
+- '[[Bản thể học]]'
+- '[[Nhận thức luận]]'
+- '[[Luân lý học]]'
+- '[[Tư duy phản biện Paul-Elder]]'
+- '[[Giới hạn nhận thức]]'
+- '[[Nhất quán và đầy đủ]]'
+- '[[Epistemic trust]]'
+- '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
+  định lý bất toàn Gödel]]'
+- '[[Sự sáng tạo]]'
+dateCreated: '2026-12-15T14:05:52+07:00'
+dateModified: '2026-12-17T19:30:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - philosophy
-  - ontology
-  - epistemology
+- moc
+- philosophy
+- ontology
+- epistemology
 tags:
-  - moc
-  - philosophy
-  - ontology
-  - epistemology
-creativeWorkStatus: "growing"
+- moc
+- philosophy
+- ontology
+- epistemology
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Triết học và Nhận thức luận
 

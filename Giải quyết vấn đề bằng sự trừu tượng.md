@@ -1,41 +1,43 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:TechArticle"
-identifier: "20261221000001"
-name: "Giải quyết vấn đề bằng sự trừu tượng"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:TechArticle
+identifier: '20261221000001'
+name: Giải quyết vấn đề bằng sự trừu tượng
 alternateName:
-  - "Problem Solving with Abstraction"
-genre: "Programming & Software Engineering"
+- Problem Solving with Abstraction
+genre: Programming & Software Engineering
 about:
-  - "Abstraction"
-  - "Problem Solving"
-  - "Programming"
+- Abstraction
+- Problem Solving
+- Programming
 isPartOf: []
 mentions:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-dateCreated: "2026-12-21T00:00:00+07:00"
-dateModified: "2026-12-22T09:00:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Programming]]'
+dateCreated: '2026-12-21T00:00:00+07:00'
+dateModified: '2026-12-22T09:00:00+07:00'
+inLanguage: vi
 keywords:
-  - abstraction
-  - problem-solving
-  - hayakawa
-  - programming
-  - paul-elder
+- abstraction
+- problem-solving
+- hayakawa
+- programming
+- paul-elder
 tags:
-  - abstraction
-  - problem-solving
-  - hayakawa
-  - programming
-  - paul-elder
-source: "problem_solving_abstract_001.txt"
-creativeWorkStatus: "growing"
+- abstraction
+- problem-solving
+- hayakawa
+- programming
+- paul-elder
+source: problem_solving_abstract_001.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Giải quyết vấn đề bằng sự trừu tượng
 

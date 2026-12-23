@@ -1,39 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261212000022"
-name: "Đặc tả kỹ thuật: SKOS–Schema.org Concept Pipeline cho Obsidian"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261212000022'
+name: 'Đặc tả kỹ thuật: SKOS–Schema.org Concept Pipeline cho Obsidian'
 alternateName:
-  - "SKOS-Schema.org Pipeline"
-genre: "Computer Science"
+- SKOS-Schema.org Pipeline
+genre: Computer Science
 about:
-  - "SKOS"
-  - "Schema.org"
+- SKOS
+- Schema.org
 mentions:
-  - "[[Đồ thị tri thức]]"
-  - "[[Ontology (tin học)]]"
+- '[[Đồ thị tri thức]]'
+- '[[Ontology (tin học)]]'
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-15T16:00:16+07:00"
-inLanguage: "vi"
+- '[[MOC - AI và Bản thể học]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-15T16:00:16+07:00'
+inLanguage: vi
 keywords:
-  - skos
-  - schema-org
-  - pipeline
-  - wikidata
-  - json-ld
+- skos
+- schema-org
+- pipeline
+- wikidata
+- json-ld
 tags:
-  - skos
-  - schema-org
-  - pipeline
-  - wikidata
-  - json-ld
-source: ""
-creativeWorkStatus: "growing"
+- skos
+- schema-org
+- pipeline
+- wikidata
+- json-ld
+source: ''
+creativeWorkStatus: growing
 ---
+
+
 
 # Đặc tả kỹ thuật: SKOS–Schema.org Concept Pipeline cho Obsidian
 

@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140008"
-name: "Tư duy hệ thống"
-skos:prefLabel: "Tư duy hệ thống"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140008'
+name: Tư duy hệ thống
+skos:prefLabel: Tư duy hệ thống
 skos:altLabel:
-  - "Systems Thinking"
-skos:definition: "Cách tiếp cận coi đối tượng là một hệ thống gồm các thành phần tương tác: tập trung vào cấu trúc, ranh giới, quan hệ nhân quả và mẫu hành vi tổng thể thay vì phân tích tuyến tính từng bộ phận."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Systems Thinking
+skos:definition: 'Cách tiếp cận coi đối tượng là một hệ thống gồm các thành phần tương
+  tác: tập trung vào cấu trúc, ranh giới, quan hệ nhân quả và mẫu hành vi tổng thể
+  thay vì phân tích tuyến tính từng bộ phận.'
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader: []
 skos:narrower:
-  - "[[Động lực học hệ thống]]"
-  - "[[Lean]]"
-  - "[[Mô hình tảng băng (Iceberg Model)]]"
-  - "[[Complex Systems]]"
-  - "[[Mô thức tư duy]]"
+- '[[Động lực học hệ thống]]'
+- '[[Lean]]'
+- '[[Mô hình tảng băng (Iceberg Model)]]'
+- '[[Complex Systems]]'
+- '[[Mô thức tư duy]]'
 skos:related:
-  - "[[Tư duy hệ thống và Động lực học hệ thống]]"
-dateCreated: "2026-12-09T14:00:08+07:00"
-dateModified: "2026-12-18T23:16:00+07:00"
-inLanguage: "vi"
+- '[[Tư duy hệ thống và Động lực học hệ thống]]'
+dateCreated: '2026-12-09T14:00:08+07:00'
+dateModified: '2026-12-18T23:16:00+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - systems-thinking
+- data-tools
+- systems-thinking
 tags:
-  - data-tools
-  - systems-thinking
-creativeWorkStatus: "growing"
+- data-tools
+- systems-thinking
+creativeWorkStatus: growing
 ---
+
+
 
 # Tư duy hệ thống
 

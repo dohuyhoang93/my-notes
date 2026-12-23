@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110004"
-name: "Data Assimilation"
-skos:prefLabel: "Data Assimilation"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110004'
+name: Data Assimilation
+skos:prefLabel: Data Assimilation
 skos:altLabel:
-  - "Đồng hóa dữ liệu"
-  - "State estimation"
-skos:definition: "Tập hợp phương pháp toán học — thống kê kết hợp liên tục dự báo của mô hình động lực học với dữ liệu quan trắc thực tế (nhiễu, rời rạc, không đầy đủ) nhằm tìm ước lượng chính xác nhất về trạng thái hiện tại của hệ thống; vòng lặp hai bước Dự báo (Forecast) → Phân tích (Analysis)."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Đồng hóa dữ liệu
+- State estimation
+skos:definition: Tập hợp phương pháp toán học — thống kê kết hợp liên tục dự báo của
+  mô hình động lực học với dữ liệu quan trắc thực tế (nhiễu, rời rạc, không đầy đủ)
+  nhằm tìm ước lượng chính xác nhất về trạng thái hiện tại của hệ thống; vòng lặp
+  hai bước Dự báo (Forecast) → Phân tích (Analysis).
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Bộ điều khiển trạng thái (state-space)]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[Digital Twin]]"
-dateCreated: "2026-12-22T11:40:00+07:00"
-dateModified: "2026-12-22T11:45:00+07:00"
-inLanguage: "vi"
+- '[[Bộ điều khiển trạng thái (state-space)]]'
+- '[[Động lực học hệ thống]]'
+- '[[Digital Twin]]'
+dateCreated: '2026-12-22T11:40:00+07:00'
+dateModified: '2026-12-22T11:45:00+07:00'
+inLanguage: vi
 keywords:
-  - data-assimilation
-  - kalman-filter
-  - state-estimation
-  - forecast
+- data-assimilation
+- kalman-filter
+- state-estimation
+- forecast
 tags:
-  - data-assimilation
-  - kalman-filter
-  - state-estimation
-  - forecast
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- data-assimilation
+- kalman-filter
+- state-estimation
+- forecast
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Data Assimilation
 

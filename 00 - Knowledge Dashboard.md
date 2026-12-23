@@ -1,18 +1,19 @@
 ---
-
-"@context": "https://schema.org"
-"@type": "CollectionPage"
-name: "Knowledge Dashboard"
-description: "Trung tâm điều phối tri thức chuẩn Schema.org & SKOS"
+'@context': https://schema.org
+'@type': CollectionPage
+name: Knowledge Dashboard
+description: Trung tâm điều phối tri thức chuẩn Schema.org & SKOS
 cssclasses:
-  - wide-page
-creativeWorkStatus: "growing"
+- wide-page
+creativeWorkStatus: growing
 keywords: []
-inLanguage: "vi"
-dateModified: "2026-12-18T12:05:00+07:00"
-dateCreated: "2026-12-12T00:00:00+07:00"
-identifier: "20261217173700"
+inLanguage: vi
+dateModified: '2026-12-18T12:05:00+07:00'
+dateCreated: '2026-12-12T00:00:00+07:00'
+identifier: '20261217173700'
 ---
+
+
 
 # 🧠 Knowledge Dashboard
 

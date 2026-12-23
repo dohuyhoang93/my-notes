@@ -1,36 +1,39 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261211000005"
-name: "Biến đổi Laplace"
-skos:prefLabel: "Biến đổi Laplace"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261211000005'
+name: Biến đổi Laplace
+skos:prefLabel: Biến đổi Laplace
 skos:altLabel:
-  - "Laplace transform"
-skos:definition: "Phép biến đổi tích phân chuyển hàm thời gian sang miền phức, dùng để giải phương trình vi phân và biểu diễn hệ tuyến tính bằng hàm truyền."
-skos:inScheme: "Industrial Automation & Lean"
+- Laplace transform
+skos:definition: Phép biến đổi tích phân chuyển hàm thời gian sang miền phức, dùng
+  để giải phương trình vi phân và biểu diễn hệ tuyến tính bằng hàm truyền.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-18T09:00:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-18T09:00:00+07:00'
+inLanguage: vi
 keywords:
-  - laplace
-  - transform
-  - math
+- laplace
+- transform
+- math
 tags:
-  - laplace
-  - transform
-  - math
-source: "https://en.wikipedia.org/wiki/Laplace_transform"
-creativeWorkStatus: "seed"
+- laplace
+- transform
+- math
+source: https://en.wikipedia.org/wiki/Laplace_transform
+creativeWorkStatus: seed
 ---
+
+
 
 # Biến đổi Laplace
 

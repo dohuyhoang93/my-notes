@@ -1,126 +1,323 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110006"
-name: "Data-Oriented Design"
-skos:prefLabel: "Data-Oriented Design"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222212000'
+name: Data-Oriented Design
+skos:prefLabel: Data-Oriented Design
 skos:altLabel:
-  - "DoD"
-  - "SoA"
-  - "Structure of Arrays"
-  - "ECS"
-  - "Entity Component System"
-skos:definition: "Tư duy thiết kế phần sắp xếp bộ nhớ theo cách dữ liệu được xử lý (mỗi thuộc tính một mảng liên tục — Structure of Arrays), thay vì theo cách thế giới được mô tả (mảng các đối tượng — Array of Structures); mục tiêu tối đa hóa cache hit và cho phép SIMD, thường hiện thực qua kiến trúc Entity Component System."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
-skos:narrower: []
-skos:related:
-  - "[[Programming]]"
-  - "[[Abstraction]]"
-  - "[[Agent-Based Modeling]]"
-dateCreated: "2026-12-22T12:00:00+07:00"
-dateModified: "2026-12-22T12:05:00+07:00"
-inLanguage: "vi"
+- DOD
+- Thiết kế hướng dữ liệu
+- Data-driven design
+skos:definition: 'Phong cách lập trình ưu tiên **bố cục dữ liệu (data layout)** và
+  **truy cập bộ nhớ (memory access pattern)** thay vì hướng đối tượng (OOP). Nguyên
+  tắc: **Data là thứ quan trọng nhất** — code phục vụ data. Kỹ thuật: **Structure
+  of Arrays (SoA)** thay vì Array of Structures (AoS), **cache-friendly**, **SIMD/vectorization**,
+  **prefetch**, **branchless**, **object pooling**, **arena allocator**. Dùng cho
+  high-performance: game engine, physics, simulation, database, HPC.'
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Programming]]'
+- '[[Abstraction]]'
+skos.narrower: []
+skos.related:
+- '[[Lập trình hướng đối tượng]]'
+- '[[Cache-Friendly]]'
+- '[[SIMD]]'
+- '[[Structure of Arrays]]'
+- '[[Array of Structures]]'
+- '[[Object Pooling]]'
+- '[[Arena Allocator]]'
+- '[[Branchless Programming]]'
+- '[[Prefetch]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+dateCreated: '2026-12-22T21:20:00+07:00'
+dateModified: '2026-12-22T21:20:00+07:00'
+inLanguage: vi
 keywords:
-  - data-oriented-design
-  - soa
-  - ecs
-  - cache
-  - simd
-  - performance
+- data-oriented-design
+- dod
+- soa
+- aos
+- cache-friendly
+- simd
+- vectorization
+- prefetch
+- branchless
+- object-pooling
+- arena-allocator
+- performance
 tags:
-  - data-oriented-design
-  - soa
-  - ecs
-  - cache
-  - simd
-  - performance
-source: "_source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md"
-creativeWorkStatus: "growing"
+- data-oriented-design
+- dod
+- soa
+- aos
+- cache-friendly
+- simd
+- vectorization
+- prefetch
+- branchless
+- object-pooling
+- arena-allocator
+- performance
+creativeWorkStatus: growing
 ---
 
-# Data-Oriented Design
+
+
+# Data-Oriented Design (DOD)
 
 ## Định nghĩa cốt lõi (Definition)
 
-**Data-Oriented Design (DoD)** là tư duy thiết kế bắt đầu từ câu hỏi: *"dữ liệu được **đọc và xửa** theo mẫu nào?"* thay vì *"thế giới gồm những **đối tượng** nào?"*. Hệ quả cụ thể là thay vì lưu mảng các `struct Agent` đầy đủ thuộc tính (**AoS** — Array of Structures), ta lưu **mỗi thuộc tính một mảng riêng liên tục** (**SoA** — Structure of Arrays): mảng `x[]`, mảng `y[]`, mảng `state[]`, mảng `genome[]`. Kiến trúc hiện thực hóa tư duy này thường gọi là **ECS (Entity Component System)**: thực thể = một ID; thành phần (component) = dữ liệu nằm trong mảng SoA; hệ thống (system) = hàm quét mảng và xửa.
+**Data-Oriented Design (DOD)** là phương pháp lập trình placing **data layout** và **memory access pattern** ở trung tâm — **code phục vụ data**, ngược với OOP (data phụ thuộc code).
+
+> *"Where there is data, there is structure. Where there is structure, there is opportunity for optimization."* — Mike Acton
+
+Nguyên tắc cốt lõi:
+1. **Data là king** — hiểu data trước, code sau.
+2. **Transform data** — input → transform → output (pipeline).
+3. **Memory hierarchy** — L1/L2/L3 cache, RAM, disk — optimize cho locality.
+4. **Batch processing** — xử lý nhiều item cùng lúc (SIMD, prefetch).
 
 ## Trực giác & ẩn dụ
 
-Sự khác biệt giống **tìm kiếm trong thư viện**: AoS là mỗi cuốn sách cầm cả tiểu sử tác giả, ảnh bìa, giá tiền bên trong — muốn biết *tên* 1.000 cuốn phải mở từng cuốn (mở 1.000 lần, mỗi lần lôi cả cuốn ra). SoA là các **hồ sơ mục lục tách riêng**: một sổ ghi tên tác giả, một sổ ghi năm xuất bản — đọc cả cột "tên" chỉ cần lật một cuốn sổ mỏng. Phần cứng cũng vậy: CPU không đọc từng byte mà đọc cả **cache line** (64 byte) một lần.
+**Dọn nhà (OOP) vs Dọn kho (DOD):**
+- **OOP:** Mỗi đồ vật (object) tự lo gói gọn chính mình (encapsulation) — nhưng đồ vật rải rác khắp nhà → đi lại nhiều, cache miss.
+- **DOD:** Gom tất cả đồ cùng loại vào một nơi (SoA: tất cả quần ở một ngăn, tất cả áo ở một ngăn) — lấy đồ nhanh, dòng chảy mượt.
 
-## Giải trừu tượng: cache line, cache miss và SIMD
+## Giải trừu tượng: 5 kỹ thuật cốt lõi
 
-CPU nạp dữ liệu từ RAM vào cache theo **khối 64 byte**. Với AoS, một `Agent` nặng ~400 byte (genome 100 float) — muốn đọc `x` của 16 agent phải nạp 16 khối rải rác, và mỗi khối mang theo 396 byte không dùng. Với SoA, 16 giá trị `x` liên tiếp nằm gọn trong **một** cache line (16 × 4 byte = 64 byte) — một lần nạp dùng cạn. Hệ quả: (1) **cache hit** gần 100%; (2) dữ liệu liên tiếp cho phép **SIMD** — một lệnh máy cộng 8 float cùng lúc; (3) GPU đòi hỏi bắt buộc: nhân tính toán chỉ hiệu quả khi đọc các mảng phẳng liên tiếp. Chênh lệch thực tế: hàng trăm lần, không phải vài phần trăm.
+### 1. Structure of Arrays (SoA) vs Array of Structures (AoS)
 
-```python
-# ❌ AoS + vòng lặp Python: mỗi agent một đối tượng trên heap
-agents = [Agent(x, y, state, genome) for _ in range(1_000_000)]
-for a in agents:
-    a.x += a.vx * dt            # mỗi lần chạm: nạp cả đối tượng
+```cpp
+// AoS (OOP style) - Cache unfriendly
+struct Particle {
+    float x, y, z;      // Position
+    float vx, vy, vz;   // Velocity
+    float mass;         // Mass
+    float life;         // Lifetime
+};
+Particle particles[100000];  // Stride = sizeof(Particle) = 40 bytes
+// Update position: loop → load 40 bytes, chỉ dùng 12 bytes (x,y,z) → 70% bandwidth wasted
 
-# ✓ SoA + vector hóa: mỗi thuộc tính một mảng, cấp phát TRƯỚC
-xs, ys = np.zeros(N), np.zeros(N)
-states = np.zeros(N, dtype=np.int8)
-xs += vx * dt                 # SIMD: một lệnh xửa 8 giá trị
-states = update(states, xs)   # GC không bao giờ chạy (không cấp phát mới)
+// SoA (DOD) - Cache friendly
+struct ParticleSystem {
+    float* x = new float[100000];
+    float* y = new float[100000];
+    float* z = new float[100000];
+    float* vx = new float[100000];
+    float* vy = new float[100000];
+    float* vz = new float[100000];
+    float* mass = new float[100000];
+    float* life = new float[100000];
+    int count = 100000;
+};
+// Update position: loop → load x,y,z contiguous (12 bytes/particle) → 100% bandwidth used
+// SIMD: process 4/8 particle cùng lúc (AVX/SSE)
 ```
 
-## Ví dụ dẫn chứng (worked example)
+### 2. Cache-Friendly Layout
+```cpp
+// Hot data together, cold data separate
+struct Entity {
+    // Hot: updated every frame
+    Transform transform;      // 48 bytes
+    Velocity velocity;        // 16 bytes
+    // Cold: rarely accessed
+    EntityMetadata* meta;     // Pointer to cold data (name, description, script)
+};
 
-Mô phỏng 1 triệu agent, mỗi bước chỉ cập nhật vị trí: `x += vx·dt`. Trên AoS: mỗi agent 400 byte → 1 triệu lần cache miss → vài trăm ms. Trên SoA: mảng `x[]` 4 MB đọc liền mạch, SIMD 8 float/lệnh → vài ms. Cùng thuật toán, cùng ngôn ngữ (C++), chỉ khác **cách sắp bộ nhớ** — chênh 100 lần. Đây là lý do [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]] khẳng định nút thắt không nằm ở ngôn ngữ (GC hay không GC) mà ở kiến trúc dữ liệu.
+// Memory layout:
+// [Transform][Velocity][Transform][Velocity]... (hot array)
+// [Metadata][Metadata]... (cold array, separate allocation)
+```
 
-## So sánh & phân biệt
+### 3. SIMD / Vectorization
+```cpp
+// Scalar (AoS)
+for (int i = 0; i < n; ++i) {
+    particles[i].x += particles[i].vx * dt;
+}
 
-| Tiêu chí | **DoD (SoA/ECS)** | OOP truyền thống (AoS) |
+// Vectorized (SoA + AVX2)
+for (int i = 0; i < n; i += 8) {
+    __m256 x = _mm256_load_ps(&x[i]);
+    __m256 vx = _mm256_load_ps(&vx[i]);
+    __m256 dt_vec = _mm256_set1_ps(dt);
+    x = _mm256_fmadd_ps(vx, dt_vec, x);  // x += vx * dt (8 particles/lần)
+    _mm256_store_ps(&x[i], x);
+}
+// 8x throughput, same memory bandwidth
+```
+
+### 4. Branchless Programming
+```cpp
+// Branchy: mispredict penalty ~15-20 cycles
+if (particle.life > 0) { particle.life -= dt; }
+
+// Branchless: no branch, use mask
+float alive = (particle.life > 0) ? 1.0f : 0.0f;
+particle.life -= dt * alive;
+// Or SIMD:
+__m256 life = _mm256_load_ps(&life[i]);
+__m256 mask = _mm256_cmp_ps(life, _mm256_setzero_ps(), _CMP_GT_OS);
+life = _mm256_sub_ps(life, _mm256_and_ps(_mm256_set1_ps(dt), mask));
+_mm256_store_ps(&life[i], life);
+```
+
+### 5. Object Pooling & Arena Allocator
+```cpp
+// Object Pool: reuse memory, avoid allocation overhead
+class ParticlePool {
+    std::vector<Particle> pool;
+    std::vector<int> free_list;
+public:
+    Particle* allocate() {
+        if (free_list.empty()) pool.emplace_back();
+        int idx = free_list.back(); free_list.pop_back();
+        return &pool[idx];
+    }
+    void deallocate(Particle* p) { free_list.push_back(p - pool.data()); }
+};
+
+// Arena Allocator: bump pointer, bulk free
+class Arena {
+    char* buffer;
+    size_t offset, capacity;
+public:
+    void* alloc(size_t size, size_t align) {
+        size_t aligned = (offset + align - 1) & ~(align - 1);
+        void* ptr = buffer + aligned;
+        offset = aligned + size;
+        return ptr;
+    }
+    void reset() { offset = 0; }  // Bulk free all
+};
+```
+
+## So sánh: DOD vs OOP
+
+| Tiêu chí | OOP (AoS) | DOD (SoA) |
 |---|---|---|
-| Đơn vị tổ chức | Mảng thuộc tính theo cột | Đối tượng theo hàng |
-| Cache | Hit liên tục, SIMD được | Miss rải rác |
-| Khả năng đọc code | Tốt cho thao tác quét lớn | Tốt cho mô hình hóa "thế giới" |
-| Đổi hành vi lúc chạy | Khó (layout cố định) | Dễ (đa hình) |
-| Phù hợp | Simulation, game engine, xử lý hàng triệu thực thể | Ứng dụng nghịch nghiệp, số lượng đối tượng nhỏ |
+| **Tư duy** | Object = state + behavior | Data = raw material, transform pipeline |
+| **Encapsulation** | Private field, method | Public data, separate transform function |
+| **Memory layout** | Interleaved (stride lớn) | Contiguous per field (stride nhỏ) |
+| **Cache efficiency** | Thấp (70%+ bandwidth wasted) | Cao (near 100% bandwidth used) |
+| **SIMD** | Khó (stride không đều) | Dễ (contiguous, aligned) |
+| **Parallelism** | Khó (shared mutable state) | Dễ (data independence) |
+| **Maintainability** | Cao (domain model) | Thấp (data-oriented, functional style) |
+| **Use case** | Business logic, UI, low-frequency | Game, physics, simulation, DB, HPC |
+
+## Ví dụ: Physics Engine (1M particles)
+
+```cpp
+// DOD: 1M particles @ 60 FPS
+struct ParticleSystem {
+    // SoA layout
+    float *x, *y, *z;        // Position
+    float *vx, *vy, *vz;     // Velocity
+    float *ax, *ay, *az;     // Acceleration
+    float *mass, *inv_mass;  // Mass
+    float *radius;           // Collision radius
+    int count;
+    int capacity;
+};
+
+void integrate(ParticleSystem* sys, float dt) {
+    // SIMD: 8 particles per instruction (AVX2)
+    for (int i = 0; i < sys->count; i += 8) {
+        __m256 vx = _mm256_load_ps(sys->vx + i);
+        __m256 vy = _mm256_load_ps(sys->vy + i);
+        __m256 vz = _mm256_load_ps(sys->vz + i);
+        __m256 ax = _mm256_load_ps(sys->ax + i);
+        __m256 ay = _mm256_load_ps(sys->ay + i);
+        __m256 az = _mm256_load_ps(sys->az + i);
+        __m256 dt_vec = _mm256_set1_ps(dt);
+
+        vx = _mm256_fmadd_ps(ax, dt_vec, vx);
+        vy = _mm256_fmadd_ps(ay, dt_vec, vy);
+        vz = _mm256_fmadd_ps(az, dt_vec, vz);
+
+        __m256 x = _mm256_load_ps(sys->x + i);
+        __m256 y = _mm256_load_ps(sys->y + i);
+        __m256 z = _mm256_load_ps(sys->z + i);
+
+        x = _mm256_fmadd_ps(vx, dt_vec, x);
+        y = _mm256_fmadd_ps(vy, dt_vec, y);
+        z = _mm256_fmadd_ps(vz, dt_vec, z);
+
+        _mm256_store_ps(sys->vx + i, vx);
+        _mm256_store_ps(sys->vy + i, vy);
+        _mm256_store_ps(sys->vz + i, vz);
+        _mm256_store_ps(sys->x + i, x);
+        _mm256_store_ps(sys->y + i, y);
+        _mm256_store_ps(sys->z + i, z);
+    }
+}
+```
 
 ## Ứng dụng trong vault & thực tế
 
-- **ABM quy mô lớn:** [[Agent-Based Modeling]] + GA hàng vạn thế hệ chỉ khả thi với SoA/ECS — tham chiếu FLAME GPU 2, Bevy ECS (Rust), EnTT/Flecs (C++), [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]].
-- **Game engine:** ECS là kiến trúc chuẩn của các engine hiện đại (Unity DOTS, Bevy) — hàng nghìn thực thể cập nhật mỗi khung hình.
-- **Kết nối [[Abstraction]]:** DoD là một lựa chọn **tầng trừu tượng khác** — thay vì trừu tượng theo "đối tượng thế giới", trừu tượng theo "luồng dữ liệu"; đây là ví dụ cho bài học trừu tượng hóa không có dạng duy nhất.
-- **Trong vault:** [[Programming]], [[MOC - Nền tảng hình thức và Phân tích chương trình]].
+- **Trong vault:** related `Lập trình hướng đối tượng`, `Cache-Friendly`, `SIMD`, `Structure of Arrays`, `Array of Structures`, `Object Pooling`, `Arena Allocator`, `Branchless Programming`, `Prefetch`, `Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity`, `Phân tích Alan Kay...`.
+- **Thực tế:** 
+  - **Game Engine:** Unity DOTS/ECS, Unreal Niagara, Frostbite, Doom Eternal.
+  - **Physics:** PhysX, Havok, Box2D, Jolt Physics.
+  - **Database:** Columnar storage (Parquet, Arrow), Vectorized query (ClickHouse, DuckDB).
+  - **ML/HPC:** NumPy/Pandas (vectorized), TensorFlow/PyTorch (tensor ops), BLAS/LAPACK.
+  - **Graphics:** GPU compute shader (inherently SoA), Nanite (Unreal 5).
 
 ## Sai lầm thường gặp & câu hỏi tự kiểm
 
-- **Áp dụng DoD mọi nơi:** với 100 đối tượng, AoS dễ đọc hơn và không ai đo được chênh lệch — DoD có chi phí khả năng đọc.
-- **Nhầm ECS với OOP đổi tên:** ECS bỏ kế thừa; hành vi nằm trong system quét mảng, không nằm trong đối tượng.
-- **Cấp phát động trong vòng lặp:**即使是 SoA, nếu tạo mảng mới mỗi bước thì GC/tọa allocator lại thành nút thắt — phải pre-allocate.
-- **Quên đo:** profile trước và sau; sự chênh lệch 100× là giả thuyết — phải đo bằng profiler trên chính tải của bạn.
-- Câu hỏi tự kiểm: (1) Mẫu truy cập dữ liệu của tôi là quét cột hay chạm ngẫu nhiên? (2) Profiler có chỉ ra cache miss là nút thắt thật không? (3) Tôi có sẵn sàng trả giá khả năng đọc cho tốc độ không?
+- **DOD = không OOP.** DOD và OOP có thể coexist: OOP cho high-level architecture, DOD cho hot path (physics, rendering, simulation).
+- **SoA luôn nhanh hơn.** Chỉ nhanh khi **memory-bound** (cache miss dominant). Compute-bound hoặc small dataset → overhead SoA không đáng.
+- **DOD = viết C/C++.** Có thể apply trong Rust (struct of arrays), C# (Unity DOTS), Java (Valhalla/Project Panama), thậm chí Go (slice of struct → struct of slices).
+- **Branchless luôn nhanh.** Chỉ khi branch prediction fail rate cao (> 20%). Branch predictable → branch tốt hơn (speculative execution).
+- **Câu hỏi tự kiểm:** (1) Hot path này memory-bound hay compute-bound? (2) Data layout có cache-friendly không? (3) Có thể vectorize (SIMD) không? (4) Allocation pattern có gây fragmentation/GC pressure không?
 
 ## Phân cấp & Liên kết khái niệm (SKOS Taxonomy)
 
-* **Khái niệm rộng hơn (Broader):** — (top concept)
+* **Khái niệm rộng hơn (Broader):** [[Programming]], [[Performance Engineering]]
 * **Khái niệm hẹp hơn (Narrower):** —
-* **Khái niệm liên quan ngang hàng (Related):** [[Programming]], [[Abstraction]], [[Agent-Based Modeling]]
+* **Khái niệm liên quan ngang hàng (Related):**
+  - [[Lập trình hướng đối tượng]]
+  - [[Cache-Friendly]]
+  - [[SIMD]]
+  - [[Structure of Arrays]]
+  - [[Array of Structures]]
+  - [[Object Pooling]]
+  - [[Arena Allocator]]
+  - [[Branchless Programming]]
+  - [[Prefetch]]
+  - [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]
 
 ## Liên kết trong vault
 
-- [[Programming]]
-- [[Abstraction]]
-- [[Agent-Based Modeling]]
+- [[Lập trình hướng đối tượng]]
+- [[Cache-Friendly]]
+- [[SIMD]]
+- [[Structure of Arrays]]
+- [[Array of Structures]]
+- [[Object Pooling]]
+- [[Arena Allocator]]
+- [[Branchless Programming]]
+- [[Prefetch]]
 - [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]
-- [[MOC - Nền tảng hình thức và Phân tích chương trình]]
+- [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này
 
 ```dataview
 LIST
-WHERE contains(about, this.file.name) OR contains(mentions, this.file.link)
+WHERE contains(mentions, this.file.link) OR contains(about, this.file.name)
 ```
 
 ## Ghi nguồn
 
-- **Nguồn gốc:** `_source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md` (Phần 1).
-- **Liên kết trong vault:** [[Agent-Based Modeling]] — ứng dụng chính; [[Abstraction]] — lựa chọn tầng trừu tượng theo luồng dữ liệu.
+- Mike Acton, *Data-Oriented Design* (CppCon 2014).
+- Richard Fabian, *Data-Oriented Design* (book).
+- Unity DOTS/ECS Documentation.
+- ClickHouse / DuckDB Architecture.
+- _source/chuoi-hoi-thoai-alan-kay-va-kien-truc-he-thong.md (2026-12-22).

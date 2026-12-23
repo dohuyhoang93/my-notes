@@ -1,47 +1,51 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000018"
-name: "Hiện đại"
-skos:prefLabel: "Hiện đại"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000018'
+name: Hiện đại
+skos:prefLabel: Hiện đại
 skos:altLabel:
-  - "Modern Art"
-skos:definition: "Khoảng 1900 – 1945, chủ nghĩa hiện đại phá vỡ quy ước: không gian phẳng, hình học, vô thức, tốc độ và công nghiệp. Âm nhạc rời khỏi điệu tính; kiến trúc chức năng hóa; hội họa trở thành phòng thí nghiệm về hình thức."
-skos:inScheme: "Art & Aesthetics"
+- Modern Art
+skos:definition: 'Khoảng 1900 – 1945, chủ nghĩa hiện đại phá vỡ quy ước: không gian
+  phẳng, hình học, vô thức, tốc độ và công nghiệp. Âm nhạc rời khỏi điệu tính; kiến
+  trúc chức năng hóa; hội họa trở thành phòng thí nghiệm về hình thức.'
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related:
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-22T15:55:00+07:00"
-inLanguage: "vi"
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-22T15:55:00+07:00'
+inLanguage: vi
 keywords:
-  - hien-dai
-  - modern-art
-  - lap-the
-  - tu-tuong
-  - bauhaus
+- hien-dai
+- modern-art
+- lap-the
+- tu-tuong
+- bauhaus
 tags:
-  - hien-dai
-  - modern-art
-  - lap-the
-  - tu-tuong
-  - bauhaus
-genre: "Art & Aesthetics"
+- hien-dai
+- modern-art
+- lap-the
+- tu-tuong
+- bauhaus
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Hiện đại
 

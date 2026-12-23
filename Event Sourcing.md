@@ -1,41 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180033"
-name: "Event Sourcing"
-skos:prefLabel: "Event Sourcing"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180033'
+name: Event Sourcing
+skos:prefLabel: Event Sourcing
 skos:altLabel:
-  - "Event sourcing"
-  - "Lưu trữ hướng sự kiện"
-skos:definition: "Mẫu kiến trúc lưu mọi thay đổi trạng thái dưới dạng chuỗi sự kiện bất biến (append-only); trạng thái hiện tại được dựng lại bằng cách phát lại sự kiện, không ghi đè bản ghi."
-skos:inScheme: "Computer Science"
+- Event sourcing
+- Lưu trữ hướng sự kiện
+skos:definition: Mẫu kiến trúc lưu mọi thay đổi trạng thái dưới dạng chuỗi sự kiện
+  bất biến (append-only); trạng thái hiện tại được dựng lại bằng cách phát lại sự
+  kiện, không ghi đè bản ghi.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Máy trạng thái hữu hạn]]"
-skos:narrower: []
+- '[[Máy trạng thái hữu hạn]]'
+skos:narrower:
+- '[[Akka Persistence]]'
+- '[[CQRS]]'
+- '[[Projection]]'
+- '[[Snapshot]]'
 skos:related:
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Replicated state machine]]"
-  - "[[AI-Agent]]"
-dateCreated: "2026-12-17T18:00:33+07:00"
-dateModified: "2026-12-19T08:22:00+07:00"
-inLanguage: "vi"
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Replicated state machine]]'
+- '[[AI-Agent]]'
+dateCreated: '2026-12-17T18:00:33+07:00'
+dateModified: '2026-12-19T08:22:00+07:00'
+inLanguage: vi
 keywords:
-  - event-sourcing
-  - event-log
-  - append-only
-  - audit
+- event-sourcing
+- event-log
+- append-only
+- audit
 tags:
-  - event-sourcing
-  - event-log
-  - append-only
-  - audit
-source: "https://en.wikipedia.org/wiki/Event_sourcing"
-creativeWorkStatus: "growing"
+- event-sourcing
+- event-log
+- append-only
+- audit
+source: https://en.wikipedia.org/wiki/Event_sourcing
+creativeWorkStatus: growing
 ---
+
+
 
 # Event Sourcing
 

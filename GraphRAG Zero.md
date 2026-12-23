@@ -1,46 +1,48 @@
 ---
-"@context":
+'@context':
   schema: https://schema.org
   skos: http://www.w3.org/2004/02/skos/core#
-"@type": schema:TechArticle
-identifier: "20261218110350"
-name: "GraphRAG Zero"
+'@type': schema:TechArticle
+identifier: '20261218110350'
+name: GraphRAG Zero
 alternateName: []
 genre: Artificial Intelligence & LLM
 about:
-  - Cung cấp ngữ cảnh cho Ai và cách đánh giá chất lượng của ngữ cảnh
-  - RAG
-  - GraphRAG
-  - Đồ thị tri thức
-  - Tìm kiếm vector
+- Cung cấp ngữ cảnh cho Ai và cách đánh giá chất lượng của ngữ cảnh
+- RAG
+- GraphRAG
+- Đồ thị tri thức
+- Tìm kiếm vector
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
+- '[[MOC - AI và Bản thể học]]'
 mentions:
-  - "[[RAG]]"
-  - "[[GraphRAG]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Tìm kiếm vector]]"
-  - "[[Embedding]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Tư duy phản biện Paul-Elder]]"
-dateCreated: 2026-12-18T11:03:50+07:00
-dateModified: 2026-12-18T12:05:00+07:00
+- '[[RAG]]'
+- '[[GraphRAG]]'
+- '[[Đồ thị tri thức]]'
+- '[[Tìm kiếm vector]]'
+- '[[Embedding]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Tư duy phản biện Paul-Elder]]'
+dateCreated: 2026-12-18 11:03:50+07:00
+dateModified: 2026-12-18 12:05:00+07:00
 inLanguage: vi
 keywords:
-  - ai-llm
-  - graphrag
-  - rag
-  - knowledge-graph
-  - evaluation
+- ai-llm
+- graphrag
+- rag
+- knowledge-graph
+- evaluation
 tags:
-  - ai-llm
-  - graphrag
-  - rag
-  - knowledge-graph
-  - evaluation
+- ai-llm
+- graphrag
+- rag
+- knowledge-graph
+- evaluation
 creativeWorkStatus: seed
 source: https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/
 ---
+
+
 
 # GraphRAG Zero
 

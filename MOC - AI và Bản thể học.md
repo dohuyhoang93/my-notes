@@ -1,88 +1,93 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261209140201"
-name: "MOC - AI và Bản thể học"
-description: "Bản đồ nội dung cho cụm AI, LLM, tác nhân tự trị, bản thể học và đồ thị tri thức: đi từ khái niệm nền tới kiến trúc tri thức ngữ nghĩa, phân tích phản biện và nguồn gốc."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261209140201'
+name: MOC - AI và Bản thể học
+description: 'Bản đồ nội dung cho cụm AI, LLM, tác nhân tự trị, bản thể học và đồ
+  thị tri thức: đi từ khái niệm nền tới kiến trúc tri thức ngữ nghĩa, phân tích phản
+  biện và nguồn gốc.'
 about:
-  - "Trí tuệ nhân tạo"
-  - "Mô hình ngôn ngữ lớn"
-  - "Bản thể học"
-  - "Ontology (tin học)"
-  - "Đồ thị tri thức"
-  - "AI Agent"
-  - "Neurosymbolic AI"
-  - "RDF"
-  - "RDFS"
-  - "OWL"
-  - "SHACL"
-  - "Datalog"
-  - "Prompt Engineering"
-  - "GraphRAG"
-  - "Transformer"
-  - "Embedding"
-  - "RAG"
-  - "Tìm kiếm vector"
-  - "AI Hallucination"
-  - "TBox và ABox"
-  - "Event Sourcing"
-  - "Human-in-the-loop"
-  - "Vòng lặp Perceive–Decide–Act"
-  - "MCP (Model Context Protocol)"
+- Trí tuệ nhân tạo
+- Mô hình ngôn ngữ lớn
+- Bản thể học
+- Ontology (tin học)
+- Đồ thị tri thức
+- AI Agent
+- Neurosymbolic AI
+- RDF
+- RDFS
+- OWL
+- SHACL
+- Datalog
+- Prompt Engineering
+- GraphRAG
+- Transformer
+- Embedding
+- RAG
+- Tìm kiếm vector
+- AI Hallucination
+- TBox và ABox
+- Event Sourcing
+- Human-in-the-loop
+- Vòng lặp Perceive–Decide–Act
+- MCP (Model Context Protocol)
 hasPart:
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Bản thể học]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[RDF]]"
-  - "[[RDFS]]"
-  - "[[OWL]]"
-  - "[[SHACL]]"
-  - "[[Datalog]]"
-  - "[[Giả định thế giới đóng]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[AI-Agent]]"
-  - "[[Neurosymbolic-AI]]"
-  - "[[Prompt-Engineering]]"
-  - "[[GraphRAG]]"
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[Nhận thức luận]]"
-  - "[[Sinh học thần kinh]]"
-  - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
-  - "[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]"
-  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
-  - "[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]"
-  - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
-  - "[[spec_skos_schema_pipeline]]"
-  - "[[Transformer]]"
-  - "[[Embedding]]"
-  - "[[RAG]]"
-  - "[[Tìm kiếm vector]]"
-  - "[[AI Hallucination]]"
-  - "[[TBox và ABox]]"
-  - "[[Event Sourcing]]"
-  - "[[Human-in-the-loop]]"
-  - "[[Vòng lặp Perceive–Decide–Act]]"
-  - "[[MCP (Model Context Protocol)]]"
-  - "[[GraphRAG Zero]]"
-dateCreated: "2026-12-09T14:02:01+07:00"
-dateModified: "2026-12-18T12:05:00+07:00"
-inLanguage: "vi"
+- '[[Trí tuệ nhân tạo]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Bản thể học]]'
+- '[[Ontology (tin học)]]'
+- '[[Đồ thị tri thức]]'
+- '[[RDF]]'
+- '[[RDFS]]'
+- '[[OWL]]'
+- '[[SHACL]]'
+- '[[Datalog]]'
+- '[[Giả định thế giới đóng]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[AI-Agent]]'
+- '[[Neurosymbolic-AI]]'
+- '[[Prompt-Engineering]]'
+- '[[GraphRAG]]'
+- '[[Rủi ro ảo giác AI]]'
+- '[[Nhận thức luận]]'
+- '[[Sinh học thần kinh]]'
+- '[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]'
+- '[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]'
+- '[[Triển khai guardrail ontology cho agent - từ slide tới code]]'
+- '[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]'
+- '[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]'
+- '[[AGI là vấn đề triết học - Phân tích David Deutsch]]'
+- '[[spec_skos_schema_pipeline]]'
+- '[[Transformer]]'
+- '[[Embedding]]'
+- '[[RAG]]'
+- '[[Tìm kiếm vector]]'
+- '[[AI Hallucination]]'
+- '[[TBox và ABox]]'
+- '[[Event Sourcing]]'
+- '[[Human-in-the-loop]]'
+- '[[Vòng lặp Perceive–Decide–Act]]'
+- '[[MCP (Model Context Protocol)]]'
+- '[[GraphRAG Zero]]'
+dateCreated: '2026-12-09T14:02:01+07:00'
+dateModified: '2026-12-18T12:05:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - ai-llm
-  - ontology
-  - agentic-ai
+- moc
+- ai-llm
+- ontology
+- agentic-ai
 tags:
-  - moc
-  - ai-llm
-  - ontology
-  - agentic-ai
-creativeWorkStatus: "evergreen"
+- moc
+- ai-llm
+- ontology
+- agentic-ai
+creativeWorkStatus: evergreen
 ---
+
+
 
 # MOC - AI và Bản thể học
 

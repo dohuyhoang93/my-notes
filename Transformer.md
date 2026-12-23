@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180037"
-name: "Transformer"
-skos:prefLabel: "Transformer"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180037'
+name: Transformer
+skos:prefLabel: Transformer
 skos:altLabel:
-  - "Transformer architecture"
-  - "Self-attention network"
-skos:definition: "Kiến trúc mạng nơ-ron dựa trên cơ chế self-attention (Vaswani và cộng sự, 2017), xử lý song song toàn bộ chuỗi và học quan hệ giữa các vị trí mà không cần hồi quy tuần tự."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Transformer architecture
+- Self-attention network
+skos:definition: Kiến trúc mạng nơ-ron dựa trên cơ chế self-attention (Vaswani và
+  cộng sự, 2017), xử lý song song toàn bộ chuỗi và học quan hệ giữa các vị trí mà
+  không cần hồi quy tuần tự.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Mô hình ngôn ngữ lớn]]"
+- '[[Mô hình ngôn ngữ lớn]]'
 skos:narrower: []
 skos:related:
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Embedding]]"
-  - "[[Sinh học thần kinh]]"
-dateCreated: "2026-12-17T18:00:37+07:00"
-dateModified: "2026-12-19T09:00:00+07:00"
-inLanguage: "vi"
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Embedding]]'
+- '[[Sinh học thần kinh]]'
+dateCreated: '2026-12-17T18:00:37+07:00'
+dateModified: '2026-12-19T09:00:00+07:00'
+inLanguage: vi
 keywords:
-  - transformer
-  - self-attention
-  - deep-learning
-  - llm
+- transformer
+- self-attention
+- deep-learning
+- llm
 tags:
-  - transformer
-  - self-attention
-  - deep-learning
-  - llm
-source: "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)"
-creativeWorkStatus: "growing"
+- transformer
+- self-attention
+- deep-learning
+- llm
+source: https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)
+creativeWorkStatus: growing
 ---
+
+
 
 # Transformer
 

@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180065"
-name: "Worldbuilding"
-skos:prefLabel: "Worldbuilding"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180065'
+name: Worldbuilding
+skos:prefLabel: Worldbuilding
 skos:altLabel:
-  - "Xây dựng thế giới"
-  - "World-building"
-skos:definition: "Kỹ thuật xây dựng thế giới hư cấu có tính nhất quán nội tại — địa lý, lịch sử, xã hội, quy tắc (kể cả phép thuật) — để câu chuyện có nền tảng và hệ quả logic."
-skos:inScheme: "Art & Aesthetics"
+- Xây dựng thế giới
+- World-building
+skos:definition: Kỹ thuật xây dựng thế giới hư cấu có tính nhất quán nội tại — địa
+  lý, lịch sử, xã hội, quy tắc (kể cả phép thuật) — để câu chuyện có nền tảng và hệ
+  quả logic.
+skos:inScheme: Art & Aesthetics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Nhất quán và đầy đủ]]"
-  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
-  - "[[Định lý bất toàn - Godel]]"
-dateCreated: "2026-12-17T18:01:05+07:00"
-dateModified: "2026-12-17T18:01:05+07:00"
-inLanguage: "vi"
+- '[[Nhất quán và đầy đủ]]'
+- '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
+  định lý bất toàn Gödel]]'
+- '[[Định lý bất toàn - Godel]]'
+dateCreated: '2026-12-17T18:01:05+07:00'
+dateModified: '2026-12-17T18:01:05+07:00'
+inLanguage: vi
 keywords:
-  - worldbuilding
-  - fiction
-  - sanderson
-  - narrative-design
+- worldbuilding
+- fiction
+- sanderson
+- narrative-design
 tags:
-  - worldbuilding
-  - fiction
-  - sanderson
-  - narrative-design
-source: "https://en.wikipedia.org/wiki/Worldbuilding"
-creativeWorkStatus: "growing"
+- worldbuilding
+- fiction
+- sanderson
+- narrative-design
+source: https://en.wikipedia.org/wiki/Worldbuilding
+creativeWorkStatus: growing
 ---
+
+
 
 # Worldbuilding
 

@@ -1,54 +1,56 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261222143001"
-name: "Đồ thị khai báo và đồ thị đột sinh"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261222143001'
+name: Đồ thị khai báo và đồ thị đột sinh
 alternateName:
-  - "Vì sao CI/CD và SKOS không nhận ra liên hệ ngữ nghĩa"
-  - "Declared graph vs emergent graph"
-genre: "Data Analytics & Thinking Tools"
+- Vì sao CI/CD và SKOS không nhận ra liên hệ ngữ nghĩa
+- Declared graph vs emergent graph
+genre: Data Analytics & Thinking Tools
 about:
-  - "Đồ thị tri thức"
-  - "Tư duy phản biện Paul-Elder"
-  - "Động lực học hệ thống"
-  - "Abstract interpretation"
+- Đồ thị tri thức
+- Tư duy phản biện Paul-Elder
+- Động lực học hệ thống
+- Abstract interpretation
 isPartOf:
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
 mentions:
-  - "[[Abstraction]]"
-  - "[[Abstract interpretation]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Problem Solving]]"
-  - "[[Hiện đại]]"
-  - "[[Tìm kiếm vector]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Vòng phản hồi]]"
-  - "[[Archetype hệ thống]]"
-  - "[[Giới hạn nhận thức]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-22T14:30:00+07:00"
-dateModified: "2026-12-22T16:10:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Abstract interpretation]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Problem Solving]]'
+- '[[Hiện đại]]'
+- '[[Tìm kiếm vector]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Vòng phản hồi]]'
+- '[[Archetype hệ thống]]'
+- '[[Giới hạn nhận thức]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-22T14:30:00+07:00'
+dateModified: '2026-12-22T16:10:00+07:00'
+inLanguage: vi
 keywords:
-  - declared-graph
-  - emergent-graph
-  - semantics
-  - skos
-  - ci-cd
-  - system-dynamics
-  - paul-elder
+- declared-graph
+- emergent-graph
+- semantics
+- skos
+- ci-cd
+- system-dynamics
+- paul-elder
 tags:
-  - declared-graph
-  - emergent-graph
-  - semantics
-  - skos
-  - ci-cd
-  - system-dynamics
-  - paul-elder
-creativeWorkStatus: "growing"
+- declared-graph
+- emergent-graph
+- semantics
+- skos
+- ci-cd
+- system-dynamics
+- paul-elder
+creativeWorkStatus: growing
 ---
+
+
 
 # Đồ thị khai báo và đồ thị đột sinh
 

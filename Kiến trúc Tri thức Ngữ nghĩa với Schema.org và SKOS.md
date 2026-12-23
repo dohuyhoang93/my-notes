@@ -1,44 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:ScholarlyArticle"
-identifier: "20261208141900"
-name: "Ứng dụng Schema.org và SKOS trong Quản trị Tri thức Cá nhân hướng tới Tác nhân AI"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:ScholarlyArticle
+identifier: '20261208141900'
+name: Ứng dụng Schema.org và SKOS trong Quản trị Tri thức Cá nhân hướng tới Tác nhân
+  AI
 alternateName:
-  - "Kiến trúc Kho tri thức Ngữ nghĩa cho AI Agents"
-  - "Semantic PKM Architecture with Schema.org & SKOS"
-genre: "Artificial Intelligence & LLM"
+- Kiến trúc Kho tri thức Ngữ nghĩa cho AI Agents
+- Semantic PKM Architecture with Schema.org & SKOS
+genre: Artificial Intelligence & LLM
 about:
-  - "Schema.org"
-  - "SKOS"
-  - "JSON-LD"
-  - "Knowledge Graph"
-  - "AI Agents"
-  - "GraphRAG"
+- Schema.org
+- SKOS
+- JSON-LD
+- Knowledge Graph
+- AI Agents
+- GraphRAG
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
+- '[[MOC - AI và Bản thể học]]'
 mentions:
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Rủi ro ảo giác AI]]"
-dateCreated: "2026-12-08T14:19:00+07:00"
-dateModified: "2026-12-15T16:00:15+07:00"
-inLanguage: "vi"
+- '[[Trí tuệ nhân tạo]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Ontology (tin học)]]'
+- '[[Đồ thị tri thức]]'
+- '[[Rủi ro ảo giác AI]]'
+dateCreated: '2026-12-08T14:19:00+07:00'
+dateModified: '2026-12-15T16:00:15+07:00'
+inLanguage: vi
 keywords:
-  - ai-llm
-  - ontology
-  - semantic-web
-  - knowledge-engineering
+- ai-llm
+- ontology
+- semantic-web
+- knowledge-engineering
 tags:
-  - ai-llm
-  - ontology
-  - semantic-web
-  - knowledge-engineering
-creativeWorkStatus: "evergreen"
+- ai-llm
+- ontology
+- semantic-web
+- knowledge-engineering
+creativeWorkStatus: evergreen
 ---
+
+
 
 # Ứng dụng Schema.org và SKOS trong Quản trị Tri thức Cá nhân hướng tới Tác nhân AI
 

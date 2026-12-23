@@ -1,42 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110002"
-name: "Discrete Event Simulation"
-skos:prefLabel: "Discrete Event Simulation"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110002'
+name: Discrete Event Simulation
+skos:prefLabel: Discrete Event Simulation
 skos:altLabel:
-  - "DES"
-  - "Mô phỏng sự kiện rời rạc"
-  - "Queuing simulation"
-skos:definition: "Phương pháp mô phỏng hệ thống dưới dạng chuỗi các sự kiện xảy ra tại những mốc thời gian rời rạc, xoay quanh hàng đợi (queue), quy trình tuần tự và tranh chấp tài nguyên giới hạn; thời gian mô phỏng chỉ nhảy từ sự kiện này sang sự kiện tiếp theo, bỏ qua khoảng trống ở giữa."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- DES
+- Mô phỏng sự kiện rời rạc
+- Queuing simulation
+skos:definition: Phương pháp mô phỏng hệ thống dưới dạng chuỗi các sự kiện xảy ra
+  tại những mốc thời gian rời rạc, xoay quanh hàng đợi (queue), quy trình tuần tự
+  và tranh chấp tài nguyên giới hạn; thời gian mô phỏng chỉ nhảy từ sự kiện này sang
+  sự kiện tiếp theo, bỏ qua khoảng trống ở giữa.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader: []
 skos:narrower:
-  - "[[Parallel Discrete Event Simulation]]"
+- '[[Parallel Discrete Event Simulation]]'
 skos:related:
-  - "[[Agent-Based Modeling]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-dateCreated: "2026-12-22T11:10:00+07:00"
-dateModified: "2026-12-22T11:15:00+07:00"
-inLanguage: "vi"
+- '[[Agent-Based Modeling]]'
+- '[[Động lực học hệ thống]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+dateCreated: '2026-12-22T11:10:00+07:00'
+dateModified: '2026-12-22T11:15:00+07:00'
+inLanguage: vi
 keywords:
-  - des
-  - discrete-event-simulation
-  - queue
-  - simulation
+- des
+- discrete-event-simulation
+- queue
+- simulation
 tags:
-  - des
-  - discrete-event-simulation
-  - queue
-  - simulation
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- des
+- discrete-event-simulation
+- queue
+- simulation
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Discrete Event Simulation
 

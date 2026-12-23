@@ -1,47 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000011"
-name: "Nghệ thuật tiền sử và Cổ đại"
-skos:prefLabel: "Nghệ thuật tiền sử và Cổ đại"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000011'
+name: Nghệ thuật tiền sử và Cổ đại
+skos:prefLabel: Nghệ thuật tiền sử và Cổ đại
 skos:altLabel:
-  - "Prehistoric and Ancient Art"
-skos:definition: "Giai đoạn từ khoảng 40.000 TCN đến 500 CN, bao gồm tranh hang động, nghệ thuật Ai Cập, Hy Lạp, La Mã; gắn với nghi lễ, thần thoại và quyền lực."
-skos:inScheme: "Art & Aesthetics"
+- Prehistoric and Ancient Art
+skos:definition: Giai đoạn từ khoảng 40.000 TCN đến 500 CN, bao gồm tranh hang động,
+  nghệ thuật Ai Cập, Hy Lạp, La Mã; gắn với nghi lễ, thần thoại và quyền lực.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related:
-  - "[[Hệ tiên đề hình thức]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+- '[[Hệ tiên đề hình thức]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - nghe-thuat-tien-su
-  - nghe-thuat-co-dai
-  - am-nhac-nghi-le
-  - hoi-hoa-hang-dong
-  - kien-truc-kim-tu-thap
+- nghe-thuat-tien-su
+- nghe-thuat-co-dai
+- am-nhac-nghi-le
+- hoi-hoa-hang-dong
+- kien-truc-kim-tu-thap
 tags:
-  - nghe-thuat-tien-su
-  - nghe-thuat-co-dai
-  - am-nhac-nghi-le
-  - hoi-hoa-hang-dong
-  - kien-truc-kim-tu-thap
-genre: "Art & Aesthetics"
+- nghe-thuat-tien-su
+- nghe-thuat-co-dai
+- am-nhac-nghi-le
+- hoi-hoa-hang-dong
+- kien-truc-kim-tu-thap
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Nghệ thuật tiền sử và Cổ đại
 

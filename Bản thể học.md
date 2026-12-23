@@ -1,37 +1,40 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261208134402"
-name: "Bản thể học"
-skos:prefLabel: "Bản thể học"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261208134402'
+name: Bản thể học
+skos:prefLabel: Bản thể học
 skos:altLabel:
-  - "Ontology"
-  - "Tồn tại luận"
-skos:definition: "Nhánh của triết học nghiên cứu bản chất của sự tồn tại, các thực thể, thuộc tính và mối quan hệ phân cấp giữa chúng."
-skos:inScheme: "Philosophy"
+- Ontology
+- Tồn tại luận
+skos:definition: Nhánh của triết học nghiên cứu bản chất của sự tồn tại, các thực
+  thể, thuộc tính và mối quan hệ phân cấp giữa chúng.
+skos:inScheme: Philosophy
 skos:broader:
-  - "[[Triết học]]"
+- '[[Triết học]]'
 skos:narrower: []
 skos:related:
-  - "[[Nhận thức luận]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Đồ thị tri thức]]"
-dateCreated: "2026-12-08T13:44:02+07:00"
-dateModified: "2026-12-15T16:00:02+07:00"
-inLanguage: "vi"
+- '[[Nhận thức luận]]'
+- '[[Ontology (tin học)]]'
+- '[[Trí tuệ nhân tạo]]'
+- '[[Đồ thị tri thức]]'
+dateCreated: '2026-12-08T13:44:02+07:00'
+dateModified: '2026-12-15T16:00:02+07:00'
+inLanguage: vi
 keywords:
-  - ontology
-  - philosophy
+- ontology
+- philosophy
 tags:
-  - ontology
-  - philosophy
-creativeWorkStatus: "evergreen"
+- ontology
+- philosophy
+creativeWorkStatus: evergreen
 ---
+
+
 
 # Bản thể học
 

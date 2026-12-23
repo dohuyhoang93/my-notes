@@ -1,57 +1,59 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209160100"
-name: "Triển khai guardrail ontology cho agent - từ slide tới code"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209160100'
+name: Triển khai guardrail ontology cho agent - từ slide tới code
 alternateName:
-  - "Deterministic Ontology Guardrails for Agents"
-genre: "Artificial Intelligence & LLM"
+- Deterministic Ontology Guardrails for Agents
+genre: Artificial Intelligence & LLM
 about:
-  - "Ontology (tin học)"
-  - "Đồ thị tri thức"
-  - "Neurosymbolic AI"
-  - "AI Agent"
-  - "SHACL"
-  - "OWL"
-  - "RDFS"
-  - "RDF"
+- Ontology (tin học)
+- Đồ thị tri thức
+- Neurosymbolic AI
+- AI Agent
+- SHACL
+- OWL
+- RDFS
+- RDF
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
+- '[[MOC - AI và Bản thể học]]'
 mentions:
-  - "[[Ontology (tin học)]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Neurosymbolic-AI]]"
-  - "[[AI-Agent]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[SHACL]]"
-  - "[[OWL]]"
-  - "[[RDFS]]"
-  - "[[RDF]]"
-  - "[[Giả định thế giới đóng]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]"
-dateCreated: "2026-12-09T16:10:00+07:00"
-dateModified: "2026-12-15T16:00:11+07:00"
-inLanguage: "vi"
+- '[[Ontology (tin học)]]'
+- '[[Đồ thị tri thức]]'
+- '[[Neurosymbolic-AI]]'
+- '[[AI-Agent]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[SHACL]]'
+- '[[OWL]]'
+- '[[RDFS]]'
+- '[[RDF]]'
+- '[[Giả định thế giới đóng]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder]]'
+dateCreated: '2026-12-09T16:10:00+07:00'
+dateModified: '2026-12-15T16:00:11+07:00'
+inLanguage: vi
 keywords:
-  - guardrail
-  - ontology-validation
-  - shacl
-  - owl
-  - agent-loop
-  - deterministic-validation
+- guardrail
+- ontology-validation
+- shacl
+- owl
+- agent-loop
+- deterministic-validation
 tags:
-  - guardrail
-  - ontology-validation
-  - shacl
-  - owl
-  - agent-loop
-  - deterministic-validation
-source: "https://ai.engineer/talks/Sir59K8ZDPU-ontologies-for-agentic-systems?view=notes#slide-chapters"
-creativeWorkStatus: "growing"
+- guardrail
+- ontology-validation
+- shacl
+- owl
+- agent-loop
+- deterministic-validation
+source: https://ai.engineer/talks/Sir59K8ZDPU-ontologies-for-agentic-systems?view=notes#slide-chapters
+creativeWorkStatus: growing
 ---
+
+
 
 # Triển khai guardrail ontology cho agent - từ slide tới code
 

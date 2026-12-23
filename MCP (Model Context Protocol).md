@@ -1,41 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180039"
-name: "MCP (Model Context Protocol)"
-skos:prefLabel: "MCP (Model Context Protocol)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180039'
+name: MCP (Model Context Protocol)
+skos:prefLabel: MCP (Model Context Protocol)
 skos:altLabel:
-  - "Model Context Protocol"
-  - "MCP"
-skos:definition: "Giao thức mở chuẩn hoá cách mô hình/agent kết nối với công cụ, dữ liệu và tài nguyên bên ngoài qua một giao diện thống nhất (tools, resources, prompts)."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Model Context Protocol
+- MCP
+skos:definition: Giao thức mở chuẩn hoá cách mô hình/agent kết nối với công cụ, dữ
+  liệu và tài nguyên bên ngoài qua một giao diện thống nhất (tools, resources, prompts).
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[AI-Agent]]"
+- '[[AI-Agent]]'
 skos:narrower: []
 skos:related:
-  - "[[AI-Agent]]"
-  - "[[Prompt-Engineering]]"
-  - "[[Human-in-the-loop]]"
-dateCreated: "2026-12-17T18:00:39+07:00"
-dateModified: "2026-12-18T23:26:00+07:00"
-inLanguage: "vi"
+- '[[AI-Agent]]'
+- '[[Prompt-Engineering]]'
+- '[[Human-in-the-loop]]'
+dateCreated: '2026-12-17T18:00:39+07:00'
+dateModified: '2026-12-18T23:26:00+07:00'
+inLanguage: vi
 keywords:
-  - mcp
-  - model-context-protocol
-  - tool-use
-  - agent
+- mcp
+- model-context-protocol
+- tool-use
+- agent
 tags:
-  - mcp
-  - model-context-protocol
-  - tool-use
-  - agent
-source: "https://modelcontextprotocol.io/"
-creativeWorkStatus: "growing"
+- mcp
+- model-context-protocol
+- tool-use
+- agent
+source: https://modelcontextprotocol.io/
+creativeWorkStatus: growing
 ---
+
+
 
 # MCP (Model Context Protocol)
 

@@ -1,43 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120002"
-name: "Thang trùu tính Hayakawa"
-skos:prefLabel: "Thang trùu tính Hayakawa"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120002'
+name: Thang trùu tính Hayakawa
+skos:prefLabel: Thang trùu tính Hayakawa
 skos:altLabel:
-  - "Ladder of Abstraction"
-  - "Abstraction ladder"
-  - "Thang trừu tượng"
-skos:definition: "Mô hình của S.I. Hayakawa (Language in Thought and Action) diễn tả cách mọi từ ngữ nằm ở các tầng trừu tượng khác nhau — từ cá thể cụ thể ở đáy ('Bessie') lên khái niệm ngày càng bao quát ở đỉnh ('cow' → 'livestock' → 'tài sản' → 'của cải'); mỗi bậc leo lên là loại bỏ chi tiết để tập trung vào đặc điểm bao quát hơn."
-skos:inScheme: "Linguistics"
+- Ladder of Abstraction
+- Abstraction ladder
+- Thang trừu tượng
+skos:definition: Mô hình của S.I. Hayakawa (Language in Thought and Action) diễn tả
+  cách mọi từ ngữ nằm ở các tầng trừu tượng khác nhau — từ cá thể cụ thể ở đáy ('Bessie')
+  lên khái niệm ngày càng bao quát ở đỉnh ('cow' → 'livestock' → 'tài sản' → 'của
+  cải'); mỗi bậc leo lên là loại bỏ chi tiết để tập trung vào đặc điểm bao quát hơn.
+skos:inScheme: Linguistics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-22T12:10:00+07:00"
-dateModified: "2026-12-22T16:00:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Programming]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-22T12:10:00+07:00'
+dateModified: '2026-12-22T16:00:00+07:00'
+inLanguage: vi
 keywords:
-  - hayakawa
-  - ladder-of-abstraction
-  - general-semantics
-  - abstraction
+- hayakawa
+- ladder-of-abstraction
+- general-semantics
+- abstraction
 tags:
-  - hayakawa
-  - ladder-of-abstraction
-  - general-semantics
-  - abstraction
-source: "_source/problem_solving_abstract_001.txt"
-creativeWorkStatus: "growing"
+- hayakawa
+- ladder-of-abstraction
+- general-semantics
+- abstraction
+source: _source/problem_solving_abstract_001.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Thang trùu tính Hayakawa
 

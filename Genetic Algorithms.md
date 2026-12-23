@@ -1,46 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110005"
-name: "Genetic Algorithms"
-skos:prefLabel: "Genetic Algorithms"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110005'
+name: Genetic Algorithms
+skos:prefLabel: Genetic Algorithms
 skos:altLabel:
-  - "GA"
-  - "Thuật toán di truyền"
-  - "Evolutionary computation"
-skos:definition: "Thuật toán tối ưu tìm cảm hứng từ tiến hóa sinh học (John Holland, Viện Santa Fe): một quần thể các lời giải (bộ gen) được đánh giá bằng hàm thích nghi (fitness), rồi qua các thế hệ được chọn lọc, lai ghép (crossover) và đột biến (mutation) để tiến hóa về cấu hình tối ưu trong không gian tham số phi tuyến mà phương pháp giải tích không giải nổi."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- GA
+- Thuật toán di truyền
+- Evolutionary computation
+skos:definition: 'Thuật toán tối ưu tìm cảm hứng từ tiến hóa sinh học (John Holland,
+  Viện Santa Fe): một quần thể các lời giải (bộ gen) được đánh giá bằng hàm thích
+  nghi (fitness), rồi qua các thế hệ được chọn lọc, lai ghép (crossover) và đột biến
+  (mutation) để tiến hóa về cấu hình tối ưu trong không gian tham số phi tuyến mà
+  phương pháp giải tích không giải nổi.'
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Complex Systems]]"
+- '[[Complex Systems]]'
 skos:narrower: []
 skos:related:
-  - "[[Agent-Based Modeling]]"
-  - "[[Complex Systems]]"
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-dateCreated: "2026-12-22T11:50:00+07:00"
-dateModified: "2026-12-22T11:55:00+07:00"
-inLanguage: "vi"
+- '[[Agent-Based Modeling]]'
+- '[[Complex Systems]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+dateCreated: '2026-12-22T11:50:00+07:00'
+dateModified: '2026-12-22T11:55:00+07:00'
+inLanguage: vi
 keywords:
-  - genetic-algorithms
-  - ga
-  - fitness
-  - crossover
-  - mutation
-  - optimization
+- genetic-algorithms
+- ga
+- fitness
+- crossover
+- mutation
+- optimization
 tags:
-  - genetic-algorithms
-  - ga
-  - fitness
-  - crossover
-  - mutation
-  - optimization
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- genetic-algorithms
+- ga
+- fitness
+- crossover
+- mutation
+- optimization
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Genetic Algorithms
 

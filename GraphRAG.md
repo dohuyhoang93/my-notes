@@ -1,39 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209150002"
-name: "GraphRAG"
-skos:prefLabel: "GraphRAG"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150002'
+name: GraphRAG
+skos:prefLabel: GraphRAG
 skos:altLabel:
-  - "Graph Retrieval-Augmented Generation"
-skos:definition: "Biến thể của Retrieval-Augmented Generation dùng đồ thị tri thức thay cho (hoặc bổ sung cho) chỉ mục vector: truy xuất theo thực thể và quan hệ, rồi suy luận nhiều bước trên đồ thị — khắc phục điểm yếu của Vector RAG khi câu hỏi cần nối nhiều mẩu bằng chứng rời rạc."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Graph Retrieval-Augmented Generation
+skos:definition: 'Biến thể của Retrieval-Augmented Generation dùng đồ thị tri thức
+  thay cho (hoặc bổ sung cho) chỉ mục vector: truy xuất theo thực thể và quan hệ,
+  rồi suy luận nhiều bước trên đồ thị — khắc phục điểm yếu của Vector RAG khi câu
+  hỏi cần nối nhiều mẩu bằng chứng rời rạc.'
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Đồ thị tri thức]]"
+- '[[Đồ thị tri thức]]'
 skos:related:
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Prompt-Engineering|Prompt Engineering]]"
-dateCreated: "2026-12-09T14:52:35+07:00"
-dateModified: "2026-12-18T23:13:00+07:00"
-inLanguage: "vi"
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Ontology (tin học)]]'
+- '[[Prompt-Engineering|Prompt Engineering]]'
+dateCreated: '2026-12-09T14:52:35+07:00'
+dateModified: '2026-12-18T23:13:00+07:00'
+inLanguage: vi
 keywords:
-  - graph-rag
-  - vector-rag
-  - knowledge-graph
-  - retrieval-augmented
+- graph-rag
+- vector-rag
+- knowledge-graph
+- retrieval-augmented
 tags:
-  - graph-rag
-  - vector-rag
-  - knowledge-graph
-  - retrieval-augmented
-source: "https://vi.wikipedia.org/wiki/Graph_RAG"
-creativeWorkStatus: "growing"
+- graph-rag
+- vector-rag
+- knowledge-graph
+- retrieval-augmented
+source: https://vi.wikipedia.org/wiki/Graph_RAG
+creativeWorkStatus: growing
 ---
+
+
 
 # GraphRAG
 

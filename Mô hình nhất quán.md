@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180003"
-name: "Mô hình nhất quán"
-skos:prefLabel: "Mô hình nhất quán"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180003'
+name: Mô hình nhất quán
+skos:prefLabel: Mô hình nhất quán
 skos:altLabel:
-  - "Consistency model"
-  - "Consistency models"
-  - "Mô hình nhất quán dữ liệu"
-skos:definition: "Tập quy tắc xác định giá trị mà một thao tác đọc được khi có nhiều bản sao và thao tác đồng thời — từ linearizability (mạnh nhất) qua sequential, causal, tới eventual consistency (yếu nhất)."
-skos:inScheme: "Computer Science"
+- Consistency model
+- Consistency models
+- Mô hình nhất quán dữ liệu
+skos:definition: Tập quy tắc xác định giá trị mà một thao tác đọc được khi có nhiều
+  bản sao và thao tác đồng thời — từ linearizability (mạnh nhất) qua sequential, causal,
+  tới eventual consistency (yếu nhất).
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[Lý thuyết CAP]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[Giao dịch phân tán]]"
-  - "[[ACID]]"
-dateCreated: "2026-12-17T18:00:03+07:00"
-dateModified: "2026-12-19T08:21:00+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết CAP]]'
+- '[[Đồng thuận phân tán]]'
+- '[[Giao dịch phân tán]]'
+- '[[ACID]]'
+dateCreated: '2026-12-17T18:00:03+07:00'
+dateModified: '2026-12-19T08:21:00+07:00'
+inLanguage: vi
 keywords:
-  - consistency-model
-  - linearizability
-  - eventual-consistency
-  - causal
+- consistency-model
+- linearizability
+- eventual-consistency
+- causal
 tags:
-  - consistency-model
-  - linearizability
-  - eventual-consistency
-  - causal
-source: "https://en.wikipedia.org/wiki/Consistency_model"
-creativeWorkStatus: "growing"
+- consistency-model
+- linearizability
+- eventual-consistency
+- causal
+source: https://en.wikipedia.org/wiki/Consistency_model
+creativeWorkStatus: growing
 ---
+
+
 
 # Mô hình nhất quán
 

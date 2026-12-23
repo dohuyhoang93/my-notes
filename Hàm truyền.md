@@ -1,37 +1,40 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261211000004"
-name: "Hàm truyền"
-skos:prefLabel: "Hàm truyền"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261211000004'
+name: Hàm truyền
+skos:prefLabel: Hàm truyền
 skos:altLabel:
-  - "Transfer function"
-skos:definition: "Tỉ số giữa biến đổi Laplace của tín hiệu ra và tín hiệu vào của hệ tuyến tính bất biến theo thời gian, với điều kiện đầu bằng 0."
-skos:inScheme: "Industrial Automation & Lean"
+- Transfer function
+skos:definition: Tỉ số giữa biến đổi Laplace của tín hiệu ra và tín hiệu vào của hệ
+  tuyến tính bất biến theo thời gian, với điều kiện đầu bằng 0.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Biến đổi Laplace]]"
-  - "[[Điều khiển phản hồi]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-18T09:05:00+07:00"
-inLanguage: "vi"
+- '[[Biến đổi Laplace]]'
+- '[[Điều khiển phản hồi]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-18T09:05:00+07:00'
+inLanguage: vi
 keywords:
-  - transfer-function
-  - laplace
-  - lti
+- transfer-function
+- laplace
+- lti
 tags:
-  - transfer-function
-  - laplace
-  - lti
-source: "https://en.wikipedia.org/wiki/Transfer_function"
-creativeWorkStatus: "seed"
+- transfer-function
+- laplace
+- lti
+source: https://en.wikipedia.org/wiki/Transfer_function
+creativeWorkStatus: seed
 ---
+
+
 
 # Hàm truyền
 

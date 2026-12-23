@@ -1,45 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217172002"
-name: "Đồng thuận phân tán"
-skos:prefLabel: "Đồng thuận phân tán"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217172002'
+name: Đồng thuận phân tán
+skos:prefLabel: Đồng thuận phân tán
 skos:altLabel:
-  - "Distributed Consensus"
-  - "Consensus (computer science)"
-  - "Sự đồng thuận phân tán"
-skos:definition: "Bài toán buộc nhiều tiến trình trong một hệ phân tán thống nhất về một giá trị hoặc một chuỗi lệnh (log) dù có nút hỏng, thông điệp trễ/mất hoặc chia cắt mạng; nền tảng của sao chép máy trạng thái, khóa phân tán và giao dịch phân tán."
-skos:inScheme: "Computer Science"
+- Distributed Consensus
+- Consensus (computer science)
+- Sự đồng thuận phân tán
+skos:definition: Bài toán buộc nhiều tiến trình trong một hệ phân tán thống nhất về
+  một giá trị hoặc một chuỗi lệnh (log) dù có nút hỏng, thông điệp trễ/mất hoặc chia
+  cắt mạng; nền tảng của sao chép máy trạng thái, khóa phân tán và giao dịch phân
+  tán.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Máy trạng thái hữu hạn]]"
+- '[[Máy trạng thái hữu hạn]]'
 skos:narrower:
-  - "[[Paxos]]"
-  - "[[Raft]]"
+- '[[Paxos]]'
+- '[[Raft]]'
 skos:related:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-dateCreated: "2026-12-17T17:20:02+07:00"
-dateModified: "2026-12-17T19:00:00+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+dateCreated: '2026-12-17T17:20:02+07:00'
+dateModified: '2026-12-17T19:00:00+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - distributed-systems
-  - consensus
-  - paxos
-  - raft
-  - byzantine-fault
+- cs
+- distributed-systems
+- consensus
+- paxos
+- raft
+- byzantine-fault
 tags:
-  - cs
-  - distributed-systems
-  - consensus
-  - paxos
-  - raft
-  - byzantine-fault
-creativeWorkStatus: "growing"
+- cs
+- distributed-systems
+- consensus
+- paxos
+- raft
+- byzantine-fault
+creativeWorkStatus: growing
 ---
+
+
 
 # Đồng thuận phân tán
 

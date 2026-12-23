@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180013"
-name: "Lý thuyết CAP"
-skos:prefLabel: "Lý thuyết CAP"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180013'
+name: Lý thuyết CAP
+skos:prefLabel: Lý thuyết CAP
 skos:altLabel:
-  - "CAP theorem"
-  - "Định lý CAP"
-  - "Brewer's theorem"
-skos:definition: "Định lý Brewer (2000), được Gilbert và Lynch chứng minh (2002): một hệ phân tán không thể đồng thời bảo đảm Consistency, Availability và Partition tolerance; khi có chia cắt mạng phải chọn giữa nhất quán và sẵn sàng."
-skos:inScheme: "Computer Science"
+- CAP theorem
+- Định lý CAP
+- Brewer's theorem
+skos:definition: 'Định lý Brewer (2000), được Gilbert và Lynch chứng minh (2002):
+  một hệ phân tán không thể đồng thời bảo đảm Consistency, Availability và Partition
+  tolerance; khi có chia cắt mạng phải chọn giữa nhất quán và sẵn sàng.'
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Mô hình nhất quán]]"
-  - "[[FLP impossibility]]"
-  - "[[Đồng thuận phân tán]]"
-dateCreated: "2026-12-17T18:00:13+07:00"
-dateModified: "2026-12-18T09:13:00+07:00"
-inLanguage: "vi"
+- '[[Mô hình nhất quán]]'
+- '[[FLP impossibility]]'
+- '[[Đồng thuận phân tán]]'
+dateCreated: '2026-12-17T18:00:13+07:00'
+dateModified: '2026-12-18T09:13:00+07:00'
+inLanguage: vi
 keywords:
-  - cap-theorem
-  - consistency
-  - availability
-  - partition-tolerance
+- cap-theorem
+- consistency
+- availability
+- partition-tolerance
 tags:
-  - cap-theorem
-  - consistency
-  - availability
-  - partition-tolerance
-source: "https://en.wikipedia.org/wiki/CAP_theorem"
-creativeWorkStatus: "growing"
+- cap-theorem
+- consistency
+- availability
+- partition-tolerance
+source: https://en.wikipedia.org/wiki/CAP_theorem
+creativeWorkStatus: growing
 ---
+
+
 
 # Lý thuyết CAP
 

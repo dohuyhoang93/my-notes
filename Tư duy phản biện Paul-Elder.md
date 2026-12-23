@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180045"
-name: "Tư duy phản biện Paul-Elder"
-skos:prefLabel: "Tư duy phản biện Paul-Elder"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180045'
+name: Tư duy phản biện Paul-Elder
+skos:prefLabel: Tư duy phản biện Paul-Elder
 skos:altLabel:
-  - "Paul-Elder framework"
-  - "Paul-Elder critical thinking"
-  - "Khung Paul-Elder"
-skos:definition: "Khung tư duy phản biện của Richard Paul và Linda Elder: phân tích lập luận thành các yếu tố tư duy, đánh giá bằng chuẩn trí tuệ và nuôi dưỡng phẩm chất trí tuệ."
-skos:inScheme: "Cognitive Science & Thinking"
+- Paul-Elder framework
+- Paul-Elder critical thinking
+- Khung Paul-Elder
+skos:definition: 'Khung tư duy phản biện của Richard Paul và Linda Elder: phân tích
+  lập luận thành các yếu tố tư duy, đánh giá bằng chuẩn trí tuệ và nuôi dưỡng phẩm
+  chất trí tuệ.'
+skos:inScheme: Cognitive Science & Thinking
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Mô thức tư duy]]"
-  - "[[Giới hạn nhận thức]]"
-  - "[[Nhận thức luận]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-dateCreated: "2026-12-17T18:00:45+07:00"
-dateModified: "2026-12-22T14:45:00+07:00"
-inLanguage: "vi"
+- '[[Mô thức tư duy]]'
+- '[[Giới hạn nhận thức]]'
+- '[[Nhận thức luận]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+dateCreated: '2026-12-17T18:00:45+07:00'
+dateModified: '2026-12-22T14:45:00+07:00'
+inLanguage: vi
 keywords:
-  - critical-thinking
-  - paul-elder
-  - reasoning
-  - framework
+- critical-thinking
+- paul-elder
+- reasoning
+- framework
 tags:
-  - critical-thinking
-  - paul-elder
-  - reasoning
-  - framework
-source: "https://en.wikipedia.org/wiki/Critical_thinking"
-creativeWorkStatus: "growing"
+- critical-thinking
+- paul-elder
+- reasoning
+- framework
+source: https://en.wikipedia.org/wiki/Critical_thinking
+creativeWorkStatus: growing
 ---
+
+
 
 # Tư duy phản biện Paul-Elder
 

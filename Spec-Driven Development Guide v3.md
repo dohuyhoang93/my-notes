@@ -1,38 +1,39 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209000000"
-name: "Spec-Driven Development Guide v3"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209000000'
+name: Spec-Driven Development Guide v3
 alternateName:
-  - "Spec-Driven Development v3"
-  - "SDD Guide v3"
-genre: "Artificial Intelligence & LLM"
+- Spec-Driven Development v3
+- SDD Guide v3
+genre: Artificial Intelligence & LLM
 about:
-  - "Spec-Driven Development"
+- Spec-Driven Development
 mentions:
-  - "[[Spec-Driven-Development]]"
-  - "[[Hệ tiên đề hình thức]]"
+- '[[Spec-Driven-Development]]'
+- '[[Hệ tiên đề hình thức]]'
 isPartOf:
-  - "[[MOC - SDD và Điều phối tác nhân]]"
+- '[[MOC - SDD và Điều phối tác nhân]]'
 canonical: true
-creativeWorkStatus: "evergreen"
-dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
+creativeWorkStatus: evergreen
+dateCreated: '2026-11-09T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
 keywords:
-  - sdd
-  - spec-driven-development
-  - process
-  - review
+- sdd
+- spec-driven-development
+- process
+- review
 tags:
-  - sdd
-  - spec-driven-development
-  - process
-  - review
-inLanguage: "vi"
+- sdd
+- spec-driven-development
+- process
+- review
+inLanguage: vi
 ---
+
+
 
 
 > [!success] BẢN CHUẨN HIỆN HÀNH (canonical)

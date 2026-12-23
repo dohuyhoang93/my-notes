@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180038"
-name: "Embedding"
-skos:prefLabel: "Embedding"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180038'
+name: Embedding
+skos:prefLabel: Embedding
 skos:altLabel:
-  - "Vector embedding"
-  - "Nhúng vector"
-skos:definition: "Biểu diễn một đối tượng (từ, câu, ảnh) thành vector số trong không gian nhiều chiều sao cho các đối tượng tương tự nằm gần nhau; là đầu vào của tìm kiếm ngữ nghĩa và RAG."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Vector embedding
+- Nhúng vector
+skos:definition: Biểu diễn một đối tượng (từ, câu, ảnh) thành vector số trong không
+  gian nhiều chiều sao cho các đối tượng tương tự nằm gần nhau; là đầu vào của tìm
+  kiếm ngữ nghĩa và RAG.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Mô hình ngôn ngữ lớn]]"
+- '[[Mô hình ngôn ngữ lớn]]'
 skos:narrower: []
 skos:related:
-  - "[[Tìm kiếm vector]]"
-  - "[[RAG]]"
-  - "[[Transformer]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-dateCreated: "2026-12-17T18:00:38+07:00"
-dateModified: "2026-12-18T23:41:00+07:00"
-inLanguage: "vi"
+- '[[Tìm kiếm vector]]'
+- '[[RAG]]'
+- '[[Transformer]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+dateCreated: '2026-12-17T18:00:38+07:00'
+dateModified: '2026-12-18T23:41:00+07:00'
+inLanguage: vi
 keywords:
-  - embedding
-  - vector-representation
-  - semantic-search
+- embedding
+- vector-representation
+- semantic-search
 tags:
-  - embedding
-  - vector-representation
-  - semantic-search
-source: "https://en.wikipedia.org/wiki/Word_embedding"
-creativeWorkStatus: "growing"
+- embedding
+- vector-representation
+- semantic-search
+source: https://en.wikipedia.org/wiki/Word_embedding
+creativeWorkStatus: growing
 ---
+
+
 
 # Embedding
 

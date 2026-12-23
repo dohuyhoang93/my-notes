@@ -1,43 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180026"
-name: "Độ trễ"
-skos:prefLabel: "Độ trễ"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180026'
+name: Độ trễ
+skos:prefLabel: Độ trễ
 skos:altLabel:
-  - "Delay"
-  - "Time lag"
-  - "Độ trễ hệ thống"
-skos:definition: "Khoảng thời gian giữa hành động và khi tác động của nó được quan sát; độ trễ dài làm người điều khiển phản ứng quá mức và gây dao động."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Delay
+- Time lag
+- Độ trễ hệ thống
+skos:definition: Khoảng thời gian giữa hành động và khi tác động của nó được quan
+  sát; độ trễ dài làm người điều khiển phản ứng quá mức và gây dao động.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Động lực học hệ thống]]"
+- '[[Động lực học hệ thống]]'
 skos:narrower: []
 skos:related:
-  - "[[Vòng phản hồi]]"
-  - "[[Tồn lượng và dòng]]"
-  - "[[Dead time]]"
-  - "[[Smith predictor]]"
-dateCreated: "2026-12-17T18:00:26+07:00"
-dateModified: "2026-12-18T23:18:00+07:00"
-inLanguage: "vi"
+- '[[Vòng phản hồi]]'
+- '[[Tồn lượng và dòng]]'
+- '[[Dead time]]'
+- '[[Smith predictor]]'
+dateCreated: '2026-12-17T18:00:26+07:00'
+dateModified: '2026-12-18T23:18:00+07:00'
+inLanguage: vi
 keywords:
-  - delay
-  - lag
-  - oscillation
-  - systems-thinking
+- delay
+- lag
+- oscillation
+- systems-thinking
 tags:
-  - delay
-  - lag
-  - oscillation
-  - systems-thinking
-source: "https://en.wikipedia.org/wiki/System_dynamics"
-creativeWorkStatus: "growing"
+- delay
+- lag
+- oscillation
+- systems-thinking
+source: https://en.wikipedia.org/wiki/System_dynamics
+creativeWorkStatus: growing
 ---
+
+
 
 # Độ trễ
 

@@ -1,46 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000014"
-name: "Baroque"
-skos:prefLabel: "Baroque"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000014'
+name: Baroque
+skos:prefLabel: Baroque
 skos:altLabel:
-  - "Baroque Art"
-skos:definition: "Khoảng 1600 – 1750, tìm kiếm cảm xúc mãnh liệt, tương phản sáng tối, chuyển động và quy mô hoành tráng. Đây là thời kỳ của nhà hát, nhạc khí phức điệu và không gian kiến trúc kịch tính."
-skos:inScheme: "Art & Aesthetics"
+- Baroque Art
+skos:definition: Khoảng 1600 – 1750, tìm kiếm cảm xúc mãnh liệt, tương phản sáng tối,
+  chuyển động và quy mô hoành tráng. Đây là thời kỳ của nhà hát, nhạc khí phức điệu
+  và không gian kiến trúc kịch tính.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - baroque
-  - nghe-thuat-baroque
-  - tenebrism
-  - nha-hat
-  - kinh-thuat-vom
+- baroque
+- nghe-thuat-baroque
+- tenebrism
+- nha-hat
+- kinh-thuat-vom
 tags:
-  - baroque
-  - nghe-thuat-baroque
-  - tenebrism
-  - nha-hat
-  - kinh-thuat-vom
-genre: "Art & Aesthetics"
+- baroque
+- nghe-thuat-baroque
+- tenebrism
+- nha-hat
+- kinh-thuat-vom
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Baroque
 

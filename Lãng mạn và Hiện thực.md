@@ -1,48 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000016"
-name: "Lãng mạn và Hiện thực"
-skos:prefLabel: "Lãng mạn và Hiện thực"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000016'
+name: Lãng mạn và Hiện thực
+skos:prefLabel: Lãng mạn và Hiện thực
 skos:altLabel:
-  - "Romanticism and Realism"
-skos:definition: "Khoảng 1800 – 1870, Lãng mạn đề cao cảm xúc, thiên nhiên, cá nhân và lịch sử dân tộc. Hiện thực quay về đời sống thường nhật, lao động và bất công xã hội. Đây cũng là thời kỳ âm nhạc bùng nổ về quy mô và biểu cảm."
-skos:inScheme: "Art & Aesthetics"
+- Romanticism and Realism
+skos:definition: Khoảng 1800 – 1870, Lãng mạn đề cao cảm xúc, thiên nhiên, cá nhân
+  và lịch sử dân tộc. Hiện thực quay về đời sống thường nhật, lao động và bất công
+  xã hội. Đây cũng là thời kỳ âm nhạc bùng nổ về quy mô và biểu cảm.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - lang-man
-  - hien-thuc
-  - romanticism
-  - realism
-  - beethoven
-  - goya
+- lang-man
+- hien-thuc
+- romanticism
+- realism
+- beethoven
+- goya
 tags:
-  - lang-man
-  - hien-thuc
-  - romanticism
-  - realism
-  - beethoven
-  - goya
-genre: "Art & Aesthetics"
+- lang-man
+- hien-thuc
+- romanticism
+- realism
+- beethoven
+- goya
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Lãng mạn và Hiện thực
 

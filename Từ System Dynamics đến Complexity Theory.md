@@ -1,56 +1,59 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:TechArticle"
-identifier: "20261222000001"
-name: "Từ System Dynamics đến Complexity Theory"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:TechArticle
+identifier: '20261222000001'
+name: Từ System Dynamics đến Complexity Theory
 alternateName:
-  - "Lộ trình tiến hóa từ Động lực học hệ thống đến Lý thuyết Phức hợp và mô phỏng hiện đại"
-genre: "Data Analytics & Thinking Tools"
+- Lộ trình tiến hóa từ Động lực học hệ thống đến Lý thuyết Phức hợp và mô phỏng hiện
+  đại
+genre: Data Analytics & Thinking Tools
 about:
-  - "Động lực học hệ thống"
-  - "Tư duy hệ thống"
-  - "Complex Systems"
-  - "Tồn lượng và dòng"
-  - "Vòng phản hồi"
+- Động lực học hệ thống
+- Tư duy hệ thống
+- Complex Systems
+- Tồn lượng và dòng
+- Vòng phản hồi
 isPartOf: []
 mentions:
-  - "[[Động lực học hệ thống]]"
-  - "[[Tư duy hệ thống]]"
-  - "[[Complex Systems]]"
-  - "[[Tồn lượng và dòng]]"
-  - "[[Vòng phản hồi]]"
-  - "[[Độ trễ]]"
-  - "[[Archetype hệ thống]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Agent-Based Modeling]]"
-  - "[[Discrete Event Simulation]]"
-  - "[[Digital Twin]]"
-  - "[[Data Assimilation]]"
-  - "[[Genetic Algorithms]]"
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
-dateCreated: "2026-12-22T00:00:00+07:00"
-dateModified: "2026-12-22T12:30:00+07:00"
-inLanguage: "vi"
+- '[[Động lực học hệ thống]]'
+- '[[Tư duy hệ thống]]'
+- '[[Complex Systems]]'
+- '[[Tồn lượng và dòng]]'
+- '[[Vòng phản hồi]]'
+- '[[Độ trễ]]'
+- '[[Archetype hệ thống]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Agent-Based Modeling]]'
+- '[[Discrete Event Simulation]]'
+- '[[Digital Twin]]'
+- '[[Data Assimilation]]'
+- '[[Genetic Algorithms]]'
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
+dateCreated: '2026-12-22T00:00:00+07:00'
+dateModified: '2026-12-22T12:30:00+07:00'
+inLanguage: vi
 keywords:
-  - system-dynamics
-  - complexity-theory
-  - abm
-  - digital-twin
-  - data-assimilation
-  - genetic-algorithms
+- system-dynamics
+- complexity-theory
+- abm
+- digital-twin
+- data-assimilation
+- genetic-algorithms
 tags:
-  - system-dynamics
-  - complexity-theory
-  - abm
-  - digital-twin
-  - data-assimilation
-  - genetic-algorithms
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- system-dynamics
+- complexity-theory
+- abm
+- digital-twin
+- data-assimilation
+- genetic-algorithms
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Từ System Dynamics đến Complexity Theory
 

@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160004"
-name: "SHACL"
-skos:prefLabel: "SHACL"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160004'
+name: SHACL
+skos:prefLabel: SHACL
 skos:altLabel:
-  - "Shapes Constraint Language"
-  - "Ngôn ngữ ràng buộc hình dạng"
-skos:definition: "Ngôn ngữ đặc tả của W3C dùng để khai báo shape và kiểm tra ràng buộc trên dữ liệu RDF theo giả định thế giới đóng; trả về báo cáo vi phạm thay vì suy diễn thêm sự kiện."
-skos:inScheme: "Computer Science"
+- Shapes Constraint Language
+- Ngôn ngữ ràng buộc hình dạng
+skos:definition: Ngôn ngữ đặc tả của W3C dùng để khai báo shape và kiểm tra ràng buộc
+  trên dữ liệu RDF theo giả định thế giới đóng; trả về báo cáo vi phạm thay vì suy
+  diễn thêm sự kiện.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[RDF]]"
+- '[[RDF]]'
 skos:narrower: []
 skos:related:
-  - "[[OWL]]"
-  - "[[RDFS]]"
-  - "[[Giả định thế giới đóng]]"
-  - "[[Ontology (tin học)]]"
-dateCreated: "2026-12-09T16:03:00+07:00"
-dateModified: "2026-12-15T16:00:06+07:00"
-inLanguage: "vi"
+- '[[OWL]]'
+- '[[RDFS]]'
+- '[[Giả định thế giới đóng]]'
+- '[[Ontology (tin học)]]'
+dateCreated: '2026-12-09T16:03:00+07:00'
+dateModified: '2026-12-15T16:00:06+07:00'
+inLanguage: vi
 keywords:
-  - shacl
-  - validation
-  - constraint
-  - closed-world
+- shacl
+- validation
+- constraint
+- closed-world
 tags:
-  - shacl
-  - validation
-  - constraint
-  - closed-world
-source: "https://www.w3.org/TR/shacl/"
-creativeWorkStatus: "growing"
+- shacl
+- validation
+- constraint
+- closed-world
+source: https://www.w3.org/TR/shacl/
+creativeWorkStatus: growing
 ---
+
+
 
 # SHACL
 

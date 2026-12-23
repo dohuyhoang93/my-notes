@@ -1,80 +1,84 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261215140551"
-name: "MOC - Tư duy hệ thống và Công cụ tư duy"
-description: "Bản đồ nội dung cho cụm tư duy hệ thống (vòng phản hồi, tồn lượng và dòng, điểm đòn bẩy) và công cụ ghi chú dùng để vận hành tri thức: đọc hệ thống trước khi can thiệp, và ghi lại sao cho lần sau còn dùng được."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261215140551'
+name: MOC - Tư duy hệ thống và Công cụ tư duy
+description: 'Bản đồ nội dung cho cụm tư duy hệ thống (vòng phản hồi, tồn lượng và
+  dòng, điểm đòn bẩy) và công cụ ghi chú dùng để vận hành tri thức: đọc hệ thống trước
+  khi can thiệp, và ghi lại sao cho lần sau còn dùng được.'
 about:
-  - "Tư duy hệ thống"
-  - "Động lực học hệ thống"
-  - "Mô hình tảng băng (Iceberg Model)"
-  - "Vòng phản hồi"
-  - "Tồn lượng và dòng"
-  - "Độ trễ"
-  - "Archetype hệ thống"
-  - "Mô thức tư duy"
-  - "Complex Systems"
-  - "PKM"
-  - "Zettelkasten"
-  - "Bộ não thứ hai"
-  - "12 điểm đòn bẩy của Donella Meadows"
-  - "Nhào lộn với hệ thống - Dancing With Systems"
-  - "Cách ghi chú bằng Obsidian"
-  - "System Dynamics"
-  - "Complexity Theory"
-  - "Agent-Based Modeling"
-  - "Discrete Event Simulation"
-  - "Digital Twin"
-  - "Data Assimilation"
-  - "Genetic Algorithms"
-  - "Emergence"
-  - "Đồ thị khai báo và đồ thị đột sinh"
+- Tư duy hệ thống
+- Động lực học hệ thống
+- Mô hình tảng băng (Iceberg Model)
+- Vòng phản hồi
+- Tồn lượng và dòng
+- Độ trễ
+- Archetype hệ thống
+- Mô thức tư duy
+- Complex Systems
+- PKM
+- Zettelkasten
+- Bộ não thứ hai
+- 12 điểm đòn bẩy của Donella Meadows
+- Nhào lộn với hệ thống - Dancing With Systems
+- Cách ghi chú bằng Obsidian
+- System Dynamics
+- Complexity Theory
+- Agent-Based Modeling
+- Discrete Event Simulation
+- Digital Twin
+- Data Assimilation
+- Genetic Algorithms
+- Emergence
+- Đồ thị khai báo và đồ thị đột sinh
 hasPart:
-  - "[[Tư duy hệ thống]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[Mô hình tảng băng (Iceberg Model)]]"
-  - "[[Vòng phản hồi]]"
-  - "[[Tồn lượng và dòng]]"
-  - "[[Độ trễ]]"
-  - "[[Archetype hệ thống]]"
-  - "[[Mô thức tư duy]]"
-  - "[[Complex Systems]]"
-  - "[[PKM]]"
-  - "[[Zettelkasten]]"
-  - "[[Bộ não thứ hai]]"
-  - "[[Tư duy hệ thống và Động lực học hệ thống]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Nhào lộn với hệ thống - Dancing With Systems]]"
-  - "[[Cách ghi chú bằng Obsidian]]"
-  - "[[Từ System Dynamics đến Complexity Theory]]"
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-  - "[[Agent-Based Modeling]]"
-  - "[[Discrete Event Simulation]]"
-  - "[[Parallel Discrete Event Simulation]]"
-  - "[[Digital Twin]]"
-  - "[[Data Assimilation]]"
-  - "[[Genetic Algorithms]]"
-  - "[[Emergence]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-dateCreated: "2026-12-15T14:05:51+07:00"
-dateModified: "2026-12-22T14:40:00+07:00"
-inLanguage: "vi"
+- '[[Tư duy hệ thống]]'
+- '[[Động lực học hệ thống]]'
+- '[[Mô hình tảng băng (Iceberg Model)]]'
+- '[[Vòng phản hồi]]'
+- '[[Tồn lượng và dòng]]'
+- '[[Độ trễ]]'
+- '[[Archetype hệ thống]]'
+- '[[Mô thức tư duy]]'
+- '[[Complex Systems]]'
+- '[[PKM]]'
+- '[[Zettelkasten]]'
+- '[[Bộ não thứ hai]]'
+- '[[Tư duy hệ thống và Động lực học hệ thống]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Nhào lộn với hệ thống - Dancing With Systems]]'
+- '[[Cách ghi chú bằng Obsidian]]'
+- '[[Từ System Dynamics đến Complexity Theory]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+- '[[Agent-Based Modeling]]'
+- '[[Discrete Event Simulation]]'
+- '[[Parallel Discrete Event Simulation]]'
+- '[[Digital Twin]]'
+- '[[Data Assimilation]]'
+- '[[Genetic Algorithms]]'
+- '[[Emergence]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+dateCreated: '2026-12-15T14:05:51+07:00'
+dateModified: '2026-12-22T14:40:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - note-taking
+- moc
+- data-tools
+- systems-thinking
+- system-dynamics
+- note-taking
 tags:
-  - moc
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - note-taking
-creativeWorkStatus: "growing"
+- moc
+- data-tools
+- systems-thinking
+- system-dynamics
+- note-taking
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Tư duy hệ thống và Công cụ tư duy
 

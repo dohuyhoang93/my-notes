@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180029"
-name: "Lãng phí (Muda)"
-skos:prefLabel: "Lãng phí (Muda)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180029'
+name: Lãng phí (Muda)
+skos:prefLabel: Lãng phí (Muda)
 skos:altLabel:
-  - "Muda"
-  - "Waste"
-  - "Bảy lãng phí"
-skos:definition: "Thuật ngữ Lean chỉ mọi hoạt động tiêu tốn nguồn lực mà không tạo giá trị cho khách hàng; bảy dạng kinh điển gồm sản xuất thừa, chờ đợi, vận chuyển, gia công thừa, tồn kho, di chuyển và lỗi."
-skos:inScheme: "Industrial Automation & Lean"
+- Muda
+- Waste
+- Bảy lãng phí
+skos:definition: Thuật ngữ Lean chỉ mọi hoạt động tiêu tốn nguồn lực mà không tạo
+  giá trị cho khách hàng; bảy dạng kinh điển gồm sản xuất thừa, chờ đợi, vận chuyển,
+  gia công thừa, tồn kho, di chuyển và lỗi.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lean]]"
+- '[[Lean]]'
 skos:narrower: []
 skos:related:
-  - "[[Lean]]"
-  - "[[OEE]]"
-  - "[[Năng lực dây chuyền]]"
-dateCreated: "2026-12-17T18:00:29+07:00"
-dateModified: "2026-12-17T18:00:29+07:00"
-inLanguage: "vi"
+- '[[Lean]]'
+- '[[OEE]]'
+- '[[Năng lực dây chuyền]]'
+dateCreated: '2026-12-17T18:00:29+07:00'
+dateModified: '2026-12-17T18:00:29+07:00'
+inLanguage: vi
 keywords:
-  - muda
-  - waste
-  - lean
-  - timwood
+- muda
+- waste
+- lean
+- timwood
 tags:
-  - muda
-  - waste
-  - lean
-  - timwood
-source: "https://en.wikipedia.org/wiki/Muda_(Japanese_term)"
-creativeWorkStatus: "growing"
+- muda
+- waste
+- lean
+- timwood
+source: https://en.wikipedia.org/wiki/Muda_(Japanese_term)
+creativeWorkStatus: growing
 ---
+
+
 
 # Lãng phí (Muda)
 

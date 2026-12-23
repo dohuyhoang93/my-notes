@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180011"
-name: "Đồng hồ logic"
-skos:prefLabel: "Đồng hồ logic"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180011'
+name: Đồng hồ logic
+skos:prefLabel: Đồng hồ logic
 skos:altLabel:
-  - "Logical clock"
-  - "Lamport clock"
-  - "Vector clock"
-  - "Đồng hồ Lamport"
-skos:definition: "Cơ chế gán nhãn thời gian cho sự kiện trong hệ phân tán sao cho nếu a happens-before b thì nhãn(a) < nhãn(b), dùng đồng hồ Lamport (một số) hoặc vector clock (một vector)."
-skos:inScheme: "Computer Science"
+- Logical clock
+- Lamport clock
+- Vector clock
+- Đồng hồ Lamport
+skos:definition: Cơ chế gán nhãn thời gian cho sự kiện trong hệ phân tán sao cho nếu
+  a happens-before b thì nhãn(a) < nhãn(b), dùng đồng hồ Lamport (một số) hoặc vector
+  clock (một vector).
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Happens-before]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[Bakery algorithm]]"
-dateCreated: "2026-12-17T18:00:11+07:00"
-dateModified: "2026-12-18T09:15:00+07:00"
-inLanguage: "vi"
+- '[[Happens-before]]'
+- '[[Đồng thuận phân tán]]'
+- '[[Bakery algorithm]]'
+dateCreated: '2026-12-17T18:00:11+07:00'
+dateModified: '2026-12-18T09:15:00+07:00'
+inLanguage: vi
 keywords:
-  - logical-clock
-  - vector-clock
-  - lamport-clock
+- logical-clock
+- vector-clock
+- lamport-clock
 tags:
-  - logical-clock
-  - vector-clock
-  - lamport-clock
-source: "https://en.wikipedia.org/wiki/Lamport%27s_distributed_algorithm"
-creativeWorkStatus: "growing"
+- logical-clock
+- vector-clock
+- lamport-clock
+source: https://en.wikipedia.org/wiki/Lamport%27s_distributed_algorithm
+creativeWorkStatus: growing
 ---
+
+
 
 # Đồng hồ logic
 

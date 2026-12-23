@@ -1,38 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140003"
-name: "Hệ tiên đề hình thức"
-skos:prefLabel: "Hệ tiên đề hình thức"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140003'
+name: Hệ tiên đề hình thức
+skos:prefLabel: Hệ tiên đề hình thức
 skos:altLabel:
-  - "Axiomatic System"
-  - "Hệ tiên đề"
-skos:definition: "Tập tiên đề (mệnh đề được chấp nhận mà không cần chứng minh) cùng các quy tắc suy luận, tạo khuôn khổ để chứng minh định lý bên trong một lý thuyết hình thức."
-skos:inScheme: "Mathematics"
+- Axiomatic System
+- Hệ tiên đề
+skos:definition: Tập tiên đề (mệnh đề được chấp nhận mà không cần chứng minh) cùng
+  các quy tắc suy luận, tạo khuôn khổ để chứng minh định lý bên trong một lý thuyết
+  hình thức.
+skos:inScheme: Mathematics
 skos:broader:
-  - "[[Logic toán học]]"
+- '[[Logic toán học]]'
 skos:narrower:
-  - "[[Số học Peano]]"
+- '[[Số học Peano]]'
 skos:related:
-  - "[[Hệ thống hình thức]]"
-  - "[[Định lý bất toàn - Godel]]"
-dateCreated: "2026-12-09T14:00:03+07:00"
-dateModified: "2026-12-18T10:01:00+07:00"
-inLanguage: "vi"
+- '[[Hệ thống hình thức]]'
+- '[[Định lý bất toàn - Godel]]'
+dateCreated: '2026-12-09T14:00:03+07:00'
+dateModified: '2026-12-18T10:01:00+07:00'
+inLanguage: vi
 keywords:
-  - math
-  - logic
-  - axiom
+- math
+- logic
+- axiom
 tags:
-  - math
-  - logic
-  - axiom
-creativeWorkStatus: "growing"
+- math
+- logic
+- axiom
+creativeWorkStatus: growing
 ---
+
+
 
 # Hệ tiên đề hình thức
 

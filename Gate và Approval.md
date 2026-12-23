@@ -1,42 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180042"
-name: "Gate và Approval"
-skos:prefLabel: "Gate và Approval"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180042'
+name: Gate và Approval
+skos:prefLabel: Gate và Approval
 skos:altLabel:
-  - "Quality gate"
-  - "Cổng chất lượng"
-  - "Approval gate"
-skos:definition: "Điểm kiểm soát trong quy trình nơi công việc chỉ được chuyển sang giai đoạn tiếp theo khi đáp ứng tiêu chí và được phê duyệt rõ ràng bởi người có thẩm quyền."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
+- Quality gate
+- Cổng chất lượng
+- Approval gate
+skos:definition: Điểm kiểm soát trong quy trình nơi công việc chỉ được chuyển sang
+  giai đoạn tiếp theo khi đáp ứng tiêu chí và được phê duyệt rõ ràng bởi người có
+  thẩm quyền.
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Independent Review]]"
-  - "[[Implementation Manifest]]"
-  - "[[Human-in-the-loop]]"
-  - "[[Spec-Driven-Development]]"
-dateCreated: "2026-12-17T18:00:42+07:00"
-dateModified: "2026-12-17T18:00:42+07:00"
-inLanguage: "vi"
+- '[[Independent Review]]'
+- '[[Implementation Manifest]]'
+- '[[Human-in-the-loop]]'
+- '[[Spec-Driven-Development]]'
+dateCreated: '2026-12-17T18:00:42+07:00'
+dateModified: '2026-12-17T18:00:42+07:00'
+inLanguage: vi
 keywords:
-  - quality-gate
-  - approval
-  - sign-off
-  - sdd
+- quality-gate
+- approval
+- sign-off
+- sdd
 tags:
-  - quality-gate
-  - approval
-  - sign-off
-  - sdd
-source: "https://en.wikipedia.org/wiki/Quality_gate"
-creativeWorkStatus: "growing"
+- quality-gate
+- approval
+- sign-off
+- sdd
+source: https://en.wikipedia.org/wiki/Quality_gate
+creativeWorkStatus: growing
 ---
+
+
 
 # Gate và Approval
 

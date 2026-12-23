@@ -1,39 +1,43 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180021"
-name: "One size fits all"
-skos:prefLabel: "One size fits all"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180021'
+name: One size fits all
+skos:prefLabel: One size fits all
 skos:altLabel:
-  - "One Size Fits All"
-  - "Một kiến trúc cho mọi nhu cầu"
-skos:definition: "Luận điểm của Stonebraker và DeWitt (2004–2005) rằng không có một kiến trúc cơ sở dữ liệu duy nhất tối ưu cho mọi loại tải; hệ chuyên biệt (column store, stream, graph, vector) sẽ thắng ở từng phân khúc."
-skos:inScheme: "Computer Science"
+- One Size Fits All
+- Một kiến trúc cho mọi nhu cầu
+skos:definition: Luận điểm của Stonebraker và DeWitt (2004–2005) rằng không có một
+  kiến trúc cơ sở dữ liệu duy nhất tối ưu cho mọi loại tải; hệ chuyên biệt (column
+  store, stream, graph, vector) sẽ thắng ở từng phân khúc.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[Column store]]"
-  - "[[NoSQL]]"
-dateCreated: "2026-12-17T18:00:21+07:00"
-dateModified: "2026-12-19T08:41:00+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[Column store]]'
+- '[[NoSQL]]'
+dateCreated: '2026-12-17T18:00:21+07:00'
+dateModified: '2026-12-19T08:41:00+07:00'
+inLanguage: vi
 keywords:
-  - one-size-fits-all
-  - database-architecture
-  - polyglot-persistence
+- one-size-fits-all
+- database-architecture
+- polyglot-persistence
 tags:
-  - one-size-fits-all
-  - database-architecture
-  - polyglot-persistence
-source: "https://en.wikipedia.org/wiki/Database"
-creativeWorkStatus: "growing"
+- one-size-fits-all
+- database-architecture
+- polyglot-persistence
+source: https://en.wikipedia.org/wiki/Database
+creativeWorkStatus: growing
 ---
+
+
 
 # One size fits all
 

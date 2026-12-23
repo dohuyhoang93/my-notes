@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000006"
-name: "Phương pháp Ziegler–Nichols"
-skos:prefLabel: "Phương pháp Ziegler–Nichols"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000006'
+name: Phương pháp Ziegler–Nichols
+skos:prefLabel: Phương pháp Ziegler–Nichols
 skos:altLabel:
-  - "Ziegler–Nichols method"
-  - "Chỉnh định Ziegler–Nichols"
-skos:definition: "Quy tắc chỉnh định PID cổ điển: phương pháp vòng kín (đẩy hệ đến dao động đẳng biên để đo gain tới hạn Ku và chu kỳ Tu) và phương pháp vòng hở (xấp xỉ đối tượng bằng FOPDT từ curva phản ứng bước)."
-skos:inScheme: "Industrial Automation & Lean"
+- Ziegler–Nichols method
+- Chỉnh định Ziegler–Nichols
+skos:definition: 'Quy tắc chỉnh định PID cổ điển: phương pháp vòng kín (đẩy hệ đến
+  dao động đẳng biên để đo gain tới hạn Ku và chu kỳ Tu) và phương pháp vòng hở (xấp
+  xỉ đối tượng bằng FOPDT từ curva phản ứng bước).'
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[PID_controller]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T09:30:00+07:00"
-inLanguage: "vi"
+- '[[PID_controller]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T09:30:00+07:00'
+inLanguage: vi
 keywords:
-  - ziegler-nichols
-  - pid-tuning
-  - loop-tuning
+- ziegler-nichols
+- pid-tuning
+- loop-tuning
 tags:
-  - ziegler-nichols
-  - pid-tuning
-  - loop-tuning
-source: "https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method"
-creativeWorkStatus: "seed"
+- ziegler-nichols
+- pid-tuning
+- loop-tuning
+source: https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method
+creativeWorkStatus: seed
 ---
+
+
 
 # Phương pháp Ziegler–Nichols
 

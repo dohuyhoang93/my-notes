@@ -1,88 +1,93 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261217173501"
-name: "MOC - Cơ sở dữ liệu và Hệ phân tán"
-description: "Bản đồ nội dung cho cụm cơ sở dữ liệu quan hệ và hệ phân tán: từ mô hình quan hệ của Codd, ACID và query optimizer tới kiến trúc dữ liệu chuyên biệt, sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft) và chứng minh hình thức."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261217173501'
+name: MOC - Cơ sở dữ liệu và Hệ phân tán
+description: 'Bản đồ nội dung cho cụm cơ sở dữ liệu quan hệ và hệ phân tán: từ mô
+  hình quan hệ của Codd, ACID và query optimizer tới kiến trúc dữ liệu chuyên biệt,
+  sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft) và
+  chứng minh hình thức.'
 about:
-  - "Cơ sở dữ liệu quan hệ"
-  - "ACID"
-  - "Giao dịch phân tán"
-  - "Mô hình nhất quán"
-  - "Query optimizer"
-  - "Chỉ mục (index, B-tree)"
-  - "Column store"
-  - "Stream processing"
-  - "NoSQL"
-  - "Lakehouse"
-  - "Tìm kiếm vector"
-  - "One size fits all"
-  - "Máy trạng thái hữu hạn"
-  - "Replicated state machine"
-  - "Đồng thuận phân tán"
-  - "Paxos"
-  - "Raft"
-  - "Bakery algorithm"
-  - "Byzantine fault tolerance"
-  - "Fail-stop"
-  - "Happens-before"
-  - "Đồng hồ logic"
-  - "FLP impossibility"
-  - "Lý thuyết CAP"
-  - "Event Sourcing"
-  - "TLA+ (kiểm chứng mô hình)"
-  - "Chứng minh phân cấp"
-  - "Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres"
-  - "Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra"
+- Cơ sở dữ liệu quan hệ
+- ACID
+- Giao dịch phân tán
+- Mô hình nhất quán
+- Query optimizer
+- Chỉ mục (index, B-tree)
+- Column store
+- Stream processing
+- NoSQL
+- Lakehouse
+- Tìm kiếm vector
+- One size fits all
+- Máy trạng thái hữu hạn
+- Replicated state machine
+- Đồng thuận phân tán
+- Paxos
+- Raft
+- Bakery algorithm
+- Byzantine fault tolerance
+- Fail-stop
+- Happens-before
+- Đồng hồ logic
+- FLP impossibility
+- Lý thuyết CAP
+- Event Sourcing
+- TLA+ (kiểm chứng mô hình)
+- Chứng minh phân cấp
+- Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres
+- Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra
 hasPart:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[ACID]]"
-  - "[[Giao dịch phân tán]]"
-  - "[[Mô hình nhất quán]]"
-  - "[[Query optimizer]]"
-  - "[[Chỉ mục (index, B-tree)]]"
-  - "[[One size fits all]]"
-  - "[[Column store]]"
-  - "[[Stream processing]]"
-  - "[[NoSQL]]"
-  - "[[Lakehouse]]"
-  - "[[Tìm kiếm vector]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Replicated state machine]]"
-  - "[[Event Sourcing]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[Paxos]]"
-  - "[[Raft]]"
-  - "[[Bakery algorithm]]"
-  - "[[Byzantine fault tolerance]]"
-  - "[[Fail-stop]]"
-  - "[[Happens-before]]"
-  - "[[Đồng hồ logic]]"
-  - "[[FLP impossibility]]"
-  - "[[Lý thuyết CAP]]"
-  - "[[TLA+ (kiểm chứng mô hình)]]"
-  - "[[Chứng minh phân cấp]]"
-  - "[[Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres]]"
-  - "[[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]"
-dateCreated: "2026-12-17T17:35:01+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[ACID]]'
+- '[[Giao dịch phân tán]]'
+- '[[Mô hình nhất quán]]'
+- '[[Query optimizer]]'
+- '[[Chỉ mục (index, B-tree)]]'
+- '[[One size fits all]]'
+- '[[Column store]]'
+- '[[Stream processing]]'
+- '[[NoSQL]]'
+- '[[Lakehouse]]'
+- '[[Tìm kiếm vector]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Replicated state machine]]'
+- '[[Event Sourcing]]'
+- '[[Đồng thuận phân tán]]'
+- '[[Paxos]]'
+- '[[Raft]]'
+- '[[Bakery algorithm]]'
+- '[[Byzantine fault tolerance]]'
+- '[[Fail-stop]]'
+- '[[Happens-before]]'
+- '[[Đồng hồ logic]]'
+- '[[FLP impossibility]]'
+- '[[Lý thuyết CAP]]'
+- '[[TLA+ (kiểm chứng mô hình)]]'
+- '[[Chứng minh phân cấp]]'
+- '[[Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres]]'
+- '[[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]'
+dateCreated: '2026-12-17T17:35:01+07:00'
+dateModified: '2026-12-17T19:30:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - cs
-  - database
-  - distributed-systems
-  - consensus
+- moc
+- cs
+- database
+- distributed-systems
+- consensus
 tags:
-  - moc
-  - cs
-  - database
-  - distributed-systems
-  - consensus
-creativeWorkStatus: "growing"
+- moc
+- cs
+- database
+- distributed-systems
+- consensus
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Cơ sở dữ liệu và Hệ phân tán
 

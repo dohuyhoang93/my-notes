@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180041"
-name: "Independent Review"
-skos:prefLabel: "Independent Review"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180041'
+name: Independent Review
+skos:prefLabel: Independent Review
 skos:altLabel:
-  - "Review độc lập"
-  - "Đánh giá độc lập"
-skos:definition: "Cổng đánh giá trong đó người/agent không tham gia tạo ra sản phẩm kiểm tra nó theo tiêu chí đã định, nhằm phát hiện lỗi mà tác giả không thấy vì thiên lệch xác nhận."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
+- Review độc lập
+- Đánh giá độc lập
+skos:definition: Cổng đánh giá trong đó người/agent không tham gia tạo ra sản phẩm
+  kiểm tra nó theo tiêu chí đã định, nhằm phát hiện lỗi mà tác giả không thấy vì thiên
+  lệch xác nhận.
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Gate và Approval]]"
-  - "[[Implementation Manifest]]"
-  - "[[Spec-Driven-Development]]"
-dateCreated: "2026-12-17T18:00:41+07:00"
-dateModified: "2026-12-17T18:00:41+07:00"
-inLanguage: "vi"
+- '[[Gate và Approval]]'
+- '[[Implementation Manifest]]'
+- '[[Spec-Driven-Development]]'
+dateCreated: '2026-12-17T18:00:41+07:00'
+dateModified: '2026-12-17T18:00:41+07:00'
+inLanguage: vi
 keywords:
-  - independent-review
-  - code-review
-  - verification
-  - sdd
+- independent-review
+- code-review
+- verification
+- sdd
 tags:
-  - independent-review
-  - code-review
-  - verification
-  - sdd
-source: "https://en.wikipedia.org/wiki/Code_review"
-creativeWorkStatus: "growing"
+- independent-review
+- code-review
+- verification
+- sdd
+source: https://en.wikipedia.org/wiki/Code_review
+creativeWorkStatus: growing
 ---
+
+
 
 # Independent Review
 

@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180064"
-name: "Bộ não thứ hai"
-skos:prefLabel: "Bộ não thứ hai"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180064'
+name: Bộ não thứ hai
+skos:prefLabel: Bộ não thứ hai
 skos:altLabel:
-  - "Second Brain"
-  - "Second brain method"
-  - "PARA method"
-skos:definition: "Khái niệm của Tiago Forte: hệ thống lưu trữ bên ngoài giúp não bộ tập trung vào tư duy thay vì ghi nhớ, thường tổ chức theo PARA (Projects, Areas, Resources, Archives)."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Second Brain
+- Second brain method
+- PARA method
+skos:definition: 'Khái niệm của Tiago Forte: hệ thống lưu trữ bên ngoài giúp não bộ
+  tập trung vào tư duy thay vì ghi nhớ, thường tổ chức theo PARA (Projects, Areas,
+  Resources, Archives).'
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[PKM]]"
+- '[[PKM]]'
 skos:narrower: []
 skos:related:
-  - "[[PKM]]"
-  - "[[Zettelkasten]]"
-  - "[[Cách ghi chú bằng Obsidian]]"
-dateCreated: "2026-12-17T18:01:04+07:00"
-dateModified: "2026-12-17T18:01:04+07:00"
-inLanguage: "vi"
+- '[[PKM]]'
+- '[[Zettelkasten]]'
+- '[[Cách ghi chú bằng Obsidian]]'
+dateCreated: '2026-12-17T18:01:04+07:00'
+dateModified: '2026-12-17T18:01:04+07:00'
+inLanguage: vi
 keywords:
-  - second-brain
-  - para
-  - tiago-forte
-  - knowledge-management
+- second-brain
+- para
+- tiago-forte
+- knowledge-management
 tags:
-  - second-brain
-  - para
-  - tiago-forte
-  - knowledge-management
-source: "https://fortelabs.com/blog/para/"
-creativeWorkStatus: "growing"
+- second-brain
+- para
+- tiago-forte
+- knowledge-management
+source: https://fortelabs.com/blog/para/
+creativeWorkStatus: growing
 ---
+
+
 
 # Bộ não thứ hai
 

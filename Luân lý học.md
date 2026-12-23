@@ -1,44 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180044"
-name: "Luân lý học"
-skos:prefLabel: "Luân lý học"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180044'
+name: Luân lý học
+skos:prefLabel: Luân lý học
 skos:altLabel:
-  - "Ethics"
-  - "Đạo đức học"
-  - "Morality"
-skos:definition: "Nhánh triết học nghiên cứu cái đúng/sai về mặt đạo đức, giá trị và nghĩa vụ của hành động — gồm luân lý mô tả, chuẩn tắc và ứng dụng."
-skos:inScheme: "Philosophy"
+- Ethics
+- Đạo đức học
+- Morality
+skos:definition: Nhánh triết học nghiên cứu cái đúng/sai về mặt đạo đức, giá trị và
+  nghĩa vụ của hành động — gồm luân lý mô tả, chuẩn tắc và ứng dụng.
+skos:inScheme: Philosophy
 skos:broader:
-  - "[[Triết học]]"
+- '[[Triết học]]'
 skos:narrower: []
 skos:related:
-  - "[[Triết học]]"
-  - "[[Nhận thức luận]]"
-  - "[[Human-in-the-loop]]"
-dateCreated: "2026-12-17T18:00:44+07:00"
-dateModified: "2026-12-20T11:20:00+07:00"
-inLanguage: "vi"
+- '[[Triết học]]'
+- '[[Nhận thức luận]]'
+- '[[Human-in-the-loop]]'
+dateCreated: '2026-12-17T18:00:44+07:00'
+dateModified: '2026-12-20T11:20:00+07:00'
+inLanguage: vi
 keywords:
-  - ethics
-  - morality
-  - normative-ethics
-  - philosophy
-  - human-in-the-loop
+- ethics
+- morality
+- normative-ethics
+- philosophy
+- human-in-the-loop
 tags:
-  - ethics
-  - morality
-  - normative-ethics
-  - philosophy
-  - human-in-the-loop
-source: "https://en.wikipedia.org/wiki/Ethics"
-creativeWorkStatus: "growing"
+- ethics
+- morality
+- normative-ethics
+- philosophy
+- human-in-the-loop
+source: https://en.wikipedia.org/wiki/Ethics
+creativeWorkStatus: growing
 ---
+
+
 
 # Luân lý học
 

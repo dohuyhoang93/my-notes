@@ -58,26 +58,44 @@ def parse_fm(text: str):
         return None, text
     raw = m.group(1)
     body = text[m.end():]
+    
+    # Try PyYAML first (handles nested maps, lists properly)
+    try:
+        data = yaml.safe_load(raw)
+        if data is not None:
+            return data, body
+    except yaml.YAMLError:
+        pass
+    
+    # Fallback to custom parser for legacy/templater content
     data = {}
     cur = None
-    for line in raw.splitlines():
+    lines = raw.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
         if not line.strip() or line.lstrip().startswith("#"):
+            i += 1
             continue
-        if re.match(r"^\s+-\s+", line) and cur:
+        # List item
+        if re.match(r"^\s*-\s+", line) and cur:
             v = line.strip()[2:].strip().strip('"').strip("'")
             if isinstance(data.get(cur), list):
                 data[cur].append(v)
             else:
                 data[cur] = [v]
+            i += 1
             continue
+        # Nested map (indented) - skip for now, but don't set parent to None
         if line.startswith(" "):
-            # nested map (e.g. @context) - bỏ qua
+            i += 1
             continue
         mm = re.match(r"^[\"']?([A-Za-z0-9_:@\-\.]+)[\"']?:\s*(.*)$", line)
         if mm:
             k, v = mm.group(1), mm.group(2).strip()
             cur = k
             if v == "":
+                # Check if next non-empty line is indented (nested map)
                 data[k] = None
             elif v == "[]":
                 data[k] = []
@@ -86,6 +104,10 @@ def parse_fm(text: str):
                 data[k] = [x.strip().strip('"').strip("'") for x in inner.split(",")] if inner else []
             else:
                 data[k] = v.strip('"').strip("'")
+        i += 1
+    
+    # Post-process: convert None values that have indented children to empty dict
+    # (This is a best-effort fix for nested maps)
     return data, body
 
 

@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180059"
-name: "Dead time"
-skos:prefLabel: "Dead time"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180059'
+name: Dead time
+skos:prefLabel: Dead time
 skos:altLabel:
-  - "Transport delay"
-  - "Thời gian trễ chết"
-  - "Thời gian trễ vận chuyển"
-skos:definition: "Thời gian trễ thuần giữa lúc tác động điều khiển thay đổi và lúc cảm biến thấy thay đổi, biểu diễn bằng khâu e^{-sT} trong hàm truyền; còn gọi là transport delay."
-skos:inScheme: "Industrial Automation & Lean"
+- Transport delay
+- Thời gian trễ chết
+- Thời gian trễ vận chuyển
+skos:definition: Thời gian trễ thuần giữa lúc tác động điều khiển thay đổi và lúc
+  cảm biến thấy thay đổi, biểu diễn bằng khâu e^{-sT} trong hàm truyền; còn gọi là
+  transport delay.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Smith predictor]]"
-  - "[[Độ trễ]]"
-  - "[[Hàm truyền]]"
-  - "[[Lý thuyết điều khiển cổ điển]]"
-dateCreated: "2026-12-17T18:00:59+07:00"
-dateModified: "2026-12-18T09:42:00+07:00"
-inLanguage: "vi"
+- '[[Smith predictor]]'
+- '[[Độ trễ]]'
+- '[[Hàm truyền]]'
+- '[[Lý thuyết điều khiển cổ điển]]'
+dateCreated: '2026-12-17T18:00:59+07:00'
+dateModified: '2026-12-18T09:42:00+07:00'
+inLanguage: vi
 keywords:
-  - dead-time
-  - transport-delay
-  - process-control
-  - time-delay
+- dead-time
+- transport-delay
+- process-control
+- time-delay
 tags:
-  - dead-time
-  - transport-delay
-  - process-control
-  - time-delay
-source: "https://en.wikipedia.org/wiki/Dead_time"
-creativeWorkStatus: "growing"
+- dead-time
+- transport-delay
+- process-control
+- time-delay
+source: https://en.wikipedia.org/wiki/Dead_time
+creativeWorkStatus: growing
 ---
+
+
 
 # Dead time
 

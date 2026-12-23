@@ -1,13 +1,389 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-22T20:57:50+07:00`
+- Sinh lúc: `2026-12-23T13:22:33+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
+
+## Software Design (software-design)
+
+
+## Performance Engineering (performance-engineering)
+
+
+## Personal Computing (personal-computing)
+
+
+## Human-Computer Interaction (hci)
+
+
+## Operating System (os)
+
+
+## Design by Contract (dbc)
+
+
+## Concurrency (concurrency)
+
 
 ## Computer Science (cs)
 
+- Alan Kay `[growing]`
+  - Dynabook `[growing]`
+  - GUI `[growing]`
+    - Dynabook `[growing]`
+  - Personal Computing `[seed]`
 - Bakery algorithm `[seed]`
 - Byzantine fault tolerance `[growing]`
 - Column store `[growing]`
+- Computer Science `[seed]`
+  - Artificial Intelligence & LLM `[seed]`
+  - Bounded Buffer `[seed]`
+    - Ring Buffer `[seed]`
+      - Disruptor `[seed]`
+  - CRDT `[seed]`
+    - Distributed Data `[seed]`
+  - Computer Architecture `[seed]`
+  - Data Analytics & Thinking Tools `[seed]`
+  - Flow Control `[seed]`
+  - Human-Computer Interaction `[seed]`
+    - GUI `[growing]`
+      - Dynabook `[growing]`
+  - JVM `[seed]`
+    - Scala `[seed]`
+  - Linux Kernel `[seed]`
+    - Cgroup `[seed]`
+    - Container `[seed]`
+      - Docker `[seed]`
+    - Docker `[seed]`
+    - systemd `[seed]`
+  - Network Programming `[seed]`
+    - HTTP Server `[seed]`
+    - WebSocket `[seed]`
+  - Operating System `[seed]`
+    - CFS `[seed]`
+      - Nice Value `[seed]`
+      - vruntime `[seed]`
+    - Computer Architecture `[seed]`
+    - Container `[seed]`
+      - Docker `[seed]`
+    - Linux Kernel `[seed]`
+      - Cgroup `[seed]`
+      - Container `[seed]`
+        - Docker `[seed]`
+      - Docker `[seed]`
+      - systemd `[seed]`
+    - NUMA `[seed]`
+    - Resource Limit `[seed]`
+    - Scheduler `[seed]`
+      - CFS `[seed]`
+        - Nice Value `[seed]`
+        - vruntime `[seed]`
+      - Nice Value `[seed]`
+      - Scheduler (Go) `[seed]`
+      - Work Stealing `[seed]`
+      - vruntime `[seed]`
+    - Shared Memory `[seed]`
+      - Deadlock `[seed]`
+      - Race Condition `[seed]`
+    - Thread `[growing]`
+      - Green Thread `[seed]`
+    - systemd `[seed]`
+  - Parallelism `[seed]`
+  - Personal Computing `[seed]`
+  - Programming & Software Engineering `[seed]`
+  - Ring Buffer `[seed]`
+    - Disruptor `[seed]`
+  - TCP Flow Control `[seed]`
+  - WebSocket `[seed]`
+- Concurrency `[growing]`
+  - Actor Model `[growing]`
+    - Akka `[growing]`
+      - Akka Cluster `[seed]`
+        - Cluster Sharding `[seed]`
+          - Passivation `[seed]`
+          - Rebalancing `[seed]`
+        - Distributed Data `[seed]`
+        - Passivation `[seed]`
+      - Akka HTTP `[seed]`
+      - Akka Persistence `[seed]`
+      - Akka Streams `[seed]`
+        - Graph DSL `[seed]`
+    - Backpressure `[growing]`
+      - Bounded Buffer `[seed]`
+        - Ring Buffer `[seed]`
+          - Disruptor `[seed]`
+      - Flow Control `[seed]`
+      - Reactive Streams `[growing]`
+        - Akka Streams `[seed]`
+          - Graph DSL `[seed]`
+        - Graph DSL `[seed]`
+        - ReactiveX `[seed]`
+      - TCP Flow Control `[seed]`
+    - Erlang `[growing]`
+      - GenServer `[growing]`
+      - Hot Code Swap `[growing]`
+      - OTP (Open Telecom Platform) `[growing]`
+        - GenServer `[growing]`
+        - Hot Code Swap `[growing]`
+        - Restart Strategy `[growing]`
+        - Scheduler (BEAM) `[growing]`
+      - Process (Erlang) `[growing]`
+        - Monitor `[growing]`
+        - Process Link `[growing]`
+      - Scheduler (BEAM) `[growing]`
+    - GenServer `[growing]`
+    - Let It Crash `[growing]`
+    - Mailbox `[growing]`
+    - Monitor `[growing]`
+    - OTP (Open Telecom Platform) `[growing]`
+      - GenServer `[growing]`
+      - Hot Code Swap `[growing]`
+      - Restart Strategy `[growing]`
+      - Scheduler (BEAM) `[growing]`
+    - Process (Erlang) `[growing]`
+      - Monitor `[growing]`
+      - Process Link `[growing]`
+    - Process Link `[growing]`
+    - Share-nothing Architecture `[growing]`
+    - Supervision Tree `[growing]`
+      - Let It Crash `[growing]`
+      - Process Link `[growing]`
+      - Restart Strategy `[growing]`
+  - Akka `[growing]`
+    - Akka Cluster `[seed]`
+      - Cluster Sharding `[seed]`
+        - Passivation `[seed]`
+        - Rebalancing `[seed]`
+      - Distributed Data `[seed]`
+      - Passivation `[seed]`
+    - Akka HTTP `[seed]`
+    - Akka Persistence `[seed]`
+    - Akka Streams `[seed]`
+      - Graph DSL `[seed]`
+  - Async-Await `[seed]`
+    - AbortController `[seed]`
+    - Cancellation `[seed]`
+      - AbortController `[seed]`
+      - Deadline `[seed]`
+      - stop_token `[seed]`
+    - Structured Concurrency `[seed]`
+    - Task `[seed]`
+  - Backpressure `[growing]`
+    - Bounded Buffer `[seed]`
+      - Ring Buffer `[seed]`
+        - Disruptor `[seed]`
+    - Flow Control `[seed]`
+    - Reactive Streams `[growing]`
+      - Akka Streams `[seed]`
+        - Graph DSL `[seed]`
+      - Graph DSL `[seed]`
+      - ReactiveX `[seed]`
+    - TCP Flow Control `[seed]`
+  - CSP (Communicating Sequential Processes) `[growing]`
+    - Backpressure `[growing]`
+      - Bounded Buffer `[seed]`
+        - Ring Buffer `[seed]`
+          - Disruptor `[seed]`
+      - Flow Control `[seed]`
+      - Reactive Streams `[growing]`
+        - Akka Streams `[seed]`
+          - Graph DSL `[seed]`
+        - Graph DSL `[seed]`
+        - ReactiveX `[seed]`
+      - TCP Flow Control `[seed]`
+    - Bounded Buffer `[seed]`
+      - Ring Buffer `[seed]`
+        - Disruptor `[seed]`
+    - Channel (Go) `[growing]`
+    - Goroutine `[growing]`
+      - Channel (Go) `[growing]`
+      - Context (Go) `[growing]`
+      - Go Runtime `[seed]`
+      - Scheduler (Go) `[seed]`
+      - Select Statement `[growing]`
+    - Select Statement `[growing]`
+  - Cancellation `[seed]`
+    - AbortController `[seed]`
+    - Deadline `[seed]`
+    - stop_token `[seed]`
+  - Context (Go) `[growing]`
+  - Continuation `[seed]`
+  - Coroutine `[growing]`
+    - Async-Await `[seed]`
+      - AbortController `[seed]`
+      - Cancellation `[seed]`
+        - AbortController `[seed]`
+        - Deadline `[seed]`
+        - stop_token `[seed]`
+      - Structured Concurrency `[seed]`
+      - Task `[seed]`
+    - Continuation `[seed]`
+    - Event Loop `[seed]`
+    - Future-Promise `[seed]`
+    - Generator `[seed]`
+  - Deadline `[seed]`
+  - Deadlock `[seed]`
+  - Erlang `[growing]`
+    - GenServer `[growing]`
+    - Hot Code Swap `[growing]`
+    - OTP (Open Telecom Platform) `[growing]`
+      - GenServer `[growing]`
+      - Hot Code Swap `[growing]`
+      - Restart Strategy `[growing]`
+      - Scheduler (BEAM) `[growing]`
+    - Process (Erlang) `[growing]`
+      - Monitor `[growing]`
+      - Process Link `[growing]`
+    - Scheduler (BEAM) `[growing]`
+  - Event Loop `[seed]`
+  - Future-Promise `[seed]`
+  - Generator `[seed]`
+  - Go Runtime `[seed]`
+  - Goroutine `[growing]`
+    - Channel (Go) `[growing]`
+    - Context (Go) `[growing]`
+    - Go Runtime `[seed]`
+    - Scheduler (Go) `[seed]`
+    - Select Statement `[growing]`
+  - Green Thread `[seed]`
+  - HTTP Server `[seed]`
+  - Message Passing `[growing]`
+    - Actor Model `[growing]`
+      - Akka `[growing]`
+        - Akka Cluster `[seed]`
+          - Cluster Sharding `[seed]`
+            - Passivation `[seed]`
+            - Rebalancing `[seed]`
+          - Distributed Data `[seed]`
+          - Passivation `[seed]`
+        - Akka HTTP `[seed]`
+        - Akka Persistence `[seed]`
+        - Akka Streams `[seed]`
+          - Graph DSL `[seed]`
+      - Backpressure `[growing]`
+        - Bounded Buffer `[seed]`
+          - Ring Buffer `[seed]`
+            - Disruptor `[seed]`
+        - Flow Control `[seed]`
+        - Reactive Streams `[growing]`
+          - Akka Streams `[seed]`
+            - Graph DSL `[seed]`
+          - Graph DSL `[seed]`
+          - ReactiveX `[seed]`
+        - TCP Flow Control `[seed]`
+      - Erlang `[growing]`
+        - GenServer `[growing]`
+        - Hot Code Swap `[growing]`
+        - OTP (Open Telecom Platform) `[growing]`
+          - GenServer `[growing]`
+          - Hot Code Swap `[growing]`
+          - Restart Strategy `[growing]`
+          - Scheduler (BEAM) `[growing]`
+        - Process (Erlang) `[growing]`
+          - Monitor `[growing]`
+          - Process Link `[growing]`
+        - Scheduler (BEAM) `[growing]`
+      - GenServer `[growing]`
+      - Let It Crash `[growing]`
+      - Mailbox `[growing]`
+      - Monitor `[growing]`
+      - OTP (Open Telecom Platform) `[growing]`
+        - GenServer `[growing]`
+        - Hot Code Swap `[growing]`
+        - Restart Strategy `[growing]`
+        - Scheduler (BEAM) `[growing]`
+      - Process (Erlang) `[growing]`
+        - Monitor `[growing]`
+        - Process Link `[growing]`
+      - Process Link `[growing]`
+      - Share-nothing Architecture `[growing]`
+      - Supervision Tree `[growing]`
+        - Let It Crash `[growing]`
+        - Process Link `[growing]`
+        - Restart Strategy `[growing]`
+    - Backpressure `[growing]`
+      - Bounded Buffer `[seed]`
+        - Ring Buffer `[seed]`
+          - Disruptor `[seed]`
+      - Flow Control `[seed]`
+      - Reactive Streams `[growing]`
+        - Akka Streams `[seed]`
+          - Graph DSL `[seed]`
+        - Graph DSL `[seed]`
+        - ReactiveX `[seed]`
+      - TCP Flow Control `[seed]`
+    - CSP (Communicating Sequential Processes) `[growing]`
+      - Backpressure `[growing]`
+        - Bounded Buffer `[seed]`
+          - Ring Buffer `[seed]`
+            - Disruptor `[seed]`
+        - Flow Control `[seed]`
+        - Reactive Streams `[growing]`
+          - Akka Streams `[seed]`
+            - Graph DSL `[seed]`
+          - Graph DSL `[seed]`
+          - ReactiveX `[seed]`
+        - TCP Flow Control `[seed]`
+      - Bounded Buffer `[seed]`
+        - Ring Buffer `[seed]`
+          - Disruptor `[seed]`
+      - Channel (Go) `[growing]`
+      - Goroutine `[growing]`
+        - Channel (Go) `[growing]`
+        - Context (Go) `[growing]`
+        - Go Runtime `[seed]`
+        - Scheduler (Go) `[seed]`
+        - Select Statement `[growing]`
+      - Select Statement `[growing]`
+    - DoesNotUnderstand `[growing]`
+    - Encapsulation `[growing]`
+      - Access Modifier `[seed]`
+      - Getter-Setter Anti-pattern `[growing]`
+      - Information Hiding `[growing]`
+        - Getter-Setter Anti-pattern `[growing]`
+        - Invariant `[growing]`
+    - Kafka `[seed]`
+    - Late Binding `[growing]`
+      - DoesNotUnderstand `[growing]`
+    - Mailbox `[growing]`
+    - Reactive Streams `[growing]`
+      - Akka Streams `[seed]`
+        - Graph DSL `[seed]`
+      - Graph DSL `[seed]`
+      - ReactiveX `[seed]`
+  - Network Programming `[seed]`
+    - HTTP Server `[seed]`
+    - WebSocket `[seed]`
+  - Parallelism `[seed]`
+  - Process (Erlang) `[growing]`
+    - Monitor `[growing]`
+    - Process Link `[growing]`
+  - Race Condition `[seed]`
+  - Reactive Streams `[growing]`
+    - Akka Streams `[seed]`
+      - Graph DSL `[seed]`
+    - Graph DSL `[seed]`
+    - ReactiveX `[seed]`
+  - ReactiveX `[seed]`
+  - Scheduler `[seed]`
+    - CFS `[seed]`
+      - Nice Value `[seed]`
+      - vruntime `[seed]`
+    - Nice Value `[seed]`
+    - Scheduler (Go) `[seed]`
+    - Work Stealing `[seed]`
+    - vruntime `[seed]`
+  - Scheduler (BEAM) `[growing]`
+  - Select Statement `[growing]`
+  - Share-nothing Architecture `[growing]`
+  - Shared Memory `[seed]`
+    - Deadlock `[seed]`
+    - Race Condition `[seed]`
+  - Structured Concurrency `[seed]`
+  - Task `[seed]`
+  - Thread `[growing]`
+    - Green Thread `[seed]`
+  - Work Stealing `[seed]`
+  - stop_token `[seed]`
 - Cơ sở dữ liệu quan hệ `[growing]`
   - ACID `[growing]`
   - Chỉ mục (index, B-tree) `[growing]`
@@ -15,8 +391,67 @@
   - Mô hình nhất quán `[growing]`
   - One size fits all `[growing]`
   - Query optimizer `[growing]`
+- Distributed Systems `[growing]`
+  - Akka Cluster `[seed]`
+    - Cluster Sharding `[seed]`
+      - Passivation `[seed]`
+      - Rebalancing `[seed]`
+    - Distributed Data `[seed]`
+    - Passivation `[seed]`
+  - CRDT `[seed]`
+    - Distributed Data `[seed]`
+  - Cluster Sharding `[seed]`
+    - Passivation `[seed]`
+    - Rebalancing `[seed]`
+  - Kafka `[seed]`
+  - Rebalancing `[seed]`
+  - Share-nothing Architecture `[growing]`
+  - gRPC `[seed]`
 - FLP impossibility `[growing]`
 - Fail-stop `[seed]`
+- Fault Tolerance `[growing]`
+  - Akka `[growing]`
+    - Akka Cluster `[seed]`
+      - Cluster Sharding `[seed]`
+        - Passivation `[seed]`
+        - Rebalancing `[seed]`
+      - Distributed Data `[seed]`
+      - Passivation `[seed]`
+    - Akka HTTP `[seed]`
+    - Akka Persistence `[seed]`
+    - Akka Streams `[seed]`
+      - Graph DSL `[seed]`
+  - Bulkhead `[seed]`
+  - Circuit Breaker `[seed]`
+    - Hystrix `[seed]`
+    - Resilience4j `[seed]`
+  - Erlang `[growing]`
+    - GenServer `[growing]`
+    - Hot Code Swap `[growing]`
+    - OTP (Open Telecom Platform) `[growing]`
+      - GenServer `[growing]`
+      - Hot Code Swap `[growing]`
+      - Restart Strategy `[growing]`
+      - Scheduler (BEAM) `[growing]`
+    - Process (Erlang) `[growing]`
+      - Monitor `[growing]`
+      - Process Link `[growing]`
+    - Scheduler (BEAM) `[growing]`
+  - Let It Crash `[growing]`
+  - OTP (Open Telecom Platform) `[growing]`
+    - GenServer `[growing]`
+    - Hot Code Swap `[growing]`
+    - Restart Strategy `[growing]`
+    - Scheduler (BEAM) `[growing]`
+  - Resource Isolation `[seed]`
+    - Resource Limit `[seed]`
+  - Restart Strategy `[growing]`
+  - Retry Policy `[seed]`
+  - Supervision Tree `[growing]`
+    - Let It Crash `[growing]`
+    - Process Link `[growing]`
+    - Restart Strategy `[growing]`
+  - Timeout `[seed]`
 - Happens-before `[growing]`
 - Lakehouse `[growing]`
 - Lý thuyết CAP `[growing]`
@@ -28,17 +463,254 @@
 
 ## Programming & Software Engineering (programming)
 
-- Abstraction `[growing]`
-  - Cầu Kandinsky-Cousot `[growing]`
-- Data-Oriented Design `[growing]`
-- Gate và Approval `[growing]`
-- Implementation Manifest `[growing]`
-- Independent Review `[growing]`
-- Problem Solving `[growing]`
 - Programming `[growing]`
+  - Abstraction `[growing]`
+    - Cầu Kandinsky-Cousot `[growing]`
+    - Data-Oriented Design `[growing]`
+    - Gate và Approval `[growing]`
+    - Implementation Manifest `[growing]`
+    - Independent Review `[growing]`
+    - Problem Domain và Solution Domain `[growing]`
+    - Problem Solving `[growing]`
+    - Refactoring `[growing]`
+    - Separation of Concerns `[growing]`
+  - Data-Oriented Design `[growing]`
+  - Design by Contract `[seed]`
+    - Invariant `[growing]`
+  - Developer Experience `[seed]`
+    - Hot Reload `[growing]`
+    - Live Programming `[growing]`
+      - Hot Reload `[growing]`
+  - JVM `[seed]`
+    - Scala `[seed]`
+  - Live Programming `[growing]`
+    - Hot Reload `[growing]`
+  - Lập trình hướng đối tượng `[growing]`
+    - Class Design `[seed]`
+      - Design Patterns `[seed]`
+        - GoF `[seed]`
+    - Class-based OOP `[seed]`
+      - Class `[seed]`
+        - Abstract Class `[seed]`
+        - Access Modifier `[seed]`
+        - Constructor `[seed]`
+        - Object `[seed]`
+        - Sealed Class `[seed]`
+      - Interface `[seed]`
+    - Dynamic Dispatch `[growing]`
+      - VTable `[growing]`
+    - Early Binding `[growing]`
+    - Encapsulation `[growing]`
+      - Access Modifier `[seed]`
+      - Getter-Setter Anti-pattern `[growing]`
+      - Information Hiding `[growing]`
+        - Getter-Setter Anti-pattern `[growing]`
+        - Invariant `[growing]`
+    - Inheritance `[seed]`
+      - Abstract Class `[seed]`
+      - Fragile Base Class `[seed]`
+      - Sealed Class `[seed]`
+    - Late Binding `[growing]`
+      - DoesNotUnderstand `[growing]`
+    - Message Passing `[growing]`
+      - Actor Model `[growing]`
+        - Akka `[growing]`
+          - Akka Cluster `[seed]`
+            - Cluster Sharding `[seed]`
+              - Passivation `[seed]`
+              - Rebalancing `[seed]`
+            - Distributed Data `[seed]`
+            - Passivation `[seed]`
+          - Akka HTTP `[seed]`
+          - Akka Persistence `[seed]`
+          - Akka Streams `[seed]`
+            - Graph DSL `[seed]`
+        - Backpressure `[growing]`
+          - Bounded Buffer `[seed]`
+            - Ring Buffer `[seed]`
+              - Disruptor `[seed]`
+          - Flow Control `[seed]`
+          - Reactive Streams `[growing]`
+            - Akka Streams `[seed]`
+              - Graph DSL `[seed]`
+            - Graph DSL `[seed]`
+            - ReactiveX `[seed]`
+          - TCP Flow Control `[seed]`
+        - Erlang `[growing]`
+          - GenServer `[growing]`
+          - Hot Code Swap `[growing]`
+          - OTP (Open Telecom Platform) `[growing]`
+            - GenServer `[growing]`
+            - Hot Code Swap `[growing]`
+            - Restart Strategy `[growing]`
+            - Scheduler (BEAM) `[growing]`
+          - Process (Erlang) `[growing]`
+            - Monitor `[growing]`
+            - Process Link `[growing]`
+          - Scheduler (BEAM) `[growing]`
+        - GenServer `[growing]`
+        - Let It Crash `[growing]`
+        - Mailbox `[growing]`
+        - Monitor `[growing]`
+        - OTP (Open Telecom Platform) `[growing]`
+          - GenServer `[growing]`
+          - Hot Code Swap `[growing]`
+          - Restart Strategy `[growing]`
+          - Scheduler (BEAM) `[growing]`
+        - Process (Erlang) `[growing]`
+          - Monitor `[growing]`
+          - Process Link `[growing]`
+        - Process Link `[growing]`
+        - Share-nothing Architecture `[growing]`
+        - Supervision Tree `[growing]`
+          - Let It Crash `[growing]`
+          - Process Link `[growing]`
+          - Restart Strategy `[growing]`
+      - Backpressure `[growing]`
+        - Bounded Buffer `[seed]`
+          - Ring Buffer `[seed]`
+            - Disruptor `[seed]`
+        - Flow Control `[seed]`
+        - Reactive Streams `[growing]`
+          - Akka Streams `[seed]`
+            - Graph DSL `[seed]`
+          - Graph DSL `[seed]`
+          - ReactiveX `[seed]`
+        - TCP Flow Control `[seed]`
+      - CSP (Communicating Sequential Processes) `[growing]`
+        - Backpressure `[growing]`
+          - Bounded Buffer `[seed]`
+            - Ring Buffer `[seed]`
+              - Disruptor `[seed]`
+          - Flow Control `[seed]`
+          - Reactive Streams `[growing]`
+            - Akka Streams `[seed]`
+              - Graph DSL `[seed]`
+            - Graph DSL `[seed]`
+            - ReactiveX `[seed]`
+          - TCP Flow Control `[seed]`
+        - Bounded Buffer `[seed]`
+          - Ring Buffer `[seed]`
+            - Disruptor `[seed]`
+        - Channel (Go) `[growing]`
+        - Goroutine `[growing]`
+          - Channel (Go) `[growing]`
+          - Context (Go) `[growing]`
+          - Go Runtime `[seed]`
+          - Scheduler (Go) `[seed]`
+          - Select Statement `[growing]`
+        - Select Statement `[growing]`
+      - DoesNotUnderstand `[growing]`
+      - Encapsulation `[growing]`
+        - Access Modifier `[seed]`
+        - Getter-Setter Anti-pattern `[growing]`
+        - Information Hiding `[growing]`
+          - Getter-Setter Anti-pattern `[growing]`
+          - Invariant `[growing]`
+      - Kafka `[seed]`
+      - Late Binding `[growing]`
+        - DoesNotUnderstand `[growing]`
+      - Mailbox `[growing]`
+      - Reactive Streams `[growing]`
+        - Akka Streams `[seed]`
+          - Graph DSL `[seed]`
+        - Graph DSL `[seed]`
+        - ReactiveX `[seed]`
+    - OOP hiện đại `[seed]`
+      - Class `[seed]`
+        - Abstract Class `[seed]`
+        - Access Modifier `[seed]`
+        - Constructor `[seed]`
+        - Object `[seed]`
+        - Sealed Class `[seed]`
+      - Class-based OOP `[seed]`
+        - Class `[seed]`
+          - Abstract Class `[seed]`
+          - Access Modifier `[seed]`
+          - Constructor `[seed]`
+          - Object `[seed]`
+          - Sealed Class `[seed]`
+        - Interface `[seed]`
+      - Composition over Inheritance `[seed]`
+        - Delegation `[seed]`
+      - Constructor `[seed]`
+      - Delegation `[seed]`
+      - Inheritance `[seed]`
+        - Abstract Class `[seed]`
+        - Fragile Base Class `[seed]`
+        - Sealed Class `[seed]`
+      - Interface `[seed]`
+      - Object `[seed]`
+      - Prototype-based OOP `[seed]`
+    - Object-Oriented Programming `[growing]`
+    - Polymorphism `[growing]`
+      - Dynamic Dispatch `[growing]`
+        - VTable `[growing]`
+      - Virtual Method `[growing]`
+        - VTable `[growing]`
+    - Prototype-based OOP `[seed]`
+    - Smalltalk `[growing]`
+      - DoesNotUnderstand `[growing]`
+      - Hot Code Swap `[growing]`
+    - Static Dispatch `[growing]`
+      - Early Binding `[growing]`
+    - VTable `[growing]`
+    - Virtual Method `[growing]`
+      - VTable `[growing]`
+  - Object-Oriented Programming `[growing]`
+  - Performance Engineering `[seed]`
+  - Polymorphism `[growing]`
+    - Dynamic Dispatch `[growing]`
+      - VTable `[growing]`
+    - Virtual Method `[growing]`
+      - VTable `[growing]`
   - Problem Domain và Solution Domain `[growing]`
   - Refactoring `[growing]`
+  - Scala `[seed]`
   - Separation of Concerns `[growing]`
+  - Software Design `[seed]`
+    - Bulkhead `[seed]`
+    - CQRS `[seed]`
+      - Projection `[seed]`
+    - Circuit Breaker `[seed]`
+      - Hystrix `[seed]`
+      - Resilience4j `[seed]`
+    - Class Design `[seed]`
+      - Design Patterns `[seed]`
+        - GoF `[seed]`
+    - Cohesion `[growing]`
+    - Composition over Inheritance `[seed]`
+      - Delegation `[seed]`
+    - Coupling `[growing]`
+    - Coupling vs Cohesion `[seed]`
+    - Design Patterns `[seed]`
+      - GoF `[seed]`
+    - Design by Contract `[seed]`
+      - Invariant `[growing]`
+    - Disruptor `[seed]`
+    - Domain-Driven Design `[seed]`
+    - Entity `[seed]`
+      - Domain-Driven Design `[seed]`
+    - Fragile Base Class `[seed]`
+    - Getter-Setter Anti-pattern `[growing]`
+    - GoF `[seed]`
+    - Hystrix `[seed]`
+    - Information Hiding `[growing]`
+      - Getter-Setter Anti-pattern `[growing]`
+      - Invariant `[growing]`
+    - Invariant `[growing]`
+    - Module `[seed]`
+    - Resilience4j `[seed]`
+    - Resource Isolation `[seed]`
+      - Resource Limit `[seed]`
+    - Retry Policy `[seed]`
+    - SOLID `[seed]`
+      - Single Responsibility Principle `[seed]`
+    - Single Responsibility Principle `[seed]`
+    - Snapshot `[seed]`
+    - Timeout `[seed]`
+    - Value Object `[seed]`
+  - gRPC `[seed]`
 - Spec-Driven-Development `[evergreen]`
 
 ## Artificial Intelligence & LLM (ai-llm)
@@ -146,6 +818,11 @@
     - Polonius của Rust Borrow checker `[growing]`
   - Máy trạng thái hữu hạn `[growing]`
     - Event Sourcing `[growing]`
+      - Akka Persistence `[seed]`
+      - CQRS `[seed]`
+        - Projection `[seed]`
+      - Projection `[seed]`
+      - Snapshot `[seed]`
     - Replicated state machine `[growing]`
     - Đồng thuận phân tán `[growing]`
       - Paxos `[growing]`
@@ -172,6 +849,7 @@
 ## Cognitive Science & Thinking (thinking)
 
 - Giới hạn nhận thức `[growing]`
+- Sự sáng tạo `[seed]`
 - Tư duy phản biện Paul-Elder `[growing]`
 
 ## Neurobiology (neurobiology)

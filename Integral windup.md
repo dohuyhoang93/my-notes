@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000002"
-name: "Integral windup"
-skos:prefLabel: "Integral windup"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000002'
+name: Integral windup
+skos:prefLabel: Integral windup
 skos:altLabel:
-  - "Tích lũy khâu tích phân"
-skos:definition: "Hiện tượng khâu tích phân (I) của bộ điều khiển PID tiếp tục tích lũy sai số khi đầu ra đã đạt giới hạn (bão hòa), gây vọt lố kéo dài sau khi sai số thay đổi."
-skos:inScheme: "Industrial Automation & Lean"
+- Tích lũy khâu tích phân
+skos:definition: Hiện tượng khâu tích phân (I) của bộ điều khiển PID tiếp tục tích
+  lũy sai số khi đầu ra đã đạt giới hạn (bão hòa), gây vọt lố kéo dài sau khi sai
+  số thay đổi.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-  - "[[PID_controller]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T09:43:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+- '[[PID_controller]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T09:43:00+07:00'
+inLanguage: vi
 keywords:
-  - integral-windup
-  - anti-windup
-  - pid
+- integral-windup
+- anti-windup
+- pid
 tags:
-  - integral-windup
-  - anti-windup
-  - pid
-source: "https://en.wikipedia.org/wiki/Integral_windup"
-creativeWorkStatus: "seed"
+- integral-windup
+- anti-windup
+- pid
+source: https://en.wikipedia.org/wiki/Integral_windup
+creativeWorkStatus: seed
 ---
+
+
 
 # Integral windup
 

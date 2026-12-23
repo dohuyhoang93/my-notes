@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160001"
-name: "RDF"
-skos:prefLabel: "RDF"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160001'
+name: RDF
+skos:prefLabel: RDF
 skos:altLabel:
-  - "Resource Description Framework"
-  - "Khung mô tả tài nguyên"
-skos:definition: "Mô hình dữ liệu đồ thị có hướng của W3C, biểu diễn tri thức thành các bộ ba (subject – predicate – object) dùng IRI làm định danh; là nền tảng của Semantic Web và đồ thị tri thức."
-skos:inScheme: "Computer Science"
+- Resource Description Framework
+- Khung mô tả tài nguyên
+skos:definition: Mô hình dữ liệu đồ thị có hướng của W3C, biểu diễn tri thức thành
+  các bộ ba (subject – predicate – object) dùng IRI làm định danh; là nền tảng của
+  Semantic Web và đồ thị tri thức.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Đồ thị tri thức]]"
+- '[[Đồ thị tri thức]]'
 skos:narrower:
-  - "[[RDFS]]"
-  - "[[OWL]]"
-  - "[[SHACL]]"
+- '[[RDFS]]'
+- '[[OWL]]'
+- '[[SHACL]]'
 skos:related:
-  - "[[OWL]]"
-  - "[[SHACL]]"
-  - "[[Ontology (tin học)]]"
-dateCreated: "2026-12-09T16:00:00+07:00"
-dateModified: "2026-12-15T16:00:04+07:00"
-inLanguage: "vi"
+- '[[OWL]]'
+- '[[SHACL]]'
+- '[[Ontology (tin học)]]'
+dateCreated: '2026-12-09T16:00:00+07:00'
+dateModified: '2026-12-15T16:00:04+07:00'
+inLanguage: vi
 keywords:
-  - rdf
-  - triple
-  - semantic-web
-  - knowledge-graph
+- rdf
+- triple
+- semantic-web
+- knowledge-graph
 tags:
-  - rdf
-  - triple
-  - semantic-web
-  - knowledge-graph
-source: "https://www.w3.org/TR/rdf11-concepts/"
-creativeWorkStatus: "growing"
+- rdf
+- triple
+- semantic-web
+- knowledge-graph
+source: https://www.w3.org/TR/rdf11-concepts/
+creativeWorkStatus: growing
 ---
+
+
 
 # RDF
 

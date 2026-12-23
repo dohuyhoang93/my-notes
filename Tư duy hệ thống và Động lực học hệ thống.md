@@ -1,41 +1,43 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261208151500"
-name: "Tư duy hệ thống và Động lực học hệ thống"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261208151500'
+name: Tư duy hệ thống và Động lực học hệ thống
 alternateName:
-  - "Systems Thinking vs System Dynamics"
-  - "So sánh tư duy hệ thống"
-genre: "Data Analytics & Thinking Tools"
+- Systems Thinking vs System Dynamics
+- So sánh tư duy hệ thống
+genre: Data Analytics & Thinking Tools
 about:
-  - "Tư duy hệ thống"
-  - "Động lực học hệ thống"
-  - "Vòng phản hồi"
-  - "Tồn lượng và dòng"
+- Tư duy hệ thống
+- Động lực học hệ thống
+- Vòng phản hồi
+- Tồn lượng và dòng
 isPartOf:
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
 mentions:
-  - "[[Tư duy hệ thống]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-dateCreated: "2026-12-08T15:15:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
-inLanguage: "vi"
+- '[[Tư duy hệ thống]]'
+- '[[Động lực học hệ thống]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+dateCreated: '2026-12-08T15:15:00+07:00'
+dateModified: '2026-12-15T14:13:00+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - feedback-loop
+- data-tools
+- systems-thinking
+- system-dynamics
+- feedback-loop
 tags:
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - feedback-loop
-source: "https://chatgpt.com/c/6b13e378-7b5c-83ec-a88d-0fed9effa0a3"
-creativeWorkStatus: "growing"
+- data-tools
+- systems-thinking
+- system-dynamics
+- feedback-loop
+source: https://chatgpt.com/c/6b13e378-7b5c-83ec-a88d-0fed9effa0a3
+creativeWorkStatus: growing
 ---
+
+
 
 # Tư duy hệ thống và Động lực học hệ thống
 

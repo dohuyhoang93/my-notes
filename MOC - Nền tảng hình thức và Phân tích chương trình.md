@@ -1,81 +1,85 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261215113745"
-name: "MOC - Nền tảng hình thức và Phân tích chương trình"
-description: "Bản đồ nội dung cho cụm toán học nền tảng và phân tích chương trình: từ lý thuyết tập hợp, phạm trù, logic hình thức tới CFG, Datalog và trình kiểm tra mượn của Rust — đường đi từ tiên đề tới một chương trình được chấp nhận."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261215113745'
+name: MOC - Nền tảng hình thức và Phân tích chương trình
+description: 'Bản đồ nội dung cho cụm toán học nền tảng và phân tích chương trình:
+  từ lý thuyết tập hợp, phạm trù, logic hình thức tới CFG, Datalog và trình kiểm tra
+  mượn của Rust — đường đi từ tiên đề tới một chương trình được chấp nhận.'
 about:
-  - "Lý thuyết tập hợp"
-  - "Lý thuyết phạm trù"
-  - "Logic toán học"
-  - "Hệ thống hình thức"
-  - "CFG (Control Flow Graph)"
-  - "Datalog"
-  - "Polonius của Rust Borrow checker"
-  - "Lý thuyết đồ thị"
-  - "Lý thuyết dàn (lattice)"
-  - "Phân tích tĩnh (static analysis)"
-  - "Abstract interpretation"
-  - "Lý thuyết kiểu (type theory)"
-  - "TLA+ (kiểm chứng mô hình)"
-  - "Chứng minh phân cấp"
-  - "Nhất quán và đầy đủ"
-  - "Abstraction"
-  - "Problem Solving"
-  - "Programming"
+- Lý thuyết tập hợp
+- Lý thuyết phạm trù
+- Logic toán học
+- Hệ thống hình thức
+- CFG (Control Flow Graph)
+- Datalog
+- Polonius của Rust Borrow checker
+- Lý thuyết đồ thị
+- Lý thuyết dàn (lattice)
+- Phân tích tĩnh (static analysis)
+- Abstract interpretation
+- Lý thuyết kiểu (type theory)
+- TLA+ (kiểm chứng mô hình)
+- Chứng minh phân cấp
+- Nhất quán và đầy đủ
+- Abstraction
+- Problem Solving
+- Programming
 hasPart:
-  - "[[Lý thuyết tập hợp]]"
-  - "[[Lý thuyết phạm trù]]"
-  - "[[Logic toán học]]"
-  - "[[Hệ thống hình thức]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Số học Peano]]"
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Giả định thế giới đóng]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Datalog]]"
-  - "[[Polonius của Rust Borrow checker]]"
-  - "[[Lý thuyết đồ thị]]"
-  - "[[Lý thuyết dàn (lattice)]]"
-  - "[[Phân tích tĩnh (static analysis)]]"
-  - "[[Abstract interpretation]]"
-  - "[[Lý thuyết kiểu (type theory)]]"
-  - "[[TLA+ (kiểm chứng mô hình)]]"
-  - "[[Chứng minh phân cấp]]"
-  - "[[Nhất quán và đầy đủ]]"
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]"
-  - "[[Data-Oriented Design]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Problem Domain và Solution Domain]]"
-  - "[[Refactoring]]"
-  - "[[Separation of Concerns]]"
-  - "[[Cellular Automata]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-15T11:37:45+07:00"
-dateModified: "2026-12-22T15:50:00+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết tập hợp]]'
+- '[[Lý thuyết phạm trù]]'
+- '[[Logic toán học]]'
+- '[[Hệ thống hình thức]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Số học Peano]]'
+- '[[Định lý bất toàn - Godel]]'
+- '[[Giả định thế giới đóng]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[CFG (Control Flow Graph)]]'
+- '[[Datalog]]'
+- '[[Polonius của Rust Borrow checker]]'
+- '[[Lý thuyết đồ thị]]'
+- '[[Lý thuyết dàn (lattice)]]'
+- '[[Phân tích tĩnh (static analysis)]]'
+- '[[Abstract interpretation]]'
+- '[[Lý thuyết kiểu (type theory)]]'
+- '[[TLA+ (kiểm chứng mô hình)]]'
+- '[[Chứng minh phân cấp]]'
+- '[[Nhất quán và đầy đủ]]'
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Programming]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]'
+- '[[Data-Oriented Design]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Problem Domain và Solution Domain]]'
+- '[[Refactoring]]'
+- '[[Separation of Concerns]]'
+- '[[Cellular Automata]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-15T11:37:45+07:00'
+dateModified: '2026-12-22T15:50:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - math
-  - cs
-  - logic
-  - static-analysis
+- moc
+- math
+- cs
+- logic
+- static-analysis
 tags:
-  - moc
-  - math
-  - cs
-  - logic
-  - static-analysis
-creativeWorkStatus: "growing"
+- moc
+- math
+- cs
+- logic
+- static-analysis
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Nền tảng hình thức và Phân tích chương trình
 

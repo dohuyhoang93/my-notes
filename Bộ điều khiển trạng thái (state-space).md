@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180061"
-name: "Bộ điều khiển trạng thái (state-space)"
-skos:prefLabel: "Bộ điều khiển trạng thái (state-space)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180061'
+name: Bộ điều khiển trạng thái (state-space)
+skos:prefLabel: Bộ điều khiển trạng thái (state-space)
 skos:altLabel:
-  - "State-space control"
-  - "State feedback"
-  - "LQR"
-  - "Điều khiển không gian trạng thái"
-skos:definition: "Cách thiết kế bộ điều khiển dựa trên mô hình không gian trạng thái x' = Ax + Bu, y = Cx + Du, cho phép điều khiển hệ nhiều đầu vào/nhiều đầu ra và tối ưu theo tiêu chuẩn."
-skos:inScheme: "Industrial Automation & Lean"
+- State-space control
+- State feedback
+- LQR
+- Điều khiển không gian trạng thái
+skos:definition: Cách thiết kế bộ điều khiển dựa trên mô hình không gian trạng thái
+  x' = Ax + Bu, y = Cx + Du, cho phép điều khiển hệ nhiều đầu vào/nhiều đầu ra và
+  tối ưu theo tiêu chuẩn.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-  - "[[Lý thuyết điều khiển cổ điển]]"
-  - "[[Điều khiển phản hồi]]"
-dateCreated: "2026-12-17T18:01:01+07:00"
-dateModified: "2026-12-18T09:25:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+- '[[Lý thuyết điều khiển cổ điển]]'
+- '[[Điều khiển phản hồi]]'
+dateCreated: '2026-12-17T18:01:01+07:00'
+dateModified: '2026-12-18T09:25:00+07:00'
+inLanguage: vi
 keywords:
-  - state-space
-  - state-feedback
-  - lqr
-  - observer
+- state-space
+- state-feedback
+- lqr
+- observer
 tags:
-  - state-space
-  - state-feedback
-  - lqr
-  - observer
-source: "https://en.wikipedia.org/wiki/State-space_representation"
-creativeWorkStatus: "growing"
+- state-space
+- state-feedback
+- lqr
+- observer
+source: https://en.wikipedia.org/wiki/State-space_representation
+creativeWorkStatus: growing
 ---
+
+
 
 # Bộ điều khiển trạng thái (state-space)
 

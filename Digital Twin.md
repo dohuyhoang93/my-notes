@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110003"
-name: "Digital Twin"
-skos:prefLabel: "Digital Twin"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110003'
+name: Digital Twin
+skos:prefLabel: Digital Twin
 skos:altLabel:
-  - "Bản sao kỹ thuật số"
-  - "Bản sao số"
-skos:definition: "Bản sao ảo (mô hình mô phỏng) của một hệ thống vật lý — nhà máy, lưới điện, chuỗi cung ứng — được đồng bộ trạng thái liên tục với dữ liệu cảm biến IoT/ERP theo thời gian thực, dùng để dự báo vận hành, chạy kịch bản what-if an toàn và phản hồi quyết định ngược về hệ thống thật."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Bản sao kỹ thuật số
+- Bản sao số
+skos:definition: Bản sao ảo (mô hình mô phỏng) của một hệ thống vật lý — nhà máy,
+  lưới điện, chuỗi cung ứng — được đồng bộ trạng thái liên tục với dữ liệu cảm biến
+  IoT/ERP theo thời gian thực, dùng để dự báo vận hành, chạy kịch bản what-if an toàn
+  và phản hồi quyết định ngược về hệ thống thật.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Data Assimilation]]"
-  - "[[Agent-Based Modeling]]"
-  - "[[Động lực học hệ thống]]"
-dateCreated: "2026-12-22T11:30:00+07:00"
-dateModified: "2026-12-22T11:35:00+07:00"
-inLanguage: "vi"
+- '[[Data Assimilation]]'
+- '[[Agent-Based Modeling]]'
+- '[[Động lực học hệ thống]]'
+dateCreated: '2026-12-22T11:30:00+07:00'
+dateModified: '2026-12-22T11:35:00+07:00'
+inLanguage: vi
 keywords:
-  - digital-twin
-  - iot
-  - simulation
-  - what-if
+- digital-twin
+- iot
+- simulation
+- what-if
 tags:
-  - digital-twin
-  - iot
-  - simulation
-  - what-if
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- digital-twin
+- iot
+- simulation
+- what-if
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Digital Twin
 

@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180007"
-name: "Byzantine fault tolerance"
-skos:prefLabel: "Byzantine fault tolerance"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180007'
+name: Byzantine fault tolerance
+skos:prefLabel: Byzantine fault tolerance
 skos:altLabel:
-  - "BFT"
-  - "Byzantine generals"
-  - "Byzantine fault-tolerant"
-skos:definition: "Khả năng của hệ phân tán tiếp tục hoạt động đúng khi một số nút hỏng tuỳ ý (gửi thông điệp sai, giả mạo, im lặng có chủ đích), xuất phát từ bài toán Byzantine generals của Lamport, Shostak và Peace (1982)."
-skos:inScheme: "Computer Science"
+- BFT
+- Byzantine generals
+- Byzantine fault-tolerant
+skos:definition: Khả năng của hệ phân tán tiếp tục hoạt động đúng khi một số nút hỏng
+  tuỳ ý (gửi thông điệp sai, giả mạo, im lặng có chủ đích), xuất phát từ bài toán
+  Byzantine generals của Lamport, Shostak và Peace (1982).
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Fail-stop]]"
-  - "[[Paxos]]"
-  - "[[Đồng thuận phân tán]]"
-dateCreated: "2026-12-17T18:00:07+07:00"
-dateModified: "2026-12-18T09:11:00+07:00"
-inLanguage: "vi"
+- '[[Fail-stop]]'
+- '[[Paxos]]'
+- '[[Đồng thuận phân tán]]'
+dateCreated: '2026-12-17T18:00:07+07:00'
+dateModified: '2026-12-18T09:11:00+07:00'
+inLanguage: vi
 keywords:
-  - byzantine
-  - fault-tolerance
-  - bft
-  - byzantine-generals
+- byzantine
+- fault-tolerance
+- bft
+- byzantine-generals
 tags:
-  - byzantine
-  - fault-tolerance
-  - bft
-  - byzantine-generals
-source: "https://en.wikipedia.org/wiki/Byzantine_fault"
-creativeWorkStatus: "growing"
+- byzantine
+- fault-tolerance
+- bft
+- byzantine-generals
+source: https://en.wikipedia.org/wiki/Byzantine_fault
+creativeWorkStatus: growing
 ---
+
+
 
 # Byzantine fault tolerance
 

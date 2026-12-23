@@ -1,47 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215113743"
-name: "CFG (Control Flow Graph)"
-skos:prefLabel: "CFG (Control Flow Graph)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215113743'
+name: CFG (Control Flow Graph)
+skos:prefLabel: CFG (Control Flow Graph)
 skos:altLabel:
-  - "Control Flow Graph"
-  - "Đồ thị luồng điều khiển"
-  - "CFG"
-skos:definition: "Đồ thị có hướng biểu diễn mọi đường thi hành có thể của một chương trình: nút là basic block (đoạn lệnh tuần tự không rẽ nhánh), cạnh là bước chuyển điều khiển; là đầu vào chuẩn của phân tích tĩnh, tối ưu hoá biên dịch và kiểm tra an toàn bộ nhớ."
-skos:inScheme: "Computer Science"
+- Control Flow Graph
+- Đồ thị luồng điều khiển
+- CFG
+skos:definition: 'Đồ thị có hướng biểu diễn mọi đường thi hành có thể của một chương
+  trình: nút là basic block (đoạn lệnh tuần tự không rẽ nhánh), cạnh là bước chuyển
+  điều khiển; là đầu vào chuẩn của phân tích tĩnh, tối ưu hoá biên dịch và kiểm tra
+  an toàn bộ nhớ.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Lý thuyết đồ thị]]"
+- '[[Lý thuyết đồ thị]]'
 skos:narrower: []
 skos:related:
-  - "[[Polonius của Rust Borrow checker]]"
-  - "[[Datalog]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Lý thuyết phạm trù]]"
-dateCreated: "2026-12-15T11:37:43+07:00"
-dateModified: "2026-12-17T19:00:00+07:00"
-inLanguage: "vi"
+- '[[Polonius của Rust Borrow checker]]'
+- '[[Datalog]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Lý thuyết phạm trù]]'
+dateCreated: '2026-12-15T11:37:43+07:00'
+dateModified: '2026-12-17T19:00:00+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - control-flow-graph
-  - cfg
-  - static-analysis
-  - compiler
-  - dataflow-analysis
+- cs
+- control-flow-graph
+- cfg
+- static-analysis
+- compiler
+- dataflow-analysis
 tags:
-  - cs
-  - control-flow-graph
-  - cfg
-  - static-analysis
-  - compiler
-  - dataflow-analysis
-source: "https://en.wikipedia.org/wiki/Control-flow_graph"
-creativeWorkStatus: "growing"
+- cs
+- control-flow-graph
+- cfg
+- static-analysis
+- compiler
+- dataflow-analysis
+source: https://en.wikipedia.org/wiki/Control-flow_graph
+creativeWorkStatus: growing
 ---
+
+
 
 # CFG (Control Flow Graph)
 

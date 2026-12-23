@@ -1,42 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120005"
-name: "Separation of Concerns"
-skos:prefLabel: "Separation of Concerns"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120005'
+name: Separation of Concerns
+skos:prefLabel: Separation of Concerns
 skos:altLabel:
-  - "SoC"
-  - "Tách biệt mối quan tâm"
-skos:definition: "Nguyên tắc thiết kế (Edsger Dijkstra, 1974 — 'On the role of scientific thought') chia hệ thống thành các phần riêng biệt, mỗi phần giải quyết MỘT mối quan tâm (concern) duy nhất — một khía cạnh có lý do thay đổi riêng — để mỗi phần có thể hiểu, sửa và thay thế độc lập."
-skos:inScheme: "Programming & Software Engineering"
+- SoC
+- Tách biệt mối quan tâm
+skos:definition: Nguyên tắc thiết kế (Edsger Dijkstra, 1974 — 'On the role of scientific
+  thought') chia hệ thống thành các phần riêng biệt, mỗi phần giải quyết MỘT mối quan
+  tâm (concern) duy nhất — một khía cạnh có lý do thay đổi riêng — để mỗi phần có
+  thể hiểu, sửa và thay thế độc lập.
+skos:inScheme: Programming & Software Engineering
 skos:broader:
-  - "[[Programming]]"
+- '[[Programming]]'
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Refactoring]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]"
-  - "[[MCP (Model Context Protocol)]]"
-dateCreated: "2026-12-22T12:40:00+07:00"
-dateModified: "2026-12-22T12:40:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Refactoring]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng - phần 3]]'
+- '[[MCP (Model Context Protocol)]]'
+dateCreated: '2026-12-22T12:40:00+07:00'
+dateModified: '2026-12-22T12:40:00+07:00'
+inLanguage: vi
 keywords:
-  - separation-of-concerns
-  - soc
-  - dijkstra
-  - design-principle
+- separation-of-concerns
+- soc
+- dijkstra
+- design-principle
 tags:
-  - separation-of-concerns
-  - soc
-  - dijkstra
-  - design-principle
-source: "_source/problem_solving_abstract_003.txt"
-creativeWorkStatus: "growing"
+- separation-of-concerns
+- soc
+- dijkstra
+- design-principle
+source: _source/problem_solving_abstract_003.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Separation of Concerns
 

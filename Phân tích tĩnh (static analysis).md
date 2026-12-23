@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180051"
-name: "Phân tích tĩnh (static analysis)"
-skos:prefLabel: "Phân tích tĩnh (static analysis)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180051'
+name: Phân tích tĩnh (static analysis)
+skos:prefLabel: Phân tích tĩnh (static analysis)
 skos:altLabel:
-  - "Static analysis"
-  - "Static program analysis"
-  - "Phân tích tĩnh"
-skos:definition: "Phân tích chương trình mà không thực thi nó, nhằm suy ra tính chất như kiểu, luồng dữ liệu, lỗi tiềm ẩn hoặc ràng buộc bộ nhớ; đối lập với kiểm thử động."
-skos:inScheme: "Computer Science"
+- Static analysis
+- Static program analysis
+- Phân tích tĩnh
+skos:definition: Phân tích chương trình mà không thực thi nó, nhằm suy ra tính chất
+  như kiểu, luồng dữ liệu, lỗi tiềm ẩn hoặc ràng buộc bộ nhớ; đối lập với kiểm thử
+  động.
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower:
-  - "[[Abstract interpretation]]"
+- '[[Abstract interpretation]]'
 skos:related:
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Abstract interpretation]]"
-  - "[[Polonius của Rust Borrow checker]]"
-  - "[[Lý thuyết kiểu (type theory)]]"
-dateCreated: "2026-12-17T18:00:51+07:00"
-dateModified: "2026-12-18T09:52:00+07:00"
-inLanguage: "vi"
+- '[[CFG (Control Flow Graph)]]'
+- '[[Abstract interpretation]]'
+- '[[Polonius của Rust Borrow checker]]'
+- '[[Lý thuyết kiểu (type theory)]]'
+dateCreated: '2026-12-17T18:00:51+07:00'
+dateModified: '2026-12-18T09:52:00+07:00'
+inLanguage: vi
 keywords:
-  - static-analysis
-  - dataflow
-  - program-analysis
-  - verification
+- static-analysis
+- dataflow
+- program-analysis
+- verification
 tags:
-  - static-analysis
-  - dataflow
-  - program-analysis
-  - verification
-source: "https://en.wikipedia.org/wiki/Static_program_analysis"
-creativeWorkStatus: "growing"
+- static-analysis
+- dataflow
+- program-analysis
+- verification
+source: https://en.wikipedia.org/wiki/Static_program_analysis
+creativeWorkStatus: growing
 ---
+
+
 
 # Phân tích tĩnh (static analysis)
 

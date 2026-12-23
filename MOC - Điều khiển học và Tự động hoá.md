@@ -1,63 +1,67 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261215140550"
-name: "MOC - Điều khiển học và Tự động hoá"
-description: "Bản đồ nội dung cho cụm điều khiển học: từ vòng phản hồi và hàm truyền tới PID, chỉnh định, cấu trúc điều khiển nâng cao và thiết bị công nghiệp (PLC/DCS). Đây là cụm lớn nhất chưa có MOC trước 2026-12-15."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261215140550'
+name: MOC - Điều khiển học và Tự động hoá
+description: 'Bản đồ nội dung cho cụm điều khiển học: từ vòng phản hồi và hàm truyền
+  tới PID, chỉnh định, cấu trúc điều khiển nâng cao và thiết bị công nghiệp (PLC/DCS).
+  Đây là cụm lớn nhất chưa có MOC trước 2026-12-15.'
 about:
-  - "Lý thuyết điều khiển cổ điển"
-  - "Điều khiển phản hồi"
-  - "PID_controller"
-  - "PLC"
-  - "DCS"
-  - "SCADA và HMI"
-  - "OPC UA"
-  - "Biến tần (VFD)"
-  - "Cảm biến – cơ cấu chấp hành"
-  - "Dead time"
-  - "Anti-windup"
-  - "Bộ điều khiển trạng thái (state-space)"
-  - "An toàn máy (interlock, emergency stop)"
+- Lý thuyết điều khiển cổ điển
+- Điều khiển phản hồi
+- PID_controller
+- PLC
+- DCS
+- SCADA và HMI
+- OPC UA
+- Biến tần (VFD)
+- Cảm biến – cơ cấu chấp hành
+- Dead time
+- Anti-windup
+- Bộ điều khiển trạng thái (state-space)
+- An toàn máy (interlock, emergency stop)
 hasPart:
-  - "[[Lý thuyết điều khiển cổ điển]]"
-  - "[[Điều khiển phản hồi]]"
-  - "[[Hàm truyền]]"
-  - "[[Biến đổi Laplace]]"
-  - "[[Tiêu chuẩn ổn định Nyquist]]"
-  - "[[Smith predictor]]"
-  - "[[Dead time]]"
-  - "[[Integral windup]]"
-  - "[[Anti-windup]]"
-  - "[[Bộ điều khiển trạng thái (state-space)]]"
-  - "[[Feed forward]]"
-  - "[[Gain scheduling]]"
-  - "[[Điều khiển tầng (cascade control)]]"
-  - "[[Phương pháp Ziegler–Nichols]]"
-  - "[[PLC]]"
-  - "[[DCS]]"
-  - "[[SCADA và HMI]]"
-  - "[[OPC UA]]"
-  - "[[Biến tần (VFD)]]"
-  - "[[Cảm biến – cơ cấu chấp hành]]"
-  - "[[An toàn máy (interlock, emergency stop)]]"
-  - "[[PID_controller]]"
-dateCreated: "2026-12-15T14:05:50+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết điều khiển cổ điển]]'
+- '[[Điều khiển phản hồi]]'
+- '[[Hàm truyền]]'
+- '[[Biến đổi Laplace]]'
+- '[[Tiêu chuẩn ổn định Nyquist]]'
+- '[[Smith predictor]]'
+- '[[Dead time]]'
+- '[[Integral windup]]'
+- '[[Anti-windup]]'
+- '[[Bộ điều khiển trạng thái (state-space)]]'
+- '[[Feed forward]]'
+- '[[Gain scheduling]]'
+- '[[Điều khiển tầng (cascade control)]]'
+- '[[Phương pháp Ziegler–Nichols]]'
+- '[[PLC]]'
+- '[[DCS]]'
+- '[[SCADA và HMI]]'
+- '[[OPC UA]]'
+- '[[Biến tần (VFD)]]'
+- '[[Cảm biến – cơ cấu chấp hành]]'
+- '[[An toàn máy (interlock, emergency stop)]]'
+- '[[PID_controller]]'
+dateCreated: '2026-12-15T14:05:50+07:00'
+dateModified: '2026-12-17T19:30:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - control-theory
-  - automation
-  - pid
+- moc
+- control-theory
+- automation
+- pid
 tags:
-  - moc
-  - control-theory
-  - automation
-  - pid
-creativeWorkStatus: "growing"
+- moc
+- control-theory
+- automation
+- pid
+creativeWorkStatus: growing
 ---
+
+
 
 # MOC - Điều khiển học và Tự động hoá
 

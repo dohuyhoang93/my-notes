@@ -1,35 +1,39 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140007"
-name: "Sinh học thần kinh"
-skos:prefLabel: "Sinh học thần kinh"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140007'
+name: Sinh học thần kinh
+skos:prefLabel: Sinh học thần kinh
 skos:altLabel:
-  - "Neurobiology"
-  - "Neuroscience"
-  - "Khoa học thần kinh"
-skos:definition: "Ngành sinh học nghiên cứu cấu trúc, chức năng và sự phát triển của hệ thần kinh — tế bào thần kinh, synapse, mạng nơ-ron và cơ chế học tập — từ mức phân tử tới mức hệ thống."
-skos:inScheme: "Neurobiology"
+- Neurobiology
+- Neuroscience
+- Khoa học thần kinh
+skos:definition: Ngành sinh học nghiên cứu cấu trúc, chức năng và sự phát triển của
+  hệ thần kinh — tế bào thần kinh, synapse, mạng nơ-ron và cơ chế học tập — từ mức
+  phân tử tới mức hệ thống.
+skos:inScheme: Neurobiology
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-dateCreated: "2026-12-09T14:00:07+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+- '[[Trí tuệ nhân tạo]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+dateCreated: '2026-12-09T14:00:07+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - neurobiology
-  - neuroscience
+- neurobiology
+- neuroscience
 tags:
-  - neurobiology
-  - neuroscience
-creativeWorkStatus: "growing"
+- neurobiology
+- neuroscience
+creativeWorkStatus: growing
 ---
+
+
 
 # Sinh học thần kinh
 

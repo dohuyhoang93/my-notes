@@ -1,50 +1,53 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000021"
-name: "Thiết kế công nghiệp"
-skos:prefLabel: "Thiết kế công nghiệp"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000021'
+name: Thiết kế công nghiệp
+skos:prefLabel: Thiết kế công nghiệp
 skos:altLabel:
-  - "Industrial Design"
-skos:definition: "Khảm phá và phát triển sản phẩm đáp ứng nhu cầu sử dụng, sản xuất hàng loạt và thẩm mỹ; nằm ở giao điểm giữa nghệ thuật, kỹ thuật và kinh doanh."
-skos:inScheme: "Art & Aesthetics"
+- Industrial Design
+skos:definition: Khảm phá và phát triển sản phẩm đáp ứng nhu cầu sử dụng, sản xuất
+  hàng loạt và thẩm mỹ; nằm ở giao điểm giữa nghệ thuật, kỹ thuật và kinh doanh.
+skos:inScheme: Art & Aesthetics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
-  - "[[Hiện đại]]"
-  - "[[Máy trạng thái hữu hạn]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
+- '[[Hiện đại]]'
+- '[[Máy trạng thái hữu hạn]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - thiet-ke-cong-nghiep
-  - industrial-design
-  - san-pham
-  - thau-tham-my
-  - bauhaus
+- thiet-ke-cong-nghiep
+- industrial-design
+- san-pham
+- thau-tham-my
+- bauhaus
 tags:
-  - thiet-ke-cong-nghiep
-  - industrial-design
-  - san-pham
-  - thau-tham-my
-  - bauhaus
-genre: "Art & Aesthetics"
+- thiet-ke-cong-nghiep
+- industrial-design
+- san-pham
+- thau-tham-my
+- bauhaus
+genre: Art & Aesthetics
 about:
-  - "Thiết kế công nghiệp"
+- Thiết kế công nghiệp
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
-  - "[[Hiện đại]]"
-  - "[[Máy trạng thái hữu hạn]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
+- '[[Hiện đại]]'
+- '[[Máy trạng thái hữu hạn]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.britannica.com/art/industrial-design"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.britannica.com/art/industrial-design
+creativeWorkStatus: seed
 ---
+
+
 
 # Thiết kế công nghiệp
 

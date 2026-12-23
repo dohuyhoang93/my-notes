@@ -1,47 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215113742"
-name: "Datalog"
-skos:prefLabel: "Datalog"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215113742'
+name: Datalog
+skos:prefLabel: Datalog
 skos:altLabel:
-  - "Datalog"
-  - "Ngôn ngữ lập trình logic khai báo"
-  - "Datalog program"
-skos:definition: "Ngôn ngữ lập trình logic khai báo, tập con của Prolog chỉ dùng vị từ mà không có hàm số: chương trình gồm sự kiện và luật Horn, kết quả là điểm bất động nhỏ nhất của phép suy diễn, nên phép tính luôn dừng và ngữ nghĩa tập hợp là rõ ràng."
-skos:inScheme: "Computer Science"
+- Datalog
+- Ngôn ngữ lập trình logic khai báo
+- Datalog program
+skos:definition: 'Ngôn ngữ lập trình logic khai báo, tập con của Prolog chỉ dùng vị
+  từ mà không có hàm số: chương trình gồm sự kiện và luật Horn, kết quả là điểm bất
+  động nhỏ nhất của phép suy diễn, nên phép tính luôn dừng và ngữ nghĩa tập hợp là
+  rõ ràng.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Hệ thống hình thức]]"
+- '[[Hệ thống hình thức]]'
 skos:narrower:
-  - "[[Polonius của Rust Borrow checker]]"
+- '[[Polonius của Rust Borrow checker]]'
 skos:related:
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Logic toán học]]"
-  - "[[Lý thuyết tập hợp]]"
-  - "[[Lý thuyết phạm trù]]"
-dateCreated: "2026-12-15T11:37:42+07:00"
-dateModified: "2026-12-15T11:47:00+07:00"
-inLanguage: "vi"
+- '[[CFG (Control Flow Graph)]]'
+- '[[Đồ thị tri thức]]'
+- '[[Logic toán học]]'
+- '[[Lý thuyết tập hợp]]'
+- '[[Lý thuyết phạm trù]]'
+dateCreated: '2026-12-15T11:37:42+07:00'
+dateModified: '2026-12-15T11:47:00+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - datalog
-  - logic-programming
-  - fixpoint
-  - static-analysis
+- cs
+- datalog
+- logic-programming
+- fixpoint
+- static-analysis
 tags:
-  - cs
-  - datalog
-  - logic-programming
-  - fixpoint
-  - static-analysis
-source: "https://en.wikipedia.org/wiki/Datalog"
-creativeWorkStatus: "growing"
+- cs
+- datalog
+- logic-programming
+- fixpoint
+- static-analysis
+source: https://en.wikipedia.org/wiki/Datalog
+creativeWorkStatus: growing
 ---
+
+
 
 # Datalog
 

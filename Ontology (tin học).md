@@ -1,50 +1,55 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215160001"
-name: "Ontology (tin học)"
-skos:prefLabel: "Ontology (tin học)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215160001'
+name: Ontology (tin học)
+skos:prefLabel: Ontology (tin học)
 skos:altLabel:
-  - "Ontology (computer science)"
-  - "Computational ontology"
-  - "Bản thể học máy tính"
-skos:definition: "Đặc tả hình thức, máy đọc được của một miền tri thức — gồm lớp, thuộc tính, quan hệ và ràng buộc — để hệ thống suy luận và kiểm tra tính nhất quán. Khác bản thể học triết học ở chỗ đây là một artifact kỹ thuật: có thể viết, kiểm tra, phiên bản hoá và triển khai."
-skos:inScheme: "Ontology"
+- Ontology (computer science)
+- Computational ontology
+- Bản thể học máy tính
+skos:definition: 'Đặc tả hình thức, máy đọc được của một miền tri thức — gồm lớp,
+  thuộc tính, quan hệ và ràng buộc — để hệ thống suy luận và kiểm tra tính nhất quán.
+  Khác bản thể học triết học ở chỗ đây là một artifact kỹ thuật: có thể viết, kiểm
+  tra, phiên bản hoá và triển khai.'
+skos:inScheme: Ontology
 skos:broader: []
 skos:narrower:
-  - "[[Đồ thị tri thức]]"
-  - "[[TBox và ABox]]"
+- '[[Đồ thị tri thức]]'
+- '[[TBox và ABox]]'
 skos:related:
-  - "[[Bản thể học]]"
-  - "[[RDF]]"
-  - "[[RDFS]]"
-  - "[[OWL]]"
-  - "[[SHACL]]"
-  - "[[AI-Agent]]"
-  - "[[Neurosymbolic-AI]]"
-  - "[[GraphRAG]]"
-dateCreated: "2026-12-15T16:00:01+07:00"
-dateModified: "2026-12-17T19:00:00+07:00"
-inLanguage: "vi"
+- '[[Bản thể học]]'
+- '[[RDF]]'
+- '[[RDFS]]'
+- '[[OWL]]'
+- '[[SHACL]]'
+- '[[AI-Agent]]'
+- '[[Neurosymbolic-AI]]'
+- '[[GraphRAG]]'
+dateCreated: '2026-12-15T16:00:01+07:00'
+dateModified: '2026-12-17T19:00:00+07:00'
+inLanguage: vi
 keywords:
-  - ontology
-  - ontology-engineering
-  - tbox-abox
-  - owl
-  - schema
+- ontology
+- ontology-engineering
+- tbox-abox
+- owl
+- schema
 tags:
-  - ontology
-  - ontology-engineering
-  - tbox-abox
-  - owl
-  - schema
-source: "https://www.w3.org/TR/owl2-overview/"
-creativeWorkStatus: "growing"
+- ontology
+- ontology-engineering
+- tbox-abox
+- owl
+- schema
+source: https://www.w3.org/TR/owl2-overview/
+creativeWorkStatus: growing
 ---
+
+
 
 # Ontology (tin học)
 

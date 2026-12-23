@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000008"
-name: "DCS"
-skos:prefLabel: "DCS"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000008'
+name: DCS
+skos:prefLabel: DCS
 skos:altLabel:
-  - "Distributed Control System"
-  - "Hệ thống điều khiển phân tán"
-skos:definition: "Hệ thống điều khiển phân tán dùng nhiều bộ điều khiển phân tán trên toàn nhà máy, kết nối bằng mạng truyền thông và tập trung hình ảnh điều khiển tại trạm điều khiển trung tâm; thường chạy nhiều vòng PID songsoon và quản lý quy trình liên tục lớn."
-skos:inScheme: "Industrial Automation & Lean"
+- Distributed Control System
+- Hệ thống điều khiển phân tán
+skos:definition: Hệ thống điều khiển phân tán dùng nhiều bộ điều khiển phân tán trên
+  toàn nhà máy, kết nối bằng mạng truyền thông và tập trung hình ảnh điều khiển tại
+  trạm điều khiển trung tâm; thường chạy nhiều vòng PID songsoon và quản lý quy trình
+  liên tục lớn.
+skos:inScheme: Industrial Automation & Lean
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Điều khiển phản hồi]]"
-  - "[[PLC]]"
-  - "[[SCADA và HMI]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-20T09:10:00+07:00"
-inLanguage: "vi"
+- '[[Điều khiển phản hồi]]'
+- '[[PLC]]'
+- '[[SCADA và HMI]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-20T09:10:00+07:00'
+inLanguage: vi
 keywords:
-  - dcs
-  - distributed-control-system
-  - process-control
-  - industrial-automation
+- dcs
+- distributed-control-system
+- process-control
+- industrial-automation
 tags:
-  - dcs
-  - distributed-control-system
-  - process-control
-  - industrial-automation
-source: "https://en.wikipedia.org/wiki/Distributed_control_system"
-creativeWorkStatus: "growing"
+- dcs
+- distributed-control-system
+- process-control
+- industrial-automation
+source: https://en.wikipedia.org/wiki/Distributed_control_system
+creativeWorkStatus: growing
 ---
+
+
 
 # DCS
 

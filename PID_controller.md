@@ -1,51 +1,53 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261211000001"
-name: "PID controller"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261211000001'
+name: PID controller
 alternateName:
-  - "Bộ điều khiển PID"
-  - "Proportional–integral–derivative controller"
-  - "Bộ điều khiển ba khâu"
-genre: "Industrial Automation & Lean"
+- Bộ điều khiển PID
+- Proportional–integral–derivative controller
+- Bộ điều khiển ba khâu
+genre: Industrial Automation & Lean
 about:
-  - "Điều khiển phản hồi"
-  - "Lý thuyết điều khiển cổ điển"
-  - "Phương pháp Ziegler–Nichols"
+- Điều khiển phản hồi
+- Lý thuyết điều khiển cổ điển
+- Phương pháp Ziegler–Nichols
 mentions:
-  - "[[Điều khiển phản hồi]]"
-  - "[[Lý thuyết điều khiển cổ điển]]"
-  - "[[Hàm truyền]]"
-  - "[[Biến đổi Laplace]]"
-  - "[[Tiêu chuẩn ổn định Nyquist]]"
-  - "[[Integral windup]]"
-  - "[[Feed forward]]"
-  - "[[Gain scheduling]]"
-  - "[[Điều khiển tầng (cascade control)]]"
-  - "[[Smith predictor]]"
-  - "[[Phương pháp Ziegler–Nichols]]"
-  - "[[PLC]]"
-  - "[[DCS]]"
+- '[[Điều khiển phản hồi]]'
+- '[[Lý thuyết điều khiển cổ điển]]'
+- '[[Hàm truyền]]'
+- '[[Biến đổi Laplace]]'
+- '[[Tiêu chuẩn ổn định Nyquist]]'
+- '[[Integral windup]]'
+- '[[Feed forward]]'
+- '[[Gain scheduling]]'
+- '[[Điều khiển tầng (cascade control)]]'
+- '[[Smith predictor]]'
+- '[[Phương pháp Ziegler–Nichols]]'
+- '[[PLC]]'
+- '[[DCS]]'
 isPartOf:
-  - "[[MOC - Điều khiển học và Tự động hoá]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
-inLanguage: "vi"
+- '[[MOC - Điều khiển học và Tự động hoá]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-15T14:13:00+07:00'
+inLanguage: vi
 keywords:
-  - pid
-  - control-theory
-  - feedback
-  - loop-tuning
+- pid
+- control-theory
+- feedback
+- loop-tuning
 tags:
-  - pid
-  - control-theory
-  - feedback
-  - loop-tuning
-source: "https://en.wikipedia.org/wiki/PID_controller"
-creativeWorkStatus: "growing"
+- pid
+- control-theory
+- feedback
+- loop-tuning
+source: https://en.wikipedia.org/wiki/PID_controller
+creativeWorkStatus: growing
 ---
+
+
 
 # PID controller
 

@@ -1,5 +1,12 @@
 version: 1
 schemes: # SINH TỰ ĐỘNG từ _system/registry/vault.yaml — không sửa tay
+  - {id: software-design, label: "Software Design", prefLabel: {en: "Software Design", vi: "Thiết kế phần mềm"}}
+  - {id: performance-engineering, label: "Performance Engineering", prefLabel: {en: "Performance Engineering", vi: "Kỹ thuật hiệu năng"}}
+  - {id: personal-computing, label: "Personal Computing", prefLabel: {en: "Personal Computing", vi: "Máy tính cá nhân"}}
+  - {id: human-computer-interaction, label: "Human-Computer Interaction", prefLabel: {en: "Human-Computer Interaction", vi: "Tương tác người-máy"}}
+  - {id: operating-system, label: "Operating System", prefLabel: {en: "Operating System", vi: "Hệ điều hành"}}
+  - {id: design-by-contract, label: "Design by Contract", prefLabel: {en: "Design by Contract", vi: "Thiết kế bằng hợp đồng"}}
+  - {id: concurrency, label: "Concurrency", prefLabel: {en: "Concurrency", vi: "Tính đồng thời"}}
   - {id: computer-science, label: "Computer Science", prefLabel: {en: "Computer Science", vi: "Khoa học máy tính"}}
   - {id: programming, label: "Programming & Software Engineering", prefLabel: {en: "Programming & Software Engineering", vi: "Lập trình & Kỹ nghệ phần mềm"}}
   - {id: ai-llm, label: "Artificial Intelligence & LLM", prefLabel: {en: "Artificial Intelligence & LLM", vi: "Trí tuệ nhân tạo & LLM"}}

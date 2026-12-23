@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180002"
-name: "Giao dịch phân tán"
-skos:prefLabel: "Giao dịch phân tán"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180002'
+name: Giao dịch phân tán
+skos:prefLabel: Giao dịch phân tán
 skos:altLabel:
-  - "Distributed Transaction"
-  - "Two-phase commit"
-  - "2PC"
-skos:definition: "Giao dịch trải trên nhiều nút hoặc nhiều kho dữ liệu, phải bảo đảm tính nguyên tử toàn cục: hoặc mọi phần cam kết, hoặc mọi phần huỷ — thường hiện thực bằng two-phase commit (2PC) hoặc bằng đồng thuận."
-skos:inScheme: "Computer Science"
+- Distributed Transaction
+- Two-phase commit
+- 2PC
+skos:definition: 'Giao dịch trải trên nhiều nút hoặc nhiều kho dữ liệu, phải bảo đảm
+  tính nguyên tử toàn cục: hoặc mọi phần cam kết, hoặc mọi phần huỷ — thường hiện
+  thực bằng two-phase commit (2PC) hoặc bằng đồng thuận.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[ACID]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[Mô hình nhất quán]]"
-dateCreated: "2026-12-17T18:00:02+07:00"
-dateModified: "2026-12-18T09:15:00+07:00"
-inLanguage: "vi"
+- '[[ACID]]'
+- '[[Đồng thuận phân tán]]'
+- '[[Mô hình nhất quán]]'
+dateCreated: '2026-12-17T18:00:02+07:00'
+dateModified: '2026-12-18T09:15:00+07:00'
+inLanguage: vi
 keywords:
-  - distributed-transaction
-  - two-phase-commit
-  - atomic-commit
+- distributed-transaction
+- two-phase-commit
+- atomic-commit
 tags:
-  - distributed-transaction
-  - two-phase-commit
-  - atomic-commit
-source: "https://en.wikipedia.org/wiki/Distributed_transaction"
-creativeWorkStatus: "growing"
+- distributed-transaction
+- two-phase-commit
+- atomic-commit
+source: https://en.wikipedia.org/wiki/Distributed_transaction
+creativeWorkStatus: growing
 ---
+
+
 
 # Giao dịch phân tán
 

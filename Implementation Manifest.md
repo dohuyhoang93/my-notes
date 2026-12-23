@@ -1,40 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180043"
-name: "Implementation Manifest"
-skos:prefLabel: "Implementation Manifest"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180043'
+name: Implementation Manifest
+skos:prefLabel: Implementation Manifest
 skos:altLabel:
-  - "Manifest triển khai"
-  - "Bản kê hiện thực"
-skos:definition: "Bản kê có thể kiểm chứng các thay đổi/artefact được tạo ra khi hiện thực một spec — tệp nào đổi, kiểm thử nào chạy, bằng chứng nào kèm theo — dùng để đối chiếu spec với kết quả."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
+- Manifest triển khai
+- Bản kê hiện thực
+skos:definition: Bản kê có thể kiểm chứng các thay đổi/artefact được tạo ra khi hiện
+  thực một spec — tệp nào đổi, kiểm thử nào chạy, bằng chứng nào kèm theo — dùng để
+  đối chiếu spec với kết quả.
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Independent Review]]"
-  - "[[Gate và Approval]]"
-  - "[[Spec-Driven-Development]]"
-dateCreated: "2026-12-17T18:00:43+07:00"
-dateModified: "2026-12-17T18:00:43+07:00"
-inLanguage: "vi"
+- '[[Independent Review]]'
+- '[[Gate và Approval]]'
+- '[[Spec-Driven-Development]]'
+dateCreated: '2026-12-17T18:00:43+07:00'
+dateModified: '2026-12-17T18:00:43+07:00'
+inLanguage: vi
 keywords:
-  - implementation-manifest
-  - traceability
-  - sdd
-  - evidence
+- implementation-manifest
+- traceability
+- sdd
+- evidence
 tags:
-  - implementation-manifest
-  - traceability
-  - sdd
-  - evidence
-source: "https://en.wikipedia.org/wiki/Artifact_(software_development)"
-creativeWorkStatus: "growing"
+- implementation-manifest
+- traceability
+- sdd
+- evidence
+source: https://en.wikipedia.org/wiki/Artifact_(software_development)
+creativeWorkStatus: growing
 ---
+
+
 
 # Implementation Manifest
 

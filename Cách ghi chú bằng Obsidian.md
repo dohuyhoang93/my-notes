@@ -1,32 +1,37 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:HowTo"
-identifier: "20261209000012"
-name: "Cách ghi chú bằng Obsidian"
-description: ["Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2pRdpt7kpXP Transcript: [[_support/Obsidian_Note_PhD.txt]]  Video trình bày một hệ thống ghi chú nghiên cứu trong Obsidian, được xây dựng theo mô hình “Wikipedia cá nhân”: tổ chức tri thức theo **chủ đề**, liên kết các ý tưởng với nhau và "]  
-genre: "Cognitive Science & Thinking"
-inLanguage: "vi"
-dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-17T17:37:00+07:00"
-creativeWorkStatus: "growing"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:HowTo
+identifier: '20261209000012'
+name: Cách ghi chú bằng Obsidian
+description:
+- 'Video nguồn: https://youtube.com/watch?v=S_-uD3GtFno&si=U2o5e2pRdpt7kpXP Transcript:
+  [[_support/Obsidian_Note_PhD.txt]]  Video trình bày một hệ thống ghi chú nghiên
+  cứu trong Obsidian, được xây dựng theo mô hình “Wikipedia cá nhân”: tổ chức tri
+  thức theo **chủ đề**, liên kết các ý tưởng với nhau và '
+genre: Cognitive Science & Thinking
+inLanguage: vi
+dateCreated: '2026-12-09T00:00:00+07:00'
+dateModified: '2026-12-17T17:37:00+07:00'
+creativeWorkStatus: growing
 keywords:
-  - pkm
-  - note-taking
-  - obsidian
-  - zettelkasten
+- pkm
+- note-taking
+- obsidian
+- zettelkasten
 tags:
-  - pkm
-  - note-taking
-  - obsidian
-  - zettelkasten
+- pkm
+- note-taking
+- obsidian
+- zettelkasten
 isPartOf:
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
 mentions: []
 about: []
 ---
+
+
 
 
 # Cách ghi chú bằng Obsidian

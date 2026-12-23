@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160003"
-name: "OWL"
-skos:prefLabel: "OWL"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160003'
+name: OWL
+skos:prefLabel: OWL
 skos:altLabel:
-  - "Web Ontology Language"
-  - "Ngôn ngữ bản thể học web"
-skos:definition: "Ngôn ngữ bản thể học hình thức của W3C xây trên RDF, dựa trên logic mô tả (Description Logic), cho phép khai báo tiên đề ràng buộc như functional, cardinality, disjointness, oneOf và suy luận tính nhất quán."
-skos:inScheme: "Computer Science"
+- Web Ontology Language
+- Ngôn ngữ bản thể học web
+skos:definition: Ngôn ngữ bản thể học hình thức của W3C xây trên RDF, dựa trên logic
+  mô tả (Description Logic), cho phép khai báo tiên đề ràng buộc như functional, cardinality,
+  disjointness, oneOf và suy luận tính nhất quán.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[RDF]]"
+- '[[RDF]]'
 skos:narrower: []
 skos:related:
-  - "[[RDFS]]"
-  - "[[SHACL]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Logic toán học]]"
-  - "[[Ontology (tin học)]]"
-  - "[[RDF]]"
-dateCreated: "2026-12-09T16:02:00+07:00"
-dateModified: "2026-12-15T16:00:17+07:00"
-inLanguage: "vi"
+- '[[RDFS]]'
+- '[[SHACL]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Logic toán học]]'
+- '[[Ontology (tin học)]]'
+- '[[RDF]]'
+dateCreated: '2026-12-09T16:02:00+07:00'
+dateModified: '2026-12-15T16:00:17+07:00'
+inLanguage: vi
 keywords:
-  - owl
-  - ontology
-  - description-logic
-  - reasoner
+- owl
+- ontology
+- description-logic
+- reasoner
 tags:
-  - owl
-  - ontology
-  - description-logic
-  - reasoner
-source: "https://www.w3.org/TR/owl2-overview/"
-creativeWorkStatus: "growing"
+- owl
+- ontology
+- description-logic
+- reasoner
+source: https://www.w3.org/TR/owl2-overview/
+creativeWorkStatus: growing
 ---
+
+
 
 # OWL
 

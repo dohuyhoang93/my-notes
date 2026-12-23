@@ -1,45 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180057"
-name: "Biến tần (VFD)"
-skos:prefLabel: "Biến tần (VFD)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180057'
+name: Biến tần (VFD)
+skos:prefLabel: Biến tần (VFD)
 skos:altLabel:
-  - "VFD"
-  - "Variable Frequency Drive"
-  - "Variable Speed Drive"
-  - "Inverter"
-skos:definition: "Variable Frequency Drive — thiết bị điều khiển tốc độ động cơ xoay chiều bằng cách thay đổi tần số và điện áp cấp cho động cơ, thay vì bật/tắt hoặc dùng van tiết lưu."
-skos:inScheme: "Industrial Automation & Lean"
+- VFD
+- Variable Frequency Drive
+- Variable Speed Drive
+- Inverter
+skos:definition: Variable Frequency Drive — thiết bị điều khiển tốc độ động cơ xoay
+  chiều bằng cách thay đổi tần số và điện áp cấp cho động cơ, thay vì bật/tắt hoặc
+  dùng van tiết lưu.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Cảm biến – cơ cấu chấp hành]]"
+- '[[Cảm biến – cơ cấu chấp hành]]'
 skos:narrower: []
 skos:related:
-  - "[[Điều khiển phản hồi]]"
-  - "[[Cảm biến – cơ cấu chấp hành]]"
-  - "[[PLC]]"
-dateCreated: "2026-12-17T18:00:57+07:00"
-dateModified: "2026-12-20T10:30:00+07:00"
-inLanguage: "vi"
+- '[[Điều khiển phản hồi]]'
+- '[[Cảm biến – cơ cấu chấp hành]]'
+- '[[PLC]]'
+dateCreated: '2026-12-17T18:00:57+07:00'
+dateModified: '2026-12-20T10:30:00+07:00'
+inLanguage: vi
 keywords:
-  - vfd
-  - variable-frequency-drive
-  - motor-control
-  - energy
-  - pwm
+- vfd
+- variable-frequency-drive
+- motor-control
+- energy
+- pwm
 tags:
-  - vfd
-  - variable-frequency-drive
-  - motor-control
-  - energy
-  - pwm
-source: "https://en.wikipedia.org/wiki/Variable-frequency_drive"
-creativeWorkStatus: "growing"
+- vfd
+- variable-frequency-drive
+- motor-control
+- energy
+- pwm
+source: https://en.wikipedia.org/wiki/Variable-frequency_drive
+creativeWorkStatus: growing
 ---
+
+
 
 # Biến tần (VFD)
 

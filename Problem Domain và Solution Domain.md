@@ -1,43 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120003"
-name: "Problem Domain và Solution Domain"
-skos:prefLabel: "Problem Domain và Solution Domain"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120003'
+name: Problem Domain và Solution Domain
+skos:prefLabel: Problem Domain và Solution Domain
 skos:altLabel:
-  - "Miền vấn đề và miền giải pháp"
-  - "Problem domain"
-  - "Solution domain"
-skos:definition: "Problem Domain là thế giới thực nơi vấn đề tồn tại và được mô tả bằng ngôn ngữ người dùng hiểu (mặt nước trong mô hình người lặn); Solution Domain là thế giới code nơi giải pháp được xây (nước dưới mặt); lập trình là hoạt động dịch liên tục giữa hai miền này, với Platform (ngôn ngữ, framework) là đáy của Solution Domain."
-skos:inScheme: "Programming & Software Engineering"
+- Miền vấn đề và miền giải pháp
+- Problem domain
+- Solution domain
+skos:definition: Problem Domain là thế giới thực nơi vấn đề tồn tại và được mô tả
+  bằng ngôn ngữ người dùng hiểu (mặt nước trong mô hình người lặn); Solution Domain
+  là thế giới code nơi giải pháp được xây (nước dưới mặt); lập trình là hoạt động
+  dịch liên tục giữa hai miền này, với Platform (ngôn ngữ, framework) là đáy của Solution
+  Domain.
+skos:inScheme: Programming & Software Engineering
 skos:broader:
-  - "[[Programming]]"
+- '[[Programming]]'
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Data-Oriented Design]]"
-dateCreated: "2026-12-22T12:20:00+07:00"
-dateModified: "2026-12-22T12:20:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Data-Oriented Design]]'
+dateCreated: '2026-12-22T12:20:00+07:00'
+dateModified: '2026-12-22T12:20:00+07:00'
+inLanguage: vi
 keywords:
-  - problem-domain
-  - solution-domain
-  - programming
-  - abstraction
+- problem-domain
+- solution-domain
+- programming
+- abstraction
 tags:
-  - problem-domain
-  - solution-domain
-  - programming
-  - abstraction
-source: "_source/problem_solving_abstract_001.txt"
-creativeWorkStatus: "growing"
+- problem-domain
+- solution-domain
+- programming
+- abstraction
+source: _source/problem_solving_abstract_001.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Problem Domain và Solution Domain
 

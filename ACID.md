@@ -1,43 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180001"
-name: "ACID"
-skos:prefLabel: "ACID"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180001'
+name: ACID
+skos:prefLabel: ACID
 skos:altLabel:
-  - "Atomicity, Consistency, Isolation, Durability"
-  - "Tính chất ACID"
-skos:definition: "Bốn tính chất bảo đảm một giao dịch cơ sở dữ liệu được xử lý đáng tin: Atomicity (tất cả hoặc không), Consistency (ràng buộc luôn đúng), Isolation (giao dịch đồng thời không thấy trạng thái trung gian) và Durability (đã cam kết thì không mất khi sự cố)."
-skos:inScheme: "Computer Science"
+- Atomicity, Consistency, Isolation, Durability
+- Tính chất ACID
+skos:definition: 'Bốn tính chất bảo đảm một giao dịch cơ sở dữ liệu được xử lý đáng
+  tin: Atomicity (tất cả hoặc không), Consistency (ràng buộc luôn đúng), Isolation
+  (giao dịch đồng thời không thấy trạng thái trung gian) và Durability (đã cam kết
+  thì không mất khi sự cố).'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[Giao dịch phân tán]]"
-  - "[[Mô hình nhất quán]]"
-  - "[[Cơ sở dữ liệu quan hệ]]"
-dateCreated: "2026-12-17T18:00:01+07:00"
-dateModified: "2026-12-19T08:20:00+07:00"
-inLanguage: "vi"
+- '[[Giao dịch phân tán]]'
+- '[[Mô hình nhất quán]]'
+- '[[Cơ sở dữ liệu quan hệ]]'
+dateCreated: '2026-12-17T18:00:01+07:00'
+dateModified: '2026-12-19T08:20:00+07:00'
+inLanguage: vi
 keywords:
-  - acid
-  - transaction
-  - atomicity
-  - isolation
-  - durability
+- acid
+- transaction
+- atomicity
+- isolation
+- durability
 tags:
-  - acid
-  - transaction
-  - atomicity
-  - isolation
-  - durability
-source: "https://en.wikipedia.org/wiki/ACID"
-creativeWorkStatus: "growing"
+- acid
+- transaction
+- atomicity
+- isolation
+- durability
+source: https://en.wikipedia.org/wiki/ACID
+creativeWorkStatus: growing
 ---
+
+
 
 # ACID
 

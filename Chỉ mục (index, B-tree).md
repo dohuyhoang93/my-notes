@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180015"
-name: "Chỉ mục (index, B-tree)"
-skos:prefLabel: "Chỉ mục (index, B-tree)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180015'
+name: Chỉ mục (index, B-tree)
+skos:prefLabel: Chỉ mục (index, B-tree)
 skos:altLabel:
-  - "Index"
-  - "B-tree"
-  - "B+tree"
-  - "Chỉ mục"
-skos:definition: "Cấu trúc dữ liệu phụ giúp tìm bộ theo khoá mà không quét toàn bảng; B-tree/B+tree là dạng phổ biến vì giữ dữ liệu có thứ tự và hỗ trợ tìm kiếm khoảng, chèn, xoá trong O(log n)."
-skos:inScheme: "Computer Science"
+- Index
+- B-tree
+- B+tree
+- Chỉ mục
+skos:definition: Cấu trúc dữ liệu phụ giúp tìm bộ theo khoá mà không quét toàn bảng;
+  B-tree/B+tree là dạng phổ biến vì giữ dữ liệu có thứ tự và hỗ trợ tìm kiếm khoảng,
+  chèn, xoá trong O(log n).
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[Query optimizer]]"
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[Column store]]"
-dateCreated: "2026-12-17T18:00:15+07:00"
-dateModified: "2026-12-19T08:12:00+07:00"
-inLanguage: "vi"
+- '[[Query optimizer]]'
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[Column store]]'
+dateCreated: '2026-12-17T18:00:15+07:00'
+dateModified: '2026-12-19T08:12:00+07:00'
+inLanguage: vi
 keywords:
-  - index
-  - b-tree
-  - database
-  - query-performance
+- index
+- b-tree
+- database
+- query-performance
 tags:
-  - index
-  - b-tree
-  - database
-  - query-performance
-source: "https://en.wikipedia.org/wiki/Database_index"
-creativeWorkStatus: "growing"
+- index
+- b-tree
+- database
+- query-performance
+source: https://en.wikipedia.org/wiki/Database_index
+creativeWorkStatus: growing
 ---
+
+
 
 # Chỉ mục (index, B-tree)
 

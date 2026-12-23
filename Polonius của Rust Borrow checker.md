@@ -1,46 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215113744"
-name: "Polonius của Rust Borrow checker"
-skos:prefLabel: "Polonius của Rust Borrow checker"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215113744'
+name: Polonius của Rust Borrow checker
+skos:prefLabel: Polonius của Rust Borrow checker
 skos:altLabel:
-  - "Polonius"
-  - "Rust borrow checker"
-  - "Trình kiểm tra mượn"
-skos:definition: "Cách diễn đạt lại trình kiểm tra mượn (borrow checker) của Rust thành chương trình Datalog: chương trình được dịch thành sự kiện (loan được tạo, region chứa loan tại một điểm CFG), rồi các luật suy ra điểm nào một mượn còn sống và điểm nào nó bị vi phạm — thay cho thuật toán lan truyền liveness thủ công của NLL."
-skos:inScheme: "Computer Science"
+- Polonius
+- Rust borrow checker
+- Trình kiểm tra mượn
+skos:definition: 'Cách diễn đạt lại trình kiểm tra mượn (borrow checker) của Rust
+  thành chương trình Datalog: chương trình được dịch thành sự kiện (loan được tạo,
+  region chứa loan tại một điểm CFG), rồi các luật suy ra điểm nào một mượn còn sống
+  và điểm nào nó bị vi phạm — thay cho thuật toán lan truyền liveness thủ công của
+  NLL.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Datalog]]"
+- '[[Datalog]]'
 skos:narrower: []
 skos:related:
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Lý thuyết tập hợp]]"
-  - "[[Máy trạng thái hữu hạn]]"
-dateCreated: "2026-12-15T11:37:44+07:00"
-dateModified: "2026-12-15T11:37:44+07:00"
-inLanguage: "vi"
+- '[[CFG (Control Flow Graph)]]'
+- '[[Lý thuyết tập hợp]]'
+- '[[Máy trạng thái hữu hạn]]'
+dateCreated: '2026-12-15T11:37:44+07:00'
+dateModified: '2026-12-15T11:37:44+07:00'
+inLanguage: vi
 keywords:
-  - cs
-  - rust
-  - borrow-checker
-  - polonius
-  - datalog
-  - static-analysis
+- cs
+- rust
+- borrow-checker
+- polonius
+- datalog
+- static-analysis
 tags:
-  - cs
-  - rust
-  - borrow-checker
-  - polonius
-  - datalog
-  - static-analysis
-source: "https://rust-lang.github.io/polonius/"
-creativeWorkStatus: "growing"
+- cs
+- rust
+- borrow-checker
+- polonius
+- datalog
+- static-analysis
+source: https://rust-lang.github.io/polonius/
+creativeWorkStatus: growing
 ---
+
+
 
 # Polonius của Rust Borrow checker
 

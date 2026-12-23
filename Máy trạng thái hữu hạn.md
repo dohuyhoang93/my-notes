@@ -1,45 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160006"
-name: "Máy trạng thái hữu hạn"
-skos:prefLabel: "Máy trạng thái hữu hạn"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160006'
+name: Máy trạng thái hữu hạn
+skos:prefLabel: Máy trạng thái hữu hạn
 skos:altLabel:
-  - "Finite-State Machine"
-  - "FSM"
-  - "Finite Automaton"
-skos:definition: "Mô hình tính toán gồm tập trạng thái hữu hạn, tập sự kiện đầu vào và hàm chuyển trạng thái; dùng để mô hình hóa vòng đời nghiệp vụ và chặn hành động sai thứ tự."
-skos:inScheme: "Computer Science"
+- Finite-State Machine
+- FSM
+- Finite Automaton
+skos:definition: Mô hình tính toán gồm tập trạng thái hữu hạn, tập sự kiện đầu vào
+  và hàm chuyển trạng thái; dùng để mô hình hóa vòng đời nghiệp vụ và chặn hành động
+  sai thứ tự.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Hệ thống hình thức]]"
+- '[[Hệ thống hình thức]]'
 skos:narrower:
-  - "[[Đồng thuận phân tán]]"
-  - "[[Event Sourcing]]"
-  - "[[Replicated state machine]]"
+- '[[Đồng thuận phân tán]]'
+- '[[Event Sourcing]]'
+- '[[Replicated state machine]]'
 skos:related:
-  - "[[AI-Agent]]"
-  - "[[Logic toán học]]"
-  - "[[Sử dụng LangGraph để điều phối các tác nhân]]"
-dateCreated: "2026-12-09T16:05:00+07:00"
-dateModified: "2026-12-18T09:50:00+07:00"
-inLanguage: "vi"
+- '[[AI-Agent]]'
+- '[[Logic toán học]]'
+- '[[Sử dụng LangGraph để điều phối các tác nhân]]'
+dateCreated: '2026-12-09T16:05:00+07:00'
+dateModified: '2026-12-18T09:50:00+07:00'
+inLanguage: vi
 keywords:
-  - fsm
-  - state-machine
-  - workflow
-  - agent-loop
+- fsm
+- state-machine
+- workflow
+- agent-loop
 tags:
-  - fsm
-  - state-machine
-  - workflow
-  - agent-loop
-source: "https://en.wikipedia.org/wiki/Finite-state_machine"
-creativeWorkStatus: "growing"
+- fsm
+- state-machine
+- workflow
+- agent-loop
+source: https://en.wikipedia.org/wiki/Finite-state_machine
+creativeWorkStatus: growing
 ---
+
+
 
 # Máy trạng thái hữu hạn
 

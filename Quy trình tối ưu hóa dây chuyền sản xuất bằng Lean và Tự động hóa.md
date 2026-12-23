@@ -1,29 +1,31 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:HowTo"
-identifier: "20261208134404"
-name: "Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:HowTo
+identifier: '20261208134404'
+name: Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa
 alternateName: []
-genre: "Industrial Automation & Lean"
+genre: Industrial Automation & Lean
 about:
-  - "Sản xuất tinh gọn (Lean)"
-  - "Tự động hóa công nghiệp"
+- Sản xuất tinh gọn (Lean)
+- Tự động hóa công nghiệp
 isPartOf:
-  - "[[MOC - Tự động hóa và Lean]]"
+- '[[MOC - Tự động hóa và Lean]]'
 mentions:
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Đồ thị tri thức]]"
-dateCreated: "2026-12-08T13:44:04+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
-inLanguage: "vi"
+- '[[Trí tuệ nhân tạo]]'
+- '[[Đồ thị tri thức]]'
+dateCreated: '2026-12-08T13:44:04+07:00'
+dateModified: '2026-12-15T14:13:00+07:00'
+inLanguage: vi
 keywords:
-  - automation
+- automation
 tags:
-  - automation
-creativeWorkStatus: "seed"
+- automation
+creativeWorkStatus: seed
 ---
+
+
 
 # Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa
 

@@ -1,34 +1,37 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261208133801"
-name: "Trí tuệ nhân tạo"
-skos:prefLabel: "Trí tuệ nhân tạo"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261208133801'
+name: Trí tuệ nhân tạo
+skos:prefLabel: Trí tuệ nhân tạo
 skos:altLabel:
-  - "AI"
-  - "Artificial Intelligence"
-skos:definition: "Lĩnh vực khoa học máy tính tập trung vào việc xây dựng các hệ thống có khả năng thực hiện những tác vụ đòi hỏi trí thông minh của con người."
-skos:inScheme: "Artificial Intelligence & LLM"
+- AI
+- Artificial Intelligence
+skos:definition: Lĩnh vực khoa học máy tính tập trung vào việc xây dựng các hệ thống
+  có khả năng thực hiện những tác vụ đòi hỏi trí thông minh của con người.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader: []
 skos:narrower:
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[AI-Agent]]"
-  - "[[Neurosymbolic-AI]]"
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[AI-Agent]]'
+- '[[Neurosymbolic-AI]]'
 skos:related:
-  - "[[Sinh học thần kinh]]"
-dateCreated: "2026-12-08T13:38:01+07:00"
-dateModified: "2026-12-18T23:10:00+07:00"
-inLanguage: "vi"
+- '[[Sinh học thần kinh]]'
+dateCreated: '2026-12-08T13:38:01+07:00'
+dateModified: '2026-12-18T23:10:00+07:00'
+inLanguage: vi
 keywords:
-  - ai-llm
+- ai-llm
 tags:
-  - ai-llm
-creativeWorkStatus: "evergreen"
+- ai-llm
+creativeWorkStatus: evergreen
 ---
+
+
 
 # Trí tuệ nhân tạo
 

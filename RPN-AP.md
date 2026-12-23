@@ -1,39 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209150007"
-name: "RPN/AP"
-skos:prefLabel: "RPN/AP"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150007'
+name: RPN/AP
+skos:prefLabel: RPN/AP
 skos:altLabel:
-  - "Risk Priority Number / Assessment Priority"
-skos:definition: "Definition of RPN/AP in the context of knowledge management and Risk Management."
-skos:inScheme: "Risk Management"
+- Risk Priority Number / Assessment Priority
+skos:definition: Definition of RPN/AP in the context of knowledge management and Risk
+  Management.
+skos:inScheme: Risk Management
 skos:broader:
-  - "[[PFMECA]]"
+- '[[PFMECA]]'
 skos:narrower: []
 skos:related:
-  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
-  - "[[PFMECA]]"
-dateCreated: "2026-12-09T14:52:40+07:00"
-dateModified: "2026-12-17T17:38:00+07:00"
-inLanguage: "vi"
+- '[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]'
+- '[[PFMECA]]'
+dateCreated: '2026-12-09T14:52:40+07:00'
+dateModified: '2026-12-17T17:38:00+07:00'
+inLanguage: vi
 keywords:
-  - rpn
-  - ap
-  - risk-priority
-  - assessment
+- rpn
+- ap
+- risk-priority
+- assessment
 tags:
-  - rpn
-  - ap
-  - risk-priority
-  - assessment
-source: "https://vi.wikipedia.org/wiki/Risk_Priority_Number"
-creativeWorkStatus: "growing"
+- rpn
+- ap
+- risk-priority
+- assessment
+source: https://vi.wikipedia.org/wiki/Risk_Priority_Number
+creativeWorkStatus: growing
 ---
+
+
 
 # RPN/AP
 

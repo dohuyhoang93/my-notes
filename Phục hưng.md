@@ -1,46 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000013"
-name: "Phục hưng"
-skos:prefLabel: "Phục hưng"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000013'
+name: Phục hưng
+skos:prefLabel: Phục hưng
 skos:altLabel:
-  - "Renaissance"
-skos:definition: "Khoảng 1400 – 1600, đặt con người vào trung tâm, phục hồi mẫu mực cổ điển, phát triển phối cảnh tuyến tính và giải phẫu học. Âm nhạc đa bè đạt độ tinh tế cao; kiến trúc tìm lại tỉ lệ và đối xứng."
-skos:inScheme: "Art & Aesthetics"
+- Renaissance
+skos:definition: Khoảng 1400 – 1600, đặt con người vào trung tâm, phục hồi mẫu mực
+  cổ điển, phát triển phối cảnh tuyến tính và giải phẫu học. Âm nhạc đa bè đạt độ
+  tinh tế cao; kiến trúc tìm lại tỉ lệ và đối xứng.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - phuc-hung
-  - renaissance
-  - da-bé
-  - phoi-canh-tuyen-tinh
-  - gian-thuat-co-dien
+- phuc-hung
+- renaissance
+- da-bé
+- phoi-canh-tuyen-tinh
+- gian-thuat-co-dien
 tags:
-  - phuc-hung
-  - renaissance
-  - da-bé
-  - phoi-canh-tuyen-tinh
-  - gian-thuat-co-dien
-genre: "Art & Aesthetics"
+- phuc-hung
+- renaissance
+- da-bé
+- phoi-canh-tuyen-tinh
+- gian-thuat-co-dien
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Phục hưng
 

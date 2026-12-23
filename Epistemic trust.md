@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180048"
-name: "Epistemic trust"
-skos:prefLabel: "Epistemic trust"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180048'
+name: Epistemic trust
+skos:prefLabel: Epistemic trust
 skos:altLabel:
-  - "Tin cậy nhận thức"
-  - "Epistemic reliance"
-skos:definition: "Niềm tin có căn cứ vào một nguồn tri thức hoặc quá trình tạo tri thức, dựa trên bằng chứng về năng lực, tính trung thực và khả năng kiểm chứng của nguồn."
-skos:inScheme: "Philosophy"
+- Tin cậy nhận thức
+- Epistemic reliance
+skos:definition: Niềm tin có căn cứ vào một nguồn tri thức hoặc quá trình tạo tri
+  thức, dựa trên bằng chứng về năng lực, tính trung thực và khả năng kiểm chứng của
+  nguồn.
+skos:inScheme: Philosophy
 skos:broader:
-  - "[[Nhận thức luận]]"
+- '[[Nhận thức luận]]'
 skos:narrower: []
 skos:related:
-  - "[[Nhận thức luận]]"
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[Human-in-the-loop]]"
-dateCreated: "2026-12-17T18:00:48+07:00"
-dateModified: "2026-12-17T18:00:48+07:00"
-inLanguage: "vi"
+- '[[Nhận thức luận]]'
+- '[[Rủi ro ảo giác AI]]'
+- '[[Human-in-the-loop]]'
+dateCreated: '2026-12-17T18:00:48+07:00'
+dateModified: '2026-12-17T18:00:48+07:00'
+inLanguage: vi
 keywords:
-  - epistemic-trust
-  - epistemology
-  - ai-trust
-  - reliability
+- epistemic-trust
+- epistemology
+- ai-trust
+- reliability
 tags:
-  - epistemic-trust
-  - epistemology
-  - ai-trust
-  - reliability
-source: "https://en.wikipedia.org/wiki/Epistemic_trust"
-creativeWorkStatus: "growing"
+- epistemic-trust
+- epistemology
+- ai-trust
+- reliability
+source: https://en.wikipedia.org/wiki/Epistemic_trust
+creativeWorkStatus: growing
 ---
+
+
 
 # Epistemic trust
 

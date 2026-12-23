@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000001"
-name: "Smith predictor"
-skos:prefLabel: "Smith predictor"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000001'
+name: Smith predictor
+skos:prefLabel: Smith predictor
 skos:altLabel:
-  - "Bộ dự báo Smith"
-skos:definition: "Cấu trúc bộ đệm dự báo dùng để bù trễ chết (dead time) lớn trong hệ điều khiển: ước lượng output trễ rồi dịch nhánh phản hồi về thời điểm hiện tại, tránh làm dao động hệ."
-skos:inScheme: "Industrial Automation & Lean"
+- Bộ dự báo Smith
+skos:definition: 'Cấu trúc bộ đệm dự báo dùng để bù trễ chết (dead time) lớn trong
+  hệ điều khiển: ước lượng output trễ rồi dịch nhánh phản hồi về thời điểm hiện tại,
+  tránh làm dao động hệ.'
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lý thuyết điều khiển cổ điển]]"
+- '[[Lý thuyết điều khiển cổ điển]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-  - "[[Điều khiển phản hồi]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T09:41:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+- '[[Điều khiển phản hồi]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T09:41:00+07:00'
+inLanguage: vi
 keywords:
-  - smith-predictor
-  - dead-time
-  - control
+- smith-predictor
+- dead-time
+- control
 tags:
-  - smith-predictor
-  - dead-time
-  - control
-source: "https://en.wikipedia.org/wiki/Smith_predictor"
-creativeWorkStatus: "seed"
+- smith-predictor
+- dead-time
+- control
+source: https://en.wikipedia.org/wiki/Smith_predictor
+creativeWorkStatus: seed
 ---
+
+
 
 # Smith predictor
 

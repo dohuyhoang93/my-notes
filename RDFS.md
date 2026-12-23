@@ -1,41 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209160002"
-name: "RDFS"
-skos:prefLabel: "RDFS"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209160002'
+name: RDFS
+skos:prefLabel: RDFS
 skos:altLabel:
-  - "RDF Schema"
-  - "Lược đồ RDF"
-skos:definition: "Ngôn ngữ lược đồ mở rộng RDF, cung cấp lớp, thuộc tính, quan hệ kế thừa và ràng buộc miền/giá trị (rdfs:domain, rdfs:range) để suy diễn kiểu thực thể."
-skos:inScheme: "Computer Science"
+- RDF Schema
+- Lược đồ RDF
+skos:definition: Ngôn ngữ lược đồ mở rộng RDF, cung cấp lớp, thuộc tính, quan hệ kế
+  thừa và ràng buộc miền/giá trị (rdfs:domain, rdfs:range) để suy diễn kiểu thực thể.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[RDF]]"
+- '[[RDF]]'
 skos:narrower: []
 skos:related:
-  - "[[OWL]]"
-  - "[[SHACL]]"
-  - "[[Ontology (tin học)]]"
-dateCreated: "2026-12-09T16:01:00+07:00"
-dateModified: "2026-12-15T16:00:05+07:00"
-inLanguage: "vi"
+- '[[OWL]]'
+- '[[SHACL]]'
+- '[[Ontology (tin học)]]'
+dateCreated: '2026-12-09T16:01:00+07:00'
+dateModified: '2026-12-15T16:00:05+07:00'
+inLanguage: vi
 keywords:
-  - rdfs
-  - schema
-  - inference
-  - domain-range
+- rdfs
+- schema
+- inference
+- domain-range
 tags:
-  - rdfs
-  - schema
-  - inference
-  - domain-range
-source: "https://www.w3.org/TR/rdf-schema/"
-creativeWorkStatus: "growing"
+- rdfs
+- schema
+- inference
+- domain-range
+source: https://www.w3.org/TR/rdf-schema/
+creativeWorkStatus: growing
 ---
+
+
 
 # RDFS
 

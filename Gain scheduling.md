@@ -1,36 +1,40 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000004"
-name: "Gain scheduling"
-skos:prefLabel: "Gain scheduling"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000004'
+name: Gain scheduling
+skos:prefLabel: Gain scheduling
 skos:altLabel:
-  - "Lập lịch gain"
-skos:definition: "Kỹ thuật thay đổi bộ tham số PID theo vùng làm việc (điểm thiết lập hoặc biến quá trình) để xử lý hệ phi tuyến; mỗi vùng có một tập gain riêng và chuyển tiếp mượt mà giữa chúng."
-skos:inScheme: "Industrial Automation & Lean"
+- Lập lịch gain
+skos:definition: Kỹ thuật thay đổi bộ tham số PID theo vùng làm việc (điểm thiết lập
+  hoặc biến quá trình) để xử lý hệ phi tuyến; mỗi vùng có một tập gain riêng và chuyển
+  tiếp mượt mà giữa chúng.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[PID_controller]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T09:46:00+07:00"
-inLanguage: "vi"
+- '[[PID_controller]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T09:46:00+07:00'
+inLanguage: vi
 keywords:
-  - gain-scheduling
-  - pid
-  - nonlinear
+- gain-scheduling
+- pid
+- nonlinear
 tags:
-  - gain-scheduling
-  - pid
-  - nonlinear
-source: "https://en.wikipedia.org/wiki/Gain_scheduling"
-creativeWorkStatus: "seed"
+- gain-scheduling
+- pid
+- nonlinear
+source: https://en.wikipedia.org/wiki/Gain_scheduling
+creativeWorkStatus: seed
 ---
+
+
 
 # Gain scheduling
 

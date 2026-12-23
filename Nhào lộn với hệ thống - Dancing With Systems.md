@@ -1,45 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261217172503"
-name: "Nhào lộn với hệ thống - Dancing With Systems"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261217172503'
+name: Nhào lộn với hệ thống - Dancing With Systems
 alternateName:
-  - "Dancing With Systems"
-  - "Nhào lộn với hệ thống"
-genre: "Data Analytics & Thinking Tools"
+- Dancing With Systems
+- Nhào lộn với hệ thống
+genre: Data Analytics & Thinking Tools
 about:
-  - "Tư duy hệ thống"
-  - "Động lực học hệ thống"
-  - "Mô hình tảng băng (Iceberg Model)"
+- Tư duy hệ thống
+- Động lực học hệ thống
+- Mô hình tảng băng (Iceberg Model)
 isPartOf:
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
 mentions:
-  - "[[Tư duy hệ thống]]"
-  - "[[Động lực học hệ thống]]"
-  - "[[Mô hình tảng băng (Iceberg Model)]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Tư duy hệ thống và Động lực học hệ thống]]"
-  - "[[Clippings/Dancing With Systems]]"
-dateCreated: "2026-12-17T17:25:03+07:00"
-dateModified: "2026-12-17T17:25:03+07:00"
-inLanguage: "vi"
+- '[[Tư duy hệ thống]]'
+- '[[Động lực học hệ thống]]'
+- '[[Mô hình tảng băng (Iceberg Model)]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Tư duy hệ thống và Động lực học hệ thống]]'
+- '[[Clippings/Dancing With Systems]]'
+dateCreated: '2026-12-17T17:25:03+07:00'
+dateModified: '2026-12-17T17:25:03+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - donella-meadows
-  - mental-models
+- data-tools
+- systems-thinking
+- system-dynamics
+- donella-meadows
+- mental-models
 tags:
-  - data-tools
-  - systems-thinking
-  - system-dynamics
-  - donella-meadows
-  - mental-models
-source: "https://donellameadows.org/archives/dancing-with-systems/"
-creativeWorkStatus: "growing"
+- data-tools
+- systems-thinking
+- system-dynamics
+- donella-meadows
+- mental-models
+source: https://donellameadows.org/archives/dancing-with-systems/
+creativeWorkStatus: growing
 ---
+
+
 
 # Nhào lộn với hệ thống - Dancing With Systems
 

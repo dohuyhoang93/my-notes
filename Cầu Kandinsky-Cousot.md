@@ -1,50 +1,54 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222153000"
-name: "Cầu Kandinsky-Cousot"
-skos:prefLabel: "Cầu Kandinsky-Cousot"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222153000'
+name: Cầu Kandinsky-Cousot
+skos:prefLabel: Cầu Kandinsky-Cousot
 skos:altLabel:
-  - "Kandinsky-Cousot bridge"
-  - "Trừu tượng biểu cảm và trừu tượng an toàn"
-  - "Hai mặt của trừu tượng"
-skos:definition: "Mẫu cấu trúc chung giữa nghệ thuật trừu tượng (Kandinsky) và diễn giải trừu tượng (Cousot & Cousot): chiếu từ không gian giàu xuống không gian thô, bảo toàn tính chất *cần giữ* — chấp nhận chi phí là mất thông tin không thiết yếu."
-skos:inScheme: "Cognitive Science & Thinking"
+- Kandinsky-Cousot bridge
+- Trừu tượng biểu cảm và trừu tượng an toàn
+- Hai mặt của trừu tượng
+skos:definition: 'Mẫu cấu trúc chung giữa nghệ thuật trừu tượng (Kandinsky) và diễn
+  giải trừu tượng (Cousot & Cousot): chiếu từ không gian giàu xuống không gian thô,
+  bảo toàn tính chất *cần giữ* — chấp nhận chi phí là mất thông tin không thiết yếu.'
+skos:inScheme: Cognitive Science & Thinking
 skos:broader:
-  - "[[Abstraction]]"
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Hiện đại]]"
-  - "[[Abstract interpretation]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Problem Solving]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-  - "[[Giới hạn nhận thức]]"
-dateCreated: "2026-12-22T15:30:00+07:00"
-dateModified: "2026-12-22T15:30:00+07:00"
-inLanguage: "vi"
+- '[[Hiện đại]]'
+- '[[Abstract interpretation]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Problem Solving]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+- '[[Giới hạn nhận thức]]'
+dateCreated: '2026-12-22T15:30:00+07:00'
+dateModified: '2026-12-22T15:30:00+07:00'
+inLanguage: vi
 keywords:
-  - kandinsky
-  - cousot
-  - abstraction
-  - abstract-interpretation
-  - art
-  - soundness
-  - imprecision
+- kandinsky
+- cousot
+- abstraction
+- abstract-interpretation
+- art
+- soundness
+- imprecision
 tags:
-  - kandinsky
-  - cousot
-  - abstraction
-  - abstract-interpretation
-  - art
-  - soundness
-  - imprecision
-creativeWorkStatus: "growing"
+- kandinsky
+- cousot
+- abstraction
+- abstract-interpretation
+- art
+- soundness
+- imprecision
+creativeWorkStatus: growing
 ---
+
+
 
 # Cầu Kandinsky-Cousot
 
@@ -59,14 +63,14 @@ creativeWorkStatus: "growing"
 **Mẫu chung (cấu trúc, không phải từ vựng):**
 > **Chiếu từ không gian giàu (rich space) xuống không gian thô (coarse space), sao cho tính chất *cần giữ* vẫn được bảo toàn — chấp nhận chi phí là mất thông tin không thiết yếu.**
 
-| Dimensión | Kandinsky (Nghệ thuật) | Cousot (Khoa học máy tính) |
-|---|---|---|
-| Không gian giàu | Thế giới hình học có thể nhận diện (con người, con ngựa, cây cối...) | Tập trạng thái chương trình vô hạn (giá trị cụ thể của mọi biến) |
-| Không gian thô | Canvas: màu, đường, mặt phẳng, cấu trúc tương đối | Miền trừu tượng hữu hạn trên dàn (interval, octagon, polyhedron...) |
-| Tính chất cần giữ | **Cảm giác / cấu trúc / năng lượng** — điều khiến tác phẩm "sống" | **An toàn (soundness)** — không có lỗi thực nào bị bỏ sót |
-| Chi phí chấp nhận | **Mất nhận diện đối tượng cụ thể** — người xem không thấy "ngựa", thấy "động" | **Imprecision (báo động giả)** — trình báo lỗi ở chỗ thực tế không lỗi |
-| Ai chịu chi phí | Người xem (phải chủ động diễn giải) | Kỹ sư phân tích (phải triệt tiêu false positive) |
-| Không gian thô có *ý nghĩa* không? | Có — nhưng ý nghĩa **không xác định trước**, do người xem đồng tạo | Có — ý nghĩa **được định nghĩa toán học** (concretization γ) |
+| Dimensión                          | Kandinsky (Nghệ thuật)                                                        | Cousot (Khoa học máy tính)                                             |
+| ---------------------------------- | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Không gian giàu                    | Thế giới hình học có thể nhận diện (con người, con ngựa, cây cối...)          | Tập trạng thái chương trình vô hạn (giá trị cụ thể của mọi biến)       |
+| Không gian thô                     | Canvas: màu, đường, mặt phẳng, cấu trúc tương đối                             | Miền trừu tượng hữu hạn trên dàn (interval, octagon, polyhedron...)    |
+| Tính chất cần giữ                  | **Cảm giác / cấu trúc / năng lượng** — điều khiến tác phẩm "sống"             | **An toàn (soundness)** — không có lỗi thực nào bị bỏ sót              |
+| Chi phí chấp nhận                  | **Mất nhận diện đối tượng cụ thể** — người xem không thấy "ngựa", thấy "động" | **Imprecision (báo động giả)** — trình báo lỗi ở chỗ thực tế không lỗi |
+| Ai chịu chi phí                    | Người xem (phải chủ động diễn giải)                                           | Kỹ sư phân tích (phải triệt tiêu false positive)                       |
+| Không gian thô có *ý nghĩa* không? | Có — nhưng ý nghĩa **không xác định trước**, do người xem đồng tạo            | Có — ý nghĩa **được định nghĩa toán học** (concretization γ)           |
 
 ## Trực giác & ẩn dụ
 

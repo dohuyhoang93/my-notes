@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180034"
-name: "Human-in-the-loop"
-skos:prefLabel: "Human-in-the-loop"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180034'
+name: Human-in-the-loop
+skos:prefLabel: Human-in-the-loop
 skos:altLabel:
-  - "HITL"
-  - "Human in the loop"
-  - "Con người trong vòng lặp"
-skos:definition: "Mẫu thiết kế đưa con người vào vòng quyết định của hệ tự động tại các điểm quan trọng — phê duyệt, sửa lỗi hoặc can thiệp dừng — thay vì để hệ hành động hoàn toàn tự trị."
-skos:inScheme: "Artificial Intelligence & LLM"
+- HITL
+- Human in the loop
+- Con người trong vòng lặp
+skos:definition: Mẫu thiết kế đưa con người vào vòng quyết định của hệ tự động tại
+  các điểm quan trọng — phê duyệt, sửa lỗi hoặc can thiệp dừng — thay vì để hệ hành
+  động hoàn toàn tự trị.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[AI-Agent]]"
+- '[[AI-Agent]]'
 skos:narrower: []
 skos:related:
-  - "[[Gate và Approval]]"
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[Epistemic trust]]"
-  - "[[AI-Agent]]"
-dateCreated: "2026-12-17T18:00:34+07:00"
-dateModified: "2026-12-17T18:00:34+07:00"
-inLanguage: "vi"
+- '[[Gate và Approval]]'
+- '[[Rủi ro ảo giác AI]]'
+- '[[Epistemic trust]]'
+- '[[AI-Agent]]'
+dateCreated: '2026-12-17T18:00:34+07:00'
+dateModified: '2026-12-17T18:00:34+07:00'
+inLanguage: vi
 keywords:
-  - human-in-the-loop
-  - hitl
-  - oversight
-  - approval
+- human-in-the-loop
+- hitl
+- oversight
+- approval
 tags:
-  - human-in-the-loop
-  - hitl
-  - oversight
-  - approval
-source: "https://en.wikipedia.org/wiki/Human-in-the-loop"
-creativeWorkStatus: "growing"
+- human-in-the-loop
+- hitl
+- oversight
+- approval
+source: https://en.wikipedia.org/wiki/Human-in-the-loop
+creativeWorkStatus: growing
 ---
+
+
 
 # Human-in-the-loop
 

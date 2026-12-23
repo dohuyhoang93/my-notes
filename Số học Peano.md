@@ -1,36 +1,40 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140005"
-name: "Số học Peano"
-skos:prefLabel: "Số học Peano"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140005'
+name: Số học Peano
+skos:prefLabel: Số học Peano
 skos:altLabel:
-  - "Peano Axioms"
-  - "Tiên đề Peano"
-skos:definition: "Hệ tiên đề do Giuseppe Peano (1889) mô tả số tự nhiên bằng năm tiên đề: tồn tại số 0; mỗi số có đúng một số kế tiếp; 0 không là số kế tiếp của số nào; hàm kế tiếp là đơn ánh; và nguyên lý quy nạp."
-skos:inScheme: "Mathematics"
+- Peano Axioms
+- Tiên đề Peano
+skos:definition: 'Hệ tiên đề do Giuseppe Peano (1889) mô tả số tự nhiên bằng năm tiên
+  đề: tồn tại số 0; mỗi số có đúng một số kế tiếp; 0 không là số kế tiếp của số nào;
+  hàm kế tiếp là đơn ánh; và nguyên lý quy nạp.'
+skos:inScheme: Mathematics
 skos:broader:
-  - "[[Hệ tiên đề hình thức]]"
+- '[[Hệ tiên đề hình thức]]'
 skos:narrower: []
 skos:related:
-  - "[[Định lý bất toàn - Godel]]"
-dateCreated: "2026-12-09T14:00:05+07:00"
-dateModified: "2026-12-18T10:03:00+07:00"
-inLanguage: "vi"
+- '[[Định lý bất toàn - Godel]]'
+dateCreated: '2026-12-09T14:00:05+07:00'
+dateModified: '2026-12-18T10:03:00+07:00'
+inLanguage: vi
 keywords:
-  - math
-  - arithmetic
-  - peano
+- math
+- arithmetic
+- peano
 tags:
-  - math
-  - arithmetic
-  - peano
-creativeWorkStatus: "growing"
+- math
+- arithmetic
+- peano
+creativeWorkStatus: growing
 ---
+
+
 
 # Số học Peano
 

@@ -18,6 +18,13 @@ const isConcept = selectedMode && selectedMode.mode === "concept";
 // BEGIN GENERATED:schemes
 // Sinh từ _system/registry/vault.yaml — KHÔNG sửa tay; chạy vault_ops.py sync
 const domains = [
+  { label: "0. Thiết kế phần mềm", genre: "Software Design", docType: "TechArticle", tag: "software-design" },
+  { label: "0. Kỹ thuật hiệu năng", genre: "Performance Engineering", docType: "TechArticle", tag: "performance-engineering" },
+  { label: "0. Máy tính cá nhân", genre: "Personal Computing", docType: "TechArticle", tag: "personal-computing" },
+  { label: "0. Tương tác người-máy", genre: "Human-Computer Interaction", docType: "TechArticle", tag: "hci" },
+  { label: "0. Hệ điều hành", genre: "Operating System", docType: "TechArticle", tag: "os" },
+  { label: "0. Thiết kế bằng hợp đồng", genre: "Design by Contract", docType: "TechArticle", tag: "dbc" },
+  { label: "0. Tính đồng thời", genre: "Concurrency", docType: "TechArticle", tag: "concurrency" },
   { label: "1. Khoa học máy tính", genre: "Computer Science", docType: "TechArticle", tag: "cs" },
   { label: "2. Lập trình & Kỹ nghệ phần mềm", genre: "Programming & Software Engineering", docType: "TechArticle", tag: "programming" },
   { label: "3. Trí tuệ nhân tạo & LLM", genre: "Artificial Intelligence & LLM", docType: "TechArticle", tag: "ai-llm" },

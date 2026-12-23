@@ -1,40 +1,42 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209000004"
-name: "Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209000004'
+name: Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
+  định lý bất toàn Gödel
 alternateName:
-  - "Brandon Sanderson - giới hạn nhận thức"
-genre: "Philosophy"
+- Brandon Sanderson - giới hạn nhận thức
+genre: Philosophy
 about:
-  - "Định lý bất toàn - Godel"
-  - "Hệ tiên đề hình thức"
+- Định lý bất toàn - Godel
+- Hệ tiên đề hình thức
 mentions:
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Hệ tiên đề hình thức]]"
+- '[[Định lý bất toàn - Godel]]'
+- '[[Hệ tiên đề hình thức]]'
 isPartOf:
-  - "[[MOC - Triết học và Nhận thức luận]]"
+- '[[MOC - Triết học và Nhận thức luận]]'
 canonical: true
-creativeWorkStatus: "growing"
-dateCreated: "2026-11-09T00:00:00+07:00"
-dateModified: "2026-12-15T14:13:00+07:00"
+creativeWorkStatus: growing
+dateCreated: '2026-11-09T00:00:00+07:00'
+dateModified: '2026-12-15T14:13:00+07:00'
 related:
-  - "[[Định lý bất toàn - Godel]]"
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]]"
+- '[[Định lý bất toàn - Godel]]'
+- '[[Hệ tiên đề hình thức]]'
+- '[[Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel]]'
 keywords:
-  - philosophy
-  - worldbuilding
-  - godel
+- philosophy
+- worldbuilding
+- godel
 tags:
-  - philosophy
-  - worldbuilding
-  - godel
-inLanguage: "vi"
+- philosophy
+- worldbuilding
+- godel
+inLanguage: vi
 ---
+
+
 
 
 > [!success] Bản đầy đủ (canonical) của chủ đề này

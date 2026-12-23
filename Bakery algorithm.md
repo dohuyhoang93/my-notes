@@ -1,38 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180006"
-name: "Bakery algorithm"
-skos:prefLabel: "Bakery algorithm"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180006'
+name: Bakery algorithm
+skos:prefLabel: Bakery algorithm
 skos:altLabel:
-  - "Thuật toán tiệm bánh"
-  - "Lamport's bakery algorithm"
-skos:definition: "Thuật toán loại trừ tương hỗ của Lamport (1974): mỗi tiến trình lấy một số thứ tự như khách lấy số ở quầy, tiến trình có số nhỏ hơn (hoặc bằng nhưng ID nhỏ hơn) được vào vùng găng."
-skos:inScheme: "Computer Science"
+- Thuật toán tiệm bánh
+- Lamport's bakery algorithm
+skos:definition: 'Thuật toán loại trừ tương hỗ của Lamport (1974): mỗi tiến trình
+  lấy một số thứ tự như khách lấy số ở quầy, tiến trình có số nhỏ hơn (hoặc bằng nhưng
+  ID nhỏ hơn) được vào vùng găng.'
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Happens-before]]"
-  - "[[Đồng hồ logic]]"
-  - "[[Đồng thuận phân tán]]"
-dateCreated: "2026-12-17T18:00:06+07:00"
-dateModified: "2026-12-18T09:10:00+07:00"
-inLanguage: "vi"
+- '[[Happens-before]]'
+- '[[Đồng hồ logic]]'
+- '[[Đồng thuận phân tán]]'
+dateCreated: '2026-12-17T18:00:06+07:00'
+dateModified: '2026-12-18T09:10:00+07:00'
+inLanguage: vi
 keywords:
-  - bakery-algorithm
-  - mutual-exclusion
-  - lamport
+- bakery-algorithm
+- mutual-exclusion
+- lamport
 tags:
-  - bakery-algorithm
-  - mutual-exclusion
-  - lamport
-source: "https://en.wikipedia.org/wiki/Lamport%27s_bakery_algorithm"
-creativeWorkStatus: "seed"
+- bakery-algorithm
+- mutual-exclusion
+- lamport
+source: https://en.wikipedia.org/wiki/Lamport%27s_bakery_algorithm
+creativeWorkStatus: seed
 ---
+
+
 
 # Bakery algorithm
 

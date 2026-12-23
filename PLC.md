@@ -1,42 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000007"
-name: "PLC"
-skos:prefLabel: "PLC"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000007'
+name: PLC
+skos:prefLabel: PLC
 skos:altLabel:
-  - "Programmable Logic Controller"
-  - "Bộ điều khiển logic lập trình được"
-skos:definition: "Máy tính điều khiển công nghiệp chịu được môi trường khắc nghiệt (nhiệt độ cao, rung, bụi, nhiễu điện từ); chạy vòng quét chương trình (thường là ngôn ngữ IEC 61131-3 như Ladder Diagram) và thực hiện điều khiển rời rạc/PID rời rạc trên phần cứng chuyên dụng."
-skos:inScheme: "Industrial Automation & Lean"
+- Programmable Logic Controller
+- Bộ điều khiển logic lập trình được
+skos:definition: Máy tính điều khiển công nghiệp chịu được môi trường khắc nghiệt
+  (nhiệt độ cao, rung, bụi, nhiễu điện từ); chạy vòng quét chương trình (thường là
+  ngôn ngữ IEC 61131-3 như Ladder Diagram) và thực hiện điều khiển rời rạc/PID rời
+  rạc trên phần cứng chuyên dụng.
+skos:inScheme: Industrial Automation & Lean
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Điều khiển phản hồi]]"
-  - "[[DCS]]"
-  - "[[Điều khiển tầng (cascade control)]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-20T09:00:00+07:00"
-inLanguage: "vi"
+- '[[Điều khiển phản hồi]]'
+- '[[DCS]]'
+- '[[Điều khiển tầng (cascade control)]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-20T09:00:00+07:00'
+inLanguage: vi
 keywords:
-  - plc
-  - programmable-logic-controller
-  - scan-cycle
-  - iec-61131-3
-  - industrial-automation
+- plc
+- programmable-logic-controller
+- scan-cycle
+- iec-61131-3
+- industrial-automation
 tags:
-  - plc
-  - programmable-logic-controller
-  - scan-cycle
-  - iec-61131-3
-  - industrial-automation
-source: "https://en.wikipedia.org/wiki/Programmable_logic_controller"
-creativeWorkStatus: "growing"
+- plc
+- programmable-logic-controller
+- scan-cycle
+- iec-61131-3
+- industrial-automation
+source: https://en.wikipedia.org/wiki/Programmable_logic_controller
+creativeWorkStatus: growing
 ---
+
+
 
 # PLC
 

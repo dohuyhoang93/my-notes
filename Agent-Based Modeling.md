@@ -1,47 +1,52 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222110001"
-name: "Agent-Based Modeling"
-skos:prefLabel: "Agent-Based Modeling"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222110001'
+name: Agent-Based Modeling
+skos:prefLabel: Agent-Based Modeling
 skos:altLabel:
-  - "ABM"
-  - "Mô hình hóa dựa trên tác tử"
-  - "Mô phỏng đa tác tử"
-skos:definition: "Phương pháp mô phỏng hệ thống bằng hàng nghìn đến hàng tỷ cá thể (agent) độc lập, mỗi cá thể có thuộc tính, trí nhớ và bộ quy tắc hành xử cục bộ riêng; các hiện tượng vĩ mô (emergence) tự nảy sinh từ tương tác giữa các tác tử mà không được lập trình trực tiếp."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- ABM
+- Mô hình hóa dựa trên tác tử
+- Mô phỏng đa tác tử
+skos:definition: Phương pháp mô phỏng hệ thống bằng hàng nghìn đến hàng tỷ cá thể
+  (agent) độc lập, mỗi cá thể có thuộc tính, trí nhớ và bộ quy tắc hành xử cục bộ
+  riêng; các hiện tượng vĩ mô (emergence) tự nảy sinh từ tương tác giữa các tác tử
+  mà không được lập trình trực tiếp.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Complex Systems]]"
+- '[[Complex Systems]]'
 skos:narrower: []
 skos:related:
-  - "[[Động lực học hệ thống]]"
-  - "[[Genetic Algorithms]]"
-  - "[[Discrete Event Simulation]]"
-  - "[[Digital Twin]]"
-  - "[[Emergence]]"
-  - "[[Cellular Automata]]"
-dateCreated: "2026-12-22T11:00:00+07:00"
-dateModified: "2026-12-22T13:05:00+07:00"
-inLanguage: "vi"
+- '[[Động lực học hệ thống]]'
+- '[[Genetic Algorithms]]'
+- '[[Discrete Event Simulation]]'
+- '[[Digital Twin]]'
+- '[[Emergence]]'
+- '[[Cellular Automata]]'
+dateCreated: '2026-12-22T11:00:00+07:00'
+dateModified: '2026-12-22T13:05:00+07:00'
+inLanguage: vi
 keywords:
-  - abm
-  - agent-based-modeling
-  - emergence
-  - simulation
-  - bottom-up
+- abm
+- agent-based-modeling
+- emergence
+- simulation
+- bottom-up
 tags:
-  - abm
-  - agent-based-modeling
-  - emergence
-  - simulation
-  - bottom-up
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- abm
+- agent-based-modeling
+- emergence
+- simulation
+- bottom-up
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Agent-Based Modeling
 

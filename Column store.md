@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180016"
-name: "Column store"
-skos:prefLabel: "Column store"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180016'
+name: Column store
+skos:prefLabel: Column store
 skos:altLabel:
-  - "Columnar store"
-  - "Column-oriented database"
-  - "CSDL cột"
-skos:definition: "Cách lưu dữ liệu theo cột thay vì theo hàng, cho phép nén tốt và chỉ đọc những cột cần thiết — phù hợp truy vấn phân tích (OLAP) quét nhiều bản ghi nhưng ít cột."
-skos:inScheme: "Computer Science"
+- Columnar store
+- Column-oriented database
+- CSDL cột
+skos:definition: Cách lưu dữ liệu theo cột thay vì theo hàng, cho phép nén tốt và
+  chỉ đọc những cột cần thiết — phù hợp truy vấn phân tích (OLAP) quét nhiều bản ghi
+  nhưng ít cột.
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[One size fits all]]"
-  - "[[Lakehouse]]"
-  - "[[Stream processing]]"
-dateCreated: "2026-12-17T18:00:16+07:00"
-dateModified: "2026-12-19T08:30:00+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[One size fits all]]'
+- '[[Lakehouse]]'
+- '[[Stream processing]]'
+dateCreated: '2026-12-17T18:00:16+07:00'
+dateModified: '2026-12-19T08:30:00+07:00'
+inLanguage: vi
 keywords:
-  - column-store
-  - olap
-  - columnar
-  - data-warehouse
+- column-store
+- olap
+- columnar
+- data-warehouse
 tags:
-  - column-store
-  - olap
-  - columnar
-  - data-warehouse
-source: "https://en.wikipedia.org/wiki/Column-oriented_DBMS"
-creativeWorkStatus: "growing"
+- column-store
+- olap
+- columnar
+- data-warehouse
+source: https://en.wikipedia.org/wiki/Column-oriented_DBMS
+creativeWorkStatus: growing
 ---
+
+
 
 # Column store
 

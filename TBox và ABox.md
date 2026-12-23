@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180032"
-name: "TBox và ABox"
-skos:prefLabel: "TBox và ABox"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180032'
+name: TBox và ABox
+skos:prefLabel: TBox và ABox
 skos:altLabel:
-  - "TBox"
-  - "ABox"
-  - "Terminological box"
-  - "Assertional box"
-skos:definition: "Hai thành phần của một ontology trong logic mô tả: TBox (terminological box) chứa tri thức về khái niệm, lớp và quan hệ; ABox (assertional box) chứa các khẳng định về cá thể cụ thể."
-skos:inScheme: "Ontology"
+- TBox
+- ABox
+- Terminological box
+- Assertional box
+skos:definition: 'Hai thành phần của một ontology trong logic mô tả: TBox (terminological
+  box) chứa tri thức về khái niệm, lớp và quan hệ; ABox (assertional box) chứa các
+  khẳng định về cá thể cụ thể.'
+skos:inScheme: Ontology
 skos:broader:
-  - "[[Ontology (tin học)]]"
+- '[[Ontology (tin học)]]'
 skos:narrower: []
 skos:related:
-  - "[[OWL]]"
-  - "[[SHACL]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Ontology (tin học)]]"
-dateCreated: "2026-12-17T18:00:32+07:00"
-dateModified: "2026-12-19T08:42:00+07:00"
-inLanguage: "vi"
+- '[[OWL]]'
+- '[[SHACL]]'
+- '[[Đồ thị tri thức]]'
+- '[[Ontology (tin học)]]'
+dateCreated: '2026-12-17T18:00:32+07:00'
+dateModified: '2026-12-19T08:42:00+07:00'
+inLanguage: vi
 keywords:
-  - tbox
-  - abox
-  - description-logic
-  - ontology
+- tbox
+- abox
+- description-logic
+- ontology
 tags:
-  - tbox
-  - abox
-  - description-logic
-  - ontology
-source: "https://en.wikipedia.org/wiki/Description_logic"
-creativeWorkStatus: "growing"
+- tbox
+- abox
+- description-logic
+- ontology
+source: https://en.wikipedia.org/wiki/Description_logic
+creativeWorkStatus: growing
 ---
+
+
 
 # TBox và ABox
 

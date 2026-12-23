@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000005"
-name: "Điều khiển tầng (cascade control)"
-skos:prefLabel: "Điều khiển tầng (cascade control)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000005'
+name: Điều khiển tầng (cascade control)
+skos:prefLabel: Điều khiển tầng (cascade control)
 skos:altLabel:
-  - "Cascade control"
-  - "Điều khiển nhiều vòng"
-skos:definition: "Kiến trúc hai vòng PID xếp chồng: vòng ngoài điều khiển biến chính (ví dụ nhiệt độ bể nước) đặt giá trị đặt cho vòng trong điều khiển biến phụ nhanh hơn (ví dụ nhiệt độ thanh gia nhiệt), giúp từ chối nhiễu sớm."
-skos:inScheme: "Industrial Automation & Lean"
+- Cascade control
+- Điều khiển nhiều vòng
+skos:definition: 'Kiến trúc hai vòng PID xếp chồng: vòng ngoài điều khiển biến chính
+  (ví dụ nhiệt độ bể nước) đặt giá trị đặt cho vòng trong điều khiển biến phụ nhanh
+  hơn (ví dụ nhiệt độ thanh gia nhiệt), giúp từ chối nhiễu sớm.'
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[PID_controller]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T10:20:00+07:00"
-inLanguage: "vi"
+- '[[PID_controller]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T10:20:00+07:00'
+inLanguage: vi
 keywords:
-  - cascade-control
-  - pid
-  - nested-loop
+- cascade-control
+- pid
+- nested-loop
 tags:
-  - cascade-control
-  - pid
-  - nested-loop
-source: "https://en.wikipedia.org/wiki/Cascade_control"
-creativeWorkStatus: "growing"
+- cascade-control
+- pid
+- nested-loop
+source: https://en.wikipedia.org/wiki/Cascade_control
+creativeWorkStatus: growing
 ---
+
+
 
 # Điều khiển tầng (cascade control)
 

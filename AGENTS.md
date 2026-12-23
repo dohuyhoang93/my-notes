@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-22T20:57:50+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-23T13:22:33+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
-- File `.md` toàn vault: **225**; note ở root: **187**
-- Khái niệm Lớp 1: **145** · Tài liệu Lớp 2: **30** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=139, `seed`=31
+- File `.md` toàn vault: **379**; note ở root: **339**
+- Khái niệm Lớp 1: **295** · Tài liệu Lớp 2: **32** · MOC: **9** · Dashboard: **1**
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=191, `seed`=131
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 
@@ -196,6 +196,13 @@ creativeWorkStatus: "growing"
 <!-- BEGIN GENERATED:schemes -->
 | # | Lĩnh vực (`genre` / `skos:inScheme`) | Mã (`tag`) | ID registry |
 |---:|---|---|---|
+| 0 | Software Design | `software-design` | `software-design` |
+| 0 | Performance Engineering | `performance-engineering` | `performance-engineering` |
+| 0 | Personal Computing | `personal-computing` | `personal-computing` |
+| 0 | Human-Computer Interaction | `hci` | `human-computer-interaction` |
+| 0 | Operating System | `os` | `operating-system` |
+| 0 | Design by Contract | `dbc` | `design-by-contract` |
+| 0 | Concurrency | `concurrency` | `concurrency` |
 | 1 | Computer Science | `cs` | `computer-science` |
 | 2 | Programming & Software Engineering | `programming` | `programming` |
 | 3 | Artificial Intelligence & LLM | `ai-llm` | `ai-llm` |

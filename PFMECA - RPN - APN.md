@@ -1,38 +1,38 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:HowTo"
-identifier: "20261209000011"
-name: "PFMECA - RPN - APN"
-description: "Hướng dẫn phân biệt AP với RPN Cách dễ hiểu nhất"
-genre: "Industrial Automation & Lean"
-inLanguage: "vi"
-dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-17T17:37:00+07:00"
-
-source: "https://vi.wikipedia.org/wiki/PFMEA"
-creativeWorkStatus: "growing"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:HowTo
+identifier: '20261209000011'
+name: PFMECA - RPN - APN
+description: Hướng dẫn phân biệt AP với RPN Cách dễ hiểu nhất
+genre: Industrial Automation & Lean
+inLanguage: vi
+dateCreated: '2026-12-09T00:00:00+07:00'
+dateModified: '2026-12-17T17:37:00+07:00'
+source: https://vi.wikipedia.org/wiki/PFMEA
+creativeWorkStatus: growing
 keywords:
-  - pfmeca
-  - rpn
-  - ap
-  - risk-priority
+- pfmeca
+- rpn
+- ap
+- risk-priority
 tags:
-  - pfmeca
-  - rpn
-  - ap
-  - risk-priority
+- pfmeca
+- rpn
+- ap
+- risk-priority
 isPartOf:
-  - "[[MOC - Tự động hóa và Lean]]"
+- '[[MOC - Tự động hóa và Lean]]'
 mentions:
-  - "[[PFMECA]]"
-  - "[[RPN-AP]]"
+- '[[PFMECA]]'
+- '[[RPN-AP]]'
 about:
-  - "PFMECA"
-  - "RPN/AP"
+- PFMECA
+- RPN/AP
 ---
+
+
 
 
 # PFMECA - RPN - APN

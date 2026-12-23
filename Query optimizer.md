@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180014"
-name: "Query optimizer"
-skos:prefLabel: "Query optimizer"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180014'
+name: Query optimizer
+skos:prefLabel: Query optimizer
 skos:altLabel:
-  - "Query planner"
-  - "Bộ tối ưu truy vấn"
-skos:definition: "Thành phần của hệ quản trị cơ sở dữ liệu chọn kế hoạch thực thi cho một truy vấn khai báo: thứ tự join, cách truy cập bảng, dùng chỉ mục nào, thuật toán join nào — dựa trên thống kê và mô hình chi phí."
-skos:inScheme: "Computer Science"
+- Query planner
+- Bộ tối ưu truy vấn
+skos:definition: 'Thành phần của hệ quản trị cơ sở dữ liệu chọn kế hoạch thực thi
+  cho một truy vấn khai báo: thứ tự join, cách truy cập bảng, dùng chỉ mục nào, thuật
+  toán join nào — dựa trên thống kê và mô hình chi phí.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Cơ sở dữ liệu quan hệ]]"
+- '[[Cơ sở dữ liệu quan hệ]]'
 skos:narrower: []
 skos:related:
-  - "[[Chỉ mục (index, B-tree)]]"
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[One size fits all]]"
-dateCreated: "2026-12-17T18:00:14+07:00"
-dateModified: "2026-12-19T08:14:00+07:00"
-inLanguage: "vi"
+- '[[Chỉ mục (index, B-tree)]]'
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[One size fits all]]'
+dateCreated: '2026-12-17T18:00:14+07:00'
+dateModified: '2026-12-19T08:14:00+07:00'
+inLanguage: vi
 keywords:
-  - query-optimizer
-  - cost-based
-  - query-plan
-  - database
+- query-optimizer
+- cost-based
+- query-plan
+- database
 tags:
-  - query-optimizer
-  - cost-based
-  - query-plan
-  - database
-source: "https://en.wikipedia.org/wiki/Query_optimization"
-creativeWorkStatus: "growing"
+- query-optimizer
+- cost-based
+- query-plan
+- database
+source: https://en.wikipedia.org/wiki/Query_optimization
+creativeWorkStatus: growing
 ---
+
+
 
 # Query optimizer
 

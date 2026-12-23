@@ -1,44 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140001"
-name: "Triết học"
-skos:prefLabel: "Triết học"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140001'
+name: Triết học
+skos:prefLabel: Triết học
 skos:altLabel:
-  - "Philosophy"
-  - "Triết"
-skos:definition: "Ngành nghiên cứu nền tảng về tồn tại, tri thức, giá trị, lý tính và ngôn ngữ; đặt câu hỏi về những giả định mà các ngành khoa học khác mặc nhiên chấp nhận."
-skos:inScheme: "Philosophy"
+- Philosophy
+- Triết
+skos:definition: Ngành nghiên cứu nền tảng về tồn tại, tri thức, giá trị, lý tính
+  và ngôn ngữ; đặt câu hỏi về những giả định mà các ngành khoa học khác mặc nhiên
+  chấp nhận.
+skos:inScheme: Philosophy
 skos:broader: []
 skos:narrower:
-  - "[[Bản thể học]]"
-  - "[[Nhận thức luận]]"
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
-  - "[[Luân lý học]]"
+- '[[Bản thể học]]'
+- '[[Nhận thức luận]]'
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
+- '[[Luân lý học]]'
 skos:related:
-  - "[[Logic toán học]]"
-dateCreated: "2026-12-09T14:00:01+07:00"
-dateModified: "2026-12-20T11:10:00+07:00"
-inLanguage: "vi"
+- '[[Logic toán học]]'
+dateCreated: '2026-12-09T14:00:01+07:00'
+dateModified: '2026-12-20T11:10:00+07:00'
+inLanguage: vi
 keywords:
-  - philosophy
-  - metaphysics
-  - epistemology
-  - ethics
-  - logic
+- philosophy
+- metaphysics
+- epistemology
+- ethics
+- logic
 tags:
-  - philosophy
-  - metaphysics
-  - epistemology
-  - ethics
-  - logic
-source: "https://en.wikipedia.org/wiki/Philosophy"
-creativeWorkStatus: "growing"
+- philosophy
+- metaphysics
+- epistemology
+- ethics
+- logic
+source: https://en.wikipedia.org/wiki/Philosophy
+creativeWorkStatus: growing
 ---
+
+
 
 # Triết học
 

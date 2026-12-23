@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180056"
-name: "OPC UA"
-skos:prefLabel: "OPC UA"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180056'
+name: OPC UA
+skos:prefLabel: OPC UA
 skos:altLabel:
-  - "OPC Unified Architecture"
-  - "Open Platform Communications Unified Architecture"
-skos:definition: "Open Platform Communications Unified Architecture — chuẩn giao tiếp công nghiệp độc lập nền tảng, có mô hình thông tin phong phú, bảo mật và hỗ trợ client/server lẫn pub/sub."
-skos:inScheme: "Industrial Automation & Lean"
+- OPC Unified Architecture
+- Open Platform Communications Unified Architecture
+skos:definition: Open Platform Communications Unified Architecture — chuẩn giao tiếp
+  công nghiệp độc lập nền tảng, có mô hình thông tin phong phú, bảo mật và hỗ trợ
+  client/server lẫn pub/sub.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[SCADA và HMI]]"
+- '[[SCADA và HMI]]'
 skos:narrower: []
 skos:related:
-  - "[[SCADA và HMI]]"
-  - "[[PLC]]"
-  - "[[DCS]]"
-dateCreated: "2026-12-17T18:00:56+07:00"
-dateModified: "2026-12-17T18:00:56+07:00"
-inLanguage: "vi"
+- '[[SCADA và HMI]]'
+- '[[PLC]]'
+- '[[DCS]]'
+dateCreated: '2026-12-17T18:00:56+07:00'
+dateModified: '2026-12-17T18:00:56+07:00'
+inLanguage: vi
 keywords:
-  - opc-ua
-  - industrial-communication
-  - iiot
-  - interoperability
+- opc-ua
+- industrial-communication
+- iiot
+- interoperability
 tags:
-  - opc-ua
-  - industrial-communication
-  - iiot
-  - interoperability
-source: "https://en.wikipedia.org/wiki/OPC_Unified_Architecture"
-creativeWorkStatus: "growing"
+- opc-ua
+- industrial-communication
+- iiot
+- interoperability
+source: https://en.wikipedia.org/wiki/OPC_Unified_Architecture
+creativeWorkStatus: growing
 ---
+
+
 
 # OPC UA
 

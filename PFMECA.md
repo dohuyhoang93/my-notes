@@ -1,40 +1,43 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209150006"
-name: "PFMECA"
-skos:prefLabel: "PFMECA"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150006'
+name: PFMECA
+skos:prefLabel: PFMECA
 skos:altLabel:
-  - "Process Failure Mode and Effects Analysis"
-skos:definition: "Definition of PFMECA in the context of knowledge management and Industrial Automation & Lean."
-skos:inScheme: "Industrial Automation & Lean"
+- Process Failure Mode and Effects Analysis
+skos:definition: Definition of PFMECA in the context of knowledge management and Industrial
+  Automation & Lean.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lean]]"
+- '[[Lean]]'
 skos:narrower:
-  - "[[RPN-AP]]"
+- '[[RPN-AP]]'
 skos:related:
-  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
-  - "[[RPN-AP]]"
-dateCreated: "2026-12-09T14:52:39+07:00"
-dateModified: "2026-12-17T17:38:00+07:00"
-inLanguage: "vi"
+- '[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]'
+- '[[RPN-AP]]'
+dateCreated: '2026-12-09T14:52:39+07:00'
+dateModified: '2026-12-17T17:38:00+07:00'
+inLanguage: vi
 keywords:
-  - pfmeca
-  - failure-mode
-  - risk-analysis
-  - manufacturing
+- pfmeca
+- failure-mode
+- risk-analysis
+- manufacturing
 tags:
-  - pfmeca
-  - failure-mode
-  - risk-analysis
-  - manufacturing
-source: "https://vi.wikipedia.org/wiki/PFMEA"
-creativeWorkStatus: "growing"
+- pfmeca
+- failure-mode
+- risk-analysis
+- manufacturing
+source: https://vi.wikipedia.org/wiki/PFMEA
+creativeWorkStatus: growing
 ---
+
+
 
 # PFMECA
 

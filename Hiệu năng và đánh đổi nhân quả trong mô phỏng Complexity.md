@@ -1,50 +1,53 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:TechArticle"
-identifier: "20261222000002"
-name: "Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:TechArticle
+identifier: '20261222000002'
+name: Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity
 alternateName:
-  - "Hiệu năng tính toán và đánh đổi nhân quả trong mô phỏng Complexity quy mô lớn (ABM + GA trên GPU & HPC)"
-genre: "Data Analytics & Thinking Tools"
+- Hiệu năng tính toán và đánh đổi nhân quả trong mô phỏng Complexity quy mô lớn (ABM
+  + GA trên GPU & HPC)
+genre: Data Analytics & Thinking Tools
 about:
-  - "Complex Systems"
-  - "Programming"
+- Complex Systems
+- Programming
 isPartOf: []
 mentions:
-  - "[[Complex Systems]]"
-  - "[[Programming]]"
-  - "[[Abstraction]]"
-  - "[[Từ System Dynamics đến Complexity Theory]]"
-  - "[[Agent-Based Modeling]]"
-  - "[[Discrete Event Simulation]]"
-  - "[[Genetic Algorithms]]"
-  - "[[Data-Oriented Design]]"
-  - "[[MOC - Tư duy hệ thống và Công cụ tư duy]]"
-dateCreated: "2026-12-22T00:00:00+07:00"
-dateModified: "2026-12-22T12:35:00+07:00"
-inLanguage: "vi"
+- '[[Complex Systems]]'
+- '[[Programming]]'
+- '[[Abstraction]]'
+- '[[Từ System Dynamics đến Complexity Theory]]'
+- '[[Agent-Based Modeling]]'
+- '[[Discrete Event Simulation]]'
+- '[[Genetic Algorithms]]'
+- '[[Data-Oriented Design]]'
+- '[[MOC - Tư duy hệ thống và Công cụ tư duy]]'
+dateCreated: '2026-12-22T00:00:00+07:00'
+dateModified: '2026-12-22T12:35:00+07:00'
+inLanguage: vi
 keywords:
-  - abm
-  - genetic-algorithms
-  - gpu
-  - hpc
-  - pdes
-  - soa
-  - complexity
+- abm
+- genetic-algorithms
+- gpu
+- hpc
+- pdes
+- soa
+- complexity
 tags:
-  - abm
-  - genetic-algorithms
-  - gpu
-  - hpc
-  - pdes
-  - soa
-  - complexity
-source: "_source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md"
-creativeWorkStatus: "growing"
+- abm
+- genetic-algorithms
+- gpu
+- hpc
+- pdes
+- soa
+- complexity
+source: _source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity
 

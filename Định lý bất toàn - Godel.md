@@ -1,50 +1,56 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261207120000"
-name: "Định lý bất toàn Gödel"
-skos:prefLabel: "Định lý bất toàn Gödel"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261207120000'
+name: Định lý bất toàn Gödel
+skos:prefLabel: Định lý bất toàn Gödel
 skos:altLabel:
-  - "Định lý bất toàn - Godel"
-  - "Định lý Gödel"
-  - "Gödel's Incompleteness Theorems"
-skos:definition: "Hai định lý của Kurt Gödel (1931): (1) mọi hệ hình thức nhất quán, tiên đề hóa hiệu quả và đủ mạnh để biểu diễn số học cơ bản đều chứa mệnh đề đúng nhưng không chứng minh được cũng không bác bỏ được bên trong hệ; (2) hệ như vậy không thể chứng minh tính nhất quán của chính nó bằng phương tiện hình thức hóa trong hệ."
-skos:inScheme: "Mathematics"
+- Định lý bất toàn - Godel
+- Định lý Gödel
+- Gödel's Incompleteness Theorems
+skos:definition: 'Hai định lý của Kurt Gödel (1931): (1) mọi hệ hình thức nhất quán,
+  tiên đề hóa hiệu quả và đủ mạnh để biểu diễn số học cơ bản đều chứa mệnh đề đúng
+  nhưng không chứng minh được cũng không bác bỏ được bên trong hệ; (2) hệ như vậy
+  không thể chứng minh tính nhất quán của chính nó bằng phương tiện hình thức hóa
+  trong hệ.'
+skos:inScheme: Mathematics
 skos:broader:
-  - "[[Logic toán học]]"
+- '[[Logic toán học]]'
 skos:narrower: []
 skos:related:
-  - "[[Hệ tiên đề hình thức]]"
-  - "[[Hệ thống hình thức]]"
-  - "[[Số học Peano]]"
-  - "[[Nhận thức luận]]"
-  - "[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]]"
-dateCreated: "2026-12-07T00:00:00+07:00"
-dateModified: "2026-12-17T17:38:00+07:00"
-inLanguage: "vi"
+- '[[Hệ tiên đề hình thức]]'
+- '[[Hệ thống hình thức]]'
+- '[[Số học Peano]]'
+- '[[Nhận thức luận]]'
+- '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
+  định lý bất toàn Gödel]]'
+dateCreated: '2026-12-07T00:00:00+07:00'
+dateModified: '2026-12-17T17:38:00+07:00'
+inLanguage: vi
 keywords:
-  - mathematics
-  - logic
-  - incompleteness
-  - kurt-godel
-  - định-lý-gödel
-  - định-lý-bất-toàn-gödel
-  - gödel-s-incompleteness-theorems
+- mathematics
+- logic
+- incompleteness
+- kurt-godel
+- định-lý-gödel
+- định-lý-bất-toàn-gödel
+- gödel-s-incompleteness-theorems
 tags:
-  - mathematics
-  - logic
-  - incompleteness
-  - kurt-godel
-  - định-lý-gödel
-  - định-lý-bất-toàn-gödel
-  - gödel-s-incompleteness-theorems
-creativeWorkStatus: "growing"
+- mathematics
+- logic
+- incompleteness
+- kurt-godel
+- định-lý-gödel
+- định-lý-bất-toàn-gödel
+- gödel-s-incompleteness-theorems
+creativeWorkStatus: growing
 ---
+
+
 
 # Định lý bất toàn Gödel (Gödel's Incompleteness Theorems)
 

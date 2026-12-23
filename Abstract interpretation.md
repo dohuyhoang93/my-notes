@@ -1,45 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180052"
-name: "Abstract interpretation"
-skos:prefLabel: "Abstract interpretation"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180052'
+name: Abstract interpretation
+skos:prefLabel: Abstract interpretation
 skos:altLabel:
-  - "Diễn giải trừu tượng"
-skos:definition: "Khung lý thuyết của Cousot và Cousot (1977) để xấp xỉ ngữ nghĩa chương trình một cách an toàn: ánh xạ ngữ nghĩa cụ thể sang miền trừu tượng (dàn) và tính điểm bất động."
-skos:inScheme: "Computer Science"
+- Diễn giải trừu tượng
+skos:definition: 'Khung lý thuyết của Cousot và Cousot (1977) để xấp xỉ ngữ nghĩa
+  chương trình một cách an toàn: ánh xạ ngữ nghĩa cụ thể sang miền trừu tượng (dàn)
+  và tính điểm bất động.'
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Phân tích tĩnh (static analysis)]]"
+- '[[Phân tích tĩnh (static analysis)]]'
 skos:narrower: []
 skos:related:
-  - "[[Phân tích tĩnh (static analysis)]]"
-  - "[[Lý thuyết dàn (lattice)]]"
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-17T18:00:52+07:00"
-dateModified: "2026-12-22T15:55:00+07:00"
-inLanguage: "vi"
+- '[[Phân tích tĩnh (static analysis)]]'
+- '[[Lý thuyết dàn (lattice)]]'
+- '[[CFG (Control Flow Graph)]]'
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-17T18:00:52+07:00'
+dateModified: '2026-12-22T15:55:00+07:00'
+inLanguage: vi
 keywords:
-  - abstract-interpretation
-  - soundness
-  - domain-theory
-  - static-analysis
+- abstract-interpretation
+- soundness
+- domain-theory
+- static-analysis
 tags:
-  - abstract-interpretation
-  - soundness
-  - domain-theory
-  - static-analysis
-source: "https://en.wikipedia.org/wiki/Abstract_interpretation"
-creativeWorkStatus: "growing"
+- abstract-interpretation
+- soundness
+- domain-theory
+- static-analysis
+source: https://en.wikipedia.org/wiki/Abstract_interpretation
+creativeWorkStatus: growing
 ---
+
+
 
 # Abstract interpretation
 

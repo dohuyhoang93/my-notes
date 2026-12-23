@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215113740"
-name: "Lý thuyết tập hợp"
-skos:prefLabel: "Lý thuyết tập hợp"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215113740'
+name: Lý thuyết tập hợp
+skos:prefLabel: Lý thuyết tập hợp
 skos:altLabel:
-  - "Set Theory"
-  - "Lý thuyết tập hợp tiên đề"
-  - "ZFC"
-skos:definition: "Nền tảng của toán học hiện đại: nghiên cứu tập hợp, quan hệ thuộc (∈) và các phép toán trên tập, với hệ tiên đề ZFC quy định tập nào được phép tồn tại; mọi đối tượng toán học — quan hệ, hàm, số — đều biểu diễn được dưới dạng tập."
-skos:inScheme: "Mathematics"
+- Set Theory
+- Lý thuyết tập hợp tiên đề
+- ZFC
+skos:definition: 'Nền tảng của toán học hiện đại: nghiên cứu tập hợp, quan hệ thuộc
+  (∈) và các phép toán trên tập, với hệ tiên đề ZFC quy định tập nào được phép tồn
+  tại; mọi đối tượng toán học — quan hệ, hàm, số — đều biểu diễn được dưới dạng tập.'
+skos:inScheme: Mathematics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Lý thuyết phạm trù]]"
-  - "[[Logic toán học]]"
-  - "[[Hệ thống hình thức]]"
-  - "[[Datalog]]"
-dateCreated: "2026-12-15T11:37:40+07:00"
-dateModified: "2026-12-15T11:37:40+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết phạm trù]]'
+- '[[Logic toán học]]'
+- '[[Hệ thống hình thức]]'
+- '[[Datalog]]'
+dateCreated: '2026-12-15T11:37:40+07:00'
+dateModified: '2026-12-15T11:37:40+07:00'
+inLanguage: vi
 keywords:
-  - math
-  - set-theory
-  - zfc
-  - foundation
+- math
+- set-theory
+- zfc
+- foundation
 tags:
-  - math
-  - set-theory
-  - zfc
-  - foundation
-source: "https://en.wikipedia.org/wiki/Set_theory"
-creativeWorkStatus: "growing"
+- math
+- set-theory
+- zfc
+- foundation
+source: https://en.wikipedia.org/wiki/Set_theory
+creativeWorkStatus: growing
 ---
+
+
 
 # Lý thuyết tập hợp
 

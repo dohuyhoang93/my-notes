@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180008"
-name: "Replicated state machine"
-skos:prefLabel: "Replicated state machine"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180008'
+name: Replicated state machine
+skos:prefLabel: Replicated state machine
 skos:altLabel:
-  - "State machine replication"
-  - "Sao chép máy trạng thái"
-skos:definition: "Kỹ thuật sao chép một máy trạng thái tất định trên nhiều nút bằng cách thống nhất thứ tự các lệnh đầu vào, nhờ đó mọi nút áp dụng cùng chuỗi lệnh sẽ đi tới cùng trạng thái."
-skos:inScheme: "Computer Science"
+- State machine replication
+- Sao chép máy trạng thái
+skos:definition: Kỹ thuật sao chép một máy trạng thái tất định trên nhiều nút bằng
+  cách thống nhất thứ tự các lệnh đầu vào, nhờ đó mọi nút áp dụng cùng chuỗi lệnh
+  sẽ đi tới cùng trạng thái.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Máy trạng thái hữu hạn]]"
+- '[[Máy trạng thái hữu hạn]]'
 skos:narrower: []
 skos:related:
-  - "[[Đồng thuận phân tán]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Event Sourcing]]"
-  - "[[Raft]]"
-  - "[[Paxos]]"
-dateCreated: "2026-12-17T18:00:08+07:00"
-dateModified: "2026-12-18T09:12:00+07:00"
-inLanguage: "vi"
+- '[[Đồng thuận phân tán]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Event Sourcing]]'
+- '[[Raft]]'
+- '[[Paxos]]'
+dateCreated: '2026-12-17T18:00:08+07:00'
+dateModified: '2026-12-18T09:12:00+07:00'
+inLanguage: vi
 keywords:
-  - state-machine-replication
-  - replication
-  - consensus
+- state-machine-replication
+- replication
+- consensus
 tags:
-  - state-machine-replication
-  - replication
-  - consensus
-source: "https://en.wikipedia.org/wiki/State_machine_replication"
-creativeWorkStatus: "growing"
+- state-machine-replication
+- replication
+- consensus
+source: https://en.wikipedia.org/wiki/State_machine_replication
+creativeWorkStatus: growing
 ---
+
+
 
 # Replicated state machine
 

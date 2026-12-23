@@ -1,41 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180049"
-name: "Lý thuyết đồ thị"
-skos:prefLabel: "Lý thuyết đồ thị"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180049'
+name: Lý thuyết đồ thị
+skos:prefLabel: Lý thuyết đồ thị
 skos:altLabel:
-  - "Graph theory"
-  - "Đồ thị học"
-skos:definition: "Nhánh toán học nghiên cứu đồ thị — tập đỉnh và tập cạnh nối chúng — cùng các khái niệm đường đi, chu trình, liên thông, cây và sắc số."
-skos:inScheme: "Mathematics"
+- Graph theory
+- Đồ thị học
+skos:definition: Nhánh toán học nghiên cứu đồ thị — tập đỉnh và tập cạnh nối chúng
+  — cùng các khái niệm đường đi, chu trình, liên thông, cây và sắc số.
+skos:inScheme: Mathematics
 skos:broader: []
 skos:narrower:
-  - "[[CFG (Control Flow Graph)]]"
+- '[[CFG (Control Flow Graph)]]'
 skos:related:
-  - "[[Lý thuyết tập hợp]]"
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Đồ thị tri thức]]"
-dateCreated: "2026-12-17T18:00:49+07:00"
-dateModified: "2026-12-18T10:06:00+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết tập hợp]]'
+- '[[CFG (Control Flow Graph)]]'
+- '[[Đồ thị tri thức]]'
+dateCreated: '2026-12-17T18:00:49+07:00'
+dateModified: '2026-12-18T10:06:00+07:00'
+inLanguage: vi
 keywords:
-  - graph-theory
-  - graphs
-  - trees
-  - combinatorics
+- graph-theory
+- graphs
+- trees
+- combinatorics
 tags:
-  - graph-theory
-  - graphs
-  - trees
-  - combinatorics
-source: "https://en.wikipedia.org/wiki/Graph_theory"
-creativeWorkStatus: "growing"
+- graph-theory
+- graphs
+- trees
+- combinatorics
+source: https://en.wikipedia.org/wiki/Graph_theory
+creativeWorkStatus: growing
 ---
+
+
 
 # Lý thuyết đồ thị
 

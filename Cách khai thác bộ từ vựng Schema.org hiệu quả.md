@@ -1,41 +1,43 @@
 ---
-"@context":
+'@context':
   schema: https://schema.org
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": schema:HowTo
-identifier: "20261208145401"
-name: "Cách khai thác bộ từ vựng Schema.org hiệu quả"
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:HowTo
+identifier: '20261208145401'
+name: Cách khai thác bộ từ vựng Schema.org hiệu quả
 alternateName:
-  - "Schema.org vocabulary workflow"
+- Schema.org vocabulary workflow
 genre: Data Analytics & Thinking Tools
 about:
-  - "Schema.org"
-  - "Quản trị từ vựng cho Obsidian"
+- Schema.org
+- Quản trị từ vựng cho Obsidian
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
+- '[[MOC - AI và Bản thể học]]'
 mentions:
-  - "[[Ontology (tin học)]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Đồ thị tri thức]]"
-dateCreated: 2026-12-08T14:54:01+07:00
-dateModified: "2026-12-17T17:38:00+07:00"
+- '[[Ontology (tin học)]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Đồ thị tri thức]]'
+dateCreated: 2026-12-08 14:54:01+07:00
+dateModified: '2026-12-17T17:38:00+07:00'
 inLanguage: vi
 keywords:
-  - schema-org
-  - vocabulary
-  - knowledge-graph
-  - ontology
-  - data-tools
+- schema-org
+- vocabulary
+- knowledge-graph
+- ontology
+- data-tools
 tags:
-  - schema-org
-  - vocabulary
-  - knowledge-graph
-  - ontology
-  - data-tools
+- schema-org
+- vocabulary
+- knowledge-graph
+- ontology
+- data-tools
 creativeWorkStatus: seed
 related:
-  - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
+- '[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]'
 ---
+
+
 
 # Cách khai thác bộ từ vựng Schema.org hiệu quả
 

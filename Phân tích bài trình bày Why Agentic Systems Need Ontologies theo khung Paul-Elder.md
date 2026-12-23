@@ -1,58 +1,60 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:AnalysisNewsArticle"
-identifier: "20261209134100"
-name: "Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:AnalysisNewsArticle
+identifier: '20261209134100'
+name: Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder
 alternateName:
-  - "Paul-Elder Analysis: Why Agentic Systems Need Ontologies"
-  - "Phân tích phản biện Frank Coyle về Ontology cho Agentic AI"
-genre: "Artificial Intelligence & LLM"
+- 'Paul-Elder Analysis: Why Agentic Systems Need Ontologies'
+- Phân tích phản biện Frank Coyle về Ontology cho Agentic AI
+genre: Artificial Intelligence & LLM
 about:
-  - "Ontology (tin học)"
-  - "Đồ thị tri thức"
-  - "AI Agents"
-  - "Neurosymbolic AI"
-  - "Tư duy phản biện Paul-Elder"
+- Ontology (tin học)
+- Đồ thị tri thức
+- AI Agents
+- Neurosymbolic AI
+- Tư duy phản biện Paul-Elder
 isPartOf:
-  - "[[MOC - AI và Bản thể học]]"
+- '[[MOC - AI và Bản thể học]]'
 mentions:
-  - "[[Ontology (tin học)]]"
-  - "[[Đồ thị tri thức]]"
-  - "[[Trí tuệ nhân tạo]]"
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]"
-  - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
-  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
-  - "[[SHACL]]"
-  - "[[OWL]]"
-  - "[[Clippings/Why Agentic Systems Need Ontologies]]"
-  - "[[_support/why AI need ontology.txt]]"
-dateCreated: "2026-12-09T13:41:00+07:00"
-dateModified: "2026-12-17T17:46:00+07:00"
-inLanguage: "vi"
+- '[[Ontology (tin học)]]'
+- '[[Đồ thị tri thức]]'
+- '[[Trí tuệ nhân tạo]]'
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Rủi ro ảo giác AI]]'
+- '[[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]]'
+- '[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]'
+- '[[Triển khai guardrail ontology cho agent - từ slide tới code]]'
+- '[[SHACL]]'
+- '[[OWL]]'
+- '[[Clippings/Why Agentic Systems Need Ontologies]]'
+- '[[_support/why AI need ontology.txt]]'
+dateCreated: '2026-12-09T13:41:00+07:00'
+dateModified: '2026-12-17T17:46:00+07:00'
+inLanguage: vi
 keywords:
-  - ontology
-  - agentic-ai
-  - neurosymbolic-ai
-  - paul-elder
-  - critical-thinking
-  - rdfs
-  - owl
-  - pydantic
+- ontology
+- agentic-ai
+- neurosymbolic-ai
+- paul-elder
+- critical-thinking
+- rdfs
+- owl
+- pydantic
 tags:
-  - ontology
-  - agentic-ai
-  - neurosymbolic-ai
-  - paul-elder
-  - critical-thinking
-  - rdfs
-  - owl
-  - pydantic
-creativeWorkStatus: "growing"
+- ontology
+- agentic-ai
+- neurosymbolic-ai
+- paul-elder
+- critical-thinking
+- rdfs
+- owl
+- pydantic
+creativeWorkStatus: growing
 ---
+
+
 
 # Phân tích bài trình bày *Why Agentic Systems Need Ontologies* theo khung Paul-Elder
 

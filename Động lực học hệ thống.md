@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140009"
-name: "Động lực học hệ thống"
-skos:prefLabel: "Động lực học hệ thống"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140009'
+name: Động lực học hệ thống
+skos:prefLabel: Động lực học hệ thống
 skos:altLabel:
-  - "System Dynamics"
-  - "Tư duy động lực học hệ thống"
-skos:definition: "Phương pháp luận mô hình hóa (Jay Forrester, MIT) biểu diễn hệ thống bằng tồn lượng (stock), dòng (flow), vòng phản hồi và độ trễ, rồi mô phỏng để giải thích hành vi động của hệ thống theo thời gian."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- System Dynamics
+- Tư duy động lực học hệ thống
+skos:definition: Phương pháp luận mô hình hóa (Jay Forrester, MIT) biểu diễn hệ thống
+  bằng tồn lượng (stock), dòng (flow), vòng phản hồi và độ trễ, rồi mô phỏng để giải
+  thích hành vi động của hệ thống theo thời gian.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Tư duy hệ thống]]"
+- '[[Tư duy hệ thống]]'
 skos:narrower:
-  - "[[Archetype hệ thống]]"
-  - "[[Tồn lượng và dòng]]"
-  - "[[Vòng phản hồi]]"
-  - "[[Độ trễ]]"
+- '[[Archetype hệ thống]]'
+- '[[Tồn lượng và dòng]]'
+- '[[Vòng phản hồi]]'
+- '[[Độ trễ]]'
 skos:related:
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Tư duy hệ thống và Động lực học hệ thống]]"
-  - "[[Đồ thị khai báo và đồ thị đột sinh]]"
-dateCreated: "2026-12-09T14:00:09+07:00"
-dateModified: "2026-12-22T14:48:00+07:00"
-inLanguage: "vi"
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Tư duy hệ thống và Động lực học hệ thống]]'
+- '[[Đồ thị khai báo và đồ thị đột sinh]]'
+dateCreated: '2026-12-09T14:00:09+07:00'
+dateModified: '2026-12-22T14:48:00+07:00'
+inLanguage: vi
 keywords:
-  - data-tools
-  - system-dynamics
-  - feedback-loop
+- data-tools
+- system-dynamics
+- feedback-loop
 tags:
-  - data-tools
-  - system-dynamics
-  - feedback-loop
-creativeWorkStatus: "growing"
+- data-tools
+- system-dynamics
+- feedback-loop
+creativeWorkStatus: growing
 ---
+
+
 
 # Động lực học hệ thống
 

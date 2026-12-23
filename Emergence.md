@@ -1,43 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120001"
-name: "Emergence"
-skos:prefLabel: "Emergence"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120001'
+name: Emergence
+skos:prefLabel: Emergence
 skos:altLabel:
-  - "Đột sinh"
-  - "Hiện tượng đột sinh"
-  - "Tự phát sinh vĩ mô"
-skos:definition: "Hiện tượng các quy luật, cấu trúc hoặc hành vi ở cấp hệ (vĩ mô) tự nảy sinh từ tương tác cục bộ giữa nhiều thành phần đơn giản hơn, mà không thể suy giảm (reduce) về thuộc tính của từng thành phần; tổng thể khác và lớn hơn tổng các phần."
-skos:inScheme: "Data Analytics & Thinking Tools"
+- Đột sinh
+- Hiện tượng đột sinh
+- Tự phát sinh vĩ mô
+skos:definition: Hiện tượng các quy luật, cấu trúc hoặc hành vi ở cấp hệ (vĩ mô) tự
+  nảy sinh từ tương tác cục bộ giữa nhiều thành phần đơn giản hơn, mà không thể suy
+  giảm (reduce) về thuộc tính của từng thành phần; tổng thể khác và lớn hơn tổng các
+  phần.
+skos:inScheme: Data Analytics & Thinking Tools
 skos:broader:
-  - "[[Complex Systems]]"
+- '[[Complex Systems]]'
 skos:narrower: []
 skos:related:
-  - "[[Agent-Based Modeling]]"
-  - "[[Cellular Automata]]"
-  - "[[Archetype hệ thống]]"
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-dateCreated: "2026-12-22T12:00:00+07:00"
-dateModified: "2026-12-22T12:00:00+07:00"
-inLanguage: "vi"
+- '[[Agent-Based Modeling]]'
+- '[[Cellular Automata]]'
+- '[[Archetype hệ thống]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+dateCreated: '2026-12-22T12:00:00+07:00'
+dateModified: '2026-12-22T12:00:00+07:00'
+inLanguage: vi
 keywords:
-  - emergence
-  - complex-systems
-  - self-organization
-  - abm
+- emergence
+- complex-systems
+- self-organization
+- abm
 tags:
-  - emergence
-  - complex-systems
-  - self-organization
-  - abm
-source: "_source/system_dynamics_den_complexity_theory.md"
-creativeWorkStatus: "growing"
+- emergence
+- complex-systems
+- self-organization
+- abm
+source: _source/system_dynamics_den_complexity_theory.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Emergence
 

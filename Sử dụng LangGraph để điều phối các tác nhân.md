@@ -1,34 +1,39 @@
 ---
-
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:TechArticle"
-identifier: "20261209000014"
-name: "Sử dụng LangGraph để điều phối các tác nhân"
-description: ["Báo cáo này phân tích tính phù hợp của **LangGraph** — thành phần điều phối agent thuộc hệ sinh thái LangChain — cho một kiến trúc gồm 16 tác nhân CLI: - 7 tác nhân **OpenCode CLI** đóng vai trò reviewer độc lập. - 1 tác nhân **CommandCode CLI** đóng vai trò user-gate scribe, tiếp nhận, trình bày và"]  
-genre: "Artificial Intelligence & LLM"
-inLanguage: "vi"
-dateCreated: "2026-12-09T00:00:00+07:00"
-dateModified: "2026-12-17T17:37:00+07:00"
-creativeWorkStatus: "growing"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:TechArticle
+identifier: '20261209000014'
+name: Sử dụng LangGraph để điều phối các tác nhân
+description:
+- 'Báo cáo này phân tích tính phù hợp của **LangGraph** — thành phần điều phối agent
+  thuộc hệ sinh thái LangChain — cho một kiến trúc gồm 16 tác nhân CLI: - 7 tác nhân
+  **OpenCode CLI** đóng vai trò reviewer độc lập. - 1 tác nhân **CommandCode CLI**
+  đóng vai trò user-gate scribe, tiếp nhận, trình bày và'
+genre: Artificial Intelligence & LLM
+inLanguage: vi
+dateCreated: '2026-12-09T00:00:00+07:00'
+dateModified: '2026-12-17T17:37:00+07:00'
+creativeWorkStatus: growing
 keywords:
-  - langgraph
-  - agent-orchestration
-  - multi-agent
+- langgraph
+- agent-orchestration
+- multi-agent
 tags:
-  - langgraph
-  - agent-orchestration
-  - multi-agent
+- langgraph
+- agent-orchestration
+- multi-agent
 isPartOf:
-  - "[[MOC - SDD và Điều phối tác nhân]]"
+- '[[MOC - SDD và Điều phối tác nhân]]'
 mentions:
-  - "[[AI-Agent]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Spec-Driven Development Guide v3]]"
+- '[[AI-Agent]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Spec-Driven Development Guide v3]]'
 about:
-  - "AI Agent"
+- AI Agent
 ---
+
+
 
 
 # Sử dụng LangGraph để điều phối các tác nhân theo mô hình 7 reviewer, 1 user-gate scribe và 8 executor

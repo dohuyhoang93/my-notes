@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180019"
-name: "NoSQL"
-skos:prefLabel: "NoSQL"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180019'
+name: NoSQL
+skos:prefLabel: NoSQL
 skos:altLabel:
-  - "NoSQL database"
-  - "Cơ sở dữ liệu phi quan hệ"
-skos:definition: "Nhóm hệ quản trị dữ liệu phi quan hệ (key-value, document, wide-column, graph) được thiết kế cho quy mô ngang, lược đồ linh hoạt và khả dụng cao, thường nới lỏng ACID để đổi lấy hiệu năng."
-skos:inScheme: "Computer Science"
+- NoSQL database
+- Cơ sở dữ liệu phi quan hệ
+skos:definition: Nhóm hệ quản trị dữ liệu phi quan hệ (key-value, document, wide-column,
+  graph) được thiết kế cho quy mô ngang, lược đồ linh hoạt và khả dụng cao, thường
+  nới lỏng ACID để đổi lấy hiệu năng.
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Cơ sở dữ liệu quan hệ]]"
-  - "[[Column store]]"
-  - "[[Lakehouse]]"
-  - "[[Mô hình nhất quán]]"
-dateCreated: "2026-12-17T18:00:19+07:00"
-dateModified: "2026-12-19T08:32:00+07:00"
-inLanguage: "vi"
+- '[[Cơ sở dữ liệu quan hệ]]'
+- '[[Column store]]'
+- '[[Lakehouse]]'
+- '[[Mô hình nhất quán]]'
+dateCreated: '2026-12-17T18:00:19+07:00'
+dateModified: '2026-12-19T08:32:00+07:00'
+inLanguage: vi
 keywords:
-  - nosql
-  - key-value
-  - document-db
-  - wide-column
-  - graph-db
+- nosql
+- key-value
+- document-db
+- wide-column
+- graph-db
 tags:
-  - nosql
-  - key-value
-  - document-db
-  - wide-column
-  - graph-db
-source: "https://en.wikipedia.org/wiki/NoSQL"
-creativeWorkStatus: "growing"
+- nosql
+- key-value
+- document-db
+- wide-column
+- graph-db
+source: https://en.wikipedia.org/wiki/NoSQL
+creativeWorkStatus: growing
 ---
+
+
 
 # NoSQL
 

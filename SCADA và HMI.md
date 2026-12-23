@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180055"
-name: "SCADA và HMI"
-skos:prefLabel: "SCADA và HMI"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180055'
+name: SCADA và HMI
+skos:prefLabel: SCADA và HMI
 skos:altLabel:
-  - "SCADA"
-  - "HMI"
-  - "Human–Machine Interface"
-  - "Supervisory Control and Data Acquisition"
-skos:definition: "SCADA (Supervisory Control and Data Acquisition) là hệ giám sát và thu thập dữ liệu từ xa trên nhiều trạm; HMI (Human–Machine Interface) là giao diện người–máy để vận hành, xem trạng thái và báo động."
-skos:inScheme: "Industrial Automation & Lean"
+- SCADA
+- HMI
+- Human–Machine Interface
+- Supervisory Control and Data Acquisition
+skos:definition: SCADA (Supervisory Control and Data Acquisition) là hệ giám sát và
+  thu thập dữ liệu từ xa trên nhiều trạm; HMI (Human–Machine Interface) là giao diện
+  người–máy để vận hành, xem trạng thái và báo động.
+skos:inScheme: Industrial Automation & Lean
 skos:broader: []
 skos:narrower:
-  - "[[OPC UA]]"
+- '[[OPC UA]]'
 skos:related:
-  - "[[DCS]]"
-  - "[[PLC]]"
-  - "[[OPC UA]]"
-dateCreated: "2026-12-17T18:00:55+07:00"
-dateModified: "2026-12-20T10:00:00+07:00"
-inLanguage: "vi"
+- '[[DCS]]'
+- '[[PLC]]'
+- '[[OPC UA]]'
+dateCreated: '2026-12-17T18:00:55+07:00'
+dateModified: '2026-12-20T10:00:00+07:00'
+inLanguage: vi
 keywords:
-  - scada
-  - hmi
-  - industrial-control
-  - alarm
+- scada
+- hmi
+- industrial-control
+- alarm
 tags:
-  - scada
-  - hmi
-  - industrial-control
-  - alarm
-source: "https://en.wikipedia.org/wiki/SCADA"
-creativeWorkStatus: "growing"
+- scada
+- hmi
+- industrial-control
+- alarm
+source: https://en.wikipedia.org/wiki/SCADA
+creativeWorkStatus: growing
 ---
+
+
 
 # SCADA và HMI
 

@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180050"
-name: "Lý thuyết dàn (lattice)"
-skos:prefLabel: "Lý thuyết dàn (lattice)"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180050'
+name: Lý thuyết dàn (lattice)
+skos:prefLabel: Lý thuyết dàn (lattice)
 skos:altLabel:
-  - "Lattice theory"
-  - "Dàn"
-  - "Lý thuyết trật tự"
-skos:definition: "Nhánh lý thuyết trật tự nghiên cứu các tập được sắp bộ phận trong đó mọi cặp phần tử có supremum (join) và infimum (meet); là nền của ngữ nghĩa điểm bất động."
-skos:inScheme: "Mathematics"
+- Lattice theory
+- Dàn
+- Lý thuyết trật tự
+skos:definition: Nhánh lý thuyết trật tự nghiên cứu các tập được sắp bộ phận trong
+  đó mọi cặp phần tử có supremum (join) và infimum (meet); là nền của ngữ nghĩa điểm
+  bất động.
+skos:inScheme: Mathematics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Lý thuyết tập hợp]]"
-  - "[[Abstract interpretation]]"
-  - "[[Datalog]]"
-  - "[[Lý thuyết phạm trù]]"
-dateCreated: "2026-12-17T18:00:50+07:00"
-dateModified: "2026-12-18T10:07:00+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết tập hợp]]'
+- '[[Abstract interpretation]]'
+- '[[Datalog]]'
+- '[[Lý thuyết phạm trù]]'
+dateCreated: '2026-12-17T18:00:50+07:00'
+dateModified: '2026-12-18T10:07:00+07:00'
+inLanguage: vi
 keywords:
-  - lattice
-  - order-theory
-  - fixed-point
-  - domain-theory
+- lattice
+- order-theory
+- fixed-point
+- domain-theory
 tags:
-  - lattice
-  - order-theory
-  - fixed-point
-  - domain-theory
-source: "https://en.wikipedia.org/wiki/Lattice_(order)"
-creativeWorkStatus: "growing"
+- lattice
+- order-theory
+- fixed-point
+- domain-theory
+source: https://en.wikipedia.org/wiki/Lattice_(order)
+creativeWorkStatus: growing
 ---
+
+
 
 # Lý thuyết dàn (lattice)
 

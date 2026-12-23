@@ -1,38 +1,42 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180009"
-name: "Fail-stop"
-skos:prefLabel: "Fail-stop"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180009'
+name: Fail-stop
+skos:prefLabel: Fail-stop
 skos:altLabel:
-  - "Crash failure"
-  - "Fail-stop failure"
-skos:definition: "Mô hình lỗi trong đó nút hỏng thì dừng hẳn và im lặng, không gửi thông điệp sai; đơn giản hơn lỗi Byzantine và là giả định của Paxos, Raft cùng hầu hết hệ CSDL phân tán."
-skos:inScheme: "Computer Science"
+- Crash failure
+- Fail-stop failure
+skos:definition: Mô hình lỗi trong đó nút hỏng thì dừng hẳn và im lặng, không gửi
+  thông điệp sai; đơn giản hơn lỗi Byzantine và là giả định của Paxos, Raft cùng hầu
+  hết hệ CSDL phân tán.
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Byzantine fault tolerance]]"
-  - "[[Đồng thuận phân tán]]"
-  - "[[FLP impossibility]]"
-dateCreated: "2026-12-17T18:00:09+07:00"
-dateModified: "2026-12-18T09:13:00+07:00"
-inLanguage: "vi"
+- '[[Byzantine fault tolerance]]'
+- '[[Đồng thuận phân tán]]'
+- '[[FLP impossibility]]'
+dateCreated: '2026-12-17T18:00:09+07:00'
+dateModified: '2026-12-18T09:13:00+07:00'
+inLanguage: vi
 keywords:
-  - fail-stop
-  - failure-model
-  - crash-failure
+- fail-stop
+- failure-model
+- crash-failure
 tags:
-  - fail-stop
-  - failure-model
-  - crash-failure
-source: "https://en.wikipedia.org/wiki/Fail-stop"
-creativeWorkStatus: "seed"
+- fail-stop
+- failure-model
+- crash-failure
+source: https://en.wikipedia.org/wiki/Fail-stop
+creativeWorkStatus: seed
 ---
+
+
 
 # Fail-stop
 

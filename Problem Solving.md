@@ -1,41 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261221100002"
-name: "Problem Solving"
-skos:prefLabel: "Problem Solving"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261221100002'
+name: Problem Solving
+skos:prefLabel: Problem Solving
 skos:altLabel:
-  - "Giải quyết vấn đề"
-  - "Solving problems"
-skos:definition: "Quá trình nhận diện một vấn đề tồn tại trong thế giới thực (Problem Domain), mô hình hóa nó, và xây dựng giải pháp (Solution Domain) — trong lập trình là viết chương trình giải quyết vấn đề đó, phân biệt với debugging là sửa lỗi bên trong code."
-skos:inScheme: "Programming & Software Engineering"
-skos:broader: []
+- Giải quyết vấn đề
+- Solving problems
+skos:definition: Quá trình nhận diện một vấn đề tồn tại trong thế giới thực (Problem
+  Domain), mô hình hóa nó, và xây dựng giải pháp (Solution Domain) — trong lập trình
+  là viết chương trình giải quyết vấn đề đó, phân biệt với debugging là sửa lỗi bên
+  trong code.
+skos:inScheme: Programming & Software Engineering
+skos:broader:
+- '[[Abstraction]]'
 skos:narrower: []
 skos:related:
-  - "[[Abstraction]]"
-  - "[[Programming]]"
-  - "[[Abstract interpretation]]"
-  - "[[Thang trùu tính Hayakawa]]"
-  - "[[Problem Domain và Solution Domain]]"
-  - "[[Cầu Kandinsky-Cousot]]"
-dateCreated: "2026-12-21T10:05:00+07:00"
-dateModified: "2026-12-22T16:05:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Programming]]'
+- '[[Abstract interpretation]]'
+- '[[Thang trùu tính Hayakawa]]'
+- '[[Problem Domain và Solution Domain]]'
+- '[[Cầu Kandinsky-Cousot]]'
+dateCreated: '2026-12-21T10:05:00+07:00'
+dateModified: '2026-12-22T16:05:00+07:00'
+inLanguage: vi
 keywords:
-  - problem-solving
-  - programming
-  - design
+- problem-solving
+- programming
+- design
 tags:
-  - problem-solving
-  - programming
-  - design
-source: "https://en.wikipedia.org/wiki/Problem_solving"
-creativeWorkStatus: "growing"
+- problem-solving
+- programming
+- design
+source: https://en.wikipedia.org/wiki/Problem_solving
+creativeWorkStatus: growing
 ---
+
+
 
 # Problem Solving
 

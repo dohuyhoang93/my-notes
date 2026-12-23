@@ -1,37 +1,41 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000003"
-name: "Feed forward"
-skos:prefLabel: "Feed forward"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000003'
+name: Feed forward
+skos:prefLabel: Feed forward
 skos:altLabel:
-  - "Điều khiển mở vòng trước"
-skos:definition: "Thành phần điều khiển mở vòng được cộng vào output của bộ điều khiển PID, dựa trên tri thức về hệ thống hoặc nhiễu đo được — cải thiện đáp ứng mà không làm ảnh hưởng độ ổn định vòng kín."
-skos:inScheme: "Industrial Automation & Lean"
+- Điều khiển mở vòng trước
+skos:definition: Thành phần điều khiển mở vòng được cộng vào output của bộ điều khiển
+  PID, dựa trên tri thức về hệ thống hoặc nhiễu đo được — cải thiện đáp ứng mà không
+  làm ảnh hưởng độ ổn định vòng kín.
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[Hàm truyền]]"
-  - "[[PID_controller]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-18T09:45:00+07:00"
-inLanguage: "vi"
+- '[[Hàm truyền]]'
+- '[[PID_controller]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-18T09:45:00+07:00'
+inLanguage: vi
 keywords:
-  - feed-forward
-  - open-loop
-  - pid
+- feed-forward
+- open-loop
+- pid
 tags:
-  - feed-forward
-  - open-loop
-  - pid
-source: "https://en.wikipedia.org/wiki/Feed_forward_(control)"
-creativeWorkStatus: "seed"
+- feed-forward
+- open-loop
+- pid
+source: https://en.wikipedia.org/wiki/Feed_forward_(control)
+creativeWorkStatus: seed
 ---
+
+
 
 # Feed forward
 

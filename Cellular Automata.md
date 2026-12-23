@@ -1,44 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261222120006"
-name: "Cellular Automata"
-skos:prefLabel: "Cellular Automata"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261222120006'
+name: Cellular Automata
+skos:prefLabel: Cellular Automata
 skos:altLabel:
-  - "CA"
-  - "Tự động tế bào"
-  - "Tự động hóa tế bào"
-skos:definition: "Mô hình gồm một lưới ô rời rạc (grid), mỗi ô có trạng thái hữu hạn (ví dụ sống/chết), cập nhật ĐỒNG LOẠT theo từng nhịp dựa trên quy tắc cục bộ chỉ phụ thuộc trạng thái của ô và các ô láng giềng (von Neumann hoặc Moore neighborhood); điển hình là Game of Life của Conway."
-skos:inScheme: "Computer Science"
+- CA
+- Tự động tế bào
+- Tự động hóa tế bào
+skos:definition: Mô hình gồm một lưới ô rời rạc (grid), mỗi ô có trạng thái hữu hạn
+  (ví dụ sống/chết), cập nhật ĐỒNG LOẠT theo từng nhịp dựa trên quy tắc cục bộ chỉ
+  phụ thuộc trạng thái của ô và các ô láng giềng (von Neumann hoặc Moore neighborhood);
+  điển hình là Game of Life của Conway.
+skos:inScheme: Computer Science
 skos:broader:
-  - "[[Complex Systems]]"
+- '[[Complex Systems]]'
 skos:narrower: []
 skos:related:
-  - "[[Emergence]]"
-  - "[[Agent-Based Modeling]]"
-  - "[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]"
-dateCreated: "2026-12-22T12:50:00+07:00"
-dateModified: "2026-12-22T12:50:00+07:00"
-inLanguage: "vi"
+- '[[Emergence]]'
+- '[[Agent-Based Modeling]]'
+- '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
+dateCreated: '2026-12-22T12:50:00+07:00'
+dateModified: '2026-12-22T12:50:00+07:00'
+inLanguage: vi
 keywords:
-  - cellular-automata
-  - game-of-life
-  - emergence
-  - grid
-  - discrete
+- cellular-automata
+- game-of-life
+- emergence
+- grid
+- discrete
 tags:
-  - cellular-automata
-  - game-of-life
-  - emergence
-  - grid
-  - discrete
-source: "_source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md"
-creativeWorkStatus: "growing"
+- cellular-automata
+- game-of-life
+- emergence
+- grid
+- discrete
+source: _source/hieu_nang_va_danh_doi_nhan_qua_mo_phong_complexity.md
+creativeWorkStatus: growing
 ---
+
+
 
 # Cellular Automata
 

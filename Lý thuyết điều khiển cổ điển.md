@@ -1,42 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261211000002"
-name: "Lý thuyết điều khiển cổ điển"
-skos:prefLabel: "Lý thuyết điều khiển cổ điển"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261211000002'
+name: Lý thuyết điều khiển cổ điển
+skos:prefLabel: Lý thuyết điều khiển cổ điển
 skos:altLabel:
-  - "Classical control theory"
-skos:definition: "Nhánh kỹ thuật điều khiển nghiên cứu hệ tuyến tính bất biến theo thời gian (LTI) bằng hàm truyền, biến đổi Laplace và các tiêu chuẩn ổn định trong miền thời gian – tần số."
-skos:inScheme: "Industrial Automation & Lean"
+- Classical control theory
+skos:definition: Nhánh kỹ thuật điều khiển nghiên cứu hệ tuyến tính bất biến theo
+  thời gian (LTI) bằng hàm truyền, biến đổi Laplace và các tiêu chuẩn ổn định trong
+  miền thời gian – tần số.
+skos:inScheme: Industrial Automation & Lean
 skos:broader: []
 skos:narrower:
-  - "[[Điều khiển phản hồi]]"
-  - "[[Hàm truyền]]"
-  - "[[Biến đổi Laplace]]"
-  - "[[Tiêu chuẩn ổn định Nyquist]]"
-  - "[[Smith predictor]]"
-  - "[[Bộ điều khiển trạng thái (state-space)]]"
-  - "[[Dead time]]"
+- '[[Điều khiển phản hồi]]'
+- '[[Hàm truyền]]'
+- '[[Biến đổi Laplace]]'
+- '[[Tiêu chuẩn ổn định Nyquist]]'
+- '[[Smith predictor]]'
+- '[[Bộ điều khiển trạng thái (state-space)]]'
+- '[[Dead time]]'
 skos:related:
-  - "[[Hệ thống hình thức]]"
-dateCreated: "2026-12-11T00:00:00+07:00"
-dateModified: "2026-12-18T09:20:00+07:00"
-inLanguage: "vi"
+- '[[Hệ thống hình thức]]'
+dateCreated: '2026-12-11T00:00:00+07:00'
+dateModified: '2026-12-18T09:20:00+07:00'
+inLanguage: vi
 keywords:
-  - control-theory
-  - lti
-  - stability
+- control-theory
+- lti
+- stability
 tags:
-  - control-theory
-  - lti
-  - stability
-source: "https://en.wikipedia.org/wiki/Classical_control_theory"
-creativeWorkStatus: "seed"
+- control-theory
+- lti
+- stability
+source: https://en.wikipedia.org/wiki/Classical_control_theory
+creativeWorkStatus: seed
 ---
+
+
 
 # Lý thuyết điều khiển cổ điển
 

@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180060"
-name: "Anti-windup"
-skos:prefLabel: "Anti-windup"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180060'
+name: Anti-windup
+skos:prefLabel: Anti-windup
 skos:altLabel:
-  - "Chống windup"
-  - "Integral anti-windup"
-skos:definition: "Cơ chế chống tích luỹ sai lệch tích phân khi cơ cấu chấp hành bão hoà: ngừng tích phân, kẹp giá trị hoặc tính ngược (back-calculation) để bộ điều khiển thoát bão hoà nhanh."
-skos:inScheme: "Industrial Automation & Lean"
+- Chống windup
+- Integral anti-windup
+skos:definition: 'Cơ chế chống tích luỹ sai lệch tích phân khi cơ cấu chấp hành bão
+  hoà: ngừng tích phân, kẹp giá trị hoặc tính ngược (back-calculation) để bộ điều
+  khiển thoát bão hoà nhanh.'
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Điều khiển phản hồi]]"
+- '[[Điều khiển phản hồi]]'
 skos:narrower: []
 skos:related:
-  - "[[Integral windup]]"
-  - "[[Điều khiển phản hồi]]"
-  - "[[PID_controller]]"
-dateCreated: "2026-12-17T18:01:00+07:00"
-dateModified: "2026-12-18T09:44:00+07:00"
-inLanguage: "vi"
+- '[[Integral windup]]'
+- '[[Điều khiển phản hồi]]'
+- '[[PID_controller]]'
+dateCreated: '2026-12-17T18:01:00+07:00'
+dateModified: '2026-12-18T09:44:00+07:00'
+inLanguage: vi
 keywords:
-  - anti-windup
-  - pid
-  - integral-windup
-  - saturation
+- anti-windup
+- pid
+- integral-windup
+- saturation
 tags:
-  - anti-windup
-  - pid
-  - integral-windup
-  - saturation
-source: "https://en.wikipedia.org/wiki/PID_controller#Integral_windup"
-creativeWorkStatus: "growing"
+- anti-windup
+- pid
+- integral-windup
+- saturation
+source: https://en.wikipedia.org/wiki/PID_controller#Integral_windup
+creativeWorkStatus: growing
 ---
+
+
 
 # Anti-windup
 

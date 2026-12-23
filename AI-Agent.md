@@ -1,44 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209150000"
-name: "AI Agent"
-skos:prefLabel: "AI Agent"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209150000'
+name: AI Agent
+skos:prefLabel: AI Agent
 skos:altLabel:
-  - "Autonomous Agent"
-skos:definition: "Definition of AI Agent in the context of knowledge management and Artificial Intelligence & LLM."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Autonomous Agent
+skos:definition: Definition of AI Agent in the context of knowledge management and
+  Artificial Intelligence & LLM.
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[Trí tuệ nhân tạo]]"
+- '[[Trí tuệ nhân tạo]]'
 skos:narrower:
-  - "[[Human-in-the-loop]]"
-  - "[[MCP (Model Context Protocol)]]"
-  - "[[Vòng lặp Perceive–Decide–Act]]"
+- '[[Human-in-the-loop]]'
+- '[[MCP (Model Context Protocol)]]'
+- '[[Vòng lặp Perceive–Decide–Act]]'
 skos:related:
-  - "[[Mô hình ngôn ngữ lớn]]"
-  - "[[Ontology (tin học)]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Triển khai guardrail ontology cho agent - từ slide tới code]]"
-dateCreated: "2026-12-09T14:52:33+07:00"
-dateModified: "2026-12-18T23:20:00+07:00"
-inLanguage: "vi"
+- '[[Mô hình ngôn ngữ lớn]]'
+- '[[Ontology (tin học)]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Triển khai guardrail ontology cho agent - từ slide tới code]]'
+dateCreated: '2026-12-09T14:52:33+07:00'
+dateModified: '2026-12-18T23:20:00+07:00'
+inLanguage: vi
 keywords:
-  - ai-agent
-  - autonomous-agent
-  - llm-agent
-  - knowledge-graph
+- ai-agent
+- autonomous-agent
+- llm-agent
+- knowledge-graph
 tags:
-  - ai-agent
-  - autonomous-agent
-  - llm-agent
-  - knowledge-graph
-source: "https://vi.wikipedia.org/wiki/Triệ̣̂c_Nhân_Tạo"
-creativeWorkStatus: "growing"
+- ai-agent
+- autonomous-agent
+- llm-agent
+- knowledge-graph
+source: https://vi.wikipedia.org/wiki/Triệ̣̂c_Nhân_Tạo
+creativeWorkStatus: growing
 ---
+
+
 
 # AI-Agent
 

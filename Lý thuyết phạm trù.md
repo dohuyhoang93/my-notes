@@ -1,41 +1,46 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261215113741"
-name: "Lý thuyết phạm trù"
-skos:prefLabel: "Lý thuyết phạm trù"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261215113741'
+name: Lý thuyết phạm trù
+skos:prefLabel: Lý thuyết phạm trù
 skos:altLabel:
-  - "Category Theory"
-  - "Phạm trù học"
-skos:definition: "Ngành toán học nghiên cứu cấu trúc qua vật (object) và cấu xạ (morphism) giữa chúng, cùng phép hợp thành kết hợp và cấu xạ đồng nhất; nhờ bỏ qua cấu trúc bên trong vật, cùng một định lý dùng được cho tập hợp, không gian tô-pô, kiểu trong ngôn ngữ lập trình và lược đồ cơ sở dữ liệu."
-skos:inScheme: "Mathematics"
+- Category Theory
+- Phạm trù học
+skos:definition: Ngành toán học nghiên cứu cấu trúc qua vật (object) và cấu xạ (morphism)
+  giữa chúng, cùng phép hợp thành kết hợp và cấu xạ đồng nhất; nhờ bỏ qua cấu trúc
+  bên trong vật, cùng một định lý dùng được cho tập hợp, không gian tô-pô, kiểu trong
+  ngôn ngữ lập trình và lược đồ cơ sở dữ liệu.
+skos:inScheme: Mathematics
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Lý thuyết tập hợp]]"
-  - "[[CFG (Control Flow Graph)]]"
-  - "[[Datalog]]"
-  - "[[Logic toán học]]"
-dateCreated: "2026-12-15T11:37:41+07:00"
-dateModified: "2026-12-15T11:37:41+07:00"
-inLanguage: "vi"
+- '[[Lý thuyết tập hợp]]'
+- '[[CFG (Control Flow Graph)]]'
+- '[[Datalog]]'
+- '[[Logic toán học]]'
+dateCreated: '2026-12-15T11:37:41+07:00'
+dateModified: '2026-12-15T11:37:41+07:00'
+inLanguage: vi
 keywords:
-  - math
-  - category-theory
-  - functor
-  - monad
+- math
+- category-theory
+- functor
+- monad
 tags:
-  - math
-  - category-theory
-  - functor
-  - monad
-source: "https://en.wikipedia.org/wiki/Category_theory"
-creativeWorkStatus: "growing"
+- math
+- category-theory
+- functor
+- monad
+source: https://en.wikipedia.org/wiki/Category_theory
+creativeWorkStatus: growing
 ---
+
+
 
 # Lý thuyết phạm trù
 

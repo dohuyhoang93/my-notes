@@ -1,43 +1,47 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180031"
-name: "OEE"
-skos:prefLabel: "OEE"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180031'
+name: OEE
+skos:prefLabel: OEE
 skos:altLabel:
-  - "Overall Equipment Effectiveness"
-  - "Hiệu quả thiết bị tổng thể"
-skos:definition: "Overall Equipment Effectiveness — chỉ số đo hiệu quả thiết bị bằng tích của Availability (thời gian chạy thực / thời gian kế hoạch), Performance (tốc độ thực / tốc độ lý thuyết) và Quality (sản phẩm đạt / tổng sản phẩm)."
-skos:inScheme: "Industrial Automation & Lean"
+- Overall Equipment Effectiveness
+- Hiệu quả thiết bị tổng thể
+skos:definition: Overall Equipment Effectiveness — chỉ số đo hiệu quả thiết bị bằng
+  tích của Availability (thời gian chạy thực / thời gian kế hoạch), Performance (tốc
+  độ thực / tốc độ lý thuyết) và Quality (sản phẩm đạt / tổng sản phẩm).
+skos:inScheme: Industrial Automation & Lean
 skos:broader:
-  - "[[Lean]]"
+- '[[Lean]]'
 skos:narrower: []
 skos:related:
-  - "[[Năng lực dây chuyền]]"
-  - "[[Lãng phí (Muda)]]"
-  - "[[Lean]]"
-dateCreated: "2026-12-17T18:00:31+07:00"
-dateModified: "2026-12-17T18:00:31+07:00"
-inLanguage: "vi"
+- '[[Năng lực dây chuyền]]'
+- '[[Lãng phí (Muda)]]'
+- '[[Lean]]'
+dateCreated: '2026-12-17T18:00:31+07:00'
+dateModified: '2026-12-17T18:00:31+07:00'
+inLanguage: vi
 keywords:
-  - oee
-  - availability
-  - performance
-  - quality
-  - lean
+- oee
+- availability
+- performance
+- quality
+- lean
 tags:
-  - oee
-  - availability
-  - performance
-  - quality
-  - lean
-source: "https://en.wikipedia.org/wiki/Overall_equipment_effectiveness"
-creativeWorkStatus: "seed"
+- oee
+- availability
+- performance
+- quality
+- lean
+source: https://en.wikipedia.org/wiki/Overall_equipment_effectiveness
+creativeWorkStatus: seed
 ---
+
+
 
 # OEE
 

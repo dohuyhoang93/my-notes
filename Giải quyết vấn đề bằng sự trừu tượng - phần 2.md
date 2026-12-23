@@ -1,47 +1,49 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:TechArticle"
-identifier: "20261221000002"
-name: "Giải quyết vấn đề bằng sự trừu tượng - phần 2"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:TechArticle
+identifier: '20261221000002'
+name: Giải quyết vấn đề bằng sự trừu tượng - phần 2
 alternateName:
-  - "Problem Solving with Abstraction - part 2"
-genre: "Programming & Software Engineering"
+- Problem Solving with Abstraction - part 2
+genre: Programming & Software Engineering
 about:
-  - "Abstraction"
-  - "Problem Solving"
-  - "Programming"
-  - "Single Level of Abstraction"
+- Abstraction
+- Problem Solving
+- Programming
+- Single Level of Abstraction
 isPartOf: []
 mentions:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
-  - "[[Hiện đại]]"
-  - "[[Thang trùu tính Hayakawa]]"
-dateCreated: "2026-12-21T00:00:00+07:00"
-dateModified: "2026-12-22T14:15:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Programming]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng]]'
+- '[[Hiện đại]]'
+- '[[Thang trùu tính Hayakawa]]'
+dateCreated: '2026-12-21T00:00:00+07:00'
+dateModified: '2026-12-22T14:15:00+07:00'
+inLanguage: vi
 keywords:
-  - abstraction
-  - problem-solving
-  - hayakawa
-  - programming
-  - paul-elder
-  - single-level-of-abstraction
+- abstraction
+- problem-solving
+- hayakawa
+- programming
+- paul-elder
+- single-level-of-abstraction
 tags:
-  - abstraction
-  - problem-solving
-  - hayakawa
-  - programming
-  - paul-elder
-  - single-level-of-abstraction
-source: "problem_solving_abstract_002.txt"
-creativeWorkStatus: "growing"
+- abstraction
+- problem-solving
+- hayakawa
+- programming
+- paul-elder
+- single-level-of-abstraction
+source: problem_solving_abstract_002.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Giải quyết vấn đề bằng sự trừu tượng - phần 2
 

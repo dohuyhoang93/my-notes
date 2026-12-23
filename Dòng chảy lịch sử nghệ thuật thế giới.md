@@ -1,55 +1,58 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000010"
-name: "Dòng chảy lịch sử nghệ thuật thế giới"
-skos:prefLabel: "Dòng chảy lịch sử nghệ thuật thế giới"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000010'
+name: Dòng chảy lịch sử nghệ thuật thế giới
+skos:prefLabel: Dòng chảy lịch sử nghệ thuật thế giới
 skos:altLabel:
-  - "Lịch sử nghệ thuật thế giới"
-  - "World Art History"
-skos:definition: "Tổng thể các thời kỳ, trào lưu và truyền thống nghệ thuật trên thế giới, trình bày qua âm nhạc, hội họa và kiến trúc từ tiền sử đến đương đại."
-skos:inScheme: "Art & Aesthetics"
+- Lịch sử nghệ thuật thế giới
+- World Art History
+skos:definition: Tổng thể các thời kỳ, trào lưu và truyền thống nghệ thuật trên thế
+  giới, trình bày qua âm nhạc, hội họa và kiến trúc từ tiền sử đến đương đại.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Triết học]]"
+- '[[Triết học]]'
 skos:narrower:
-  - "[[Nghệ thuật tiền sử và Cổ đại]]"
-  - "[[Nghệ thuật Trung đại]]"
-  - "[[Phục hưng]]"
-  - "[[Baroque]]"
-  - "[[Rococo và Tân cổ điển]]"
-  - "[[Lãng mạn và Hiện thực]]"
-  - "[[Ấn tượng và Hậu ấn tượng]]"
-  - "[[Hiện đại]]"
-  - "[[Đương đại]]"
+- '[[Nghệ thuật tiền sử và Cổ đại]]'
+- '[[Nghệ thuật Trung đại]]'
+- '[[Phục hưng]]'
+- '[[Baroque]]'
+- '[[Rococo và Tân cổ điển]]'
+- '[[Lãng mạn và Hiện thực]]'
+- '[[Ấn tượng và Hậu ấn tượng]]'
+- '[[Hiện đại]]'
+- '[[Đương đại]]'
 skos:related:
-  - "[[Bản thể học]]"
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-15T01:11:59+07:00"
-inLanguage: "vi"
+- '[[Bản thể học]]'
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-15T01:11:59+07:00'
+inLanguage: vi
 keywords:
-  - lich-su-nghe-thuat
-  - am-nhac
-  - hoi-hoa
-  - kien-truc
+- lich-su-nghe-thuat
+- am-nhac
+- hoi-hoa
+- kien-truc
 tags:
-  - lich-su-nghe-thuat
-  - am-nhac
-  - hoi-hoa
-  - kien-truc
-genre: "Art & Aesthetics"
+- lich-su-nghe-thuat
+- am-nhac
+- hoi-hoa
+- kien-truc
+genre: Art & Aesthetics
 about:
-  - "Triết học"
+- Triết học
 mentions:
-  - "[[Triết học]]"
+- '[[Triết học]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "growing"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: growing
 ---
+
+
 
 # Dòng chảy lịch sử nghệ thuật thế giới
 

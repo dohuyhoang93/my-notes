@@ -1,40 +1,44 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180017"
-name: "Stream processing"
-skos:prefLabel: "Stream processing"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180017'
+name: Stream processing
+skos:prefLabel: Stream processing
 skos:altLabel:
-  - "Xử lý luồng"
-  - "Streaming"
-skos:definition: "Xử lý liên tục các luồng sự kiện không có điểm kết thúc, tính kết quả theo cửa sổ thời gian (window) và phát kết quả khi dữ liệu đến, thay vì chờ nạp lô."
-skos:inScheme: "Computer Science"
+- Xử lý luồng
+- Streaming
+skos:definition: Xử lý liên tục các luồng sự kiện không có điểm kết thúc, tính kết
+  quả theo cửa sổ thời gian (window) và phát kết quả khi dữ liệu đến, thay vì chờ
+  nạp lô.
+skos:inScheme: Computer Science
 skos:broader: []
 skos:narrower: []
 skos:related:
-  - "[[Column store]]"
-  - "[[Lakehouse]]"
-  - "[[Mô hình nhất quán]]"
-dateCreated: "2026-12-17T18:00:17+07:00"
-dateModified: "2026-12-19T08:31:00+07:00"
-inLanguage: "vi"
+- '[[Column store]]'
+- '[[Lakehouse]]'
+- '[[Mô hình nhất quán]]'
+dateCreated: '2026-12-17T18:00:17+07:00'
+dateModified: '2026-12-19T08:31:00+07:00'
+inLanguage: vi
 keywords:
-  - stream-processing
-  - event-stream
-  - windowing
-  - real-time
+- stream-processing
+- event-stream
+- windowing
+- real-time
 tags:
-  - stream-processing
-  - event-stream
-  - windowing
-  - real-time
-source: "https://en.wikipedia.org/wiki/Stream_processing"
-creativeWorkStatus: "growing"
+- stream-processing
+- event-stream
+- windowing
+- real-time
+source: https://en.wikipedia.org/wiki/Stream_processing
+creativeWorkStatus: growing
 ---
+
+
 
 # Stream processing
 

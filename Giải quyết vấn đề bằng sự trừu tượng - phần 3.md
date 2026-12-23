@@ -1,46 +1,48 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:TechArticle"
-identifier: "20261221000003"
-name: "Giải quyết vấn đề bằng sự trừu tượng - phần 3"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:TechArticle
+identifier: '20261221000003'
+name: Giải quyết vấn đề bằng sự trừu tượng - phần 3
 alternateName:
-  - "Problem Solving with Abstraction - part 3"
-genre: "Programming & Software Engineering"
+- Problem Solving with Abstraction - part 3
+genre: Programming & Software Engineering
 about:
-  - "Abstraction"
-  - "Problem Solving"
-  - "Programming"
-  - "Single Level of Abstraction"
+- Abstraction
+- Problem Solving
+- Programming
+- Single Level of Abstraction
 isPartOf: []
 mentions:
-  - "[[Abstraction]]"
-  - "[[Problem Solving]]"
-  - "[[Programming]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng]]"
-  - "[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]"
-dateCreated: "2026-12-22T00:00:00+07:00"
-dateModified: "2026-12-22T09:20:00+07:00"
-inLanguage: "vi"
+- '[[Abstraction]]'
+- '[[Problem Solving]]'
+- '[[Programming]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng]]'
+- '[[Giải quyết vấn đề bằng sự trừu tượng - phần 2]]'
+dateCreated: '2026-12-22T00:00:00+07:00'
+dateModified: '2026-12-22T09:20:00+07:00'
+inLanguage: vi
 keywords:
-  - abstraction
-  - problem-solving
-  - refactoring
-  - programming
-  - paul-elder
-  - single-level-of-abstraction
+- abstraction
+- problem-solving
+- refactoring
+- programming
+- paul-elder
+- single-level-of-abstraction
 tags:
-  - abstraction
-  - problem-solving
-  - refactoring
-  - programming
-  - paul-elder
-  - single-level-of-abstraction
-source: "problem_solving_abstract_003.txt"
-creativeWorkStatus: "growing"
+- abstraction
+- problem-solving
+- refactoring
+- programming
+- paul-elder
+- single-level-of-abstraction
+source: problem_solving_abstract_003.txt
+creativeWorkStatus: growing
 ---
+
+
 
 # Giải quyết vấn đề bằng sự trừu tượng - phần 3
 

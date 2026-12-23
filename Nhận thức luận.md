@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261209140006"
-name: "Nhận thức luận"
-skos:prefLabel: "Nhận thức luận"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261209140006'
+name: Nhận thức luận
+skos:prefLabel: Nhận thức luận
 skos:altLabel:
-  - "Epistemology"
-  - "Lý thuyết nhận thức"
-skos:definition: "Nhánh triết học nghiên cứu bản chất, nguồn gốc, phạm vi và giới hạn của tri thức, cùng các khái niệm đi kèm như niềm tin, biện minh, chân lý và độ tin cậy của bằng chứng."
-skos:inScheme: "Philosophy"
+- Epistemology
+- Lý thuyết nhận thức
+skos:definition: Nhánh triết học nghiên cứu bản chất, nguồn gốc, phạm vi và giới hạn
+  của tri thức, cùng các khái niệm đi kèm như niềm tin, biện minh, chân lý và độ tin
+  cậy của bằng chứng.
+skos:inScheme: Philosophy
 skos:broader:
-  - "[[Triết học]]"
+- '[[Triết học]]'
 skos:narrower:
-  - "[[Epistemic trust]]"
+- '[[Epistemic trust]]'
 skos:related:
-  - "[[Rủi ro ảo giác AI]]"
-  - "[[Bản thể học]]"
-dateCreated: "2026-12-09T14:00:06+07:00"
-dateModified: "2026-12-20T11:00:00+07:00"
-inLanguage: "vi"
+- '[[Rủi ro ảo giác AI]]'
+- '[[Bản thể học]]'
+dateCreated: '2026-12-09T14:00:06+07:00'
+dateModified: '2026-12-20T11:00:00+07:00'
+inLanguage: vi
 keywords:
-  - philosophy
-  - epistemology
-  - justified-true-belief
-  - evidence
+- philosophy
+- epistemology
+- justified-true-belief
+- evidence
 tags:
-  - philosophy
-  - epistemology
-  - justified-true-belief
-  - evidence
-source: "https://en.wikipedia.org/wiki/Epistemology"
-creativeWorkStatus: "growing"
+- philosophy
+- epistemology
+- justified-true-belief
+- evidence
+source: https://en.wikipedia.org/wiki/Epistemology
+creativeWorkStatus: growing
 ---
+
+
 
 # Nhận thức luận
 

@@ -1,41 +1,45 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261217180035"
-name: "Vòng lặp Perceive–Decide–Act"
-skos:prefLabel: "Vòng lặp Perceive–Decide–Act"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261217180035'
+name: Vòng lặp Perceive–Decide–Act
+skos:prefLabel: Vòng lặp Perceive–Decide–Act
 skos:altLabel:
-  - "Perceive-Decide-Act"
-  - "Agent loop"
-  - "Vòng lặp tác nhân"
-skos:definition: "Chu trình cơ bản của tác nhân: quan sát môi trường (perceive), chọn hành động dựa trên mục tiêu và tri thức (decide), thực thi (act), rồi quan sát kết quả để lặp lại."
-skos:inScheme: "Artificial Intelligence & LLM"
+- Perceive-Decide-Act
+- Agent loop
+- Vòng lặp tác nhân
+skos:definition: 'Chu trình cơ bản của tác nhân: quan sát môi trường (perceive), chọn
+  hành động dựa trên mục tiêu và tri thức (decide), thực thi (act), rồi quan sát kết
+  quả để lặp lại.'
+skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
-  - "[[AI-Agent]]"
+- '[[AI-Agent]]'
 skos:narrower: []
 skos:related:
-  - "[[AI-Agent]]"
-  - "[[Máy trạng thái hữu hạn]]"
-  - "[[Event Sourcing]]"
-  - "[[Prompt-Engineering]]"
-dateCreated: "2026-12-17T18:00:35+07:00"
-dateModified: "2026-12-17T18:00:35+07:00"
-inLanguage: "vi"
+- '[[AI-Agent]]'
+- '[[Máy trạng thái hữu hạn]]'
+- '[[Event Sourcing]]'
+- '[[Prompt-Engineering]]'
+dateCreated: '2026-12-17T18:00:35+07:00'
+dateModified: '2026-12-17T18:00:35+07:00'
+inLanguage: vi
 keywords:
-  - agent-loop
-  - perceive-decide-act
-  - autonomy
+- agent-loop
+- perceive-decide-act
+- autonomy
 tags:
-  - agent-loop
-  - perceive-decide-act
-  - autonomy
-source: "https://en.wikipedia.org/wiki/Intelligent_agent"
-creativeWorkStatus: "growing"
+- agent-loop
+- perceive-decide-act
+- autonomy
+source: https://en.wikipedia.org/wiki/Intelligent_agent
+creativeWorkStatus: growing
 ---
+
+
 
 # Vòng lặp Perceive–Decide–Act
 

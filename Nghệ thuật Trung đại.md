@@ -1,46 +1,50 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000012"
-name: "Nghệ thuật Trung đại"
-skos:prefLabel: "Nghệ thuật Trung đại"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000012'
+name: Nghệ thuật Trung đại
+skos:prefLabel: Nghệ thuật Trung đại
 skos:altLabel:
-  - "Medieval Art"
-skos:definition: "Khoảng 500 – 1400, nghệ thuật chịu ảnh hưởng sâu sắc của tôn giáo; Byzantine giữ ánh vàng và tính biểu tượng, Romanesque nặng nề, Gothic vươn cao với ánh sáng; âm nhạc phát triển từ thánh ca một bè đến đa bè."
-skos:inScheme: "Art & Aesthetics"
+- Medieval Art
+skos:definition: Khoảng 500 – 1400, nghệ thuật chịu ảnh hưởng sâu sắc của tôn giáo;
+  Byzantine giữ ánh vàng và tính biểu tượng, Romanesque nặng nề, Gothic vươn cao với
+  ánh sáng; âm nhạc phát triển từ thánh ca một bè đến đa bè.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - nghe-thuat-trung-dai
-  - gregorian-chant
-  - byzantine
-  - gothic
-  - ars-nova
+- nghe-thuat-trung-dai
+- gregorian-chant
+- byzantine
+- gothic
+- ars-nova
 tags:
-  - nghe-thuat-trung-dai
-  - gregorian-chant
-  - byzantine
-  - gothic
-  - ars-nova
-genre: "Art & Aesthetics"
+- nghe-thuat-trung-dai
+- gregorian-chant
+- byzantine
+- gothic
+- ars-nova
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Nghệ thuật Trung đại
 

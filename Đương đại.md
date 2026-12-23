@@ -1,46 +1,51 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type":
-  - "schema:DefinedTerm"
-  - "skos:Concept"
-identifier: "20261212000019"
-name: "Đương đại"
-skos:prefLabel: "Đương đại"
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type':
+- schema:DefinedTerm
+- skos:Concept
+identifier: '20261212000019'
+name: Đương đại
+skos:prefLabel: Đương đại
 skos:altLabel:
-  - "Contemporary Art"
-skos:definition: "Sau 1945, trung tâm nghệ thuật dịch chuyển sang New York và lan rộng toàn cầu. Nghệ thuật trừu tượng, pop, tối giản, sắp đặt, video và kỹ thuật số mở rộng khái niệm tác phẩm. Kiến trúc chuyển sang hình dạng phi tuyến, bền vững và đô thị hóa."
-skos:inScheme: "Art & Aesthetics"
+- Contemporary Art
+skos:definition: Sau 1945, trung tâm nghệ thuật dịch chuyển sang New York và lan rộng
+  toàn cầu. Nghệ thuật trừu tượng, pop, tối giản, sắp đặt, video và kỹ thuật số mở
+  rộng khái niệm tác phẩm. Kiến trúc chuyển sang hình dạng phi tuyến, bền vững và
+  đô thị hóa.
+skos:inScheme: Art & Aesthetics
 skos:broader:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 skos:narrower: []
 skos:related: []
-dateCreated: "2026-12-12T00:00:00+07:00"
-dateModified: "2026-12-13T01:27:33+07:00"
-inLanguage: "vi"
+dateCreated: '2026-12-12T00:00:00+07:00'
+dateModified: '2026-12-13T01:27:33+07:00'
+inLanguage: vi
 keywords:
-  - duong-dai
-  - contemporary-art
-  - pop-art
-  - to-gian
-  - sap-dat
+- duong-dai
+- contemporary-art
+- pop-art
+- to-gian
+- sap-dat
 tags:
-  - duong-dai
-  - contemporary-art
-  - pop-art
-  - to-gian
-  - sap-dat
-genre: "Art & Aesthetics"
+- duong-dai
+- contemporary-art
+- pop-art
+- to-gian
+- sap-dat
+genre: Art & Aesthetics
 about:
-  - "Dòng chảy lịch sử nghệ thuật thế giới"
+- Dòng chảy lịch sử nghệ thuật thế giới
 mentions:
-  - "[[Dòng chảy lịch sử nghệ thuật thế giới]]"
+- '[[Dòng chảy lịch sử nghệ thuật thế giới]]'
 isPartOf:
-  - "[[MOC - Nghệ thuật và Văn hóa]]"
-source: "https://www.metmuseum.org/toah/"
-creativeWorkStatus: "seed"
+- '[[MOC - Nghệ thuật và Văn hóa]]'
+source: https://www.metmuseum.org/toah/
+creativeWorkStatus: seed
 ---
+
+
 
 # Đương đại
 

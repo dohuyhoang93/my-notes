@@ -48,6 +48,14 @@ protected_paths:
   app_config: [".obsidian"]
 
 schemes:
+  - {index: 0, id: software-design, label: "Software Design", vi: "Thiết kế phần mềm", tag: "software-design", docType: "TechArticle"}
+  - {index: 0, id: performance-engineering, label: "Performance Engineering", vi: "Kỹ thuật hiệu năng", tag: "performance-engineering", docType: "TechArticle"}
+  - {index: 0, id: personal-computing, label: "Personal Computing", vi: "Máy tính cá nhân", tag: "personal-computing", docType: "TechArticle"}
+  - {index: 0, id: human-computer-interaction, label: "Human-Computer Interaction", vi: "Tương tác người-máy", tag: "hci", docType: "TechArticle"}
+  - {index: 0, id: operating-system, label: "Operating System", vi: "Hệ điều hành", tag: "os", docType: "TechArticle"}
+  - {index: 0, id: design-by-contract, label: "Design by Contract", vi: "Thiết kế bằng hợp đồng", tag: "dbc", docType: "TechArticle"}
+  - {index: 0, id: concurrency, label: "Concurrency", vi: "Tính đồng thời", tag: "concurrency", docType: "TechArticle"}
+
   - {index: 1, id: computer-science, label: "Computer Science", vi: "Khoa học máy tính", tag: "cs", docType: "TechArticle"}
   - {index: 2, id: programming, label: "Programming & Software Engineering", vi: "Lập trình & Kỹ nghệ phần mềm", tag: "programming", docType: "TechArticle"}
   - {index: 3, id: ai-llm, label: "Artificial Intelligence & LLM", vi: "Trí tuệ nhân tạo & LLM", tag: "ai-llm", docType: "TechArticle"}

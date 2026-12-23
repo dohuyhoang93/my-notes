@@ -1,49 +1,53 @@
 ---
-"@context":
-  schema: "https://schema.org"
-  skos: "http://www.w3.org/2004/02/skos/core#"
-"@type": "schema:CollectionPage"
-identifier: "20261209140203"
-name: "MOC - Tự động hóa và Lean"
-description: "Bản đồ nội dung cho cụm sản xuất công nghiệp: tinh gọn dây chuyền trước khi tự động hóa, phân tích rủi ro PFMECA, mô hình hóa trình tự lắp ráp và điểm can thiệp hệ thống."
+'@context':
+  schema: https://schema.org
+  skos: http://www.w3.org/2004/02/skos/core#
+'@type': schema:CollectionPage
+identifier: '20261209140203'
+name: MOC - Tự động hóa và Lean
+description: 'Bản đồ nội dung cho cụm sản xuất công nghiệp: tinh gọn dây chuyền trước
+  khi tự động hóa, phân tích rủi ro PFMECA, mô hình hóa trình tự lắp ráp và điểm can
+  thiệp hệ thống.'
 about:
-  - "Lean"
-  - "Tự động hóa công nghiệp"
-  - "PFMECA"
-  - "RPN-AP"
-  - "Trình tự lắp ráp"
-  - "Lãng phí (Muda)"
-  - "OEE"
-  - "Năng lực dây chuyền"
+- Lean
+- Tự động hóa công nghiệp
+- PFMECA
+- RPN-AP
+- Trình tự lắp ráp
+- Lãng phí (Muda)
+- OEE
+- Năng lực dây chuyền
 hasPart:
-  - "[[Lean]]"
-  - "[[Lãng phí (Muda)]]"
-  - "[[OEE]]"
-  - "[[Năng lực dây chuyền]]"
-  - "[[PFMECA]]"
-  - "[[RPN-AP]]"
-  - "[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]"
-  - "[[PFMECA - RPN - APN]]"
-  - "[[Trình tự lắp ráp - sản xuất tự động]]"
-  - "[[12 điểm đòn bẩy của Donella Meadows]]"
-  - "[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]"
-dateCreated: "2026-12-09T14:02:03+07:00"
-dateModified: "2026-12-17T19:30:00+07:00"
-inLanguage: "vi"
+- '[[Lean]]'
+- '[[Lãng phí (Muda)]]'
+- '[[OEE]]'
+- '[[Năng lực dây chuyền]]'
+- '[[PFMECA]]'
+- '[[RPN-AP]]'
+- '[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]'
+- '[[PFMECA - RPN - APN]]'
+- '[[Trình tự lắp ráp - sản xuất tự động]]'
+- '[[12 điểm đòn bẩy của Donella Meadows]]'
+- '[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]'
+dateCreated: '2026-12-09T14:02:03+07:00'
+dateModified: '2026-12-17T19:30:00+07:00'
+inLanguage: vi
 keywords:
-  - moc
-  - automation
-  - lean
-  - manufacturing
-  - risk
+- moc
+- automation
+- lean
+- manufacturing
+- risk
 tags:
-  - moc
-  - automation
-  - lean
-  - manufacturing
-  - risk
-creativeWorkStatus: "evergreen"
+- moc
+- automation
+- lean
+- manufacturing
+- risk
+creativeWorkStatus: evergreen
 ---
+
+
 
 # MOC - Tự động hóa và Lean
 
