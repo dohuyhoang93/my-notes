@@ -24,7 +24,7 @@ skos:related:
 - Type System
 - JVM
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,10 +70,10 @@ Ngôn ngữ lập trình multi-paradigm (OOP + Functional) chạy trên JVM: typ
 ## Liên kết trong vault
 
 - [[Akka]]
-- [[Spark]]
+- Spark
 - [[Kafka]]
-- [[Functional Programming]]
-- [[Type System]]
+- Functional Programming
+- Type System
 - [[JVM]]
 
 ## Các tài liệu nhắc đến khái niệm này

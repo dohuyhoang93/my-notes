@@ -27,20 +27,17 @@ skos:narrower:
 - '[[Let It Crash]]'
 - '[[Process Link]]'
 - '[[Restart Strategy]]'
-skos.related:
+skos:related:
 - '[[Actor Model]]'
 - '[[Erlang]]'
 - '[[Akka]]'
 - '[[Fault Tolerance]]'
-- '[[Let It Crash]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[GenServer]]'
-- '[[Process Link]]'
 - '[[Monitor]]'
-- '[[Restart Strategy]]'
 - '[[Backpressure]]'
 dateCreated: '2026-12-22T18:10:00+07:00'
-dateModified: '2026-12-22T18:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - supervision-tree

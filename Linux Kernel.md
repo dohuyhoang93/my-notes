@@ -30,7 +30,7 @@ skos:related:
 - eBPF
 - Namespaces
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -77,12 +77,12 @@ Kernel monolithic (Linux): process management, memory management, VFS, network s
 
 - [[CFS]]
 - [[Scheduler]]
-- [[Virtual Memory]]
-- [[VFS]]
-- [[Device Driver]]
-- [[System Call]]
-- [[eBPF]]
-- [[Namespaces]]
+- Virtual Memory
+- VFS
+- Device Driver
+- System Call
+- eBPF
+- Namespaces
 
 ## Các tài liệu nhắc đến khái niệm này
 

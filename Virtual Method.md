@@ -21,21 +21,21 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Polymorphism]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
+- '[[VTable]]'
+skos:related:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Polymorphism]]'
 - '[[Dynamic Dispatch]]'
-- '[[VTable]]'
 - '[[Late Binding]]'
-- '[[Override]]'
-- '[[Pure Virtual Function]]'
+- Override
+- Pure Virtual Function
 - '[[Abstract Class]]'
 - '[[Interface]]'
 - '[[Static Dispatch]]'
 - '[[Early Binding]]'
 dateCreated: '2026-12-22T21:30:00+07:00'
-dateModified: '2026-12-22T21:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - virtual-method
@@ -60,8 +60,6 @@ tags:
 - abstract-class
 - interface
 creativeWorkStatus: growing
-skos:narrower:
-- '[[VTable]]'
 ---
 
 
@@ -218,8 +216,8 @@ public:
   - [[Dynamic Dispatch]]
   - [[VTable]]
   - [[Late Binding]]
-  - [[Override]]
-  - [[Pure Virtual Function]]
+  - Override
+  - Pure Virtual Function
   - [[Abstract Class]]
   - [[Interface]]
   - [[Static Dispatch]]
@@ -232,8 +230,8 @@ public:
 - [[Dynamic Dispatch]]
 - [[VTable]]
 - [[Late Binding]]
-- [[Override]]
-- [[Pure Virtual Function]]
+- Override
+- Pure Virtual Function
 - [[Abstract Class]]
 - [[Interface]]
 - [[Static Dispatch]]

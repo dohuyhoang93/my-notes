@@ -23,20 +23,20 @@ skos:broader:
 - '[[Actor Model]]'
 - '[[Concurrency]]'
 - '[[Erlang]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
+- '[[Monitor]]'
+- '[[Process Link]]'
+skos:related:
 - '[[Actor Model]]'
 - '[[Erlang]]'
 - '[[Mailbox]]'
 - '[[Message Passing]]'
 - '[[Supervision Tree]]'
-- '[[Process Link]]'
-- '[[Monitor]]'
 - '[[Goroutine]]'
 - '[[Scheduler (BEAM)]]'
 - '[[Hot Code Swap]]'
 dateCreated: '2026-12-22T19:15:00+07:00'
-dateModified: '2026-12-22T19:15:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - erlang-process
@@ -57,9 +57,6 @@ tags:
 - isolation
 - gc
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Monitor]]'
-- '[[Process Link]]'
 ---
 
 

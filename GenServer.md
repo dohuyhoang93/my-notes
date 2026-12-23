@@ -22,19 +22,19 @@ skos:broader:
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Actor Model]]'
 - '[[Erlang]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Erlang]]'
 - '[[Actor Model]]'
 - '[[Supervision Tree]]'
-- '[[GenStage]]'
-- '[[Agent (Elixir)]]'
+- GenStage
+- Agent (Elixir)
 - '[[Process (Erlang)]]'
 - '[[Mailbox]]'
 - '[[Message Passing]]'
 dateCreated: '2026-12-22T19:55:00+07:00'
-dateModified: '2026-12-22T19:55:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - genserver
@@ -229,8 +229,8 @@ handle_events(Events, _From, State) ->
   - [[Erlang]]
   - [[Actor Model]]
   - [[Supervision Tree]]
-  - [[GenStage]]
-  - [[Agent (Elixir)]]
+  - GenStage
+  - Agent (Elixir)
   - [[Process (Erlang)]]
   - [[Mailbox]]
   - [[Message Passing]]
@@ -241,8 +241,8 @@ handle_events(Events, _From, State) ->
 - [[Erlang]]
 - [[Actor Model]]
 - [[Supervision Tree]]
-- [[GenStage]]
-- [[Agent (Elixir)]]
+- GenStage
+- Agent (Elixir)
 - [[Process (Erlang)]]
 - [[Mailbox]]
 - [[Message Passing]]

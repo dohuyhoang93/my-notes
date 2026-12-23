@@ -23,7 +23,7 @@ skos:related:
 - WebRTC
 - Real-time Communication
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -68,11 +68,11 @@ Protocol full-duplex communication over single TCP connection (RFC 6455): handsh
 
 ## Liên kết trong vault
 
-- [[HTTP/2]]
-- [[Server-Sent Events]]
+- HTTP/2
+- Server-Sent Events
 - [[gRPC]]
-- [[WebRTC]]
-- [[Real-time Communication]]
+- WebRTC
+- Real-time Communication
 
 ## Các tài liệu nhắc đến khái niệm này
 

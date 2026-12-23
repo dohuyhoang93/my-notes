@@ -23,7 +23,7 @@ skos:related:
 - Thread
 - Structured Concurrency
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,7 +69,7 @@ C++20 std::stop_token / std::stop_source: cơ chế cancellation cho C++ corouti
 ## Liên kết trong vault
 
 - [[Cancellation]]
-- [[C++20]]
+- C++20
 - [[Coroutine]]
 - [[Thread]]
 - [[Structured Concurrency]]

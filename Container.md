@@ -20,13 +20,12 @@ skos:narrower:
 skos:related:
 - Cgroup
 - Namespace
-- Docker
 - Kubernetes
 - podman
 - Resource Isolation
 - cgroups
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,12 +71,12 @@ Containerization: lightweight virtualization dùng OS-level virtualization (name
 ## Liên kết trong vault
 
 - [[Cgroup]]
-- [[Namespace]]
+- Namespace
 - [[Docker]]
-- [[Kubernetes]]
-- [[podman]]
+- Kubernetes
+- podman
 - [[Resource Isolation]]
-- [[cgroups]]
+- [[Cgroup|cgroups]]
 
 ## Các tài liệu nhắc đến khái niệm này
 

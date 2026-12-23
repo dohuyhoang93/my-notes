@@ -25,7 +25,7 @@ skos:related:
 - Coffman Conditions
 - Race Condition
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Trạng thái multiple thread chờ nhau vòng tròn: thread A hold lock 1 wait 
 ## Liên kết trong vault
 
 - [[Concurrency]]
-- [[Mutex]]
-- [[Lock Ordering]]
+- Mutex
+- Lock Ordering
 - [[Thread]]
-- [[Coffman Conditions]]
+- Coffman Conditions
 - [[Race Condition]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -23,7 +23,7 @@ skos:related:
 - Structure of Arrays
 - Branchless Programming
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,10 +69,10 @@ Kỷ luật kỹ thuật tập trung vào việc thiết kế, đo lường, và
 ## Liên kết trong vault
 
 - [[Data-Oriented Design]]
-- [[SIMD]]
-- [[Cache-Friendly]]
-- [[Structure of Arrays]]
-- [[Branchless Programming]]
+- SIMD
+- Cache-Friendly
+- Structure of Arrays
+- Branchless Programming
 
 ## Các tài liệu nhắc đến khái niệm này
 

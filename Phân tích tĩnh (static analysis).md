@@ -21,11 +21,10 @@ skos:narrower:
 - '[[Abstract interpretation]]'
 skos:related:
 - '[[CFG (Control Flow Graph)]]'
-- '[[Abstract interpretation]]'
 - '[[Polonius của Rust Borrow checker]]'
 - '[[Lý thuyết kiểu (type theory)]]'
 dateCreated: '2026-12-17T18:00:51+07:00'
-dateModified: '2026-12-18T09:52:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - static-analysis

@@ -25,7 +25,7 @@ skos:related:
 - Lock-free
 - Deadlock
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,11 +71,11 @@ Lỗi concurrency: multiple thread truy cập shared data đồng thời, kết 
 ## Liên kết trong vault
 
 - [[Concurrency]]
-- [[Mutex]]
-- [[Atomic]]
-- [[Data Race]]
-- [[Thread Safety]]
-- [[Lock-free]]
+- Mutex
+- Atomic
+- Data Race
+- Thread Safety
+- Lock-free
 - [[Deadlock]]
 
 ## Các tài liệu nhắc đến khái niệm này

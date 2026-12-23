@@ -25,24 +25,24 @@ skos:broader:
 - '[[Distributed Systems]]'
 - '[[Actor Model]]'
 skos:narrower: []
-skos.related:
+skos:related:
 - '[[Actor Model]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Message Passing]]'
 - '[[Erlang]]'
 - '[[Akka]]'
-- '[[Microservices]]'
-- '[[Database Sharding]]'
-- '[[MapReduce]]'
-- '[[Spark]]'
+- Microservices
+- Database Sharding
+- MapReduce
+- Spark
 - '[[Concurrency]]'
 - '[[Distributed Systems]]'
 - '[[Encapsulation]]'
 - '[[Backpressure]]'
 - '[[Supervision Tree]]'
 dateCreated: '2026-12-22T18:30:00+07:00'
-dateModified: '2026-12-22T18:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - share-nothing
@@ -220,10 +220,10 @@ reducer(Dicts) ->
   - [[Message Passing]]
   - [[Erlang]]
   - [[Akka]]
-  - [[Microservices]]
-  - [[Database Sharding]]
-  - [[MapReduce]]
-  - [[Spark]]
+  - Microservices
+  - Database Sharding
+  - MapReduce
+  - Spark
   - [[Concurrency]]
   - [[Distributed Systems]]
   - [[Encapsulation]]
@@ -238,10 +238,10 @@ reducer(Dicts) ->
 - [[Message Passing]]
 - [[Erlang]]
 - [[Akka]]
-- [[Microservices]]
-- [[Database Sharding]]
-- [[MapReduce]]
-- [[Spark]]
+- Microservices
+- Database Sharding
+- MapReduce
+- Spark
 - [[Concurrency]]
 - [[Distributed Systems]]
 - [[Encapsulation]]

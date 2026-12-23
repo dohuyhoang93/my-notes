@@ -25,7 +25,7 @@ skos:related:
 - Structured Concurrency
 - Parallelism
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,7 +71,7 @@ creativeWorkStatus: seed
 ## Liên kết trong vault
 
 - [[Async-Await]]
-- [[Future/Promise]]
+- [[Future-Promise|Future/Promise]]
 - [[Coroutine]]
 - [[Cancellation]]
 - [[Structured Concurrency]]

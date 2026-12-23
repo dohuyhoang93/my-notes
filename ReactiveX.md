@@ -25,7 +25,7 @@ skos:related:
 - Observer
 - Operator
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,12 +71,12 @@ Thư viện reactive programming (RxJS, RxJava, Rx.NET, RxSwift, RxPY...) triể
 ## Liên kết trong vault
 
 - [[Reactive Streams]]
-- [[Project Reactor]]
-- [[RxJava]]
+- Project Reactor
+- RxJava
 - [[Backpressure]]
-- [[Observable]]
-- [[Observer]]
-- [[Operator]]
+- Observable
+- Observer
+- Operator
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -15,12 +15,13 @@ skos:definition: Definition of Prompt Engineering in the context of knowledge ma
 skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
 - '[[Mô hình ngôn ngữ lớn]]'
+skos:narrower: []
 skos:related:
 - '[[Neurosymbolic-AI]]'
 - '[[Hệ tiên đề hình thức]]'
 - '[[Spec-Driven Development]]'
 dateCreated: '2026-12-09T14:52:36+07:00'
-dateModified: '2026-12-18T23:14:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - prompt-engineering

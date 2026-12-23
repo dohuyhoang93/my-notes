@@ -25,7 +25,7 @@ skos:related:
 - Interface Segregation Principle
 - Dependency Inversion
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,10 +72,10 @@ Contract định nghĩa tập method mà class phải implement: multiple implem
 
 - [[Class]]
 - [[Inheritance]]
-- [[Trait]]
-- [[Protocol]]
-- [[Interface Segregation Principle]]
-- [[Dependency Inversion]]
+- Trait
+- Protocol
+- Interface Segregation Principle
+- Dependency Inversion
 
 ## Các tài liệu nhắc đến khái niệm này
 

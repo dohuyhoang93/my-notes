@@ -24,21 +24,18 @@ skos:broader:
 - '[[Smalltalk]]'
 - '[[Late Binding]]'
 - '[[Message Passing]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Smalltalk]]'
 - '[[Late Binding]]'
 - '[[Message Passing]]'
-- '[[Proxy Pattern]]'
+- Proxy Pattern
 - '[[Delegation]]'
-- '[[Dynamic Forwarding]]'
-- '[[Remote Messaging]]'
-- '[[Mock Object]]'
-- '[[method_missing]]'
-- '[[Proxy (JavaScript)]]'
-- '[[forwardInvocation:]]'
+- Remote Messaging
+- Mock Object
+- Proxy (JavaScript)
 dateCreated: '2026-12-22T22:10:00+07:00'
-dateModified: '2026-12-22T22:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - doesnotunderstand
@@ -227,28 +224,28 @@ heavyComputation: data
   - [[Smalltalk]]
   - [[Late Binding]]
   - [[Message Passing]]
-  - [[Proxy Pattern]]
+  - Proxy Pattern
   - [[Delegation]]
-  - [[Dynamic Forwarding]]
-  - [[Remote Messaging]]
-  - [[Mock Object]]
-  - [[method_missing]]
-  - [[Proxy (JavaScript)]]
-  - [[forwardInvocation:]]
+  - Dynamic Forwarding
+  - Remote Messaging
+  - Mock Object
+  - method_missing
+  - Proxy (JavaScript)
+  - forwardInvocation:
 
 ## Liên kết trong vault
 
 - [[Smalltalk]]
 - [[Late Binding]]
 - [[Message Passing]]
-- [[Proxy Pattern]]
+- Proxy Pattern
 - [[Delegation]]
-- [[Dynamic Forwarding]]
-- [[Remote Messaging]]
-- [[Mock Object]]
-- [[method_missing]]
-- [[Proxy (JavaScript)]]
-- [[forwardInvocation:]]
+- Dynamic Forwarding
+- Remote Messaging
+- Mock Object
+- method_missing
+- Proxy (JavaScript)
+- forwardInvocation:
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

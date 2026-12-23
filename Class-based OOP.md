@@ -22,10 +22,8 @@ skos:related:
 - OOP hiện đại
 - Prototype-based OOP
 - Inheritance
-- Class
-- Interface
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []

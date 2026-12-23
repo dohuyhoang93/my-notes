@@ -36,20 +36,13 @@ skos:narrower:
 - '[[Backpressure]]'
 - '[[OTP (Open Telecom Platform)]]'
 skos:related:
-- '[[Erlang]]'
-- '[[Akka]]'
 - '[[Message Passing]]'
-- '[[Share-nothing Architecture]]'
-- '[[Supervision Tree]]'
-- '[[Backpressure]]'
-- '[[Mailbox]]'
-- '[[Process (Erlang)]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Smalltalk]]'
 - '[[Alan Kay]]'
 dateCreated: '2026-12-22T17:10:00+07:00'
-dateModified: '2026-12-22T17:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - actor-model

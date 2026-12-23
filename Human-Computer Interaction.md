@@ -17,14 +17,13 @@ skos:broader:
 skos:narrower:
 - '[[GUI]]'
 skos:related:
-- GUI
 - Dynabook
 - Touch Interface
 - AR/VR Interface
 - Direct Manipulation
 - Desktop Metaphor
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +70,10 @@ Lĩnh vực nghiên cứu thiết kế, đánh giá, và triển khai hệ thố
 
 - [[GUI]]
 - [[Dynabook]]
-- [[Touch Interface]]
-- [[AR/VR Interface]]
-- [[Direct Manipulation]]
-- [[Desktop Metaphor]]
+- Touch Interface
+- AR/VR Interface
+- Direct Manipulation
+- Desktop Metaphor
 
 ## Các tài liệu nhắc đến khái niệm này
 

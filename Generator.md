@@ -24,7 +24,7 @@ skos:related:
 - Python Generator
 - C# Iterator
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,11 +70,11 @@ Coroutine đơn giản: yield values lazily. Python generator (yield), C# iterat
 ## Liên kết trong vault
 
 - [[Coroutine]]
-- [[Iterator]]
-- [[Lazy Evaluation]]
-- [[Yield]]
-- [[Python Generator]]
-- [[C# Iterator]]
+- Iterator
+- Lazy Evaluation
+- Yield
+- Python Generator
+- C# Iterator
 
 ## Các tài liệu nhắc đến khái niệm này
 

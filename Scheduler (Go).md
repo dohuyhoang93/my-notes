@@ -24,7 +24,7 @@ skos:related:
 - GOMAXPROCS
 - Async Preemption
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,9 +72,9 @@ Go runtime scheduler: M:N work-stealing, goroutine ~2KB stack, async preemption 
 - [[Scheduler]]
 - [[Goroutine]]
 - [[Work Stealing]]
-- [[Netpoller]]
-- [[GOMAXPROCS]]
-- [[Async Preemption]]
+- Netpoller
+- GOMAXPROCS
+- Async Preemption
 
 ## Các tài liệu nhắc đến khái niệm này
 

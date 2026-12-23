@@ -24,7 +24,7 @@ skos:related:
 - Channel
 - Timer Heap
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Runtime của Go: scheduler (M:N work-stealing), garbage collector (tri-color, w
 
 - [[Goroutine]]
 - [[Scheduler (Go)]]
-- [[Netpoller]]
-- [[GC]]
-- [[Channel]]
-- [[Timer Heap]]
+- Netpoller
+- GC
+- Channel
+- Timer Heap
 
 ## Các tài liệu nhắc đến khái niệm này
 

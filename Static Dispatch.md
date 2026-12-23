@@ -22,24 +22,23 @@ skos:definition: 'Cơ chế phân phối lời gọi hàm/method tại **compile
 skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Lập trình hướng đối tượng]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
 - '[[Early Binding]]'
-- - - Late Binding
-- - - Dynamic Dispatch
-- - - Virtual Method
-- - - VTable
-- - - Monomorphization
-- - - Inlining
-- - - Devirtualization
-- - - Overloading
-- - - Template
-- - - Generics
-- - - Final Method
-- - - Private Method
-- - - Devirtualization
+skos:related:
+- '[[Late Binding]]'
+- '[[Dynamic Dispatch]]'
+- '[[Virtual Method]]'
+- '[[VTable]]'
+- Monomorphization
+- Inlining
+- Devirtualization
+- Overloading
+- Template
+- Generics
+- Final Method
+- Private Method
 dateCreated: '2026-12-22T22:50:00+07:00'
-dateModified: '2026-12-22T22:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - static-dispatch
@@ -68,8 +67,6 @@ tags:
 - final-method
 - private-method
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Early Binding]]'
 ---
 
 
@@ -214,15 +211,15 @@ else virtual_call(obj);
   - [[Dynamic Dispatch]]
   - [[Virtual Method]]
   - [[VTable]]
-  - [[Monomorphization]]
-  - [[Inlining]]
-  - [[Devirtualization]]
-  - [[Overloading]]
-  - [[Template]]
-  - [[Generics]]
-  - [[Final Method]]
-  - [[Private Method]]
-  - [[Devirtualization]]
+  - Monomorphization
+  - Inlining
+  - Devirtualization
+  - Overloading
+  - Template
+  - Generics
+  - Final Method
+  - Private Method
+  - Devirtualization
 
 ## Liên kết trong vault
 
@@ -231,14 +228,14 @@ else virtual_call(obj);
 - [[Dynamic Dispatch]]
 - [[Virtual Method]]
 - [[VTable]]
-- [[Monomorphization]]
-- [[Inlining]]
-- [[Devirtualization]]
-- [[Overloading]]
-- [[Template]]
-- [[Generics]]
-- [[Final Method]]
-- [[Private Method]]
+- Monomorphization
+- Inlining
+- Devirtualization
+- Overloading
+- Template
+- Generics
+- Final Method
+- Private Method
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

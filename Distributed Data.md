@@ -24,7 +24,7 @@ skos:related:
 - GCounter
 - Replication
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Module của Akka cung cấp eventually consistent data replication qua CRDT (Co
 
 - [[Akka Cluster]]
 - [[CRDT]]
-- [[Eventually Consistent]]
-- [[ORSet]]
-- [[GCounter]]
-- [[Replication]]
+- [[Mô hình nhất quán|Eventually Consistent]]
+- ORSet
+- GCounter
+- Replication
 
 ## Các tài liệu nhắc đến khái niệm này
 

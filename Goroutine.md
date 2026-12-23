@@ -27,19 +27,14 @@ skos:narrower:
 - '[[Select Statement]]'
 - '[[Scheduler (Go)]]'
 - '[[Go Runtime]]'
-skos.related:
+skos:related:
 - '[[CSP (Communicating Sequential Processes)]]'
-- '[[Channel (Go)]]'
-- '[[Select Statement]]'
-- '[[Go Runtime]]'
-- '[[Scheduler (Go)]]'
 - '[[Actor Model]]'
 - '[[Message Passing]]'
 - '[[Thread]]'
 - '[[Coroutine]]'
-- '[[Context (Go)]]'
 dateCreated: '2026-12-22T17:30:00+07:00'
-dateModified: '2026-12-22T17:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - goroutine

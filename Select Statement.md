@@ -24,8 +24,8 @@ skos:broader:
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Concurrency]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Channel (Go)]]'
@@ -35,7 +35,7 @@ skos.related:
 - '[[Timeout]]'
 - '[[Race Condition]]'
 dateCreated: '2026-12-22T20:20:00+07:00'
-dateModified: '2026-12-22T20:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - select-statement

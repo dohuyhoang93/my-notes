@@ -22,23 +22,21 @@ skos:definition: 'Đơn vị thực thi **cooperative (hợp tác)** — có th�
 skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Concurrency]]'
-skos.narrower:
-- '[[Goroutine]]'
-- '[[Async/Await]]'
+skos:narrower:
+- '[[Async-Await]]'
+- '[[Event Loop]]'
+- '[[Future-Promise]]'
+- '[[Continuation]]'
 - '[[Generator]]'
-skos.related:
+skos:related:
+- '[[Goroutine]]'
 - '[[Concurrency]]'
 - '[[Thread]]'
-- '[[Goroutine]]'
-- '[[Async/Await]]'
-- '[[Generator]]'
-- '[[Continuation]]'
 - '[[Green Thread]]'
 - '[[Scheduler]]'
-- '[[Event Loop]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 dateCreated: '2026-12-22T20:40:00+07:00'
-dateModified: '2026-12-22T20:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - coroutine
@@ -63,12 +61,6 @@ tags:
 - generator
 - cpp20
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Async-Await]]'
-- '[[Event Loop]]'
-- '[[Future-Promise]]'
-- '[[Continuation]]'
-- '[[Generator]]'
 ---
 
 
@@ -243,13 +235,13 @@ int main() {
 * **Khái niệm rộng hơn (Broader):** [[Concurrency]]
 * **Khái niệm hẹp hơn (Narrower):**
   - [[Goroutine]]
-  - [[Async/Await]]
+  - [[Async-Await|Async/Await]]
   - [[Generator]]
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Concurrency]]
   - [[Thread]]
   - [[Goroutine]]
-  - [[Async/Await]]
+  - [[Async-Await|Async/Await]]
   - [[Generator]]
   - [[Continuation]]
   - [[Green Thread]]
@@ -262,7 +254,7 @@ int main() {
 - [[Concurrency]]
 - [[Thread]]
 - [[Goroutine]]
-- [[Async/Await]]
+- [[Async-Await|Async/Await]]
 - [[Generator]]
 - [[Continuation]]
 - [[Green Thread]]

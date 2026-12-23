@@ -24,7 +24,7 @@ skos:related:
 - Coupling vs Cohesion
 - Robert C. Martin
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -74,7 +74,7 @@ SRP (SOLID): Class chỉ có **một** lý do để thay đổi — một trách
 - [[SOLID]]
 - [[Separation of Concerns]]
 - [[Coupling vs Cohesion]]
-- [[Robert C. Martin]]
+- Robert C. Martin
 
 ## Các tài liệu nhắc đến khái niệm này
 

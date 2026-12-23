@@ -23,7 +23,7 @@ skos:related:
 - Pure Virtual
 - Polymorphism
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,8 +70,8 @@ Class không thể instantiate trực tiếp: chứa abstract method (chưa impl
 
 - [[Inheritance]]
 - [[Interface]]
-- [[Template Method]]
-- [[Pure Virtual]]
+- Template Method
+- Pure Virtual
 - [[Polymorphism]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -39,16 +39,10 @@ skos:narrower:
 - '[[Inheritance]]'
 skos:related:
 - '[[Alan Kay]]'
-- '[[Smalltalk]]'
-- '[[Message Passing]]'
-- '[[Late Binding]]'
-- '[[Encapsulation]]'
-- '[[Inheritance]]'
-- '[[Polymorphism]]'
 - '[[Actor Model]]'
 - '[[Data-Oriented Design]]'
 dateCreated: '2026-12-22T16:50:00+07:00'
-dateModified: '2026-12-22T16:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - oop

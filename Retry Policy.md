@@ -26,7 +26,7 @@ skos:related:
 - Resilience4j
 - Polly
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -74,10 +74,10 @@ Chiến lược xử lý transient failure: exponential backoff, jitter, max att
 - [[Circuit Breaker]]
 - [[Timeout]]
 - [[Fault Tolerance]]
-- [[Exponential Backoff]]
-- [[Jitter]]
+- Exponential Backoff
+- Jitter
 - [[Resilience4j]]
-- [[Polly]]
+- Polly
 
 ## Các tài liệu nhắc đến khái niệm này
 

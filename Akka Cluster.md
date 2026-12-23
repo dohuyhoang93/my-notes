@@ -24,11 +24,9 @@ skos:related:
 - Akka Streams
 - Akka Persistence
 - Akka HTTP
-- Cluster Sharding
-- Distributed Data
 - CRDT
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []

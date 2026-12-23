@@ -24,7 +24,7 @@ skos:related:
 - Resource Isolation
 - OOM Killer
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Giới hạn tài nguyên cho process/container: ulimit (RLIMIT_CPU, RLIMIT_AS, 
 
 - [[Cgroup]]
 - [[Container]]
-- [[ulimit]]
-- [[Kubernetes Quota]]
+- ulimit
+- Kubernetes Quota
 - [[Resource Isolation]]
-- [[OOM Killer]]
+- OOM Killer
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -24,7 +24,7 @@ skos:related:
 - libuv
 - Reactor Pattern
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,12 +69,12 @@ Architecture pattern xử lý I/O bất đồng bộ single-threaded: event queu
 
 ## Liên kết trong vault
 
-- [[Async/Await]]
+- [[Async-Await|Async/Await]]
 - [[Coroutine]]
-- [[Non-blocking I/O]]
-- [[Node.js]]
-- [[libuv]]
-- [[Reactor Pattern]]
+- Non-blocking I/O
+- Node.js
+- libuv
+- Reactor Pattern
 
 ## Các tài liệu nhắc đến khái niệm này
 

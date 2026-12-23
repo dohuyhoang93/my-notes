@@ -23,21 +23,20 @@ skos:broader:
 - '[[Software Design]]'
 - '[[Information Hiding]]'
 - '[[Encapsulation]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Information Hiding]]'
 - '[[Encapsulation]]'
-- '[[Anemic Domain Model]]'
-- '[[Tell Don''t Ask]]'
+- Tell Don't Ask
 - '[[Invariant]]'
 - '[[Coupling]]'
 - '[[Cohesion]]'
 - '[[Domain-Driven Design]]'
-- '[[Rich Domain Model]]'
+- Rich Domain Model
 - '[[Value Object]]'
 - '[[Entity]]'
 dateCreated: '2026-12-22T23:40:00+07:00'
-dateModified: '2026-12-22T23:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - getter-setter
@@ -268,13 +267,13 @@ class Order {
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Information Hiding]]
   - [[Encapsulation]]
-  - [[Anemic Domain Model]]
-  - [[Tell Don't Ask]]
+  - Anemic Domain Model
+  - Tell Don't Ask
   - [[Invariant]]
   - [[Coupling]]
   - [[Cohesion]]
   - [[Domain-Driven Design]]
-  - [[Rich Domain Model]]
+  - Rich Domain Model
   - [[Value Object]]
   - [[Entity]]
 
@@ -282,13 +281,13 @@ class Order {
 
 - [[Information Hiding]]
 - [[Encapsulation]]
-- [[Anemic Domain Model]]
-- [[Tell Don't Ask]]
+- Anemic Domain Model
+- Tell Don't Ask
 - [[Invariant]]
 - [[Coupling]]
 - [[Cohesion]]
 - [[Domain-Driven Design]]
-- [[Rich Domain Model]]
+- Rich Domain Model
 - [[Value Object]]
 - [[Entity]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]

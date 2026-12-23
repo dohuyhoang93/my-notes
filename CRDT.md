@@ -19,14 +19,13 @@ skos:broader:
 skos:narrower:
 - '[[Distributed Data]]'
 skos:related:
-- Distributed Data
 - Eventually Consistent
 - Akka Cluster
 - Distributed Systems
 - RGA
 - YATA
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,11 +71,11 @@ Conflict-free Replicated Data Types — cấu trúc dữ liệu cho phép replic
 ## Liên kết trong vault
 
 - [[Distributed Data]]
-- [[Eventually Consistent]]
+- [[Mô hình nhất quán|Eventually Consistent]]
 - [[Akka Cluster]]
 - [[Distributed Systems]]
-- [[RGA]]
-- [[YATA]]
+- RGA
+- YATA
 
 ## Các tài liệu nhắc đến khái niệm này
 

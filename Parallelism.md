@@ -26,7 +26,7 @@ skos:related:
 - Fork/Join
 - Thread Pool
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,11 +73,11 @@ Thực thi nhiều tác vụ **cùng một lúc** trên nhiều CPU core: data p
 
 - [[Concurrency]]
 - [[Thread]]
-- [[SIMD]]
-- [[GPU]]
-- [[Amdahl's Law]]
-- [[Fork/Join]]
-- [[Thread Pool]]
+- SIMD
+- GPU
+- Amdahl's Law
+- Fork/Join
+- Thread Pool
 
 ## Các tài liệu nhắc đến khái niệm này
 

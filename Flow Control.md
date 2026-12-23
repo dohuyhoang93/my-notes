@@ -24,7 +24,7 @@ skos:related:
 - Rate Limiting
 - Congestion Control
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,8 +72,8 @@ Tổng thể các kỹ thuật điều tiết tốc độ truyền dữ liệu g
 - [[Backpressure]]
 - [[TCP Flow Control]]
 - [[Bounded Buffer]]
-- [[Rate Limiting]]
-- [[Congestion Control]]
+- Rate Limiting
+- Congestion Control
 
 ## Các tài liệu nhắc đến khái niệm này
 

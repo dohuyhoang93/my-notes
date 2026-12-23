@@ -25,7 +25,7 @@ skos:related:
 - Kotlin coroutineScope
 - Error Handling
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,9 +73,9 @@ Phong cách quản lý concurrency: child task lifetime gắn với parent scope
 - [[Async-Await]]
 - [[Task]]
 - [[Cancellation]]
-- [[Go errgroup]]
-- [[Kotlin coroutineScope]]
-- [[Error Handling]]
+- Go errgroup
+- Kotlin coroutineScope
+- Error Handling
 
 ## Các tài liệu nhắc đến khái niệm này
 

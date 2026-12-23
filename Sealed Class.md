@@ -23,7 +23,7 @@ skos:related:
 - Restricted Hierarchy
 - Final Method
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,10 +69,10 @@ Class không thể inherit: C# sealed, Java final class, Kotlin sealed (restrict
 ## Liên kết trong vault
 
 - [[Inheritance]]
-- [[Final Class]]
-- [[Sealed Interface]]
-- [[Restricted Hierarchy]]
-- [[Final Method]]
+- Final Class
+- Sealed Interface
+- Restricted Hierarchy
+- Final Method
 
 ## Các tài liệu nhắc đến khái niệm này
 

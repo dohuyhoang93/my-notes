@@ -23,7 +23,7 @@ skos:related:
 - Remote Memory
 - numactl
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,11 +69,11 @@ Non-Uniform Memory Access: kiến trúc multi-socket mà mỗi CPU có local mem
 ## Liên kết trong vault
 
 - [[Scheduler]]
-- [[Memory Allocation]]
-- [[CPU Affinity]]
-- [[Local Memory]]
-- [[Remote Memory]]
-- [[numactl]]
+- Memory Allocation
+- CPU Affinity
+- Local Memory
+- Remote Memory
+- numactl
 
 ## Các tài liệu nhắc đến khái niệm này
 

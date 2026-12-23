@@ -25,7 +25,7 @@ skos:related:
 - Continuation
 - Cancellation
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,11 +70,11 @@ Abstraction cho giá trị sẽ có trong tương lai: Future (read-only handle)
 
 ## Liên kết trong vault
 
-- [[Async/Await]]
+- [[Async-Await|Async/Await]]
 - [[Coroutine]]
 - [[Task]]
-- [[Future]]
-- [[Promise]]
+- Future
+- Promise
 - [[Continuation]]
 - [[Cancellation]]
 

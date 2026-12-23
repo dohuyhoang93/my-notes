@@ -24,20 +24,20 @@ skos:broader:
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Concurrency]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Concurrency]]'
 - '[[Process (Erlang)]]'
 - '[[Scheduler (Go)]]'
-- '[[Preemption]]'
-- '[[Reduction Count]]'
+- Preemption
+- Reduction Count
 - '[[Work Stealing]]'
-- '[[Dirty Scheduler]]'
-- '[[Async Thread Pool]]'
+- Dirty Scheduler
+- Async Thread Pool
 dateCreated: '2026-12-22T21:00:00+07:00'
-dateModified: '2026-12-22T21:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - beam-scheduler
@@ -190,11 +190,11 @@ erlang:system_info(reduction_count).     % Reduction count limit
   - [[Concurrency]]
   - [[Process (Erlang)]]
   - [[Scheduler (Go)]]
-  - [[Preemption]]
-  - [[Reduction Count]]
+  - Preemption
+  - Reduction Count
   - [[Work Stealing]]
-  - [[Dirty Scheduler]]
-  - [[Async Thread Pool]]
+  - Dirty Scheduler
+  - Async Thread Pool
 
 ## Liên kết trong vault
 
@@ -203,11 +203,11 @@ erlang:system_info(reduction_count).     % Reduction count limit
 - [[Concurrency]]
 - [[Process (Erlang)]]
 - [[Scheduler (Go)]]
-- [[Preemption]]
-- [[Reduction Count]]
+- Preemption
+- Reduction Count
 - [[Work Stealing]]
-- [[Dirty Scheduler]]
-- [[Async Thread Pool]]
+- Dirty Scheduler
+- Async Thread Pool
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

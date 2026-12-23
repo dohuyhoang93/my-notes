@@ -24,22 +24,22 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Static Dispatch]]'
 - '[[Lập trình hướng đối tượng]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Static Dispatch]]'
 - '[[Late Binding]]'
 - '[[Dynamic Dispatch]]'
 - '[[Virtual Method]]'
 - '[[VTable]]'
-- '[[Monomorphization]]'
-- '[[Inlining]]'
-- '[[Devirtualization]]'
-- '[[Final Method]]'
-- '[[Private Method]]'
-- '[[Template]]'
-- '[[Generics]]'
+- Monomorphization
+- Inlining
+- Devirtualization
+- Final Method
+- Private Method
+- Template
+- Generics
 dateCreated: '2026-12-22T22:40:00+07:00'
-dateModified: '2026-12-22T22:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - early-binding
@@ -191,13 +191,13 @@ inline int add(int a, int b) { return a + b; }
   - [[Dynamic Dispatch]]
   - [[Virtual Method]]
   - [[VTable]]
-  - [[Monomorphization]]
-  - [[Inlining]]
-  - [[Devirtualization]]
-  - [[Final Method]]
-  - [[Private Method]]
-  - [[Template]]
-  - [[Generics]]
+  - Monomorphization
+  - Inlining
+  - Devirtualization
+  - Final Method
+  - Private Method
+  - Template
+  - Generics
 
 ## Liên kết trong vault
 
@@ -206,13 +206,13 @@ inline int add(int a, int b) { return a + b; }
 - [[Dynamic Dispatch]]
 - [[Virtual Method]]
 - [[VTable]]
-- [[Monomorphization]]
-- [[Inlining]]
-- [[Devirtualization]]
-- [[Final Method]]
-- [[Private Method]]
-- [[Template]]
-- [[Generics]]
+- Monomorphization
+- Inlining
+- Devirtualization
+- Final Method
+- Private Method
+- Template
+- Generics
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -28,11 +28,9 @@ skos:related:
 - '[[Message Passing]]'
 - '[[Late Binding]]'
 - '[[Encapsulation]]'
-- '[[Dynabook]]'
-- '[[GUI]]'
 - '[[Object-Oriented Programming]]'
 dateCreated: '2026-12-22T16:45:00+07:00'
-dateModified: '2026-12-22T16:45:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - alan-kay

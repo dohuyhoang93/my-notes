@@ -35,10 +35,9 @@ skos:narrower:
 - '[[gRPC]]'
 - '[[JVM]]'
 skos:related:
-- '[[Abstraction]]'
 - '[[Problem Solving]]'
 dateCreated: '2026-12-21T10:10:00+07:00'
-dateModified: '2026-12-22T13:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - programming

@@ -25,7 +25,7 @@ skos:related:
 - iPad
 - Metamedium
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,10 +72,10 @@ Mô hình máy tính phục vụ cá nhân (khác với mainframe/time-sharing):
 
 - [[Dynabook]]
 - [[GUI]]
-- [[Laptop]]
-- [[Tablet Computer]]
-- [[iPad]]
-- [[Metamedium]]
+- Laptop
+- Tablet Computer
+- iPad
+- Metamedium
 
 ## Các tài liệu nhắc đến khái niệm này
 

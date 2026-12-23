@@ -20,28 +20,31 @@ skos:definition: 'Khả năng của hệ thống tiếp tục hoạt động đ�
   circuit breaker, retry/timeout, failover.'
 skos:inScheme: Computer Science
 skos:broader: []
-skos.narrower:
-- '[[Supervision Tree]]'
+skos:narrower:
+- '[[Akka]]'
+- '[[Erlang]]'
 - '[[Let It Crash]]'
+- '[[Restart Strategy]]'
+- '[[Supervision Tree]]'
+- '[[OTP (Open Telecom Platform)]]'
 - '[[Circuit Breaker]]'
+- '[[Bulkhead]]'
 - '[[Retry Policy]]'
 - '[[Timeout]]'
-- '[[Failover]]'
-- '[[Checkpointing]]'
-- '[[Replication]]'
-- '[[Byzantine Fault Tolerance]]'
-skos.related:
+- '[[Resource Isolation]]'
+skos:related:
+- Failover
+- Checkpointing
+- Replication
+- '[[Byzantine fault tolerance]]'
 - '[[Actor Model]]'
-- '[[Supervision Tree]]'
-- '[[Erlang]]'
-- '[[Akka]]'
 - '[[Distributed Systems]]'
-- '[[High Availability]]'
-- '[[Resilience Engineering]]'
-- '[[Chaos Engineering]]'
+- High Availability
+- Resilience Engineering
+- Chaos Engineering
 - '[[Backpressure]]'
 dateCreated: '2026-12-22T18:50:00+07:00'
-dateModified: '2026-12-22T18:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - fault-tolerance
@@ -68,18 +71,6 @@ tags:
 - replication
 - byzantine
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Akka]]'
-- '[[Erlang]]'
-- '[[Let It Crash]]'
-- '[[Restart Strategy]]'
-- '[[Supervision Tree]]'
-- '[[OTP (Open Telecom Platform)]]'
-- '[[Circuit Breaker]]'
-- '[[Bulkhead]]'
-- '[[Retry Policy]]'
-- '[[Timeout]]'
-- '[[Resource Isolation]]'
 ---
 
 
@@ -222,19 +213,19 @@ spec:
   - [[Circuit Breaker]]
   - [[Retry Policy]]
   - [[Timeout]]
-  - [[Failover]]
-  - [[Checkpointing]]
-  - [[Replication]]
-  - [[Byzantine Fault Tolerance]]
+  - Failover
+  - Checkpointing
+  - Replication
+  - [[Byzantine fault tolerance|Byzantine Fault Tolerance]]
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Actor Model]]
   - [[Supervision Tree]]
   - [[Erlang]]
   - [[Akka]]
   - [[Distributed Systems]]
-  - [[High Availability]]
-  - [[Resilience Engineering]]
-  - [[Chaos Engineering]]
+  - High Availability
+  - Resilience Engineering
+  - Chaos Engineering
   - [[Backpressure]]
 
 ## Liên kết trong vault
@@ -244,9 +235,9 @@ spec:
 - [[Erlang]]
 - [[Akka]]
 - [[Distributed Systems]]
-- [[High Availability]]
-- [[Resilience Engineering]]
-- [[Chaos Engineering]]
+- High Availability
+- Resilience Engineering
+- Chaos Engineering
 - [[Backpressure]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 

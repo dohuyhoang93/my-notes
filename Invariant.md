@@ -27,22 +27,20 @@ skos:broader:
 - '[[Software Design]]'
 - '[[Information Hiding]]'
 - '[[Design by Contract]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Information Hiding]]'
 - '[[Design by Contract]]'
-- '[[Precondition]]'
-- '[[Postcondition]]'
+- Precondition
+- Postcondition
 - '[[Encapsulation]]'
 - '[[Coupling]]'
 - '[[Cohesion]]'
-- '[[Assertion]]'
-- '[[Loop Invariant]]'
-- '[[Class Invariant]]'
-- '[[Type Invariant]]'
-- '[[Runtime Assertion]]'
+- Assertion
+- Type Invariant
+- Runtime Assertion
 dateCreated: '2026-12-22T23:10:00+07:00'
-dateModified: '2026-12-22T23:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - invariant
@@ -257,27 +255,27 @@ void withdraw(double amount) [[pre: amount > 0 && amount <= balance]]
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Information Hiding]]
   - [[Design by Contract]]
-  - [[Precondition]]
-  - [[Postcondition]]
+  - Precondition
+  - Postcondition
   - [[Encapsulation]]
   - [[Coupling]]
   - [[Cohesion]]
-  - [[Assertion]]
-  - [[Loop Invariant]]
-  - [[Class Invariant]]
-  - [[Type Invariant]]
-  - [[Runtime Assertion]]
+  - Assertion
+  - Loop Invariant
+  - Class Invariant
+  - Type Invariant
+  - Runtime Assertion
 
 ## Liên kết trong vault
 
 - [[Information Hiding]]
 - [[Design by Contract]]
-- [[Precondition]]
-- [[Postcondition]]
+- Precondition
+- Postcondition
 - [[Encapsulation]]
 - [[Coupling]]
 - [[Cohesion]]
-- [[Assertion]]
+- Assertion
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -23,19 +23,17 @@ skos:definition: 'Độ đo **mức độ liên quan** giữa các thành phần
 skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Software Design]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Coupling]]'
 - '[[Information Hiding]]'
 - '[[Encapsulation]]'
 - '[[Single Responsibility Principle]]'
 - '[[Coupling vs Cohesion]]'
-- '[[Single Responsibility Principle]]'
-- '[[Coupling vs Cohesion]]'
 - '[[Module]]'
 - '[[Class Design]]'
 dateCreated: '2026-12-22T23:30:00+07:00'
-dateModified: '2026-12-22T23:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - cohesion

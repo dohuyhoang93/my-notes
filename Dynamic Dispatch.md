@@ -22,21 +22,21 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Polymorphism]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
+- '[[VTable]]'
+skos:related:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Polymorphism]]'
 - '[[Virtual Method]]'
-- '[[VTable]]'
 - '[[Late Binding]]'
 - '[[Message Passing]]'
-- '[[Devirtualization]]'
-- '[[Monomorphization]]'
-- '[[Inline Cache]]'
+- Devirtualization
+- Monomorphization
+- Inline Cache
 - '[[Static Dispatch]]'
 - '[[Early Binding]]'
 dateCreated: '2026-12-22T22:00:00+07:00'
-dateModified: '2026-12-22T22:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - dynamic-dispatch
@@ -61,8 +61,6 @@ tags:
 - static-dispatch
 - early-binding
 creativeWorkStatus: growing
-skos:narrower:
-- '[[VTable]]'
 ---
 
 
@@ -227,9 +225,9 @@ template<typename T> void draw(T& t) { t.draw(); }  // → static dispatch per T
   - [[VTable]]
   - [[Late Binding]]
   - [[Message Passing]]
-  - [[Devirtualization]]
-  - [[Monomorphization]]
-  - [[Inline Cache]]
+  - Devirtualization
+  - Monomorphization
+  - Inline Cache
   - [[Static Dispatch]]
   - [[Early Binding]]
 
@@ -241,9 +239,9 @@ template<typename T> void draw(T& t) { t.draw(); }  // → static dispatch per T
 - [[VTable]]
 - [[Late Binding]]
 - [[Message Passing]]
-- [[Devirtualization]]
-- [[Monomorphization]]
-- [[Inline Cache]]
+- Devirtualization
+- Monomorphization
+- Inline Cache
 - [[Static Dispatch]]
 - [[Early Binding]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]

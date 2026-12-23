@@ -23,21 +23,21 @@ skos:broader:
 - '[[Actor Model]]'
 - '[[Fault Tolerance]]'
 - '[[Concurrency]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
+- '[[Akka Cluster]]'
+- '[[Akka HTTP]]'
+- '[[Akka Persistence]]'
+- '[[Akka Streams]]'
+skos:related:
 - '[[Actor Model]]'
 - '[[Erlang]]'
 - '[[Supervision Tree]]'
-- '[[Akka Cluster]]'
-- '[[Akka Streams]]'
-- '[[Akka Persistence]]'
-- '[[Akka HTTP]]'
 - '[[Reactive Streams]]'
 - '[[Scala]]'
 - '[[Goroutine]]'
 - '[[Circuit Breaker]]'
 dateCreated: '2026-12-22T19:00:00+07:00'
-dateModified: '2026-12-22T19:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - akka
@@ -60,11 +60,6 @@ tags:
 - persistence
 - reactive-streams
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Akka Cluster]]'
-- '[[Akka HTTP]]'
-- '[[Akka Persistence]]'
-- '[[Akka Streams]]'
 ---
 
 

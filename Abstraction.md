@@ -28,14 +28,11 @@ skos:narrower:
 - '[[Refactoring]]'
 - '[[Separation of Concerns]]'
 skos:related:
-- '[[Problem Solving]]'
 - '[[Programming]]'
 - '[[Abstract interpretation]]'
 - '[[Thang trùu tính Hayakawa]]'
-- '[[Problem Domain và Solution Domain]]'
-- '[[Cầu Kandinsky-Cousot]]'
 dateCreated: '2026-12-21T10:00:00+07:00'
-dateModified: '2026-12-22T16:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - abstraction

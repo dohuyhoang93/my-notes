@@ -19,14 +19,13 @@ skos:broader:
 skos:narrower:
 - '[[Scala]]'
 skos:related:
-- Scala
 - Kotlin
 - Java
 - Garbage Collection
 - JIT
 - Bytecode
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,11 +71,11 @@ Java Virtual Machine — máy ảo thực thi bytecode Java và các ngôn ngữ
 ## Liên kết trong vault
 
 - [[Scala]]
-- [[Kotlin]]
-- [[Java]]
-- [[Garbage Collection]]
-- [[JIT]]
-- [[Bytecode]]
+- Kotlin
+- Java
+- Garbage Collection
+- JIT
+- Bytecode
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -27,7 +27,7 @@ skos:related:
 - Cache Coherence
 - Message Passing
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,11 +73,11 @@ Mô hình concurrency nơi multiple thread/process truy cập cùng vùng memory
 ## Liên kết trong vault
 
 - [[Concurrency]]
-- [[Mutex]]
-- [[Atomic]]
-- [[Lock-free]]
+- Mutex
+- Atomic
+- Lock-free
 - [[NUMA]]
-- [[Cache Coherence]]
+- Cache Coherence
 - [[Message Passing]]
 
 ## Các tài liệu nhắc đến khái niệm này

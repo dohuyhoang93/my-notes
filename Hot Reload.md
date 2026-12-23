@@ -25,21 +25,18 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Live Programming]]'
 - '[[Developer Experience]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Live Programming]]'
 - '[[Hot Code Swap]]'
-- '[[Fast Refresh]]'
-- '[[Webpack HMR]]'
-- '[[Flutter Hot Reload]]'
-- '[[JRebel]]'
-- '[[HotswapAgent]]'
-- '[[DCEVM]]'
-- '[[Erlang Hot Upgrade]]'
-- '[[Smalltalk Live Image]]'
-- '[[Developer Velocity]]'
+- JRebel
+- HotswapAgent
+- DCEVM
+- Erlang Hot Upgrade
+- Smalltalk Live Image
+- Developer Velocity
 dateCreated: '2026-12-22T22:20:00+07:00'
-dateModified: '2026-12-22T22:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - hot-reload
@@ -189,29 +186,29 @@ end
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Live Programming]]
   - [[Hot Code Swap]]
-  - [[Fast Refresh]]
-  - [[Webpack HMR]]
-  - [[Flutter Hot Reload]]
-  - [[JRebel]]
-  - [[HotswapAgent]]
-  - [[DCEVM]]
-  - [[Erlang Hot Upgrade]]
-  - [[Smalltalk Live Image]]
-  - [[Developer Velocity]]
+  - Fast Refresh
+  - Webpack HMR
+  - Flutter Hot Reload
+  - JRebel
+  - HotswapAgent
+  - DCEVM
+  - Erlang Hot Upgrade
+  - Smalltalk Live Image
+  - Developer Velocity
 
 ## Liên kết trong vault
 
 - [[Live Programming]]
 - [[Hot Code Swap]]
-- [[Fast Refresh]]
-- [[Webpack HMR]]
-- [[Flutter Hot Reload]]
-- [[JRebel]]
-- [[HotswapAgent]]
-- [[DCEVM]]
-- [[Erlang Hot Upgrade]]
-- [[Smalltalk Live Image]]
-- [[Developer Velocity]]
+- Fast Refresh
+- Webpack HMR
+- Flutter Hot Reload
+- JRebel
+- HotswapAgent
+- DCEVM
+- Erlang Hot Upgrade
+- Smalltalk Live Image
+- Developer Velocity
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

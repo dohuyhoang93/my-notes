@@ -20,12 +20,11 @@ skos:narrower:
 - '[[Disruptor]]'
 skos:related:
 - Bounded Buffer
-- Disruptor
 - Circular Queue
 - Lock-free
 - LMAX Disruptor
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,9 +71,9 @@ Cấu trúc dữ liệu circular buffer (circular queue) với con trỏ head/ta
 
 - [[Bounded Buffer]]
 - [[Disruptor]]
-- [[Circular Queue]]
-- [[Lock-free]]
-- [[LMAX Disruptor]]
+- Circular Queue
+- Lock-free
+- LMAX Disruptor
 
 ## Các tài liệu nhắc đến khái niệm này
 

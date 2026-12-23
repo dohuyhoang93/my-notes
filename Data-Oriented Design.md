@@ -22,20 +22,20 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Programming]]'
 - '[[Abstraction]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Lập trình hướng đối tượng]]'
-- '[[Cache-Friendly]]'
-- '[[SIMD]]'
-- '[[Structure of Arrays]]'
-- '[[Array of Structures]]'
-- '[[Object Pooling]]'
-- '[[Arena Allocator]]'
-- '[[Branchless Programming]]'
-- '[[Prefetch]]'
+- Cache-Friendly
+- SIMD
+- Structure of Arrays
+- Array of Structures
+- Object Pooling
+- Arena Allocator
+- Branchless Programming
+- Prefetch
 - '[[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]'
 dateCreated: '2026-12-22T21:20:00+07:00'
-dateModified: '2026-12-22T21:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - data-oriented-design
@@ -283,27 +283,27 @@ void integrate(ParticleSystem* sys, float dt) {
 * **Khái niệm hẹp hơn (Narrower):** —
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Lập trình hướng đối tượng]]
-  - [[Cache-Friendly]]
-  - [[SIMD]]
-  - [[Structure of Arrays]]
-  - [[Array of Structures]]
-  - [[Object Pooling]]
-  - [[Arena Allocator]]
-  - [[Branchless Programming]]
-  - [[Prefetch]]
+  - Cache-Friendly
+  - SIMD
+  - Structure of Arrays
+  - Array of Structures
+  - Object Pooling
+  - Arena Allocator
+  - Branchless Programming
+  - Prefetch
   - [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]
 
 ## Liên kết trong vault
 
 - [[Lập trình hướng đối tượng]]
-- [[Cache-Friendly]]
-- [[SIMD]]
-- [[Structure of Arrays]]
-- [[Array of Structures]]
-- [[Object Pooling]]
-- [[Arena Allocator]]
-- [[Branchless Programming]]
-- [[Prefetch]]
+- Cache-Friendly
+- SIMD
+- Structure of Arrays
+- Array of Structures
+- Object Pooling
+- Arena Allocator
+- Branchless Programming
+- Prefetch
 - [[Hiệu năng và đánh đổi nhân quả trong mô phỏng Complexity]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 

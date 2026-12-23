@@ -23,20 +23,20 @@ skos:inScheme: Computer Science
 skos:broader:
 - '[[Human-Computer Interaction]]'
 - '[[Alan Kay]]'
-skos.narrower: []
-skos.related:
-- '[[Alan Kay]]'
+skos:narrower:
 - '[[Dynabook]]'
+skos:related:
+- '[[Alan Kay]]'
 - '[[Smalltalk]]'
-- '[[Xerox PARC]]'
-- '[[CLI]]'
-- '[[TUI]]'
-- '[[Touch Interface]]'
-- '[[AR/VR Interface]]'
-- '[[Direct Manipulation]]'
-- '[[Desktop Metaphor]]'
+- Xerox PARC
+- CLI
+- TUI
+- Touch Interface
+- AR/VR Interface
+- Direct Manipulation
+- Desktop Metaphor
 dateCreated: '2026-12-22T19:25:00+07:00'
-dateModified: '2026-12-22T19:25:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - gui
@@ -63,8 +63,6 @@ tags:
 - smalltalk
 - alan-kay
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Dynabook]]'
 ---
 
 

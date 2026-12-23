@@ -25,21 +25,22 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Programming]]'
 - '[[Developer Experience]]'
-skos.narrower: []
-skos.related:
-- '[[REPL]]'
+skos:narrower:
+- '[[Hot Reload]]'
+skos:related:
+- REPL
 - '[[Smalltalk]]'
-- '[[Lisp]]'
-- '[[Clojure]]'
-- '[[Jupyter]]'
-- '[[Observable]]'
-- '[[Light Table]]'
-- '[[Bret Victor]]'
-- '[[Time Travel Debugging]]'
-- '[[Example-Based Programming]]'
-- '[[Developer Velocity]]'
+- Lisp
+- Clojure
+- Jupyter
+- Observable
+- Light Table
+- Bret Victor
+- Time Travel Debugging
+- Example-Based Programming
+- Developer Velocity
 dateCreated: '2026-12-22T22:30:00+07:00'
-dateModified: '2026-12-22T22:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - live-programming
@@ -72,8 +73,6 @@ tags:
 - hot-reload
 - developer-velocity
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Hot Reload]]'
 ---
 
 
@@ -202,32 +201,32 @@ skos:narrower:
 * **Khái niệm hẹp hơn (Narrower):** —
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Hot Reload]]
-  - [[REPL]]
+  - REPL
   - [[Smalltalk]]
-  - [[Lisp]]
-  - [[Clojure]]
-  - [[Jupyter]]
-  - [[Observable]]
-  - [[Light Table]]
-  - [[Bret Victor]]
-  - [[Time Travel Debugging]]
-  - [[Example-Based Programming]]
-  - [[Developer Velocity]]
+  - Lisp
+  - Clojure
+  - Jupyter
+  - Observable
+  - Light Table
+  - Bret Victor
+  - Time Travel Debugging
+  - Example-Based Programming
+  - Developer Velocity
 
 ## Liên kết trong vault
 
 - [[Hot Reload]]
-- [[REPL]]
+- REPL
 - [[Smalltalk]]
-- [[Lisp]]
-- [[Clojure]]
-- [[Jupyter]]
-- [[Observable]]
-- [[Light Table]]
-- [[Bret Victor]]
-- [[Time Travel Debugging]]
-- [[Example-Based Programming]]
-- [[Developer Velocity]]
+- Lisp
+- Clojure
+- Jupyter
+- Observable
+- Light Table
+- Bret Victor
+- Time Travel Debugging
+- Example-Based Programming
+- Developer Velocity
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

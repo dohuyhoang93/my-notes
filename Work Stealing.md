@@ -24,7 +24,7 @@ skos:related:
 - Load Balancing
 - Cache Locality
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Scheduler algorithm: idle worker steal task từ busy worker's queue. Go (per-P 
 
 - [[Scheduler (Go)]]
 - [[Scheduler (BEAM)]]
-- [[ForkJoinPool]]
-- [[Cilk]]
-- [[Load Balancing]]
-- [[Cache Locality]]
+- ForkJoinPool
+- Cilk
+- Load Balancing
+- Cache Locality
 
 ## Các tài liệu nhắc đến khái niệm này
 

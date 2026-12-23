@@ -23,20 +23,20 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Software Design]]'
 - '[[Encapsulation]]'
-skos.narrower: []
-skos.related:
-- '[[Encapsulation]]'
+skos:narrower:
 - '[[Invariant]]'
+- '[[Getter-Setter Anti-pattern]]'
+skos:related:
+- '[[Encapsulation]]'
 - '[[Coupling]]'
 - '[[Cohesion]]'
 - '[[Abstraction]]'
 - '[[Module]]'
 - '[[Interface]]'
-- '[[Getter/Setter Anti-pattern]]'
 - '[[Data-Oriented Design]]'
-- '[[Parnas]]'
+- Parnas
 dateCreated: '2026-12-22T23:00:00+07:00'
-dateModified: '2026-12-22T23:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - information-hiding
@@ -61,9 +61,6 @@ tags:
 - interface
 - design-decision
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Invariant]]'
-- '[[Getter-Setter Anti-pattern]]'
 ---
 
 
@@ -239,9 +236,9 @@ void Widget::resize(int w, int h) { pImpl->resizeImpl(w, h); }
   - [[Abstraction]]
   - [[Module]]
   - [[Interface]]
-  - [[Getter/Setter Anti-pattern]]
+  - [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
   - [[Data-Oriented Design]]
-  - [[Parnas]]
+  - Parnas
 
 ## Liên kết trong vault
 
@@ -252,7 +249,7 @@ void Widget::resize(int w, int h) { pImpl->resizeImpl(w, h); }
 - [[Abstraction]]
 - [[Module]]
 - [[Interface]]
-- [[Getter/Setter Anti-pattern]]
+- [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
 - [[Data-Oriented Design]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 

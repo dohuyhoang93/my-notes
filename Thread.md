@@ -23,22 +23,22 @@ skos:inScheme: Computer Science
 skos:broader:
 - '[[Concurrency]]'
 - '[[Operating System]]'
-skos.narrower: []
-skos.related:
+skos:narrower:
+- '[[Green Thread]]'
+skos:related:
 - '[[Concurrency]]'
 - '[[Goroutine]]'
 - '[[Coroutine]]'
-- '[[Green Thread]]'
 - '[[Scheduler]]'
-- '[[Mutex]]'
-- '[[Condition Variable]]'
-- '[[Thread-local Storage]]'
+- Mutex
+- Condition Variable
+- Thread-local Storage
 - '[[Race Condition]]'
 - '[[Deadlock]]'
 - '[[Actor Model]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 dateCreated: '2026-12-22T20:30:00+07:00'
-dateModified: '2026-12-22T20:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - thread
@@ -63,8 +63,6 @@ tags:
 - deadlock
 - tls
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Green Thread]]'
 ---
 
 
@@ -237,9 +235,9 @@ public:
   - [[Coroutine]]
   - [[Green Thread]]
   - [[Scheduler]]
-  - [[Mutex]]
-  - [[Condition Variable]]
-  - [[Thread-local Storage]]
+  - Mutex
+  - Condition Variable
+  - Thread-local Storage
   - [[Race Condition]]
   - [[Deadlock]]
   - [[Actor Model]]
@@ -252,9 +250,9 @@ public:
 - [[Coroutine]]
 - [[Green Thread]]
 - [[Scheduler]]
-- [[Mutex]]
-- [[Condition Variable]]
-- [[Thread-local Storage]]
+- Mutex
+- Condition Variable
+- Thread-local Storage
 - [[Race Condition]]
 - [[Deadlock]]
 - [[Actor Model]]

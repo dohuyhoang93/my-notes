@@ -23,7 +23,7 @@ skos:related:
 - Consistent Hashing
 - Distributed Systems
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,7 +71,7 @@ Akka Cluster Sharding: phân phối lại entity khi node join/leave: entity mig
 - [[Cluster Sharding]]
 - [[Entity]]
 - [[Passivation]]
-- [[Consistent Hashing]]
+- Consistent Hashing
 - [[Distributed Systems]]
 
 ## Các tài liệu nhắc đến khái niệm này

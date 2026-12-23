@@ -26,7 +26,7 @@ skos:related:
 - Domain Event
 - Eric Evans
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,12 +73,12 @@ Phương pháp thiết kế phần mềm phức tạp: focus core domain, ubiqui
 
 - [[Entity]]
 - [[Value Object]]
-- [[Aggregate]]
-- [[Bounded Context]]
-- [[Ubiquitous Language]]
-- [[Repository]]
-- [[Domain Event]]
-- [[Eric Evans]]
+- Aggregate
+- Bounded Context
+- Ubiquitous Language
+- Repository
+- Domain Event
+- Eric Evans
 
 ## Các tài liệu nhắc đến khái niệm này
 

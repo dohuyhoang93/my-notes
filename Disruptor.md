@@ -25,7 +25,7 @@ skos:related:
 - Low Latency
 - Bounded Buffer
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ High-performance inter-thread messaging library (LMAX): ring buffer + sequence b
 ## Liên kết trong vault
 
 - [[Ring Buffer]]
-- [[LMAX]]
-- [[Mechanical Sympathy]]
-- [[Lock-free]]
-- [[Low Latency]]
+- LMAX
+- Mechanical Sympathy
+- Lock-free
+- Low Latency
 - [[Bounded Buffer]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -24,7 +24,7 @@ skos:related:
 - Scheme
 - Control Flow
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,11 +70,11 @@ Representation của computation còn lại: first-class continuation (Scheme ca
 ## Liên kết trong vault
 
 - [[Coroutine]]
-- [[CPS]]
-- [[Async/Await]]
-- [[Shift/Reset]]
-- [[Scheme]]
-- [[Control Flow]]
+- CPS
+- [[Async-Await|Async/Await]]
+- Shift/Reset
+- Scheme
+- Control Flow
 
 ## Các tài liệu nhắc đến khái niệm này
 

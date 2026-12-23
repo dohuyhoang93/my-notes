@@ -24,7 +24,7 @@ skos:related:
 - Invariant
 - Default Constructor
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Method đặc biệt khởi tạo object: cấp phát memory, khởi tạo field
 
 - [[Object]]
 - [[Class]]
-- [[Field]]
-- [[Initializer]]
+- Field
+- Initializer
 - [[Invariant]]
-- [[Default Constructor]]
+- Default Constructor
 
 ## Các tài liệu nhắc đến khái niệm này
 

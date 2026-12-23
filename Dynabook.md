@@ -21,18 +21,18 @@ skos:inScheme: Computer Science
 skos:broader:
 - '[[Alan Kay]]'
 - '[[GUI]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Alan Kay]]'
 - '[[Smalltalk]]'
 - '[[GUI]]'
-- '[[Xerox PARC]]'
-- '[[Tablet Computer]]'
-- '[[Laptop]]'
-- '[[iPad]]'
-- '[[Metamedium]]'
+- Xerox PARC
+- Tablet Computer
+- Laptop
+- iPad
+- Metamedium
 dateCreated: '2026-12-22T19:20:00+07:00'
-dateModified: '2026-12-22T19:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - dynabook
@@ -171,22 +171,22 @@ Dynabook OS = Smalltalk Image
   - [[Alan Kay]]
   - [[Smalltalk]]
   - [[GUI]]
-  - [[Xerox PARC]]
-  - [[Tablet Computer]]
-  - [[Laptop]]
-  - [[iPad]]
-  - [[Metamedium]]
+  - Xerox PARC
+  - Tablet Computer
+  - Laptop
+  - iPad
+  - Metamedium
 
 ## Liên kết trong vault
 
 - [[Alan Kay]]
 - [[Smalltalk]]
 - [[GUI]]
-- [[Xerox PARC]]
-- [[Tablet Computer]]
-- [[Laptop]]
-- [[iPad]]
-- [[Metamedium]]
+- Xerox PARC
+- Tablet Computer
+- Laptop
+- iPad
+- Metamedium
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

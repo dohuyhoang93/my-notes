@@ -23,7 +23,7 @@ skos:related:
 - Money
 - Rich Domain Model
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,10 +70,10 @@ Domain-Driven Design: object immutable, không identity, so sánh bằng giá tr
 
 - [[Entity]]
 - [[Domain-Driven Design]]
-- [[Immutable]]
-- [[Equality]]
-- [[Money]]
-- [[Rich Domain Model]]
+- Immutable
+- Equality
+- Money
+- Rich Domain Model
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -22,11 +22,9 @@ skos:narrower:
 - '[[OWL]]'
 - '[[SHACL]]'
 skos:related:
-- '[[OWL]]'
-- '[[SHACL]]'
 - '[[Ontology (tin học)]]'
 dateCreated: '2026-12-09T16:00:00+07:00'
-dateModified: '2026-12-15T16:00:04+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - rdf

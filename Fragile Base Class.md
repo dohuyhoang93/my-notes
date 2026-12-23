@@ -23,7 +23,7 @@ skos:related:
 - Liskov Substitution
 - Encapsulation
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,7 +71,7 @@ Vấn đề khi subclass phụ thuộc vào implementation detail của base cla
 - [[Inheritance]]
 - [[Composition over Inheritance]]
 - [[Interface]]
-- [[Liskov Substitution]]
+- Liskov Substitution
 - [[Encapsulation]]
 
 ## Các tài liệu nhắc đến khái niệm này

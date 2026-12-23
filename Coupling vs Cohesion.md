@@ -22,7 +22,7 @@ skos:related:
 - Single Responsibility Principle
 - Larry Constantine
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,7 +71,7 @@ Hai khái niệm cặp đôi: **Low coupling** (module độc lập, thay đổi
 - [[Cohesion]]
 - [[Software Design]]
 - [[Single Responsibility Principle]]
-- [[Larry Constantine]]
+- Larry Constantine
 
 ## Các tài liệu nhắc đến khái niệm này
 

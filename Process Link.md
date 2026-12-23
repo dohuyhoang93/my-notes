@@ -21,18 +21,18 @@ skos:broader:
 - '[[Process (Erlang)]]'
 - '[[Actor Model]]'
 - '[[Supervision Tree]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Process (Erlang)]]'
 - '[[Monitor]]'
 - '[[Supervision Tree]]'
 - '[[Let It Crash]]'
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
-- '[[Exit Signal]]'
-- '[[Trap Exit]]'
+- Exit Signal
+- Trap Exit
 dateCreated: '2026-12-22T20:05:00+07:00'
-dateModified: '2026-12-22T20:05:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - process-link
@@ -172,8 +172,8 @@ loop() ->
   - [[Let It Crash]]
   - [[Erlang]]
   - [[OTP (Open Telecom Platform)]]
-  - [[Exit Signal]]
-  - [[Trap Exit]]
+  - Exit Signal
+  - Trap Exit
 
 ## Liên kết trong vault
 
@@ -183,8 +183,8 @@ loop() ->
 - [[Let It Crash]]
 - [[Erlang]]
 - [[OTP (Open Telecom Platform)]]
-- [[Exit Signal]]
-- [[Trap Exit]]
+- Exit Signal
+- Trap Exit
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

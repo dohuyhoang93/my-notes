@@ -23,8 +23,8 @@ skos:broader:
 - '[[Supervision Tree]]'
 - '[[Fault Tolerance]]'
 - '[[Actor Model]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Supervision Tree]]'
 - '[[Fault Tolerance]]'
 - '[[Actor Model]]'
@@ -36,7 +36,7 @@ skos.related:
 - '[[Monitor]]'
 - '[[Restart Strategy]]'
 dateCreated: '2026-12-22T20:00:00+07:00'
-dateModified: '2026-12-22T20:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - let-it-crash

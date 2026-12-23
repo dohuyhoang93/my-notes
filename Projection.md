@@ -24,7 +24,7 @@ skos:related:
 - Event Handler
 - Materialized View
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Quy trình xây dựng read model từ event stream: event handler cập nhật 
 
 - [[Event Sourcing]]
 - [[CQRS]]
-- [[Akka Projection]]
-- [[Read Model]]
-- [[Event Handler]]
-- [[Materialized View]]
+- Akka Projection
+- Read Model
+- Event Handler
+- Materialized View
 
 ## Các tài liệu nhắc đến khái niệm này
 

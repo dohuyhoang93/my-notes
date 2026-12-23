@@ -24,20 +24,20 @@ skos:broader:
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Smalltalk]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Smalltalk]]'
 - '[[GenServer]]'
-- '[[Release Handling]]'
-- '[[code_change/3]]'
+- Release Handling
+- code_change/3
 - '[[Live Programming]]'
 - '[[Hot Reload]]'
-- '[[JVM HotSwap]]'
-- '[[Zero-downtime Deployment]]'
+- JVM HotSwap
+- Zero-downtime Deployment
 dateCreated: '2026-12-22T21:10:00+07:00'
-dateModified: '2026-12-22T21:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - hot-code-swap
@@ -193,12 +193,12 @@ code_change(_OldVsn, State, _Extra) ->
   - [[OTP (Open Telecom Platform)]]
   - [[Smalltalk]]
   - [[GenServer]]
-  - [[Release Handling]]
-  - [[code_change/3]]
+  - Release Handling
+  - code_change/3
   - [[Live Programming]]
   - [[Hot Reload]]
-  - [[JVM HotSwap]]
-  - [[Zero-downtime Deployment]]
+  - JVM HotSwap
+  - Zero-downtime Deployment
 
 ## Liên kết trong vault
 
@@ -206,12 +206,12 @@ code_change(_OldVsn, State, _Extra) ->
 - [[OTP (Open Telecom Platform)]]
 - [[Smalltalk]]
 - [[GenServer]]
-- [[Release Handling]]
-- [[code_change/3]]
+- Release Handling
+- code_change/3
 - [[Live Programming]]
 - [[Hot Reload]]
-- [[JVM HotSwap]]
-- [[Zero-downtime Deployment]]
+- JVM HotSwap
+- Zero-downtime Deployment
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

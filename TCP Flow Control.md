@@ -24,7 +24,7 @@ skos:related:
 - Sliding Window
 - Network Programming
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,9 +70,9 @@ Cơ chế trong TCP ngăn sender gửi quá nhanh so với receiver xử lý: Sl
 ## Liên kết trong vault
 
 - [[Backpressure]]
-- [[TCP]]
-- [[Congestion Control]]
-- [[Sliding Window]]
+- TCP
+- Congestion Control
+- Sliding Window
 - [[Network Programming]]
 
 ## Các tài liệu nhắc đến khái niệm này

@@ -25,7 +25,7 @@ skos:related:
 - Load Balancer
 - Go net/http
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,12 +71,12 @@ Server xử lý HTTP request: net/http (Go), Express (Node.js), Spring Boot (Jav
 ## Liên kết trong vault
 
 - [[Network Programming]]
-- [[HTTP]]
-- [[Middleware]]
-- [[TLS]]
-- [[Reverse Proxy]]
-- [[Load Balancer]]
-- [[Go net/http]]
+- HTTP
+- Middleware
+- TLS
+- Reverse Proxy
+- Load Balancer
+- Go net/http
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -24,7 +24,7 @@ skos:related:
 - M:N Scheduling
 - Lightweight
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,11 +70,11 @@ User-space thread do runtime quản lý (không kernel thread): Go goroutine, Er
 ## Liên kết trong vault
 
 - [[Goroutine]]
-- [[Erlang Process]]
-- [[Virtual Thread]]
+- [[Process (Erlang)|Erlang Process]]
+- Virtual Thread
 - [[Thread]]
-- [[M:N Scheduling]]
-- [[Lightweight]]
+- M:N Scheduling
+- Lightweight
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -21,8 +21,8 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Select Statement]]'
@@ -32,7 +32,7 @@ skos.related:
 - '[[Message Passing]]'
 - '[[Actor Model]]'
 dateCreated: '2026-12-22T19:40:00+07:00'
-dateModified: '2026-12-22T19:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - go-channel

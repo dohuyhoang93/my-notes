@@ -23,12 +23,9 @@ skos:narrower:
 skos:related:
 - Coroutine
 - Future/Promise
-- Task
 - Event Loop
-- Structured Concurrency
-- Cancellation
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -74,7 +71,7 @@ Syntactic sugar cho asynchronous programming: code async viết như sync, compi
 ## Liên kết trong vault
 
 - [[Coroutine]]
-- [[Future/Promise]]
+- [[Future-Promise|Future/Promise]]
 - [[Task]]
 - [[Event Loop]]
 - [[Structured Concurrency]]

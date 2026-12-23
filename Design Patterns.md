@@ -27,9 +27,8 @@ skos:related:
 - Observer
 - Strategy
 - Command
-- GoF
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -74,15 +73,15 @@ Giải pháp tái sử dụng cho vấn đề thiết kế phổ biến: Creatio
 
 ## Liên kết trong vault
 
-- [[Factory]]
-- [[Builder]]
-- [[Singleton]]
-- [[Adapter]]
-- [[Decorator]]
-- [[Proxy]]
-- [[Observer]]
-- [[Strategy]]
-- [[Command]]
+- Factory
+- Builder
+- Singleton
+- Adapter
+- Decorator
+- Proxy
+- Observer
+- Strategy
+- Command
 - [[GoF]]
 
 ## Các tài liệu nhắc đến khái niệm này

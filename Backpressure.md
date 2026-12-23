@@ -28,21 +28,17 @@ skos:narrower:
 - '[[Bounded Buffer]]'
 - '[[Flow Control]]'
 - '[[TCP Flow Control]]'
-skos.related:
+skos:related:
 - '[[Actor Model]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Channel (Go)]]'
-- '[[Reactive Streams]]'
 - '[[ReactiveX]]'
 - '[[Kafka]]'
-- '[[TCP Flow Control]]'
 - '[[Supervision Tree]]'
 - '[[Mailbox]]'
-- '[[Bounded Buffer]]'
-- '[[Flow Control]]'
 dateCreated: '2026-12-22T18:20:00+07:00'
-dateModified: '2026-12-22T18:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - backpressure

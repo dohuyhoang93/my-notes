@@ -17,12 +17,13 @@ skos:definition: 'Biến thể của Retrieval-Augmented Generation dùng đồ 
 skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
 - '[[Đồ thị tri thức]]'
+skos:narrower: []
 skos:related:
 - '[[Mô hình ngôn ngữ lớn]]'
 - '[[Ontology (tin học)]]'
-- '[[Prompt-Engineering|Prompt Engineering]]'
+- '[[Prompt-Engineering]]'
 dateCreated: '2026-12-09T14:52:35+07:00'
-dateModified: '2026-12-18T23:13:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - graph-rag

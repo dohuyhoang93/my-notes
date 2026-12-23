@@ -22,20 +22,21 @@ skos:broader:
 - '[[Concurrency]]'
 - '[[Message Passing]]'
 - '[[Backpressure]]'
-skos.narrower: []
-skos.related:
-- '[[ReactiveX]]'
-- '[[Project Reactor]]'
-- '[[RxJava]]'
+skos:narrower:
 - '[[Akka Streams]]'
+- '[[ReactiveX]]'
+- '[[Graph DSL]]'
+skos:related:
+- Project Reactor
+- RxJava
 - '[[Backpressure]]'
-- '[[Flow (Java 9+)]]'
+- Flow (Java 9+)
 - '[[Kafka]]'
 - '[[gRPC]]'
 - '[[Actor Model]]'
 - '[[CSP (Communicating Sequential Processes)]]'
 dateCreated: '2026-12-22T19:45:00+07:00'
-dateModified: '2026-12-22T19:45:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - reactive-streams
@@ -60,10 +61,6 @@ tags:
 - akka-streams
 - flow-api
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Akka Streams]]'
-- '[[ReactiveX]]'
-- '[[Graph DSL]]'
 ---
 
 
@@ -185,11 +182,11 @@ users
 * **Khái niệm hẹp hơn (Narrower):** —
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[ReactiveX]]
-  - [[Project Reactor]]
-  - [[RxJava]]
+  - Project Reactor
+  - RxJava
   - [[Akka Streams]]
   - [[Backpressure]]
-  - [[Flow (Java 9+)]]
+  - Flow (Java 9+)
   - [[Kafka]]
   - [[gRPC]]
   - [[Actor Model]]
@@ -198,11 +195,11 @@ users
 ## Liên kết trong vault
 
 - [[ReactiveX]]
-- [[Project Reactor]]
-- [[RxJava]]
+- Project Reactor
+- RxJava
 - [[Akka Streams]]
 - [[Backpressure]]
-- [[Flow (Java 9+)]]
+- Flow (Java 9+)
 - [[Kafka]]
 - [[gRPC]]
 - [[Actor Model]]

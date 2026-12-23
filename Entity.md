@@ -18,13 +18,12 @@ skos:narrower:
 - '[[Domain-Driven Design]]'
 skos:related:
 - Value Object
-- Domain-Driven Design
 - Aggregate
 - Identity
 - Aggregate Root
 - Rich Domain Model
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +70,10 @@ Domain-Driven Design: object có identity duy nhất (ID), mutable state, lifecy
 
 - [[Value Object]]
 - [[Domain-Driven Design]]
-- [[Aggregate]]
-- [[Identity]]
-- [[Aggregate Root]]
-- [[Rich Domain Model]]
+- Aggregate
+- Identity
+- Aggregate Root
+- Rich Domain Model
 
 ## Các tài liệu nhắc đến khái niệm này
 

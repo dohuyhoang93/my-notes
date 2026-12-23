@@ -22,25 +22,25 @@ skos:broader:
 - '[[Erlang]]'
 - '[[Fault Tolerance]]'
 - '[[Actor Model]]'
-skos.narrower:
+skos:narrower:
 - '[[GenServer]]'
-- '[[Supervision Tree]]'
-- '[[Application (OTP)]]'
-- '[[GenStage]]'
-- '[[Mnesia]]'
-- '[[ETS/DETS]]'
-- '[[Release Handling]]'
-skos.related:
-- '[[Erlang]]'
-- '[[Supervision Tree]]'
-- '[[GenServer]]'
-- '[[Let It Crash]]'
 - '[[Hot Code Swap]]'
+- '[[Restart Strategy]]'
+- '[[Scheduler (BEAM)]]'
+skos:related:
+- '[[Supervision Tree]]'
+- Application (OTP)
+- GenStage
+- Mnesia
+- ETS/DETS
+- Release Handling
+- '[[Erlang]]'
+- '[[Let It Crash]]'
 - '[[Akka]]'
-- '[[BEAM VM]]'
-- '[[Elixir]]'
+- BEAM VM
+- Elixir
 dateCreated: '2026-12-22T19:50:00+07:00'
-dateModified: '2026-12-22T19:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - otp
@@ -65,11 +65,6 @@ tags:
 - mnesia
 - ets
 creativeWorkStatus: growing
-skos:narrower:
-- '[[GenServer]]'
-- '[[Hot Code Swap]]'
-- '[[Restart Strategy]]'
-- '[[Scheduler (BEAM)]]'
 ---
 
 # OTP (Open Telecom Platform)
@@ -224,11 +219,11 @@ init([]) ->
 * **Khái niệm hẹp hơn (Narrower):**
   - [[GenServer]]
   - [[Supervision Tree]]
-  - [[Application (OTP)]]
-  - [[GenStage]]
-  - [[Mnesia]]
-  - [[ETS/DETS]]
-  - [[Release Handling]]
+  - Application (OTP)
+  - GenStage
+  - Mnesia
+  - ETS/DETS
+  - Release Handling
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Erlang]]
   - [[Supervision Tree]]
@@ -236,8 +231,8 @@ init([]) ->
   - [[Let It Crash]]
   - [[Hot Code Swap]]
   - [[Akka]]
-  - [[BEAM VM]]
-  - [[Elixir]]
+  - BEAM VM
+  - Elixir
 
 ## Liên kết trong vault
 
@@ -247,8 +242,8 @@ init([]) ->
 - [[Let It Crash]]
 - [[Hot Code Swap]]
 - [[Akka]]
-- [[BEAM VM]]
-- [[Elixir]]
+- BEAM VM
+- Elixir
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

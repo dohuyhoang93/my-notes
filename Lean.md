@@ -22,10 +22,9 @@ skos:narrower:
 - '[[OEE]]'
 skos:related:
 - '[[12 điểm đòn bẩy của Donella Meadows]]'
-- '[[PFMECA]]'
 - '[[Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa]]'
 dateCreated: 2026-12-09 14:52:38+07:00
-dateModified: '2026-12-17T19:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - lean

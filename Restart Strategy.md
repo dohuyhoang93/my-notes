@@ -22,8 +22,8 @@ skos:broader:
 - '[[Supervision Tree]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Fault Tolerance]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Supervision Tree]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[Fault Tolerance]]'
@@ -34,7 +34,7 @@ skos.related:
 - '[[Process Link]]'
 - '[[Monitor]]'
 dateCreated: '2026-12-22T20:15:00+07:00'
-dateModified: '2026-12-22T20:15:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - restart-strategy

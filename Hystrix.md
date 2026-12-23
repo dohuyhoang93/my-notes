@@ -25,7 +25,7 @@ skos:related:
 - Metrics
 - Deprecated
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,10 +72,10 @@ Netflix Hystrix — latency and fault tolerance library: circuit breaker, thread
 
 - [[Circuit Breaker]]
 - [[Resilience4j]]
-- [[Netflix]]
-- [[Thread Pool Isolation]]
-- [[Metrics]]
-- [[Deprecated]]
+- Netflix
+- Thread Pool Isolation
+- Metrics
+- Deprecated
 
 ## Các tài liệu nhắc đến khái niệm này
 

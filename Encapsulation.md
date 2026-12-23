@@ -27,20 +27,18 @@ skos:narrower:
 - '[[Information Hiding]]'
 - '[[Getter-Setter Anti-pattern]]'
 - '[[Access Modifier]]'
-skos.related:
+skos:related:
 - '[[Alan Kay]]'
 - '[[Smalltalk]]'
 - '[[Message Passing]]'
 - '[[Actor Model]]'
 - '[[CSP (Communicating Sequential Processes)]]'
-- '[[Information Hiding]]'
 - '[[Invariant]]'
 - '[[Coupling]]'
 - '[[Cohesion]]'
-- '[[Getter/Setter Anti-pattern]]'
 - '[[Data-Oriented Design]]'
 dateCreated: '2026-12-22T18:00:00+07:00'
-dateModified: '2026-12-22T18:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - encapsulation
@@ -214,7 +212,7 @@ impl Counter {
   - [[Invariant]]
   - [[Coupling]]
   - [[Cohesion]]
-  - [[Getter/Setter Anti-pattern]]
+  - [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
   - [[Data-Oriented Design]]
 
 ## Liên kết trong vault
@@ -229,7 +227,7 @@ impl Counter {
 - [[Invariant]]
 - [[Coupling]]
 - [[Cohesion]]
-- [[Getter/Setter Anti-pattern]]
+- [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
 - [[Data-Oriented Design]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 

@@ -20,13 +20,12 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Programming]]'
 - '[[Lập trình hướng đối tượng]]'
-skos.narrower:
+skos:narrower: []
+skos:related:
 - '[[Smalltalk]]'
 - '[[Class-based OOP]]'
 - '[[Prototype-based OOP]]'
-skos.related:
 - '[[Alan Kay]]'
-- '[[Smalltalk]]'
 - '[[Message Passing]]'
 - '[[Late Binding]]'
 - '[[Encapsulation]]'
@@ -36,7 +35,7 @@ skos.related:
 - '[[Data-Oriented Design]]'
 - '[[Lập trình hướng đối tượng]]'
 dateCreated: '2026-12-22T19:30:00+07:00'
-dateModified: '2026-12-22T19:30:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - oop

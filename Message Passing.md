@@ -31,20 +31,15 @@ skos:narrower:
 - '[[Reactive Streams]]'
 - '[[Backpressure]]'
 - '[[Kafka]]'
-skos.related:
+skos:related:
 - '[[Alan Kay]]'
 - '[[Smalltalk]]'
-- '[[Actor Model]]'
-- '[[CSP (Communicating Sequential Processes)]]'
 - '[[Goroutine]]'
 - '[[Channel (Go)]]'
-- '[[Mailbox]]'
 - '[[Shared Memory]]'
-- '[[RPC]]'
-- '[[Late Binding]]'
-- '[[Encapsulation]]'
+- RPC
 dateCreated: '2026-12-22T17:40:00+07:00'
-dateModified: '2026-12-22T17:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - message-passing
@@ -202,7 +197,7 @@ go func() {
   - [[Channel (Go)]]
   - [[Mailbox]]
   - [[Shared Memory]]
-  - [[RPC]]
+  - RPC
   - [[Late Binding]]
   - [[Encapsulation]]
 

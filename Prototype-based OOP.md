@@ -23,7 +23,7 @@ skos:related:
 - JavaScript
 - Self (language)
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,8 +71,8 @@ Mô hình OOP không có class: object được tạo bằng cloning từ protot
 - [[OOP hiện đại]]
 - [[Class-based OOP]]
 - [[Delegation]]
-- [[JavaScript]]
-- [[Self (language)]]
+- JavaScript
+- Self (language)
 
 ## Các tài liệu nhắc đến khái niệm này
 

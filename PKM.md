@@ -21,10 +21,8 @@ skos:narrower:
 - '[[Zettelkasten]]'
 skos:related:
 - '[[Cách ghi chú bằng Obsidian]]'
-- '[[Zettelkasten]]'
-- '[[Bộ não thứ hai]]'
 dateCreated: '2026-12-17T18:01:02+07:00'
-dateModified: '2026-12-17T18:01:02+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - pkm

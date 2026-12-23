@@ -28,19 +28,16 @@ skos:narrower:
 - '[[Backpressure]]'
 - '[[Bounded Buffer]]'
 skos:related:
-- '[[Goroutine]]'
-- '[[Channel (Go)]]'
-- '[[Select Statement]]'
 - '[[Actor Model]]'
 - '[[Message Passing]]'
 - '[[Concurrency]]'
-- '[[Hoare Logic]]'
+- Hoare Logic
 - '[[Deadlock]]'
 - '[[Race Condition]]'
 - '[[Smalltalk]]'
 - '[[Alan Kay]]'
 dateCreated: '2026-12-22T17:20:00+07:00'
-dateModified: '2026-12-22T17:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - csp
@@ -193,7 +190,7 @@ func main() {
   - [[Actor Model]]
   - [[Message Passing]]
   - [[Concurrency]]
-  - [[Hoare Logic]]
+  - Hoare Logic
   - [[Deadlock]]
   - [[Race Condition]]
   - [[Smalltalk]]

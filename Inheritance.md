@@ -28,7 +28,7 @@ skos:related:
 - Interface
 - Trait
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -75,10 +75,10 @@ Cơ chế OOP cho phép class con (derived) kế thừa field và method từ cl
 
 - [[Class-based OOP]]
 - [[Polymorphism]]
-- [[Liskov Substitution Principle]]
+- Liskov Substitution Principle
 - [[Composition over Inheritance]]
 - [[Interface]]
-- [[Trait]]
+- Trait
 
 ## Các tài liệu nhắc đến khái niệm này
 

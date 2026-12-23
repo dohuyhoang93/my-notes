@@ -25,7 +25,7 @@ skos:related:
 - Reference
 - GC
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -72,11 +72,11 @@ Instance của class trong OOP: có identity, state (field), behavior (method). 
 
 - [[Class]]
 - [[Constructor]]
-- [[Field]]
-- [[Method]]
-- [[Identity]]
-- [[Reference]]
-- [[GC]]
+- Field
+- Method
+- Identity
+- Reference
+- GC
 
 ## Các tài liệu nhắc đến khái niệm này
 

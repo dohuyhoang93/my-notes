@@ -26,7 +26,7 @@ skos:related:
 - Fan-in
 - Fan-out
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,11 +73,11 @@ Domain-specific language của Akka Streams để định nghĩa stream processi
 
 - [[Akka Streams]]
 - [[Reactive Streams]]
-- [[Source]]
-- [[Flow]]
-- [[Sink]]
-- [[Fan-in]]
-- [[Fan-out]]
+- Source
+- Flow
+- Sink
+- Fan-in
+- Fan-out
 
 ## Các tài liệu nhắc đến khái niệm này
 

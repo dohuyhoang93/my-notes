@@ -24,7 +24,7 @@ skos:related:
 - Microservices
 - Service Mesh
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,12 +69,12 @@ High-performance RPC framework (Google): HTTP/2 transport, Protocol Buffers seri
 
 ## Liên kết trong vault
 
-- [[Protocol Buffers]]
-- [[HTTP/2]]
+- Protocol Buffers
+- HTTP/2
 - [[WebSocket]]
-- [[REST]]
-- [[Microservices]]
-- [[Service Mesh]]
+- REST
+- Microservices
+- Service Mesh
 
 ## Các tài liệu nhắc đến khái niệm này
 

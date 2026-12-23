@@ -15,6 +15,7 @@ skos:definition: Definition of Neurosymbolic AI in the context of knowledge mana
 skos:inScheme: Artificial Intelligence & LLM
 skos:broader:
 - '[[Trí tuệ nhân tạo]]'
+skos:narrower: []
 skos:related:
 - '[[Mô hình ngôn ngữ lớn]]'
 - '[[Hệ tiên đề hình thức]]'
@@ -23,7 +24,7 @@ skos:related:
 - '[[SHACL]]'
 - '[[Ontology (tin học)]]'
 dateCreated: '2026-12-09T14:52:34+07:00'
-dateModified: '2026-12-18T23:32:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - neurosymbolic

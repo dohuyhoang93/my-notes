@@ -22,13 +22,16 @@ skos:broader:
 - '[[Actor Model]]'
 - '[[Fault Tolerance]]'
 - '[[Concurrency]]'
-skos.narrower: []
-skos.related:
-- '[[Actor Model]]'
-- '[[OTP (Open Telecom Platform)]]'
-- '[[BEAM VM]]'
-- '[[Elixir]]'
+skos:narrower:
 - '[[GenServer]]'
+- '[[Hot Code Swap]]'
+- '[[Process (Erlang)]]'
+- '[[Scheduler (BEAM)]]'
+- '[[OTP (Open Telecom Platform)]]'
+skos:related:
+- '[[Actor Model]]'
+- BEAM VM
+- Elixir
 - '[[Supervision Tree]]'
 - '[[Process Link]]'
 - '[[Monitor]]'
@@ -37,7 +40,7 @@ skos.related:
 - '[[Goroutine]]'
 - '[[Smalltalk]]'
 dateCreated: '2026-12-22T18:55:00+07:00'
-dateModified: '2026-12-22T18:55:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - erlang
@@ -62,12 +65,6 @@ tags:
 - whatsapp
 - rabbitmq
 creativeWorkStatus: growing
-skos:narrower:
-- '[[GenServer]]'
-- '[[Hot Code Swap]]'
-- '[[Process (Erlang)]]'
-- '[[Scheduler (BEAM)]]'
-- '[[OTP (Open Telecom Platform)]]'
 ---
 
 
@@ -202,8 +199,8 @@ handle_info(_Info, State) -> {noreply, State}.
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Actor Model]]
   - [[OTP (Open Telecom Platform)]]
-  - [[BEAM VM]]
-  - [[Elixir]]
+  - BEAM VM
+  - Elixir
   - [[GenServer]]
   - [[Supervision Tree]]
   - [[Process Link]]
@@ -217,8 +214,8 @@ handle_info(_Info, State) -> {noreply, State}.
 
 - [[Actor Model]]
 - [[OTP (Open Telecom Platform)]]
-- [[BEAM VM]]
-- [[Elixir]]
+- BEAM VM
+- Elixir
 - [[GenServer]]
 - [[Supervision Tree]]
 - [[Process Link]]

@@ -19,28 +19,33 @@ skos:definition: 'Hệ thống gồm nhiều nút (node) máy tính độc lập
   (partition tolerance) — định lý CAP.'
 skos:inScheme: Computer Science
 skos:broader: []
-skos.narrower:
-- '[[Consensus]]'
-- '[[Replication]]'
-- '[[Sharding]]'
-- '[[Microservices]]'
-- '[[CAP Theorem]]'
+skos:narrower:
+- '[[Share-nothing Architecture]]'
+- '[[Akka Cluster]]'
+- '[[Kafka]]'
+- '[[Cluster Sharding]]'
+- '[[CRDT]]'
+- '[[gRPC]]'
+- '[[Rebalancing]]'
+skos:related:
+- '[[Đồng thuận phân tán]]'
+- Replication
+- Sharding
+- Microservices
+- '[[Lý thuyết CAP]]'
 - '[[Paxos]]'
 - '[[Raft]]'
-- '[[Gossip Protocol]]'
-- '[[Vector Clock]]'
-- '[[CRDT]]'
-skos.related:
+- Gossip Protocol
+- '[[Đồng hồ logic]]'
 - '[[Actor Model]]'
-- '[[Share-nothing Architecture]]'
 - '[[Message Passing]]'
 - '[[Concurrency]]'
 - '[[Fault Tolerance]]'
-- '[[Network Partition]]'
-- '[[Clock Synchronization]]'
-- '[[Idempotency]]'
+- Network Partition
+- Clock Synchronization
+- Idempotency
 dateCreated: '2026-12-22T18:45:00+07:00'
-dateModified: '2026-12-22T18:45:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - distributed-systems
@@ -65,14 +70,6 @@ tags:
 - network-partition
 - partial-failure
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Share-nothing Architecture]]'
-- '[[Akka Cluster]]'
-- '[[Kafka]]'
-- '[[Cluster Sharding]]'
-- '[[CRDT]]'
-- '[[gRPC]]'
-- '[[Rebalancing]]'
 ---
 
 
@@ -192,15 +189,15 @@ cluster.write(key, value, ConsistencyLevel.QUORUM)
 
 * **Khái niệm rộng hơn (Broader):** —
 * **Khái niệm hẹp hơn (Narrower):**
-  - [[Consensus]]
-  - [[Replication]]
-  - [[Sharding]]
-  - [[Microservices]]
-  - [[CAP Theorem]]
+  - [[Đồng thuận phân tán|Consensus]]
+  - Replication
+  - Sharding
+  - Microservices
+  - [[Lý thuyết CAP|CAP Theorem]]
   - [[Paxos]]
   - [[Raft]]
-  - [[Gossip Protocol]]
-  - [[Vector Clock]]
+  - Gossip Protocol
+  - [[Đồng hồ logic|Vector Clock]]
   - [[CRDT]]
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Actor Model]]
@@ -208,9 +205,9 @@ cluster.write(key, value, ConsistencyLevel.QUORUM)
   - [[Message Passing]]
   - [[Concurrency]]
   - [[Fault Tolerance]]
-  - [[Network Partition]]
-  - [[Clock Synchronization]]
-  - [[Idempotency]]
+  - Network Partition
+  - Clock Synchronization
+  - Idempotency
 
 ## Liên kết trong vault
 
@@ -219,14 +216,14 @@ cluster.write(key, value, ConsistencyLevel.QUORUM)
 - [[Message Passing]]
 - [[Concurrency]]
 - [[Fault Tolerance]]
-- [[Network Partition]]
-- [[Clock Synchronization]]
-- [[Idempotency]]
-- [[Consensus]]
-- [[Replication]]
-- [[Sharding]]
-- [[Microservices]]
-- [[CAP Theorem]]
+- Network Partition
+- Clock Synchronization
+- Idempotency
+- [[Đồng thuận phân tán|Consensus]]
+- Replication
+- Sharding
+- Microservices
+- [[Lý thuyết CAP|CAP Theorem]]
 - [[Paxos]]
 - [[Raft]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]

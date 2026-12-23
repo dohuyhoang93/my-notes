@@ -29,13 +29,13 @@ skos:related:
 - '[[Late Binding]]'
 - '[[Encapsulation]]'
 - '[[Actor Model]]'
-- '[[Self (language)]]'
-- '[[Ruby]]'
-- '[[Objective-C]]'
+- Self (language)
+- Ruby
+- Objective-C
 - '[[Live Programming]]'
-- '[[Image-based Development]]'
+- Image-based Development
 dateCreated: '2026-12-22T17:00:00+07:00'
-dateModified: '2026-12-22T17:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - smalltalk
@@ -169,11 +169,11 @@ c count.      "gửi message 'count' → 1"
   - [[Late Binding]]
   - [[Encapsulation]]
   - [[Actor Model]]
-  - [[Self (language)]]
-  - [[Ruby]]
-  - [[Objective-C]]
+  - Self (language)
+  - Ruby
+  - Objective-C
   - [[Live Programming]]
-  - [[Image-based Development]]
+  - Image-based Development
 
 ## Liên kết trong vault
 

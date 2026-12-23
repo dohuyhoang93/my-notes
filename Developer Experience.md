@@ -19,15 +19,13 @@ skos:narrower:
 - '[[Hot Reload]]'
 - '[[Live Programming]]'
 skos:related:
-- Hot Reload
 - Fast Refresh
-- Live Programming
 - REPL
 - Time Travel Debugging
 - Flutter Hot Reload
 - Webpack HMR
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,12 +71,12 @@ Tổng thể trải nghiệm của lập trình viên khi sử dụng công cụ
 ## Liên kết trong vault
 
 - [[Hot Reload]]
-- [[Fast Refresh]]
+- [[Hot Reload|Fast Refresh]]
 - [[Live Programming]]
-- [[REPL]]
-- [[Time Travel Debugging]]
-- [[Flutter Hot Reload]]
-- [[Webpack HMR]]
+- REPL
+- Time Travel Debugging
+- [[Hot Reload|Flutter Hot Reload]]
+- [[Hot Reload|Webpack HMR]]
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -19,10 +19,9 @@ skos:narrower:
 - '[[CFG (Control Flow Graph)]]'
 skos:related:
 - '[[Lý thuyết tập hợp]]'
-- '[[CFG (Control Flow Graph)]]'
 - '[[Đồ thị tri thức]]'
 dateCreated: '2026-12-17T18:00:49+07:00'
-dateModified: '2026-12-18T10:06:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - graph-theory

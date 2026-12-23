@@ -24,7 +24,7 @@ skos:related:
 - Agent
 - Alignment
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -70,12 +70,12 @@ Lĩnh vực trí tuệ nhân tạo và Large Language Model: machine learning, d
 ## Liên kết trong vault
 
 - [[Computer Science]]
-- [[Machine Learning]]
-- [[Deep Learning]]
+- Machine Learning
+- Deep Learning
 - [[Transformer]]
 - [[RAG]]
-- [[Agent]]
-- [[Alignment]]
+- Agent
+- Alignment
 
 ## Các tài liệu nhắc đến khái niệm này
 

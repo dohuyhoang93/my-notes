@@ -24,20 +24,20 @@ skos:broader:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Virtual Method]]'
 - '[[Dynamic Dispatch]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Virtual Method]]'
 - '[[Dynamic Dispatch]]'
 - '[[Late Binding]]'
 - '[[Polymorphism]]'
-- '[[Multiple Inheritance]]'
-- '[[Virtual Inheritance]]'
-- '[[RTTI]]'
-- '[[ThinLTO]]'
-- '[[Devirtualization]]'
+- Multiple Inheritance
+- Virtual Inheritance
+- RTTI
+- ThinLTO
+- Devirtualization
 dateCreated: '2026-12-22T21:40:00+07:00'
-dateModified: '2026-12-22T21:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - vtable

@@ -27,9 +27,8 @@ skos:related:
 - '[[Tư duy hệ thống]]'
 - '[[Động lực học hệ thống]]'
 - '[[Archetype hệ thống]]'
-- '[[Emergence]]'
 dateCreated: '2026-12-17T18:01:06+07:00'
-dateModified: '2026-12-22T13:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - complex-systems

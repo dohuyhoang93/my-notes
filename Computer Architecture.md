@@ -26,7 +26,7 @@ skos:related:
 - Memory Hierarchy
 - Branch Prediction
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,14 +71,14 @@ Kiến trúc máy tính: ISA (x86, ARM, RISC-V), pipeline, cache hierarchy, bran
 
 ## Liên kết trong vault
 
-- [[CPU]]
-- [[Cache]]
-- [[Pipeline]]
-- [[SIMD]]
+- CPU
+- Cache
+- Pipeline
+- SIMD
 - [[NUMA]]
-- [[ISA]]
-- [[Memory Hierarchy]]
-- [[Branch Prediction]]
+- ISA
+- Memory Hierarchy
+- Branch Prediction
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -25,7 +25,7 @@ skos:related:
 - Behavioral
 - Anti-pattern
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,11 +71,11 @@ Gang of Four: Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides. Tác gi�
 ## Liên kết trong vault
 
 - [[Design Patterns]]
-- [[Design Patterns Book]]
-- [[Creational]]
-- [[Structural]]
-- [[Behavioral]]
-- [[Anti-pattern]]
+- Design Patterns Book
+- Creational
+- Structural
+- Behavioral
+- Anti-pattern
 
 ## Các tài liệu nhắc đến khái niệm này
 

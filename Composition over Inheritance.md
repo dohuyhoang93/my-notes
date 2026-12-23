@@ -21,12 +21,11 @@ skos:narrower:
 skos:related:
 - Inheritance
 - Interface
-- Delegation
 - Single Responsibility Principle
 - Fragile Base Class
 - GoF
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []

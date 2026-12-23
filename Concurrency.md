@@ -19,47 +19,6 @@ skos:definition: Khả năng của hệ thống xử lý **nhiều tác vụ (ta
   phần cứng** (simultaneous execution).
 skos:inScheme: Computer Science
 skos:broader: []
-skos.narrower:
-- '[[Actor Model]]'
-- '[[CSP (Communicating Sequential Processes)]]'
-- '[[Goroutine]]'
-- '[[Thread]]'
-- '[[Coroutine]]'
-- '[[Async/Await]]'
-- '[[Event Loop]]'
-skos.related:
-- '[[Parallelism]]'
-- '[[Message Passing]]'
-- '[[Shared Memory]]'
-- '[[Scheduler]]'
-- '[[Race Condition]]'
-- '[[Deadlock]]'
-- '[[Backpressure]]'
-- '[[Supervision Tree]]'
-dateCreated: '2026-12-22T18:40:00+07:00'
-dateModified: '2026-12-22T18:40:00+07:00'
-inLanguage: vi
-keywords:
-- concurrency
-- parallelism
-- thread
-- process
-- actor
-- csp
-- goroutine
-- async
-- scheduler
-tags:
-- concurrency
-- parallelism
-- thread
-- process
-- actor
-- csp
-- goroutine
-- async
-- scheduler
-creativeWorkStatus: growing
 skos:narrower:
 - '[[Actor Model]]'
 - '[[Akka]]'
@@ -97,6 +56,32 @@ skos:narrower:
 - '[[HTTP Server]]'
 - '[[Race Condition]]'
 - '[[stop_token]]'
+skos:related:
+- '[[Supervision Tree]]'
+dateCreated: '2026-12-22T18:40:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
+inLanguage: vi
+keywords:
+- concurrency
+- parallelism
+- thread
+- process
+- actor
+- csp
+- goroutine
+- async
+- scheduler
+tags:
+- concurrency
+- parallelism
+- thread
+- process
+- actor
+- csp
+- goroutine
+- async
+- scheduler
+creativeWorkStatus: growing
 ---
 
 
@@ -237,7 +222,7 @@ pool.submit(() -> {
   - [[Goroutine]]
   - [[Thread]]
   - [[Coroutine]]
-  - [[Async/Await]]
+  - [[Async-Await|Async/Await]]
   - [[Event Loop]]
 * **Khái niệm liên quan ngang hàng (Related):**
   - [[Parallelism]]
@@ -256,7 +241,7 @@ pool.submit(() -> {
 - [[Goroutine]]
 - [[Thread]]
 - [[Coroutine]]
-- [[Async/Await]]
+- [[Async-Await|Async/Await]]
 - [[Event Loop]]
 - [[Parallelism]]
 - [[Message Passing]]

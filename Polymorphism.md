@@ -23,24 +23,24 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Lập trình hướng đối tượng]]'
 - '[[Programming]]'
-skos.narrower: []
-skos.related:
-- '[[Lập trình hướng đối tượng]]'
-- '[[Virtual Method]]'
+skos:narrower:
 - '[[Dynamic Dispatch]]'
-- '[[Generics]]'
-- '[[Templates]]'
-- '[[Type Class]]'
-- '[[Trait]]'
+- '[[Virtual Method]]'
+skos:related:
+- '[[Lập trình hướng đối tượng]]'
+- Generics
+- Templates
+- Type Class
+- Trait
 - '[[Interface]]'
-- '[[Overloading]]'
-- '[[Duck Typing]]'
-- '[[Structural Typing]]'
-- '[[Ad-hoc Polymorphism]]'
-- '[[Parametric Polymorphism]]'
-- '[[Subtype Polymorphism]]'
+- Overloading
+- Duck Typing
+- Structural Typing
+- Ad-hoc Polymorphism
+- Parametric Polymorphism
+- Subtype Polymorphism
 dateCreated: '2026-12-22T21:50:00+07:00'
-dateModified: '2026-12-22T21:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - polymorphism
@@ -69,9 +69,6 @@ tags:
 - overloading
 - duck-typing
 creativeWorkStatus: growing
-skos:narrower:
-- '[[Dynamic Dispatch]]'
-- '[[Virtual Method]]'
 ---
 
 
@@ -239,34 +236,34 @@ cout << totalArea(shapes);  // Works with any container of Shape*
   - [[Lập trình hướng đối tượng]]
   - [[Virtual Method]]
   - [[Dynamic Dispatch]]
-  - [[Generics]]
-  - [[Templates]]
-  - [[Type Class]]
-  - [[Trait]]
+  - Generics
+  - Templates
+  - Type Class
+  - Trait
   - [[Interface]]
-  - [[Overloading]]
-  - [[Duck Typing]]
-  - [[Structural Typing]]
-  - [[Ad-hoc Polymorphism]]
-  - [[Parametric Polymorphism]]
-  - [[Subtype Polymorphism]]
+  - Overloading
+  - Duck Typing
+  - Structural Typing
+  - Ad-hoc Polymorphism
+  - Parametric Polymorphism
+  - Subtype Polymorphism
 
 ## Liên kết trong vault
 
 - [[Lập trình hướng đối tượng]]
 - [[Virtual Method]]
 - [[Dynamic Dispatch]]
-- [[Generics]]
-- [[Templates]]
-- [[Type Class]]
-- [[Trait]]
+- Generics
+- Templates
+- Type Class
+- Trait
 - [[Interface]]
-- [[Overloading]]
-- [[Duck Typing]]
-- [[Structural Typing]]
-- [[Ad-hoc Polymorphism]]
-- [[Parametric Polymorphism]]
-- [[Subtype Polymorphism]]
+- Overloading
+- Duck Typing
+- Structural Typing
+- Ad-hoc Polymorphism
+- Parametric Polymorphism
+- Subtype Polymorphism
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

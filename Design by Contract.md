@@ -19,7 +19,6 @@ skos:broader:
 skos:narrower:
 - '[[Invariant]]'
 skos:related:
-- Invariant
 - Precondition
 - Postcondition
 - Assertion
@@ -27,7 +26,7 @@ skos:related:
 - Class Invariant
 - Loop Invariant
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,12 +72,12 @@ Phương pháp thiết kế phần mềm (Bertrand Meyer, Eiffel) nơi module đ
 ## Liên kết trong vault
 
 - [[Invariant]]
-- [[Precondition]]
-- [[Postcondition]]
-- [[Assertion]]
-- [[Eiffel]]
-- [[Class Invariant]]
-- [[Loop Invariant]]
+- Precondition
+- Postcondition
+- Assertion
+- Eiffel
+- [[Invariant|Class Invariant]]
+- [[Invariant|Loop Invariant]]
 
 ## Các tài liệu nhắc đến khái niệm này
 

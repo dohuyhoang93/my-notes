@@ -21,8 +21,8 @@ skos:inScheme: Computer Science
 skos:broader:
 - '[[Actor Model]]'
 - '[[Message Passing]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Actor Model]]'
 - '[[Message Passing]]'
 - '[[Backpressure]]'
@@ -32,7 +32,7 @@ skos.related:
 - '[[Process (Erlang)]]'
 - '[[Supervision Tree]]'
 dateCreated: '2026-12-22T19:10:00+07:00'
-dateModified: '2026-12-22T19:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - mailbox

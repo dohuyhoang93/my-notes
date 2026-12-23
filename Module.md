@@ -24,7 +24,7 @@ skos:related:
 - Module System
 - Architecture
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -69,12 +69,12 @@ creativeWorkStatus: seed
 
 ## Liên kết trong vault
 
-- [[Package]]
-- [[Namespace]]
-- [[Dependency Management]]
+- Package
+- Namespace
+- Dependency Management
 - [[Encapsulation]]
-- [[Module System]]
-- [[Architecture]]
+- Module System
+- Architecture
 
 ## Các tài liệu nhắc đến khái niệm này
 

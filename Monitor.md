@@ -21,17 +21,17 @@ skos:inScheme: Computer Science
 skos:broader:
 - '[[Process (Erlang)]]'
 - '[[Actor Model]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Process (Erlang)]]'
 - '[[Process Link]]'
 - '[[Erlang]]'
 - '[[OTP (Open Telecom Platform)]]'
 - '[[GenServer]]'
-- '[[Down Message]]'
-- '[[Reference]]'
+- Down Message
+- Reference
 dateCreated: '2026-12-22T20:10:00+07:00'
-dateModified: '2026-12-22T20:10:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - monitor
@@ -159,8 +159,8 @@ handle_info({'DOWN', Ref, process, Pid, _Reason}, State) ->
   - [[Erlang]]
   - [[OTP (Open Telecom Platform)]]
   - [[GenServer]]
-  - [[Down Message]]
-  - [[Reference]]
+  - Down Message
+  - Reference
 
 ## Liên kết trong vault
 
@@ -169,8 +169,8 @@ handle_info({'DOWN', Ref, process, Pid, _Reason}, State) ->
 - [[Erlang]]
 - [[OTP (Open Telecom Platform)]]
 - [[GenServer]]
-- [[Down Message]]
-- [[Reference]]
+- Down Message
+- Reference
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

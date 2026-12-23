@@ -22,8 +22,8 @@ skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Concurrency]]'
 - '[[Goroutine]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Concurrency]]'
 - '[[Goroutine]]'
 - '[[Select Statement]]'
@@ -35,7 +35,7 @@ skos.related:
 - '[[HTTP Server]]'
 - '[[gRPC]]'
 dateCreated: '2026-12-22T20:50:00+07:00'
-dateModified: '2026-12-22T20:50:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - go-context

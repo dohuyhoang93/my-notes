@@ -27,14 +27,13 @@ skos:narrower:
 - '[[Resource Limit]]'
 - '[[systemd]]'
 skos:related:
-- Thread
 - Process (Erlang)
 - Scheduler (BEAM)
 - Scheduler (Go)
 - Virtual Memory
 - File System
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -83,8 +82,8 @@ Phần mềm hệ thống quản lý tài nguyên máy tính (CPU, memory, stora
 - [[Process (Erlang)]]
 - [[Scheduler (BEAM)]]
 - [[Scheduler (Go)]]
-- [[Virtual Memory]]
-- [[File System]]
+- Virtual Memory
+- File System
 
 ## Các tài liệu nhắc đến khái niệm này
 

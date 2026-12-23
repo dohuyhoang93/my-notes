@@ -25,7 +25,7 @@ skos:related:
 - Spring Boot
 - Micrometer
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -73,10 +73,10 @@ Fault tolerance library cho Java (inspired by Hystrix): CircuitBreaker, Retry, R
 - [[Circuit Breaker]]
 - [[Hystrix]]
 - [[Retry Policy]]
-- [[Rate Limiter]]
+- Rate Limiter
 - [[Bulkhead]]
-- [[Spring Boot]]
-- [[Micrometer]]
+- Spring Boot
+- Micrometer
 
 ## Các tài liệu nhắc đến khái niệm này
 

@@ -24,19 +24,19 @@ skos:definition: 'Độ đo **mức độ phụ thuộc** giữa các module/cla
 skos:inScheme: Programming & Software Engineering
 skos:broader:
 - '[[Software Design]]'
-skos.narrower: []
-skos.related:
+skos:narrower: []
+skos:related:
 - '[[Cohesion]]'
 - '[[Information Hiding]]'
 - '[[Encapsulation]]'
 - '[[Coupling vs Cohesion]]'
-- '[[Dependency Inversion]]'
-- '[[Interface Segregation]]'
-- '[[Law of Demeter]]'
-- '[[Getter/Setter Anti-pattern]]'
-- '[[Coupling Metrics]]'
+- Dependency Inversion
+- Interface Segregation
+- Law of Demeter
+- '[[Getter-Setter Anti-pattern]]'
+- Coupling Metrics
 dateCreated: '2026-12-22T23:20:00+07:00'
-dateModified: '2026-12-22T23:20:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords:
 - coupling
@@ -219,21 +219,21 @@ class ShippingService {
   - [[Information Hiding]]
   - [[Encapsulation]]
   - [[Coupling vs Cohesion]]
-  - [[Dependency Inversion]]
-  - [[Interface Segregation]]
-  - [[Law of Demeter]]
-  - [[Getter/Setter Anti-pattern]]
-  - [[Coupling Metrics]]
+  - Dependency Inversion
+  - Interface Segregation
+  - Law of Demeter
+  - [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
+  - Coupling Metrics
 
 ## Liên kết trong vault
 
 - [[Cohesion]]
 - [[Information Hiding]]
 - [[Encapsulation]]
-- [[Dependency Inversion]]
-- [[Interface Segregation]]
-- [[Law of Demeter]]
-- [[Getter/Setter Anti-pattern]]
+- Dependency Inversion
+- Interface Segregation
+- Law of Demeter
+- [[Getter-Setter Anti-pattern|Getter/Setter Anti-pattern]]
 - [[Phân tích Alan Kay - OOP, Actor Model, CSP]]
 
 ## Các tài liệu nhắc đến khái niệm này

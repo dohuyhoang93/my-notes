@@ -24,7 +24,7 @@ skos:related:
 - Docker Compose
 - Registry
 dateCreated: '2026-12-23T00:00:00+07:00'
-dateModified: '2026-12-23T00:00:00+07:00'
+dateModified: '2026-12-23T15:10:00+07:00'
 inLanguage: vi
 keywords: []
 tags: []
@@ -71,10 +71,10 @@ Platform containerization phổ biến nhất: Docker Engine, Dockerfile, Docker
 
 - [[Container]]
 - [[Cgroup]]
-- [[Namespace]]
-- [[Dockerfile]]
-- [[Docker Compose]]
-- [[Registry]]
+- Namespace
+- Dockerfile
+- Docker Compose
+- Registry
 
 ## Các tài liệu nhắc đến khái niệm này
 
