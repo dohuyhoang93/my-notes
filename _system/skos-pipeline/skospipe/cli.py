@@ -249,18 +249,24 @@ def _add_align_findings(check, scan, s: Settings, langs, cache_dir) -> None:
         scfg = SourceConfig(http=http, langs=tuple(langs), broader_props=s.broader_props,
                             local_file=None, offline=bool(s.offline))
         sources = make_sources(s.source, scfg)
-    except Exception as exc:  # noqa: BLE001 - nguồn lỗi thì bỏ align, không chặn kiểm tra
+    except Exception as exc:  # noqa: BLE001 - không chặn kiểm tra, NHƯNG phải hiện thành finding (không nuốt lỗi)
         log.warning("Align: không dựng được nguồn (%s)", exc)
+        check.findings.append(Finding("ALIGN-FAIL", "Warning", "(align)",
+                                      f"Không dựng được nguồn ngoài: {type(exc).__name__}: {exc}",
+                                      "reason: align chưa chạy; kiểm --source/cấu hình rồi chạy lại"))
         return
     try:
         align = align_concepts(concepts, sources, s.lang, strict=bool(s.align_strict))
     except Exception as exc:  # noqa: BLE001
         log.warning("Align lỗi: %s", exc)
+        check.findings.append(Finding("ALIGN-FAIL", "Warning", "(align)",
+                                      f"Align dừng giữa chừng: {type(exc).__name__}: {exc}",
+                                      "reason: kết quả align không đầy đủ"))
         return
     for f in align:
         ev = f.get("evidence") or {}
-        sugg = "evidence: source=%s id=%s confidence=%s url=%s" % (
-            ev.get("source"), ev.get("id"), ev.get("confidence"), ev.get("url"))
+        sugg = "reason: %s | source=%s id=%s confidence=%s url=%s" % (
+            ev.get("reason"), ev.get("source"), ev.get("id"), ev.get("confidence"), ev.get("url"))
         check.findings.append(Finding(f["rule"], f["severity"], rel_of.get(f["note"], f["note"]),
                                       f["message"], sugg))
     check.findings.sort(key=lambda x: (SEV_ORDER[x.severity], x.note, x.rule, x.message))

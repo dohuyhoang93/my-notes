@@ -26,6 +26,9 @@ def _qid(cid: str) -> str:
     return cid[3:]
 
 
+RESOLVE_LIMIT = 25    # số mục khớp-chính-xác-nhãn tối đa lấy về (SPARQL LIMIT)
+SUGGEST_LIMIT = 10    # số gợi ý gần đúng tối đa (giới hạn của wbsearchentities là 50; 10 đủ để duyệt)
+
 class WikidataSource(BaseSource):
     name = "wikidata"
 
@@ -170,8 +173,10 @@ class WikidataSource(BaseSource):
         langs = [lang] + (["en"] if lang != "en" else [])
         values = " ".join(f'"{sparql_literal(v)}"@{lg}' for lg in langs for v in lang_variants(term))
         q = (f"SELECT DISTINCT ?item WHERE {{ VALUES ?l {{ {values} }} ?item rdfs:label ?l . }} "
-             f"ORDER BY xsd:integer(STRAFTER(STR(?item), \"http://www.wikidata.org/entity/Q\")) LIMIT 25")
+             f"ORDER BY xsd:integer(STRAFTER(STR(?item), \"http://www.wikidata.org/entity/Q\")) LIMIT {RESOLVE_LIMIT}")
         data, _ = self._sparql(q)
+        # Chạm mức trần = kết quả có thể bị cắt (còn mục khác không thấy); resolver sẽ cảnh báo.
+        self.last_truncated = len(data["results"]["bindings"]) >= RESOLVE_LIMIT
         ids = []
         for b in data["results"]["bindings"]:
             v = b["item"]["value"]
@@ -179,11 +184,11 @@ class WikidataSource(BaseSource):
                 ids.append("wd:" + v.rsplit("/", 1)[1])
         ids = sorted(set(ids), key=natural_key)
         keep = self._filter_types(ids, lang)
-        return [self._cand(i, keep[i], lang, True) for i in sorted(keep, key=natural_key)][:25]
+        return [self._cand(i, keep[i], lang, True) for i in sorted(keep, key=natural_key)][:RESOLVE_LIMIT]
 
     def suggest(self, term: str, lang: str) -> list[Candidate]:
         data, _ = self._api({"action": "wbsearchentities", "search": norm_space(term), "language": lang,
-                             "uselang": lang, "type": "item", "limit": "10"})
+                             "uselang": lang, "type": "item", "limit": str(SUGGEST_LIMIT)})
         ids = [x["id"] for x in data.get("search", []) if QID.match(x.get("id", ""))]
         keep = self._filter_types(["wd:" + i for i in ids], lang)
         out = []
@@ -191,7 +196,7 @@ class WikidataSource(BaseSource):
             cid = "wd:" + i
             if cid in keep:
                 out.append(self._cand(cid, keep[cid], lang, False))
-        return out[:5]
+        return out[:SUGGEST_LIMIT]
 
     def describe(self, concept_id: str, lang: str) -> Candidate | None:
         ents, _ = self._entities([_qid(concept_id)], self._langs(lang), "labels|descriptions")

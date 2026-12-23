@@ -27,6 +27,7 @@ class HttpStats:
     network_calls: int = 0
     cache_hits: int = 0
     stale_hits: int = 0
+    rate_limited: int = 0
     warnings: list = field(default_factory=list)
 
 
@@ -51,7 +52,13 @@ class HttpClient:
 
     # ---- lớp mạng thật (được thay trong test) ----
     def _fetch(self, url: str, params: dict | None, headers: dict | None):
-        import requests
+        try:
+            import requests
+        except ImportError as exc:
+            from .util import UsageError
+
+            raise UsageError("Thiếu thư viện `requests` cho chế độ mạng. Cài bằng: "
+                             "python -m pip install -r requirements.txt (trong _system/skos-pipeline)") from exc
 
         if self._session is None:
             self._session = requests.Session()
@@ -73,6 +80,10 @@ class HttpClient:
             try:
                 if resp.status_code in (429, 500, 502, 503, 504):
                     last_err = NetworkError(f"HTTP {resp.status_code} từ {url}")
+                    if resp.status_code == 429:
+                        # Bị giới hạn tốc độ: giãn khoảng cách các yêu cầu SAU đó (không chỉ chờ rồi dội tiếp cùng nhịp).
+                        self.min_interval = min(max(self.min_interval, 0.5) * 2, 5.0)
+                        self.stats.rate_limited += 1
                     ra = resp.headers.get("Retry-After", "")
                     delay = float(ra) if ra.replace(".", "", 1).isdigit() else min(2 ** attempt, 8)
                     self._sleep(min(delay, 30))

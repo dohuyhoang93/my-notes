@@ -42,8 +42,8 @@ def test_iri_mint_and_validate():
         mint_iri("concept", "bad id")
 
 
-def test_registry_has_19_and_resolves():
-    assert REG.size == 19 and REG.inbox().id == "inbox"
+def test_registry_has_at_least_19_and_resolves():
+    assert REG.size >= 19 and REG.inbox().id == "inbox"  # registry có thể thêm lĩnh vực; không cứng số
     assert REG.resolve("Computer Science").id == "computer-science"
     assert REG.resolve("arts").label == "Art & Aesthetics"
     assert REG.resolve("không có") is None
@@ -87,8 +87,8 @@ def _two_concepts():
 
 def test_export_counts_verify_and_idempotent():
     doc, stats = build_export(_two_concepts(), REG)
-    assert stats["concepts"] == 2 and stats["schemes"] == 19 and stats["collections"] == 0
-    verify_export(doc, 2, 19, 0)
+    assert stats["concepts"] == 2 and stats["schemes"] == REG.size and stats["collections"] == 0
+    verify_export(doc, 2, REG.size, 0)
     doc2, _ = build_export(_two_concepts(), REG)
     assert json.dumps(doc, sort_keys=True, ensure_ascii=False) == json.dumps(doc2, sort_keys=True, ensure_ascii=False)
     # inScheme + broader là IRI (dict @id)
@@ -166,12 +166,15 @@ class _FakeSource:
         return False
 
 
-def test_aligner_proposes_exactmatch():
+def test_aligner_label_only_match_is_review_not_exact():
+    """Khớp chỉ theo nhãn (mô tả ngoài 'd' không chia sẻ nội dung) KHÔNG được thành exactMatch."""
     m = classify(fm_concept("RDF"), "RDF", "").model
     findings = align_concepts([m], [_FakeSource()], lang="vi")
-    assert any(f["rule"] == "ALIGN-EXACT" for f in findings)
+    assert any(f["rule"] == "ALIGN-REVIEW" for f in findings)
+    assert not any(f["rule"] == "ALIGN-EXACT" for f in findings)
+    assert not any("patch" in f for f in findings)
     assert all(f["severity"] == "Info" for f in findings)
-    assert all("evidence" in f for f in findings)
+    assert all("reason" in f["evidence"] for f in findings)
 
 
 def test_align_wiring_adds_findings(tmp_path, monkeypatch):
@@ -185,7 +188,7 @@ def test_align_wiring_adds_findings(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "make_sources", lambda names, cfg: [_FakeSource()])
     cli._add_align_findings(check, scan, Settings(vault=str(tmp_path)), ("vi", "en"), tmp_path)
     assert any(f.rule.startswith("ALIGN") for f in check.findings)
-    assert any("evidence:" in f.suggestion for f in check.findings if f.rule.startswith("ALIGN"))
+    assert all("reason:" in f.suggestion for f in check.findings if f.rule.startswith("ALIGN"))
 
 
 def test_v01_no_false_positive_on_native(tmp_path):
