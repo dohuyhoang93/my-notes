@@ -71,8 +71,9 @@ hasPart:
 - '[[Vòng lặp Perceive–Decide–Act]]'
 - '[[MCP (Model Context Protocol)]]'
 - '[[GraphRAG Zero]]'
+- '[[Artificial Intelligence & LLM]]'
 dateCreated: '2026-12-09T14:02:01+07:00'
-dateModified: '2026-12-18T12:05:00+07:00'
+dateModified: '2026-12-23T15:11:00+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -121,6 +122,7 @@ creativeWorkStatus: evergreen
 | [[Neurosymbolic-AI]] | Hợp nhất động cơ xác suất với hàng rào biểu tượng | growing |
 | [[Prompt-Engineering]] | Thiết kế chỉ dẫn, quản lý ngữ cảnh và token cho LLM | growing |
 | [[GraphRAG]] | Truy xuất theo đồ thị + suy luận nhiều bước, thay cho chỉ mục vector thuần | growing |
+| [[Artificial Intelligence & LLM]] | Note hub của lĩnh vực: điểm vào chung; Lĩnh vực trí tuệ nhân tạo và Large Language Model: machine learning, deep… | seed |
 
 ### 1b. Chuẩn & công cụ kiểm chứng ngữ nghĩa (Lớp 1)
 
@@ -172,6 +174,11 @@ creativeWorkStatus: evergreen
 - [ ] 8 note trong `_source/` chưa được "chưng cất" thành topic note — hiện chỉ là bản gốc, chưa có tri thức ứng dụng.
 - [ ] `Rủi ro ảo giác AI` vẫn `seed` dù được trích dẫn nhiều — cần nâng lên `growing`.
 - [ ] Chưa có note benchmark so sánh **OWL reasoner vs SHACL validator** (độ trễ, độ phủ, tool support) để chọn cho production.
+
+> [!note]- Tham chiếu tiến chỉ nhắc một lần hoặc là tên riêng/công nghệ (4)
+> Các tên dưới đây từng là link `[[...]]` trỏ vào chỗ trống; đã chuyển thành văn bản thường để không còn link gãy. Theo AGENTS.md §12.2, tên riêng và ví dụ không tự thành khái niệm Lớp 1; chỉ lập note khi đủ căn cứ.
+>
+> Agent; Alignment; Deep Learning; Machine Learning.
 
 ## Ghi nguồn tham khảo
 

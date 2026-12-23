@@ -69,8 +69,22 @@ hasPart:
 - '[[Chứng minh phân cấp]]'
 - '[[Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres]]'
 - '[[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]]'
+- '[[Distributed Systems]]'
+- '[[Fault Tolerance]]'
+- '[[Circuit Breaker]]'
+- '[[Bulkhead]]'
+- '[[Hystrix]]'
+- '[[Resilience4j]]'
+- '[[Retry Policy]]'
+- '[[Timeout]]'
+- '[[Resource Isolation]]'
+- '[[CRDT]]'
+- '[[Kafka]]'
+- '[[CQRS]]'
+- '[[Projection]]'
+- '[[Snapshot]]'
 dateCreated: '2026-12-17T17:35:01+07:00'
-dateModified: '2026-12-17T19:30:00+07:00'
+dateModified: '2026-12-23T15:11:00+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -143,6 +157,25 @@ creativeWorkStatus: growing
 | [[TLA+ (kiểm chứng mô hình)]] | Đặc tả hành vi hệ phân tán và kiểm tra bằng TLC | growing |
 | [[Chứng minh phân cấp]] | Chứng minh nhiều tầng của Lamport — kiểm tra cục bộ từng bước | seed |
 
+### 1e. Hệ phân tán trong thực hành: chịu lỗi và khả năng phục hồi
+
+| Khái niệm | Vai trò trong cụm | Trạng thái |
+|---|---|---|
+| [[Distributed Systems]] | Hệ thống gồm nhiều nút (node) máy tính độc lập, giao tiếp qua mạng, hợp tác để đạt mục tiêu chung | growing |
+| [[Fault Tolerance]] | Khả năng của hệ thống tiếp tục hoạt động đúng (hoặc degrade gracefully) khi một số thành phần thất bại (fail) | growing |
+| [[Circuit Breaker]] | Pattern ngăn cascade failure: khi failure rate vượt ngưỡng → 'open' (chặn request, trả fallback ngay), sau timeout →… | seed |
+| [[Bulkhead]] | Pattern cô lập resource pools (thread pool, connection pool, semaphore) để failure của một service không lan sang… | seed |
+| [[Hystrix]] | Netflix Hystrix — latency and fault tolerance library: circuit breaker, thread pool isolation, request caching… | seed |
+| [[Resilience4j]] | Fault tolerance library cho Java (inspired by Hystrix): CircuitBreaker, Retry, RateLimiter, TimeLimiter, Bulkhead… | seed |
+| [[Retry Policy]] | Chiến lược xử lý transient failure: exponential backoff, jitter, max attempts, retryable exceptions, circuit breaker… | seed |
+| [[Timeout]] | Giới hạn thời gian chờ cho operation: connection timeout, read timeout, request deadline | seed |
+| [[Resource Isolation]] | Kỹ thuật cô lập tài nguyên (CPU, memory, I/O, connection) giữa các component: container (cgroups), thread pool… | seed |
+| [[CRDT]] | Conflict-free Replicated Data Types — cấu trúc dữ liệu cho phép replicate và merge tự động mà không cần coordination… | seed |
+| [[Kafka]] | Distributed event streaming platform (Apache Kafka): high-throughput, fault-tolerant, durable log (commit log) | seed |
+| [[CQRS]] | Command Query Responsibility Segregation — tách biệt model ghi (Command) và model đọc (Query): Command thay đổi… | seed |
+| [[Projection]] | Quy trình xây dựng read model từ event stream: event handler cập nhật projection store (SQL, NoSQL, search index) | seed |
+| [[Snapshot]] | Kỹ thuật lưu trạng thái định kỳ của aggregate/entity để giảm thời gian replay event log khi khởi động: lưu state +… | seed |
+
 ## 2. Tài liệu nguồn sơ cấp (Lớp 2)
 
 | Note | Nội dung cốt lõi | Trạng thái |
@@ -158,6 +191,7 @@ creativeWorkStatus: growing
 4. **Hiểu nền trạng thái:** [[Máy trạng thái hữu hạn]] → [[Replicated state machine]] → [[Event Sourcing]].
 5. **Bước sang phân tán:** [[Đồng thuận phân tán]] → [[Happens-before]] → [[Đồng hồ logic]] → [[Bakery algorithm]] → [[Byzantine fault tolerance]] → [[Fail-stop]] → [[Paxos]] → [[Raft]] → [[FLP impossibility]] → [[Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra]].
 6. **Đào sâu hình thức:** [[TLA+ (kiểm chứng mô hình)]] → [[Chứng minh phân cấp]] → [[MOC - Nền tảng hình thức và Phân tích chương trình]].
+7. **Chịu lỗi trong thực hành:** [[Distributed Systems]] → [[Fault Tolerance]] → [[Circuit Breaker]] → [[Bulkhead]] → [[Retry Policy]] → [[Timeout]] → [[Resource Isolation]]; sang [[CQRS]] → [[Projection]] → [[Snapshot]] cho phía dữ liệu.
 
 ## 4. Khoảng trống cần lấp
 
@@ -168,6 +202,16 @@ creativeWorkStatus: growing
 - [x] Đã có **TLA+ (kiểm chứng mô hình)** và **Chứng minh phân cấp** (2026-12-17).
 - [ ] Chưa có bản dịch/tóm tắt các bài báo kinh điển (Codd 1970; Lamport 1978; *The Part-Time Parliament* 1998; *The Byzantine Generals Problem* 1982).
 - [ ] Chưa có khái niệm Lớp 1 cho **Spanner** và **DBOS** — hiện chỉ là ví dụ trong phỏng vấn.
+- [ ] **Microservices** — được 3 note nhắc tới nhưng chưa có note riêng: [[Distributed Systems]], [[Share-nothing Architecture]], [[gRPC]].
+- [ ] **Replication** — được 3 note nhắc tới nhưng chưa có note riêng: [[Distributed Data]], [[Distributed Systems]], [[Fault Tolerance]].
+- [ ] **Command** — được 2 note nhắc tới nhưng chưa có note riêng: [[CQRS]], [[Design Patterns]].
+- [ ] **Read Model** — được 2 note nhắc tới nhưng chưa có note riêng: [[CQRS]], [[Projection]].
+- [ ] **Thread Pool** — được 2 note nhắc tới nhưng chưa có note riêng: [[Parallelism]], [[Resource Isolation]].
+
+> [!note]- Tham chiếu tiến chỉ nhắc một lần hoặc là tên riêng/công nghệ (31)
+> Các tên dưới đây từng là link `[[...]]` trỏ vào chỗ trống; đã chuyển thành văn bản thường để không còn link gãy. Theo AGENTS.md §12.2, tên riêng và ví dụ không tự thành khái niệm Lớp 1; chỉ lập note khi đủ căn cứ.
+>
+> Akka Projection; Chaos Engineering; Checkpoint; Checkpointing; Clock Synchronization; Connection Pool; Deprecated; Event Handler; Exponential Backoff; Failover; Gossip Protocol; Greg Young; High Availability; Idempotency; Jitter; Materialized View; Metrics; Micrometer; Netflix; Network Partition; Polly; Query; RGA; Rate Limiter; Replay; Resilience Engineering; Sharding; Spring Boot; Thread Pool Isolation; Write Model; YATA.
 
 ## Ghi nguồn tham khảo
 
@@ -188,3 +232,6 @@ creativeWorkStatus: growing
 * [[MOC - AI và Bản thể học]] — AI Agent, guardrail ontology và LLM; nơi DBOS/agentic AI read-write trở thành bài toán giao dịch.
 * [[MOC - Tự động hóa và Lean]] — dây chuyền sản xuất và dữ liệu vận hành.
 * [[00 - Knowledge Dashboard]] — bảng điều khiển toàn vault.
+* [[MOC - Thiết kế phần mềm và Lập trình hướng đối tượng]] — thiết kế hướng miền, CQRS và hợp đồng thiết kế.
+* [[MOC - Lập trình đồng thời và Mô hình Actor]] — Actor, Akka Cluster và chịu lỗi giữa các tiến trình.
+* [[MOC - Hệ điều hành và Hiệu năng hệ thống]] — kiểm soát luồng và cô lập tài nguyên ở tầng hệ điều hành.

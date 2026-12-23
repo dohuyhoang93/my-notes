@@ -60,8 +60,9 @@ hasPart:
 - '[[Genetic Algorithms]]'
 - '[[Emergence]]'
 - '[[Đồ thị khai báo và đồ thị đột sinh]]'
+- '[[Data Analytics & Thinking Tools]]'
 dateCreated: '2026-12-15T14:05:51+07:00'
-dateModified: '2026-12-22T14:40:00+07:00'
+dateModified: '2026-12-23T15:11:00+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -98,6 +99,7 @@ creativeWorkStatus: growing
 | [[Độ trễ]] | Trễ giữa hành động và kết quả → dao động nếu phản ứng quá mức | growing |
 | [[Archetype hệ thống]] | Mẫu cấu trúc lặp lại: limits to growth, shifting the burden... | seed |
 | [[Mô hình tảng băng (Iceberg Model)]] | Khung chẩn đoán bốn tầng: sự kiện → khuôn mẫu → cấu trúc → mô thức tư duy; dùng ảnh `_support/ASC-Iceberg-Model.png` | growing |
+| [[Data Analytics & Thinking Tools]] | Note hub của lĩnh vực: điểm vào chung; Lĩnh vực công cụ và phương pháp phân tích dữ liệu, tư duy hệ thống, mô hình… | seed |
 
 ### 1b. Quản lý tri thức cá nhân và ghi chú (Lớp 1)
 
@@ -140,6 +142,11 @@ creativeWorkStatus: growing
 - [x] Nguyên liệu mới (2026-12-17) đã chưng cất: [[Clippings/Dancing With Systems]] → [[Nhào lộn với hệ thống - Dancing With Systems]]; [[Clippings/Leverage Points Places to Intervene in a System]] đã neo vào [[12 điểm đòn bẩy của Donella Meadows]]; cả hai clipping đã có block-ID `^blk-` (`^blk-dance-*`, `^blk-leverage-*`).
 - [x] `_support/ASC-Iceberg-Model.png` đã có note sử dụng: [[Mô hình tảng băng (Iceberg Model)]] (nhúng ảnh trong thân bài).
 - [x] **6 khái niệm ứng viên từ 2 tài liệu mô phỏng (2026-12-22) đã được xử lý:** tạo [[Agent-Based Modeling]], [[Discrete Event Simulation]] (+ hẹp hơn: [[Parallel Discrete Event Simulation]]), [[Digital Twin]], [[Data Assimilation]], [[Genetic Algorithms]]; riêng Complex Adaptive Systems (CAS) **không tạo note riêng** vì [[Complex Systems]] đã phủ (altLabel "Complex adaptive systems") — tránh trùng lặp. Còn ứng viên chờ nguồn: Neural ODEs/SciML, Causal Inference, Cellular Automata.
+
+> [!note]- Tham chiếu tiến chỉ nhắc một lần hoặc là tên riêng/công nghệ (3)
+> Các tên dưới đây từng là link `[[...]]` trỏ vào chỗ trống; đã chuyển thành văn bản thường để không còn link gãy. Theo AGENTS.md §12.2, tên riêng và ví dụ không tự thành khái niệm Lớp 1; chỉ lập note khi đủ căn cứ.
+>
+> Complexity Theory; Statistics; Visualization.
 
 ## Ghi nguồn tham khảo
 

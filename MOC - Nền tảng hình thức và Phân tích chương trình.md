@@ -61,8 +61,9 @@ hasPart:
 - '[[Separation of Concerns]]'
 - '[[Cellular Automata]]'
 - '[[Cầu Kandinsky-Cousot]]'
+- '[[Computer Science]]'
 dateCreated: '2026-12-15T11:37:45+07:00'
-dateModified: '2026-12-22T15:50:00+07:00'
+dateModified: '2026-12-23T15:11:00+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -103,6 +104,7 @@ creativeWorkStatus: growing
 | [[Hệ tiên đề hình thức]] | Bộ tiên đề cụ thể; nơi bắt đầu mọi chứng minh | growing |
 | [[Số học Peano]] | Hệ tiên đề nhỏ nhất đủ dựng số tự nhiên — ví dụ mẫu của "đủ mạnh" | growing |
 | [[Định lý bất toàn - Godel]] | Giới hạn: hệ đủ mạnh thì có câu đúng mà không chứng minh được | growing |
+| [[Computer Science]] | Note hub của lĩnh vực: điểm vào chung; Lĩnh vực khoa học nghiên cứu về tính toán, thông tin, và hệ thống tự động hóa | seed |
 
 ## 2. Biểu diễn và phân tích chương trình (Lớp 1)
 
