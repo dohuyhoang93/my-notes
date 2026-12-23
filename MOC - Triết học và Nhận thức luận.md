@@ -30,8 +30,9 @@ hasPart:
 - '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
   định lý bất toàn Gödel]]'
 - '[[Sự sáng tạo]]'
+- '[[Phản biện lập luận AGI của David Deutsch]]'
 dateCreated: '2026-12-15T14:05:52+07:00'
-dateModified: '2026-12-17T19:30:00+07:00'
+dateModified: '2026-12-23T14:29:12+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -76,6 +77,7 @@ creativeWorkStatus: growing
 | Note | Nội dung cốt lõi | Trạng thái |
 |---|---|---|
 | [[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel]] | Luật phép thuật như hệ tiên đề: hệ càng chặt thì càng có câu hỏi nằm ngoài tầm với của người sử dụng | growing |
+| [[Phản biện lập luận AGI của David Deutsch]] | Đánh giá lập luận nhận thức luận của Deutsch: Popper, quy nạp, Bayes, tính thống nhất của cơ chế, tiêu chí nhân cách; tách rõ loại mệnh đề và mức hỗ trợ | growing |
 
 ## 3. Đường đọc gợi ý
 

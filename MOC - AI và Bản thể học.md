@@ -59,6 +59,7 @@ hasPart:
 - '[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]'
 - '[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]'
 - '[[AGI là vấn đề triết học - Phân tích David Deutsch]]'
+- '[[Phản biện lập luận AGI của David Deutsch]]'
 - '[[spec_skos_schema_pipeline]]'
 - '[[Transformer]]'
 - '[[Embedding]]'
@@ -147,6 +148,7 @@ creativeWorkStatus: evergreen
 | [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] | Điểm nghẽn và sai số khi đưa LLM vào dây chuyền quyết định | seed |
 | [[spec_skos_schema_pipeline]] | Đặc tả pipeline SKOS–Schema.org: Wikidata → frontmatter → JSON-LD → kiểm tra | growing |
 | [[GraphRAG Zero]] | Phân tích bài Microsoft Research về GraphRAG Zero, BenchmarkQED và vòng lặp cải tiến đánh giá | seed |
+| [[Phản biện lập luận AGI của David Deutsch]] | Tái dựng 11 mệnh đề của bài luận Deutsch (2012), phân loại, đánh giá theo mức hỗ trợ, đối chiếu bằng chứng sau 2012 và nêu phép thử phân biệt | growing |
 
 ## 3. Nguồn gốc (không sửa, chỉ trích dẫn)
 * [[Clippings/Why Agentic Systems Need Ontologies]] — clipping song ngữ có block-ID (`^blk-...`) để trích dẫn chính xác.
@@ -167,6 +169,7 @@ creativeWorkStatus: evergreen
 6. **Triển khai thực tế:** [[Triển khai guardrail ontology cho agent - từ slide tới code]] → [[Máy trạng thái hữu hạn]] → [[AI-Agent]].
 7. **Áp dụng vào vận hành:** [[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]] → [[MOC - Tự động hóa và Lean]].
 8. **Chuẩn hóa ghi chú:** [[Cách khai thác bộ từ vựng Schema.org hiệu quả]] → [[Kiến trúc Tri thức Ngữ nghĩa với Schema.org và SKOS]].
+9. **Tranh luận về AGI:** [[Sự sáng tạo]] → [[AGI là vấn đề triết học - Phân tích David Deutsch]] → [[Phản biện lập luận AGI của David Deutsch]].
 
 ## 5. Khoảng trống cần lấp
 - [x] Đã có khái niệm Lớp 1 cho **TBox/ABox** ([[TBox và ABox]]), **Event Sourcing** ([[Event Sourcing]]), **Human-in-the-loop** ([[Human-in-the-loop]]) và **Vòng lặp Perceive–Decide–Act** ([[Vòng lặp Perceive–Decide–Act]]) — 2026-12-17.
