@@ -1,7 +1,7 @@
 # AGENTS.md — Hướng dẫn cho AI LLM làm việc với Obsidian Vault (Bộ não thứ hai)
 
 > **Vault:** `D:\Vault\hoang's vault\`
-> **Cập nhật lần cuối:** 2026-12-22 (bản 3.17 — thêm 7 khái niệm Lớp 1 cho cụm trừu tượng/mô phỏng + tài liệu Lớp 2 `Đồ thị khai báo và đồ thị đột sinh`; còn 36 khái niệm dưới 450 từ)
+> **Cập nhật lần cuối:** 2026-12-23 (bản 3.19 — rà soát và vá pipeline audit, sửa toàn bộ lỗi nó báo, thêm 3 MOC; còn 137 khái niệm dưới 450 từ, trong đó 101 là khung sinh hàng loạt chưa viết sâu)
 > **Ngôn ngữ:** Tiếng Việt. Ghi chú có thể song ngữ Việt–Anh; giữ nguyên ngôn ngữ gốc của nội dung.
 > **Trạng thái file này:** tài liệu meta, không có frontmatter, không nằm trong đồ thị tri thức.
 
@@ -28,7 +28,7 @@ Khi AI làm việc với vault này, nó phải:
 | Web clipping | `Clippings/` | Clipping song ngữ có block-ID `^blk-...` để trích dẫn | **Chỉ đọc** |
 | Tài liệu phụ trợ | `_support/` | Transcript, HTML, chữ ký email, ảnh/sơ đồ minh hoạ | **Chỉ đọc** |
 | Hệ thống mẫu | `_system/templates/` | Template + script Templater (khối lĩnh vực sinh từ registry) | Sửa khi **thay đổi quy chuẩn**, không sửa khi tạo note |
-| Registry chuẩn | `_system/registry/vault.yaml` | Nguồn sự thật duy nhất: 18 lĩnh vực + Inbox, lớp, trạng thái, đường dẫn bảo vệ | Sửa khi đổi chuẩn; `vault_ops.py check-sync` kiểm đồng bộ |
+| Registry chuẩn | `_system/registry/vault.yaml` | Nguồn sự thật duy nhất: danh sách lĩnh vực + Inbox, lớp, trạng thái, đường dẫn bảo vệ | Sửa khi đổi chuẩn; `vault_ops.py check-sync` kiểm đồng bộ |
 | Script vận hành | `_system/scripts/vault_ops.py` | `sync`, `check-sync`, `metrics`, `audit`, `gate`, `rename` | Chạy để sinh số liệu/kiểm luật; không sửa tay output |
 | Chính sách | `_system/policy/policy.yaml` | Actor/role/approval/evidence + luật cứng P-01..P-04 | Audit/gate thực thi; không tự báo "đã kiểm" bằng lời |
 | Output sinh tự động | `_system/generated/` | `metrics.md`, `taxonomy.md`, `inventory.md`, `audit-report.json`, `rename-log.json` | **Chỉ đọc** với AI; sinh lại bằng `vault_ops.py` |
@@ -38,11 +38,11 @@ Khi AI làm việc với vault này, nó phải:
 **Quy mô hiện tại (SINH TỰ ĐỘNG — không viết tay số liệu):**
 
 <!-- BEGIN GENERATED:metrics -->
-**Số liệu sinh tự động lúc `2026-12-23T13:30:46+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
+**Số liệu sinh tự động lúc `2026-12-23T15:47:31+07:00`** (đừng sửa tay; chạy `python -X utf8 _system/scripts/vault_ops.py sync`):
 
-- File `.md` toàn vault: **379**; note ở root: **339**
-- Khái niệm Lớp 1: **295** · Tài liệu Lớp 2: **32** · MOC: **9** · Dashboard: **1**
-- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=191, `seed`=131
+- File `.md` toàn vault: **384**; note ở root: **343**
+- Khái niệm Lớp 1: **295** · Tài liệu Lớp 2: **33** · MOC: **12** · Dashboard: **1**
+- Trạng thái khái niệm: `archived`=4, `evergreen`=10, `growing`=195, `seed`=131
 - Chi tiết: `_system/generated/metrics.md`, cây SKOS: `_system/generated/taxonomy.md`, danh mục: `_system/generated/inventory.md`
 <!-- END GENERATED:metrics -->
 
@@ -82,7 +82,10 @@ Bảng đầy đủ mọi tài liệu Lớp 2 (`@type`, `genre`, trạng thái, 
 | `MOC - Điều khiển học và Tự động hoá.md` | Vòng phản hồi, hàm truyền/Laplace/Nyquist, PID, chỉnh định, dead time, state-space, anti-windup, PLC/DCS/SCADA/OPC UA/VFD/cảm biến/an toàn máy | xem `metrics.md` |
 | `MOC - Tư duy hệ thống và Công cụ tư duy.md` | Tư duy hệ thống, động lực học hệ thống (vòng phản hồi, tồn lượng–dòng, độ trễ, archetype), mô hình tảng băng, mô thức tư duy, complex systems, 12 điểm đòn bẩy, Dancing With Systems, PKM/Zettelkasten/Bộ não thứ hai | xem `metrics.md` |
 | `MOC - Triết học và Nhận thức luận.md` | Triết học, bản thể học, nhận thức luận, luân lý học, epistemic trust, tư duy phản biện Paul-Elder, giới hạn nhận thức, nhất quán và đầy đủ, ứng dụng Gödel | xem `metrics.md` |
-| `MOC - Cơ sở dữ liệu và Hệ phân tán.md` | Cơ sở dữ liệu quan hệ, ACID/optimizer/index, column store/stream/NoSQL/lakehouse/vector search, sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft, FLP, CAP), TLA+; 2 phỏng vấn Turing Award (Stonebraker, Lamport) | xem `metrics.md` |
+| `MOC - Cơ sở dữ liệu và Hệ phân tán.md` | Cơ sở dữ liệu quan hệ, ACID/optimizer/index, column store/stream/NoSQL/lakehouse/vector search, sao chép máy trạng thái, đồng thuận phân tán (Bakery, Byzantine, Paxos, Raft, FLP, CAP), TLA+; chịu lỗi thực hành (circuit breaker, bulkhead, retry, timeout), CRDT, Kafka, CQRS; 2 phỏng vấn Turing Award (Stonebraker, Lamport) | xem `metrics.md` |
+| `MOC - Thiết kế phần mềm và Lập trình hướng đối tượng.md` | Coupling/cohesion, che giấu thông tin, SOLID, mô hình đối tượng (class-based/prototype-based), dispatch tĩnh/động và VTable, thiết kế hướng miền, Design by Contract, dòng Alan Kay – Smalltalk – lập trình trực tiếp | xem `metrics.md` |
+| `MOC - Lập trình đồng thời và Mô hình Actor.md` | Thread/bộ nhớ chung, race condition/deadlock, coroutine/async-await/structured concurrency, backpressure/Reactive Streams, CSP và Go, Actor Model, Erlang/OTP, Akka | xem `metrics.md` |
+| `MOC - Hệ điều hành và Hiệu năng hệ thống.md` | Linux kernel, scheduler/CFS, cgroup/container, NUMA, kiến trúc máy tính, Data-Oriented Design, ring buffer/Disruptor, mạng và kiểm soát luồng | xem `metrics.md` |
 | `00 - Knowledge Dashboard.md` | Toàn vault (dataview + dataviewjs) | — |
 
 **Quy ước MOC:** dùng `@type: schema:CollectionPage`, liệt kê thành viên trong `hasPart` bằng wikilink, có mục *"Khoảng trống cần lấp"* dạng checkbox. Dashboard **loại trừ** CollectionPage khỏi thống kê để tránh nhiễu số liệu.
@@ -127,7 +130,7 @@ skos:prefLabel: "Tên khái niệm"
 skos:altLabel:
   - "Tên tiếng Anh"
 skos:definition: "Định nghĩa 1–2 câu, chính xác, không lan man."
-skos:inScheme: "Philosophy"      # một trong 18 lĩnh vực (mục 5)
+skos:inScheme: "Philosophy"      # một trong các lĩnh vực chuẩn (mục 5)
 skos:broader: []                 # khái niệm cha
 skos:narrower: []                # khái niệm con
 skos:related: []                 # liên kết ngang
@@ -357,7 +360,7 @@ Index này chỉ để AI định tuyến, **không ghi ra file** trừ khi đư
 3. **Mọi note mới phải có frontmatter** theo mục 4 (Templater: `Schema-SKOS-Templater.md`).
 4. **Wikilink phải khớp tên file chính xác** (không có `.md`). Link tới file chưa tồn tại → tạo stub Lớp 1 *hoặc* ghi vào "Khoảng trống cần lấp" của MOC, không để mồ côi.
 5. **`dateModified` phải cập nhật** mỗi lần sửa; `dateCreated` giữ nguyên.
-6. **`keywords` chữ thường, không dấu cách.** `genre` và `skos:inScheme` phải lấy từ danh sách 18 lĩnh vực.
+6. **`keywords` chữ thường, không dấu cách.** `genre` và `skos:inScheme` phải lấy từ danh sách lĩnh vực chuẩn (mục 5, sinh từ registry).
 7. **Không trùng lặp**: nếu hai note nói cùng một thứ → hợp nhất hoặc `archived` + `related`, tuyệt đối không copy-paste nội dung.
 8. **Không đổi tên file** trừ khi tên sai/không còn phản ánh nội dung, và phải cập nhật toàn bộ link trỏ tới.
 9. **Không tự commit/push git**, không tự chạy lệnh phá huỷ (`rm`, `git reset --hard`).
@@ -489,6 +492,7 @@ Ghi chú chung: **cả 4 clipping hiện có đều đã có block-ID `^blk-`** 
 | 2026-12-20 | **Bản 3.16** — tích hợp kiểm tra chính tả codespell vào quy trình CI/CD: tạo `.codespell_ignore.txt` (danh sách từ tiếng Việt và tên riêng không phải lỗi), thêm lệnh `vault_ops.py spellcheck` và thêm bước `spellcheck` vào `gate`. Sửa 32 lỗi chính tả trong 13 file (Archiv→Archive, Implemetation→Implementation, Intergrated→Integrated, Pugin→Plugin, TRu→True, Whit→With, alle→all, falso→false, artic→arctic, Mattern→Pattern, Pease→Peace, momentos→moments). Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy; `spellcheck` **OK**; `gate` **PASS**; `Q-01` giữ 36; `P-03` giữ 9. |
 | 2026-12-22 | **Bản 3.17** — mở rộng mạng lưới khái niệm theo chuỗi trừu tượng và mô phỏng: (1) tạo **6 khái niệm Lớp 1** — `Emergence` (3 đặc điểm định danh, boids, kẹt xe phantom, weak/strong, đột sinh giả), `Thang trùu tính Hayakawa` (**kích hoạt lĩnh vực Linguistics** trước đây 0 khái niệm), `Problem Domain và Solution Domain`, `Refactoring`, `Separation of Concerns`, `Cellular Automata` (Game of Life, double buffering, CA vs ABM vs SD); (2) đối xứng hoá `Complex Systems` (narrower: ABM, GA, CA, Emergence) và `Programming` (narrower: PD/SD, Refactoring, SoC) để hết lỗi `A-08`; (3) tạo **tài liệu Lớp 2** `Đồ thị khai báo và đồ thị đột sinh` — giải thích vì sao `gate` PASS + 0 errors vẫn không thấy liên hệ ngữ nghĩa: phân biệt đồ thị khai báo (hữu hạn, kiểm được) với đồ thị đột sinh (vô hạn, phải diễn giải), chứng minh loại trừ mọi bộ dò từ vựng, chẩn đoán bằng System Dynamics (thiếu vòng tăng cường R1, archetype Shifting the Burden / Fixes that Fail, độ trễ, Ashby requisite variety, thang đòn bẩy) và Paul–Elder (8 thành tố, 9 chuẩn, 3/8 phẩm chất); (4) nối `Abstract interpretation` ↔ `Abstraction` ↔ `Problem Solving` ↔ `Thang trùu tính Hayakawa` ↔ nghệ thuật trừu tượng (`Hiện đại`) — cầu liên ngành Kandinsky ↔ Cousot; (5) cập nhật 2 MOC (`Emergence` vào MOC Tư duy hệ thống; 5 note còn lại vào MOC Nền tảng hình thức) + tick gap "so sánh tư duy hệ thống vs Paul-Elder". Kiểm tra bằng script: `audit` **0 errors**, 0 wikilink gãy, `spellcheck` **OK**, `gate` **PASS**; `Q-01` giữ 36, `P-03` giữ 9. Quy mô sinh tự động: **224 file `.md`, 186 note root, 144 L1, 30 L2, 9 MOC, 1 dashboard**. |
 | 2026-12-22 | **Bản 3.18** — trưng cất cầu Kandinsky–Cousot thành **khái niệm Lớp 1** `Cầu Kandinsky-Cousot` (narrower của `Abstraction`, inScheme `Cognitive Science & Thinking`): mẫu cấu trúc chung giữa nghệ thuật trừu tượng biểu cảm (Kandinsky) và diễn giải trừu tượng (Cousot) — chiếu từ không gian giàu xuống không gian thô, bảo toàn tính chất cần giữ, chấp nhận chi phí mất thông tin. Deep dive 5 tầng trừu tượng + 5 ví dụ số/cảm giác + so sánh bảng + Paul–Elder (8 thành tố/9 chuẩn/8 phẩm chất). Nối vào 2 MOC (`Nghệ thuật và Văn hóa`, `Nền tảng hình thức`) và 7 note liên quan (`Hiện đại`, `Abstract interpretation`, `Abstraction`, `Thang trùu tính Hayakawa`, `Problem Solving`, `Đồ thị khai báo...`, `Giới hạn nhận thức`). Gate PASS: audit 0 errors, spellcheck OK. Quy mô: 225 file, 187 root, 145 L1. |
+| 2026-12-23 | **Bản 3.19** — rà soát chính pipeline audit rồi sửa mọi lỗi nó báo. (1) **Phát hiện:** commit `656d76c` (message chỉ nói về bài Deutsch) thực chất thêm 154 file (≈150 khái niệm Lớp 1 dạng khung, nhiều mục còn `[Cần bổ sung]`), định dạng lại YAML của 171 note cũ (đã so sánh dữ liệu: nội dung tương đương), thêm 7 lĩnh vực vào registry (Software Design, Performance Engineering, Personal Computing, Human-Computer Interaction, Operating System, Design by Contract, Concurrency) và sửa `parse_fm`; repo không có hook/CI nên gate không chặn được commit, trạng thái đó chứa 708 lỗi audit (1.015 lỗi theo script đã vá). (2) **Vá `vault_ops.py`, chỉ siết chặt, 0 lỗi cũ biến mất:** tập đích link chỉ gồm note `.md` cộng tệp đính kèm có đuôi tường minh (trước đây gồm ~1.570 file môi trường Python của `_system/skos-pipeline`); A-09 quét thêm link trong frontmatter; luật mới A-11 (khóa frontmatter bắt buộc theo registry, bắt `skos.related`/`skos.narrower` sai dấu; note `archived` được miễn) và A-12 (danh sách lồng nhau ở khóa liên kết); `spellcheck` tìm codespell qua PATH, bỏ cờ `-S` làm rơi file đầu danh sách, và `gate` ghi rõ khi spellcheck bị bỏ qua. (3) **Sửa nội dung (158 note):** 51 link đổi hướng sang note tương đương (giữ chữ hiển thị), 508 tham chiếu tiến chuyển thành văn bản thường, 330 đích gãy duy nhất được ghi vào mục "Khoảng trống cần lấp" của 6 MOC; 46 note đổi khóa `skos.*` → `skos:*`; 11 quan hệ narrower không đối xứng hạ xuống related. Không tạo note rỗng (§12.2). (4) **MOC:** tạo 3 MOC mới — `Thiết kế phần mềm và Lập trình hướng đối tượng`, `Lập trình đồng thời và Mô hình Actor`, `Hệ điều hành và Hiệu năng hệ thống` — thêm 14 note vào `Cơ sở dữ liệu và Hệ phân tán` (mục 1e chịu lỗi) và 3 note hub lĩnh vực vào MOC AI/Tư duy/Nền tảng; 150 note không còn nằm ngoài MOC. Cảnh báo `Q-01` còn 137 (101 là khung mới) và `P-03` còn 9, không đổi. Kiểm tra bằng script: xem kết quả `sync`/`audit`/`gate` của phiên này. |
 
 ---
 

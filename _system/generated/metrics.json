@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-18T23:53:19+07:00",
-  "root_notes": 164,
+  "generated_at": "2026-12-23T15:47:13+07:00",
+  "root_notes": 343,
   "layers": {
-    "concept": 128,
-    "document": 24,
-    "moc": 9,
+    "concept": 295,
+    "document": 33,
+    "moc": 12,
     "dashboard": 1,
     "meta": 2,
     "unclassified": 0
   },
-  "all_md": 200,
+  "all_md": 384,
   "dirs": {
     "_source": {
-      "md": 12,
-      "all": 14
+      "md": 16,
+      "all": 18
     },
     "_support": {
       "md": 1,
-      "all": 11
+      "all": 14
     },
     "Clippings": {
-      "md": 4,
-      "all": 4
+      "md": 5,
+      "all": 5
     },
     "_system": {
       "md": 18,
@@ -29,67 +29,123 @@
     }
   },
   "statuses": {
-    "growing": 109,
-    "seed": 38,
+    "growing": 195,
+    "seed": 131,
     "archived": 4,
     "evergreen": 10
   },
   "schemes": [
     {
+      "label": "Software Design",
+      "tag": "software-design",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Performance Engineering",
+      "tag": "performance-engineering",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Personal Computing",
+      "tag": "personal-computing",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Human-Computer Interaction",
+      "tag": "hci",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Operating System",
+      "tag": "os",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Design by Contract",
+      "tag": "dbc",
+      "count": 0,
+      "avg_words": 0,
+      "min_words": 0,
+      "max_words": 0
+    },
+    {
+      "label": "Concurrency",
+      "tag": "concurrency",
+      "count": 4,
+      "avg_words": 185,
+      "min_words": 176,
+      "max_words": 194
+    },
+    {
       "label": "Computer Science",
       "tag": "cs",
-      "count": 37,
-      "avg_words": 1016,
-      "min_words": 206,
-      "max_words": 2096
+      "count": 91,
+      "avg_words": 925,
+      "min_words": 170,
+      "max_words": 2195
     },
     {
       "label": "Programming & Software Engineering",
       "tag": "programming",
-      "count": 4,
-      "avg_words": 596,
-      "min_words": 222,
+      "count": 101,
+      "avg_words": 467,
+      "min_words": 166,
       "max_words": 1706
     },
     {
       "label": "Artificial Intelligence & LLM",
       "tag": "ai-llm",
-      "count": 14,
-      "avg_words": 1384,
-      "min_words": 236,
-      "max_words": 1848
+      "count": 15,
+      "avg_words": 1476,
+      "min_words": 186,
+      "max_words": 4172
     },
     {
       "label": "Data Analytics & Thinking Tools",
       "tag": "data-tools",
-      "count": 12,
-      "avg_words": 1188,
-      "min_words": 206,
+      "count": 20,
+      "avg_words": 1105,
+      "min_words": 191,
       "max_words": 2099
     },
     {
       "label": "Industrial Automation & Lean",
       "tag": "automation",
       "count": 26,
-      "avg_words": 948,
-      "min_words": 160,
-      "max_words": 1916
+      "avg_words": 1248,
+      "min_words": 191,
+      "max_words": 2525
     },
     {
       "label": "Philosophy",
       "tag": "philosophy",
       "count": 5,
-      "avg_words": 223,
-      "min_words": 177,
-      "max_words": 303
+      "avg_words": 1577,
+      "min_words": 229,
+      "max_words": 2534
     },
     {
       "label": "Ontology",
       "tag": "ontology",
       "count": 2,
-      "avg_words": 576,
-      "min_words": 229,
-      "max_words": 922
+      "avg_words": 1420,
+      "min_words": 922,
+      "max_words": 1919
     },
     {
       "label": "Mathematics",
@@ -102,18 +158,18 @@
     {
       "label": "Linguistics",
       "tag": "linguistics",
-      "count": 0,
-      "avg_words": 0,
-      "min_words": 0,
-      "max_words": 0
+      "count": 1,
+      "avg_words": 1240,
+      "min_words": 1240,
+      "max_words": 1240
     },
     {
       "label": "Cognitive Science & Thinking",
       "tag": "thinking",
-      "count": 2,
-      "avg_words": 1052,
+      "count": 4,
+      "avg_words": 1350,
       "min_words": 280,
-      "max_words": 1824
+      "max_words": 2190
     },
     {
       "label": "Neurobiology",
@@ -196,148 +252,160 @@
       "status": "seed"
     },
     {
-      "name": "DCS",
-      "words": 160,
-      "scheme": "Industrial Automation & Lean",
+      "name": "stop_token",
+      "words": 166,
+      "scheme": "Programming & Software Engineering",
       "status": "seed"
     },
     {
-      "name": "PLC",
-      "words": 167,
-      "scheme": "Industrial Automation & Lean",
+      "name": "Access Modifier",
+      "words": 168,
+      "scheme": "Programming & Software Engineering",
       "status": "seed"
     },
     {
-      "name": "Nhận thức luận",
-      "words": 177,
-      "scheme": "Philosophy",
-      "status": "growing"
+      "name": "Continuation",
+      "words": 169,
+      "scheme": "Programming & Software Engineering",
+      "status": "seed"
     },
     {
-      "name": "Triết học",
-      "words": 181,
-      "scheme": "Philosophy",
-      "status": "growing"
+      "name": "Akka HTTP",
+      "words": 170,
+      "scheme": "Programming & Software Engineering",
+      "status": "seed"
     },
     {
-      "name": "Sinh học thần kinh",
-      "words": 185,
-      "scheme": "Neurobiology",
-      "status": "growing"
-    },
-    {
-      "name": "RPN-AP",
-      "words": 189,
-      "scheme": "Risk Management",
-      "status": "growing"
-    },
-    {
-      "name": "Lean",
-      "words": 191,
-      "scheme": "Industrial Automation & Lean",
-      "status": "growing"
-    },
-    {
-      "name": "PFMECA",
-      "words": 198,
-      "scheme": "Industrial Automation & Lean",
-      "status": "growing"
-    },
-    {
-      "name": "Bộ não thứ hai",
-      "words": 206,
-      "scheme": "Data Analytics & Thinking Tools",
-      "status": "growing"
-    },
-    {
-      "name": "Lakehouse",
-      "words": 206,
+      "name": "Docker",
+      "words": 170,
       "scheme": "Computer Science",
       "status": "seed"
     },
     {
-      "name": "Zettelkasten",
-      "words": 215,
-      "scheme": "Data Analytics & Thinking Tools",
-      "status": "growing"
+      "name": "CFS",
+      "words": 173,
+      "scheme": "Computer Science",
+      "status": "seed"
     },
     {
-      "name": "Implementation Manifest",
-      "words": 222,
+      "name": "Container",
+      "words": 173,
+      "scheme": "Computer Science",
+      "status": "seed"
+    },
+    {
+      "name": "Go Runtime",
+      "words": 173,
       "scheme": "Programming & Software Engineering",
-      "status": "growing"
+      "status": "seed"
     },
     {
-      "name": "Luân lý học",
-      "words": 223,
-      "scheme": "Philosophy",
-      "status": "growing"
-    },
-    {
-      "name": "Independent Review",
-      "words": 227,
+      "name": "AbortController",
+      "words": 174,
       "scheme": "Programming & Software Engineering",
-      "status": "growing"
+      "status": "seed"
     },
     {
-      "name": "Epistemic trust",
-      "words": 229,
-      "scheme": "Philosophy",
-      "status": "growing"
-    },
-    {
-      "name": "TBox và ABox",
-      "words": 229,
-      "scheme": "Ontology",
-      "status": "growing"
-    },
-    {
-      "name": "Gate và Approval",
-      "words": 230,
+      "name": "Rebalancing",
+      "words": 174,
       "scheme": "Programming & Software Engineering",
-      "status": "growing"
+      "status": "seed"
     },
     {
-      "name": "PKM",
-      "words": 232,
-      "scheme": "Data Analytics & Thinking Tools",
-      "status": "growing"
+      "name": "Resource Limit",
+      "words": 175,
+      "scheme": "Computer Science",
+      "status": "seed"
     },
     {
-      "name": "Biến tần (VFD)",
-      "words": 236,
-      "scheme": "Industrial Automation & Lean",
+      "name": "Scheduler (Go)",
+      "words": 175,
+      "scheme": "Computer Science",
+      "status": "seed"
+    },
+    {
+      "name": "WebSocket",
+      "words": 175,
+      "scheme": "Computer Science",
+      "status": "seed"
+    },
+    {
+      "name": "gRPC",
+      "words": 175,
+      "scheme": "Programming & Software Engineering",
+      "status": "seed"
+    },
+    {
+      "name": "Deadline",
+      "words": 176,
+      "scheme": "Concurrency",
+      "status": "seed"
+    },
+    {
+      "name": "Generator",
+      "words": 176,
+      "scheme": "Programming & Software Engineering",
+      "status": "seed"
+    },
+    {
+      "name": "Sealed Class",
+      "words": 176,
+      "scheme": "Programming & Software Engineering",
+      "status": "seed"
+    },
+    {
+      "name": "systemd",
+      "words": 176,
+      "scheme": "Computer Science",
+      "status": "seed"
+    },
+    {
+      "name": "Abstract Class",
+      "words": 177,
+      "scheme": "Programming & Software Engineering",
       "status": "seed"
     }
   ],
   "mocs": [
     {
       "name": "MOC - AI và Bản thể học",
-      "hasPart": 36
+      "hasPart": 39
     },
     {
       "name": "MOC - Cơ sở dữ liệu và Hệ phân tán",
-      "hasPart": 29
+      "hasPart": 43
+    },
+    {
+      "name": "MOC - Hệ điều hành và Hiệu năng hệ thống",
+      "hasPart": 24
+    },
+    {
+      "name": "MOC - Lập trình đồng thời và Mô hình Actor",
+      "hasPart": 56
     },
     {
       "name": "MOC - Nghệ thuật và Văn hóa",
-      "hasPart": 12
+      "hasPart": 13
     },
     {
       "name": "MOC - Nền tảng hình thức và Phân tích chương trình",
-      "hasPart": 20
+      "hasPart": 34
     },
     {
       "name": "MOC - SDD và Điều phối tác nhân",
       "hasPart": 11
     },
     {
+      "name": "MOC - Thiết kế phần mềm và Lập trình hướng đối tượng",
+      "hasPart": 55
+    },
+    {
       "name": "MOC - Triết học và Nhận thức luận",
-      "hasPart": 9
+      "hasPart": 11
     },
     {
       "name": "MOC - Tư duy hệ thống và Công cụ tư duy",
-      "hasPart": 16
+      "hasPart": 27
     },
     {
       "name": "MOC - Tự động hóa và Lean",

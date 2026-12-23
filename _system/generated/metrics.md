@@ -1,16 +1,16 @@
 # Vault metrics (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-18T23:53:19+07:00`
+- Sinh lúc: `2026-12-23T15:47:13+07:00`
 - Script: `_system/scripts/vault_ops.py metrics` (nguồn: registry + quét vault)
 - AGENTS.md chỉ được trỏ tới file này, không chép số liệu viết tay.
 
 ## Tổng quan
 
-- File `.md` toàn vault (trừ `.git`/`.obsidian`): **200**
-- Note ở root (nội dung sống + meta): **164**
-  - Khái niệm Lớp 1: **128**
-  - Tài liệu Lớp 2: **24**
-  - MOC: **9**
+- File `.md` toàn vault (trừ `.git`/`.obsidian`): **384**
+- Note ở root (nội dung sống + meta): **343**
+  - Khái niệm Lớp 1: **295**
+  - Tài liệu Lớp 2: **33**
+  - MOC: **12**
   - Dashboard: **1**
   - Meta (`AGENTS.md`, `handoff.md`): **2**
 
@@ -18,53 +18,63 @@
 
 | Thư mục | File `.md` | Tổng file |
 |---|---:|---:|
-| `_source/` | 12 | 14 |
-| `_support/` | 1 | 11 |
-| `Clippings/` | 4 | 4 |
+| `_source/` | 16 | 18 |
+| `_support/` | 1 | 14 |
+| `Clippings/` | 5 | 5 |
 | `_system/` | 18 | 1580 |
 
 ## Trạng thái (`creativeWorkStatus`)
 
 - `archived`: 4
 - `evergreen`: 10
-- `growing`: 109
-- `seed`: 38
+- `growing`: 195
+- `seed`: 131
 
 ## Phân bố khái niệm theo 18 lĩnh vực (từ registry)
 
 | # | Lĩnh vực (label) | tag | Số khái niệm | Từ TB | Min | Max |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Computer Science | `cs` | 37 | 1016 | 206 | 2096 |
-| 2 | Programming & Software Engineering | `programming` | 4 | 596 | 222 | 1706 |
-| 3 | Artificial Intelligence & LLM | `ai-llm` | 14 | 1384 | 236 | 1848 |
-| 4 | Data Analytics & Thinking Tools | `data-tools` | 12 | 1188 | 206 | 2099 |
-| 5 | Industrial Automation & Lean | `automation` | 26 | 948 | 160 | 1916 |
-| 6 | Philosophy | `philosophy` | 5 | 223 | 177 | 303 |
-| 7 | Ontology | `ontology` | 2 | 576 | 229 | 922 |
-| 8 | Mathematics | `math` | 11 | 1713 | 887 | 5262 |
-| 9 | Linguistics | `linguistics` | 0 | 0 | 0 | 0 |
-| 10 | Cognitive Science & Thinking | `thinking` | 2 | 1052 | 280 | 1824 |
-| 11 | Neurobiology | `neurobiology` | 1 | 185 | 185 | 185 |
-| 12 | Operations & Organization | `operations` | 0 | 0 | 0 | 0 |
-| 13 | Corporate Governance | `governance` | 0 | 0 | 0 | 0 |
-| 14 | Risk Management | `risk` | 2 | 143 | 97 | 189 |
-| 15 | Economics | `economics` | 0 | 0 | 0 | 0 |
-| 16 | Marketing | `marketing` | 0 | 0 | 0 | 0 |
-| 17 | Finance & Investing | `investing` | 0 | 0 | 0 | 0 |
-| 18 | Art & Aesthetics | `arts` | 12 | 709 | 278 | 5117 |
-| 19 | Inbox | `unclassified` | 0 | 0 | 0 | 0 |
+| 1 | Software Design | `software-design` | 0 | 0 | 0 | 0 |
+| 2 | Performance Engineering | `performance-engineering` | 0 | 0 | 0 | 0 |
+| 3 | Personal Computing | `personal-computing` | 0 | 0 | 0 | 0 |
+| 4 | Human-Computer Interaction | `hci` | 0 | 0 | 0 | 0 |
+| 5 | Operating System | `os` | 0 | 0 | 0 | 0 |
+| 6 | Design by Contract | `dbc` | 0 | 0 | 0 | 0 |
+| 7 | Concurrency | `concurrency` | 4 | 185 | 176 | 194 |
+| 8 | Computer Science | `cs` | 91 | 925 | 170 | 2195 |
+| 9 | Programming & Software Engineering | `programming` | 101 | 467 | 166 | 1706 |
+| 10 | Artificial Intelligence & LLM | `ai-llm` | 15 | 1476 | 186 | 4172 |
+| 11 | Data Analytics & Thinking Tools | `data-tools` | 20 | 1105 | 191 | 2099 |
+| 12 | Industrial Automation & Lean | `automation` | 26 | 1248 | 191 | 2525 |
+| 13 | Philosophy | `philosophy` | 5 | 1577 | 229 | 2534 |
+| 14 | Ontology | `ontology` | 2 | 1420 | 922 | 1919 |
+| 15 | Mathematics | `math` | 11 | 1713 | 887 | 5262 |
+| 16 | Linguistics | `linguistics` | 1 | 1240 | 1240 | 1240 |
+| 17 | Cognitive Science & Thinking | `thinking` | 4 | 1350 | 280 | 2190 |
+| 18 | Neurobiology | `neurobiology` | 1 | 185 | 185 | 185 |
+| 19 | Operations & Organization | `operations` | 0 | 0 | 0 | 0 |
+| 20 | Corporate Governance | `governance` | 0 | 0 | 0 | 0 |
+| 21 | Risk Management | `risk` | 2 | 143 | 97 | 189 |
+| 22 | Economics | `economics` | 0 | 0 | 0 | 0 |
+| 23 | Marketing | `marketing` | 0 | 0 | 0 | 0 |
+| 24 | Finance & Investing | `investing` | 0 | 0 | 0 | 0 |
+| 25 | Art & Aesthetics | `arts` | 12 | 709 | 278 | 5117 |
+| 26 | Inbox | `unclassified` | 0 | 0 | 0 | 0 |
 
 ## MOC và số thành viên (`hasPart`)
 
 | MOC | hasPart |
 |---|---:|
-| MOC - AI và Bản thể học | 36 |
-| MOC - Cơ sở dữ liệu và Hệ phân tán | 29 |
-| MOC - Nghệ thuật và Văn hóa | 12 |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 20 |
+| MOC - AI và Bản thể học | 39 |
+| MOC - Cơ sở dữ liệu và Hệ phân tán | 43 |
+| MOC - Hệ điều hành và Hiệu năng hệ thống | 24 |
+| MOC - Lập trình đồng thời và Mô hình Actor | 56 |
+| MOC - Nghệ thuật và Văn hóa | 13 |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 34 |
 | MOC - SDD và Điều phối tác nhân | 11 |
-| MOC - Triết học và Nhận thức luận | 9 |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 16 |
+| MOC - Thiết kế phần mềm và Lập trình hướng đối tượng | 55 |
+| MOC - Triết học và Nhận thức luận | 11 |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 27 |
 | MOC - Tự động hóa và Lean | 11 |
 | MOC - Điều khiển học và Tự động hoá | 22 |
 
@@ -78,23 +88,23 @@
 | Khái niệm | Từ | Lĩnh vực | Trạng thái |
 |---|---:|---|---|
 | Rủi ro ảo giác AI | 97 | Risk Management | seed |
-| DCS | 160 | Industrial Automation & Lean | seed |
-| PLC | 167 | Industrial Automation & Lean | seed |
-| Nhận thức luận | 177 | Philosophy | growing |
-| Triết học | 181 | Philosophy | growing |
-| Sinh học thần kinh | 185 | Neurobiology | growing |
-| RPN-AP | 189 | Risk Management | growing |
-| Lean | 191 | Industrial Automation & Lean | growing |
-| PFMECA | 198 | Industrial Automation & Lean | growing |
-| Bộ não thứ hai | 206 | Data Analytics & Thinking Tools | growing |
-| Lakehouse | 206 | Computer Science | seed |
-| Zettelkasten | 215 | Data Analytics & Thinking Tools | growing |
-| Implementation Manifest | 222 | Programming & Software Engineering | growing |
-| Luân lý học | 223 | Philosophy | growing |
-| Independent Review | 227 | Programming & Software Engineering | growing |
-| Epistemic trust | 229 | Philosophy | growing |
-| TBox và ABox | 229 | Ontology | growing |
-| Gate và Approval | 230 | Programming & Software Engineering | growing |
-| PKM | 232 | Data Analytics & Thinking Tools | growing |
-| Biến tần (VFD) | 236 | Industrial Automation & Lean | seed |
+| stop_token | 166 | Programming & Software Engineering | seed |
+| Access Modifier | 168 | Programming & Software Engineering | seed |
+| Continuation | 169 | Programming & Software Engineering | seed |
+| Akka HTTP | 170 | Programming & Software Engineering | seed |
+| Docker | 170 | Computer Science | seed |
+| CFS | 173 | Computer Science | seed |
+| Container | 173 | Computer Science | seed |
+| Go Runtime | 173 | Programming & Software Engineering | seed |
+| AbortController | 174 | Programming & Software Engineering | seed |
+| Rebalancing | 174 | Programming & Software Engineering | seed |
+| Resource Limit | 175 | Computer Science | seed |
+| Scheduler (Go) | 175 | Computer Science | seed |
+| WebSocket | 175 | Computer Science | seed |
+| gRPC | 175 | Programming & Software Engineering | seed |
+| Deadline | 176 | Concurrency | seed |
+| Generator | 176 | Programming & Software Engineering | seed |
+| Sealed Class | 176 | Programming & Software Engineering | seed |
+| systemd | 176 | Computer Science | seed |
+| Abstract Class | 177 | Programming & Software Engineering | seed |
 

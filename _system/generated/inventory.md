@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T13:30:46+07:00`
+- Sinh lúc: `2026-12-23T15:47:31+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -23,6 +23,7 @@
 | PID_controller | schema:TechArticle | Industrial Automation & Lean | growing | 3018 |
 | Phân tích Alan Kay - OOP, Actor Model, CSP | schema:TechArticle | Programming & Software Engineering | growing | 1405 |
 | Phân tích bài trình bày Why Agentic Systems Need Ontologies theo khung Paul-Elder | schema:AnalysisNewsArticle | Artificial Intelligence & LLM | growing | 2713 |
+| Phản biện lập luận AGI của David Deutsch | schema:ScholarlyArticle | Artificial Intelligence & LLM | growing | 9394 |
 | Phỏng vấn Leslie Lamport - Tư duy rõ ràng, Paxos, Raft và Dijkstra | schema:TechArticle | Computer Science | growing | 2493 |
 | Phỏng vấn Mike Stonebraker - Cơ sở dữ liệu quan hệ và Postgres | schema:TechArticle | Computer Science | growing | 2318 |
 | Quy trình tối ưu hóa dây chuyền sản xuất bằng Lean và Tự động hóa | schema:HowTo | Industrial Automation & Lean | seed | 129 |
@@ -43,13 +44,16 @@
 
 | MOC | hasPart | creativeWorkStatus |
 |---|---:|---|
-| MOC - AI và Bản thể học | 37 | evergreen |
-| MOC - Cơ sở dữ liệu và Hệ phân tán | 29 | growing |
+| MOC - AI và Bản thể học | 39 | evergreen |
+| MOC - Cơ sở dữ liệu và Hệ phân tán | 43 | growing |
+| MOC - Hệ điều hành và Hiệu năng hệ thống | 24 | growing |
+| MOC - Lập trình đồng thời và Mô hình Actor | 56 | growing |
 | MOC - Nghệ thuật và Văn hóa | 13 | growing |
-| MOC - Nền tảng hình thức và Phân tích chương trình | 33 | growing |
+| MOC - Nền tảng hình thức và Phân tích chương trình | 34 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
-| MOC - Triết học và Nhận thức luận | 10 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 26 | growing |
+| MOC - Thiết kế phần mềm và Lập trình hướng đối tượng | 55 | growing |
+| MOC - Triết học và Nhận thức luận | 11 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 27 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 
@@ -92,7 +96,7 @@
 | CFG (Control Flow Graph) | Computer Science | Lý thuyết đồ thị | growing | 953 |
 | CFS | Computer Science | Scheduler, Operating System | seed | 173 |
 | CQRS | Programming & Software Engineering | Software Design, Event Sourcing | seed | 197 |
-| CRDT | Computer Science | Distributed Systems, Computer Science | seed | 190 |
+| CRDT | Computer Science | Distributed Systems, Computer Science | seed | 193 |
 | CSP (Communicating Sequential Processes) | Computer Science | Concurrency, Message Passing | growing | 1142 |
 | Cancellation | Programming & Software Engineering | Concurrency, Async-Await | seed | 178 |
 | Cellular Automata | Computer Science | Complex Systems | growing | 1123 |
@@ -117,13 +121,13 @@
 | Context (Go) | Programming & Software Engineering | Concurrency, Goroutine | growing | 793 |
 | Continuation | Programming & Software Engineering | Coroutine, Concurrency | seed | 169 |
 | Coroutine | Programming & Software Engineering | Concurrency | growing | 1213 |
-| Coupling | Programming & Software Engineering | Software Design | growing | 1033 |
+| Coupling | Programming & Software Engineering | Software Design | growing | 1035 |
 | Coupling vs Cohesion | Programming & Software Engineering | Software Design | seed | 189 |
 | Cơ sở dữ liệu quan hệ | Computer Science | — | growing | 771 |
 | Cảm biến – cơ cấu chấp hành | Industrial Automation & Lean | — | seed | 237 |
 | Cầu Kandinsky-Cousot | Cognitive Science & Thinking | Abstraction | growing | 2190 |
 | DCS | Industrial Automation & Lean | — | growing | 2082 |
-| Data Analytics & Thinking Tools | Data Analytics & Thinking Tools | Computer Science | seed | 187 |
+| Data Analytics & Thinking Tools | Data Analytics & Thinking Tools | Computer Science | seed | 191 |
 | Data Assimilation | Data Analytics & Thinking Tools | — | growing | 1090 |
 | Data-Oriented Design | Programming & Software Engineering | Programming, Abstraction | growing | 1368 |
 | Datalog | Computer Science | Hệ thống hình thức | growing | 932 |
@@ -133,12 +137,12 @@
 | Delegation | Programming & Software Engineering | Composition over Inheritance, OOP hiện đại | seed | 181 |
 | Design Patterns | Programming & Software Engineering | Software Design, Class Design | seed | 191 |
 | Design by Contract | Programming & Software Engineering | Programming, Software Design | seed | 192 |
-| Developer Experience | Programming & Software Engineering | Programming | seed | 202 |
+| Developer Experience | Programming & Software Engineering | Programming | seed | 205 |
 | Digital Twin | Data Analytics & Thinking Tools | — | growing | 1082 |
 | Discrete Event Simulation | Data Analytics & Thinking Tools | — | growing | 1038 |
 | Disruptor | Programming & Software Engineering | Software Design, Ring Buffer | seed | 184 |
-| Distributed Data | Programming & Software Engineering | Akka Cluster, CRDT | seed | 179 |
-| Distributed Systems | Computer Science | — | growing | 968 |
+| Distributed Data | Programming & Software Engineering | Akka Cluster, CRDT | seed | 182 |
+| Distributed Systems | Computer Science | — | growing | 980 |
 | Docker | Computer Science | Container, Linux Kernel | seed | 170 |
 | DoesNotUnderstand | Programming & Software Engineering | Smalltalk, Late Binding, Message Passing | growing | 856 |
 | Domain-Driven Design | Programming & Software Engineering | Software Design, Entity | seed | 192 |
@@ -148,7 +152,7 @@
 | Early Binding | Programming & Software Engineering | Static Dispatch, Lập trình hướng đối tượng | growing | 984 |
 | Embedding | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1554 |
 | Emergence | Data Analytics & Thinking Tools | Complex Systems | growing | 1139 |
-| Encapsulation | Programming & Software Engineering | Lập trình hướng đối tượng, Message Passing | growing | 1267 |
+| Encapsulation | Programming & Software Engineering | Lập trình hướng đối tượng, Message Passing | growing | 1269 |
 | Entity | Programming & Software Engineering | Software Design | seed | 186 |
 | Epistemic trust | Philosophy | Nhận thức luận | growing | 229 |
 | Erlang | Programming & Software Engineering | Actor Model, Fault Tolerance, Concurrency | growing | 962 |
@@ -156,7 +160,7 @@
 | Event Sourcing | Computer Science | Máy trạng thái hữu hạn | growing | 1823 |
 | FLP impossibility | Computer Science | — | growing | 1343 |
 | Fail-stop | Computer Science | — | seed | 1370 |
-| Fault Tolerance | Computer Science | — | growing | 1091 |
+| Fault Tolerance | Computer Science | — | growing | 1093 |
 | Feed forward | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1675 |
 | Flow Control | Computer Science | Computer Science, Backpressure | seed | 188 |
 | Fragile Base Class | Programming & Software Engineering | Software Design, Inheritance | seed | 182 |
@@ -176,7 +180,7 @@
 | Goroutine | Programming & Software Engineering | Concurrency, CSP (Communicating Sequential Processes) | growing | 1029 |
 | Graph DSL | Programming & Software Engineering | Akka Streams, Reactive Streams | seed | 184 |
 | GraphRAG | Artificial Intelligence & LLM | Đồ thị tri thức | growing | 1586 |
-| Green Thread | Concurrency | Concurrency, Thread | seed | 182 |
+| Green Thread | Concurrency | Concurrency, Thread | seed | 183 |
 | HTTP Server | Programming & Software Engineering | Network Programming, Concurrency | seed | 183 |
 | Happens-before | Computer Science | — | growing | 1645 |
 | Hiện đại | Art & Aesthetics | Dòng chảy lịch sử nghệ thuật thế giới | seed | 307 |
@@ -190,7 +194,7 @@
 | Hệ tiên đề hình thức | Mathematics | Logic toán học | growing | 1325 |
 | Implementation Manifest | Programming & Software Engineering | Abstraction | growing | 222 |
 | Independent Review | Programming & Software Engineering | Abstraction | growing | 227 |
-| Information Hiding | Programming & Software Engineering | Software Design, Encapsulation | growing | 1059 |
+| Information Hiding | Programming & Software Engineering | Software Design, Encapsulation | growing | 1061 |
 | Inheritance | Programming & Software Engineering | Lập trình hướng đối tượng, OOP hiện đại | seed | 203 |
 | Integral windup | Industrial Automation & Lean | Điều khiển phản hồi | seed | 1663 |
 | Interface | Programming & Software Engineering | Class-based OOP, OOP hiện đại | seed | 188 |
@@ -264,7 +268,7 @@
 | Process (Erlang) | Computer Science | Actor Model, Concurrency, Erlang | growing | 1084 |
 | Process Link | Computer Science | Process (Erlang), Actor Model, Supervision Tree | growing | 761 |
 | Programming | Programming & Software Engineering | — | growing | 516 |
-| Programming & Software Engineering | Programming & Software Engineering | Computer Science | seed | 186 |
+| Programming & Software Engineering | Programming & Software Engineering | Computer Science | seed | 187 |
 | Projection | Programming & Software Engineering | Event Sourcing, CQRS | seed | 191 |
 | Prompt-Engineering | Artificial Intelligence & LLM | Mô hình ngôn ngữ lớn | growing | 1523 |
 | Prototype-based OOP | Programming & Software Engineering | OOP hiện đại, Lập trình hướng đối tượng | seed | 189 |
