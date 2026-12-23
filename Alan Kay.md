@@ -28,9 +28,8 @@ skos:related:
 - '[[Message Passing]]'
 - '[[Late Binding]]'
 - '[[Encapsulation]]'
-- '[[Object-Oriented Programming]]'
 dateCreated: '2026-12-22T16:45:00+07:00'
-dateModified: '2026-12-23T15:10:00+07:00'
+dateModified: '2026-12-23T15:55:00+07:00'
 inLanguage: vi
 keywords:
 - alan-kay
@@ -124,7 +123,6 @@ Kiểu, phương pháp, thậm chí cấu trúc object có thể thay đổi khi
   - [[Encapsulation]]
   - [[Dynabook]]
   - [[GUI]]
-  - [[Object-Oriented Programming]]
 
 ## Liên kết trong vault
 

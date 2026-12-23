@@ -45,7 +45,6 @@ hasPart:
 - '[[Entity]]'
 - '[[Value Object]]'
 - '[[Lập trình hướng đối tượng]]'
-- '[[Object-Oriented Programming]]'
 - '[[OOP hiện đại]]'
 - '[[Class-based OOP]]'
 - '[[Prototype-based OOP]]'
@@ -79,7 +78,7 @@ hasPart:
 - '[[Scala]]'
 - '[[Phân tích Alan Kay - OOP, Actor Model, CSP]]'
 dateCreated: '2026-12-23T15:11:00+07:00'
-dateModified: '2026-12-23T15:11:00+07:00'
+dateModified: '2026-12-23T15:55:00+07:00'
 inLanguage: vi
 keywords: &id001
 - software-design
@@ -140,7 +139,6 @@ creativeWorkStatus: growing
 | Khái niệm | Vai trò trong cụm | Trạng thái |
 |---|---|---|
 | [[Lập trình hướng đối tượng]] | Phong cách lập trình tổ chức chương trình quanh các 'đối tượng' — đơn vị gom trạng thái (data) và hành vi (methods)… | growing |
-| [[Object-Oriented Programming]] | Xem [[Lập trình hướng đối tượng]] — note chính tiếng Việt cho khái niệm này | growing |
 | [[OOP hiện đại]] | Phong cách OOP phổ biến từ Simula/C++/Java/C#/Python: class-based, inheritance, polymorphism, encapsulation | seed |
 | [[Class-based OOP]] | Mô hình OOP nơi object được tạo từ class (blueprint): class định nghĩa structure (field) và behavior (method)… | seed |
 | [[Prototype-based OOP]] | Mô hình OOP không có class: object được tạo bằng cloning từ prototype (object mẫu), inheritance bằng delegation | seed |

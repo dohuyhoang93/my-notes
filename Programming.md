@@ -25,7 +25,6 @@ skos:narrower:
 - '[[Data-Oriented Design]]'
 - '[[Live Programming]]'
 - '[[Lập trình hướng đối tượng]]'
-- '[[Object-Oriented Programming]]'
 - '[[Polymorphism]]'
 - '[[Design by Contract]]'
 - '[[Developer Experience]]'
@@ -37,7 +36,7 @@ skos:narrower:
 skos:related:
 - '[[Problem Solving]]'
 dateCreated: '2026-12-21T10:10:00+07:00'
-dateModified: '2026-12-23T15:10:00+07:00'
+dateModified: '2026-12-23T15:55:00+07:00'
 inLanguage: vi
 keywords:
 - programming

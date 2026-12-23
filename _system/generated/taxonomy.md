@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T15:47:31+07:00`
+- Sinh lúc: `2026-12-23T15:55:57+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Software Design (software-design)
@@ -642,7 +642,6 @@
       - Interface `[seed]`
       - Object `[seed]`
       - Prototype-based OOP `[seed]`
-    - Object-Oriented Programming `[growing]`
     - Polymorphism `[growing]`
       - Dynamic Dispatch `[growing]`
         - VTable `[growing]`
@@ -657,7 +656,6 @@
     - VTable `[growing]`
     - Virtual Method `[growing]`
       - VTable `[growing]`
-  - Object-Oriented Programming `[growing]`
   - Performance Engineering `[seed]`
   - Polymorphism `[growing]`
     - Dynamic Dispatch `[growing]`

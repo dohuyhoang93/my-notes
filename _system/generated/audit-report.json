@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T15:47:56+07:00",
+  "generated_at": "2026-12-23T15:57:22+07:00",
   "vault": "/mnt/d/Vault/hoang's vault",
   "counts": {
-    "root_md": 343,
-    "concepts": 295,
+    "root_md": 342,
+    "concepts": 294,
     "documents": 33,
     "mocs": 12,
     "dashboard": 1,
@@ -479,11 +479,6 @@
     },
     {
       "rule": "Q-01",
-      "file": "Object-Oriented Programming.md",
-      "message": "Thân bài ngắn (192 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
-    },
-    {
-      "rule": "Q-01",
       "file": "Object.md",
       "message": "Thân bài ngắn (177 từ < 450); cần ví dụ/ẩn dụ/so sánh/tầng trừu tượng"
     },
@@ -745,9 +740,9 @@
   ],
   "summary": {
     "errors": 0,
-    "warnings": 146,
+    "warnings": 145,
     "broken_links": 0,
     "frontmatter_broken_links": 0,
-    "shallow_concepts": 137
+    "shallow_concepts": 136
   }
 }

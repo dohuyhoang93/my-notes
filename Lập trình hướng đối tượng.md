@@ -25,7 +25,6 @@ skos:narrower:
 - '[[OOP hiện đại]]'
 - '[[Class-based OOP]]'
 - '[[Prototype-based OOP]]'
-- '[[Object-Oriented Programming]]'
 - '[[Dynamic Dispatch]]'
 - '[[Early Binding]]'
 - '[[Encapsulation]]'
@@ -42,7 +41,7 @@ skos:related:
 - '[[Actor Model]]'
 - '[[Data-Oriented Design]]'
 dateCreated: '2026-12-22T16:50:00+07:00'
-dateModified: '2026-12-23T15:10:00+07:00'
+dateModified: '2026-12-23T15:55:00+07:00'
 inLanguage: vi
 keywords:
 - oop

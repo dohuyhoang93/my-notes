@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T15:47:31+07:00`
+- Sinh lúc: `2026-12-23T15:55:57+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -51,7 +51,7 @@
 | MOC - Nghệ thuật và Văn hóa | 13 | growing |
 | MOC - Nền tảng hình thức và Phân tích chương trình | 34 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
-| MOC - Thiết kế phần mềm và Lập trình hướng đối tượng | 55 | growing |
+| MOC - Thiết kế phần mềm và Lập trình hướng đối tượng | 54 | growing |
 | MOC - Triết học và Nhận thức luận | 11 | growing |
 | MOC - Tư duy hệ thống và Công cụ tư duy | 27 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
@@ -76,7 +76,7 @@
 | Akka HTTP | Programming & Software Engineering | Akka | seed | 170 |
 | Akka Persistence | Programming & Software Engineering | Akka, Event Sourcing | seed | 181 |
 | Akka Streams | Programming & Software Engineering | Akka, Reactive Streams | seed | 181 |
-| Alan Kay | Computer Science | — | growing | 931 |
+| Alan Kay | Computer Science | — | growing | 928 |
 | An toàn máy (interlock, emergency stop) | Industrial Automation & Lean | — | growing | 264 |
 | Anti-windup | Industrial Automation & Lean | Điều khiển phản hồi | growing | 1794 |
 | Archetype hệ thống | Data Analytics & Thinking Tools | Động lực học hệ thống | seed | 2099 |
@@ -245,7 +245,6 @@
 | OTP (Open Telecom Platform) | Computer Science | Erlang, Fault Tolerance, Actor Model | growing | 1026 |
 | OWL | Computer Science | RDF | growing | 536 |
 | Object | Programming & Software Engineering | Class, OOP hiện đại | seed | 177 |
-| Object-Oriented Programming | Programming & Software Engineering | Programming, Lập trình hướng đối tượng | growing | 192 |
 | One size fits all | Computer Science | Cơ sở dữ liệu quan hệ | growing | 1845 |
 | Ontology (tin học) | Ontology | — | growing | 922 |
 | Operating System | Computer Science | Computer Science | seed | 195 |
