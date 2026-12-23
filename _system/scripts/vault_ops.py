@@ -185,21 +185,56 @@ def scan():
     return notes, reg
 
 
+# Thư mục công cụ/môi trường KHÔNG phải nội dung vault, không được làm "đích link hợp lệ"
+# (_system/skos-pipeline chứa ~1.600 file .py/.pyc của môi trường Python).
+NON_CONTENT_DIRS = {"skos-pipeline", "__pycache__", ".venv", "venv", "node_modules", "site-packages"}
+
+
 def all_vault_files():
+    """Tập đích link hợp lệ theo ngữ nghĩa Obsidian.
+
+    stems: tên (không đuôi) của các note .md — link không đuôi chỉ trỏ tới note .md.
+    rels : đường dẫn tương đối của mọi tệp, cộng thêm tên tệp (có đuôi) của tệp không phải .md;
+           tệp đính kèm chỉ hợp lệ khi link ghi rõ đuôi, ví dụ [[ảnh.png]].
+    """
     stems = set()
     rels = set()
     for p in VAULT.rglob("*"):
         if not p.is_file():
             continue
         parts = set(p.parts)
-        if ".git" in parts or ".obsidian" in parts:
+        if ".git" in parts or ".obsidian" in parts or parts & NON_CONTENT_DIRS:
             continue
-        stems.add(p.stem)
         rels.add(p.relative_to(VAULT).as_posix())
+        if p.suffix.lower() == ".md":
+            stems.add(p.stem)
+        else:
+            rels.add(p.name)
     return stems, rels
 
 
 WIKILINK_RE = re.compile(r"\[\[([^\]\|#]+)(?:[#\|][^\]]*)?\]\]")
+
+# Khóa frontmatter KHÔNG quét link ở A-09 (broader/narrower do A-08 kiểm; @context không có link)
+FM_LINK_SKIP_KEYS = {"@context", "skos:broader", "skos:narrower"}
+# Khóa chứa danh sách link: giá trị lồng nhau ở đây gần như chắc chắn là lỗi thiếu nháy
+FM_LINK_LIST_KEYS = ("skos:broader", "skos:narrower", "skos:related", "mentions", "isPartOf", "hasPart")
+# required_fields đã có luật riêng (A-02/A-03/A-05) nên A-11 không báo trùng
+A11_SKIP_FIELDS = {"identifier", "dateCreated", "dateModified", "creativeWorkStatus"}
+
+
+def _flatten(v):
+    """Duỗi giá trị frontmatter (chuỗi / list / list lồng / dict) thành dãy giá trị đơn."""
+    if v is None:
+        return
+    if isinstance(v, dict):
+        for x in v.values():
+            yield from _flatten(x)
+    elif isinstance(v, (list, tuple)):
+        for x in v:
+            yield from _flatten(x)
+    else:
+        yield v
 
 
 def extract_links(body: str):
@@ -210,14 +245,14 @@ def extract_links(body: str):
 
 def link_target_exists(target: str, stems: set, rels: set) -> bool:
     t = target.replace("\\", "/")
-    for cand in (t, t + ".md", t + ".txt", t + ".png"):
-        if cand in rels:
-            return True
+    if t in rels or (t + ".md") in rels:        # đường dẫn đầy đủ (kể cả tệp đính kèm có đuôi)
+        return True
     base = t.rsplit("/", 1)[-1]
-    for ext in (".md", ".txt", ".png"):
-        if base.lower().endswith(ext):
-            base = base[: -len(ext)]
-    return base in stems
+    if base.lower().endswith(".md"):
+        return base[:-3] in stems
+    if base in rels:                            # tệp đính kèm: phải ghi rõ đuôi (.png, .txt, ...)
+        return True
+    return base in stems                        # link không đuôi chỉ trỏ tới note .md
 
 
 # --------------------------------------------------------------------------- #
@@ -310,6 +345,44 @@ def audit(strict=False):
     for b in broken_links:
         err("A-09", b["file"], f"wikilink gãy: [[{b['target']}]]")
 
+    # 5b. wikilink trong FRONTMATTER (mentions/isPartOf/hasPart/skos:related/...).
+    #     skos:broader/narrower do A-08 kiểm; @context không chứa link.
+    fm_broken = []
+    for rec in notes:
+        if rec["layer"] in ("meta", "unclassified") or not rec["fm"]:
+            continue
+        for key, val in rec["fm"].items():
+            if key in FM_LINK_SKIP_KEYS:
+                continue
+            for item in _flatten(val):
+                for m in WIKILINK_RE.finditer(str(item)):
+                    t = m.group(1).strip()
+                    if t and not link_target_exists(t, stems, rels):
+                        fm_broken.append({"file": rec["path"].name, "key": key, "target": t})
+    for b in fm_broken:
+        err("A-09", b["file"], f"wikilink gãy trong frontmatter ({b['key']}): [[{b['target']}]]")
+
+    # 5c. khóa frontmatter bắt buộc theo registry (A-11) và giá trị lồng nhau ở khóa liên kết (A-12).
+    #     Note archived chỉ đọc (AGENTS.md §4.4) nên được miễn.
+    for rec in notes:
+        layer = rec["layer"]
+        fm = rec["fm"]
+        if layer not in reg["layers"] or not fm or fm.get("creativeWorkStatus") == "archived":
+            continue
+        f = rec["path"].name
+        for k in reg["layers"][layer].get("required_fields", []):
+            if k in A11_SKIP_FIELDS or k in fm:
+                continue
+            typo = k.replace(":", ".")
+            hint = f"; có khóa sai chính tả `{typo}` — đổi thành `{k}`" if typo in fm else ""
+            err("A-11", f, f"thiếu khóa frontmatter bắt buộc `{k}`{hint}")
+        for k in fm:
+            if re.match(r"^skos\.", str(k)):
+                err("A-11", f, f"khóa `{k}` sai chính tả — dùng `{str(k).replace('.', ':', 1)}`")
+        for k in FM_LINK_LIST_KEYS:
+            if any(isinstance(x, (list, dict)) for x in as_list(fm.get(k))):
+                err("A-12", f, f"`{k}` chứa danh sách lồng nhau (thường do thiếu nháy quanh '[[...]]')")
+
     # 6. MOC membership
     members = set()
     for rec in mocs:
@@ -367,6 +440,7 @@ def audit(strict=False):
             "errors": len(errors),
             "warnings": len(warnings),
             "broken_links": len(broken_links),
+            "frontmatter_broken_links": len(fm_broken),
             "shallow_concepts": len(shallow),
         },
     }
@@ -375,7 +449,8 @@ def audit(strict=False):
         json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"audit: {len(errors)} errors, {len(warnings)} warnings "
-          f"(broken_links={len(broken_links)}, shallow_concepts={len(shallow)})")
+          f"(broken_links={len(broken_links)}, frontmatter_broken_links={len(fm_broken)}, "
+          f"shallow_concepts={len(shallow)})")
     for e in errors[:40]:
         print(f"  ERROR [{e['rule']}] {e['file']}: {e['message']}")
     if len(errors) > 40:
@@ -778,17 +853,32 @@ def rename(old: str, new: str):
     return 0
 
 
+SPELLCHECK_SKIPPED = False
+
+
+def _find_codespell():
+    """Tìm codespell: PATH trước, rồi đường dẫn Windows cũ của owner."""
+    import shutil
+    from pathlib import Path as _P
+    found = shutil.which("codespell")
+    if found:
+        return found
+    legacy = _P(r"C:\Users\dohoang\AppData\Roaming\Python\Python314\Scripts\codespell.exe")
+    return str(legacy) if legacy.exists() else None
+
+
 def spellcheck():
     """Kiểm tra chính tả bằng codespell trên các file .md ở root (bỏ qua AGENTS.md - file chứa changelog lịch sử)."""
-    import subprocess
-    from pathlib import Path as _P
-    CODESPELL = _P(r"C:\Users\dohoang\AppData\Roaming\Python\Python314\Scripts\codespell.exe")
+    global SPELLCHECK_SKIPPED
     IGNORE = VAULT / ".codespell_ignore.txt"
-    if not CODESPELL.exists():
-        print("spellcheck: codespell không tìm thấy, bỏ qua")
+    codespell = _find_codespell()
+    if not codespell:
+        SPELLCHECK_SKIPPED = True
+        print("spellcheck: BỎ QUA — không tìm thấy codespell (PATH hoặc đường dẫn Windows cũ); chính tả CHƯA được kiểm")
         return 0
     files = [p for p in sorted(VAULT.glob("*.md")) if p.name != "AGENTS.md"]
-    cmd = [str(CODESPELL), "-I", str(IGNORE), "-q", "3", "-S"] + [str(p) for p in files]
+    # Không dùng -S: codespell coi tham số sau -S là mẫu bỏ qua nên file đầu danh sách bị bỏ sót im lặng.
+    cmd = [codespell, "-I", str(IGNORE), "-q", "3"] + [str(p) for p in files]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode == 0:
         print("spellcheck: OK (không tìm thấy lỗi chính tả)")
@@ -819,7 +909,8 @@ def gate():
     if audit(strict=False) != 0:
         ok = False
     if ok:
-        print("GATE: PASS — đủ điều kiện commit (theo _system/policy/policy.yaml P-02/P-03)")
+        skipped = " [LƯU Ý: spellcheck BỊ BỎ QUA, chính tả chưa được kiểm]" if SPELLCHECK_SKIPPED else ""
+        print("GATE: PASS — đủ điều kiện commit (theo _system/policy/policy.yaml P-02/P-03)" + skipped)
         return 0
     print("GATE: FAIL — xem lỗi phía trên")
     return 1
