@@ -100,9 +100,22 @@ def build_export(classified, registry: SchemeRegistry, iri_base: str = "urn:hoan
             for v in vs:
                 _add_key(v, c.iri)
 
+    name_cf: dict[str, str] = {n.casefold(): i for n, i in name_to_iri.items()}
+
     def resolve_target(tgt: str) -> str | None:
+        # Wikilink Obsidian phân giải theo TÊN FILE trước. Tên note chính xác thắng nhãn phụ: trước đây
+        # `[[Encapsulation]]` bị bỏ vì chữ đó vừa là tên note vừa là altLabel của note khác (khớp 2 => "mơ hồ").
+        exact = name_cf.get(tgt.strip().casefold())
+        if exact:
+            return exact
         hits = key_map.get(tgt.strip().casefold())
         return next(iter(hits)) if hits and len(hits) == 1 else None
+
+    def why_unresolved(tgt: str) -> str:
+        hits = key_map.get(tgt.strip().casefold())
+        if hits and len(hits) > 1:
+            return f"mơ hồ: nhãn khớp {len(hits)} khái niệm và không trùng tên note nào"
+        return "đích không phải khái niệm (tài liệu/MOC) hoặc chưa có note"
 
     unresolved: list[dict] = []
     s27_dropped: list[dict] = []
@@ -120,20 +133,20 @@ def build_export(classified, registry: SchemeRegistry, iri_base: str = "urn:hoan
                 broader[c.iri].add(iri)
                 narrower[iri].add(c.iri)
             elif not iri:
-                unresolved.append({"note": c.name, "field": "broader", "target": tgt})
+                unresolved.append({"note": c.name, "field": "broader", "target": tgt, "reason": why_unresolved(tgt)})
         for tgt in c.narrower:
             iri = resolve_target(tgt)
             if iri and iri != c.iri:
                 narrower[c.iri].add(iri)
                 broader[iri].add(c.iri)
             elif not iri:
-                unresolved.append({"note": c.name, "field": "narrower", "target": tgt})
+                unresolved.append({"note": c.name, "field": "narrower", "target": tgt, "reason": why_unresolved(tgt)})
         for tgt in c.related:
             iri = resolve_target(tgt)
             if iri and iri != c.iri:
                 related[c.iri].add(iri)
             elif not iri:
-                unresolved.append({"note": c.name, "field": "related", "target": tgt})
+                unresolved.append({"note": c.name, "field": "related", "target": tgt, "reason": why_unresolved(tgt)})
 
     # S27: bỏ related trùng quan hệ cha–con (transitive)
     for c in concepts:
@@ -212,7 +225,7 @@ def build_export(classified, registry: SchemeRegistry, iri_base: str = "urn:hoan
         resolved = [(n, iri) for n, iri in members if iri]
         for n, iri in members:
             if not iri:
-                unresolved.append({"note": col.name, "field": "hasPart", "target": n})
+                unresolved.append({"note": col.name, "field": "hasPart", "target": n, "reason": "thành viên MOC không phải khái niệm (tài liệu/MOC khác) hoặc chưa có note"})
         node = {
             "@id": col.iri,
             "@type": ["schema:CollectionPage", *col.types],
@@ -244,7 +257,7 @@ def build_export(classified, registry: SchemeRegistry, iri_base: str = "urn:hoan
             mentions = [resolve_target(n) for n in d.mentions if resolve_target(n)]
             for n in d.about:
                 if not resolve_target(n):
-                    unresolved.append({"note": d.name, "field": "about", "target": n})
+                    unresolved.append({"note": d.name, "field": "about", "target": n, "reason": "`about` không khớp khái niệm nào"})
             if about:
                 node["schema:about"] = [_ref(x) for x in sorted(set(about))]
             if mentions:

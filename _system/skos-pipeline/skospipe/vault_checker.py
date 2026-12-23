@@ -185,7 +185,12 @@ def _is_concept(fm: dict | None) -> bool:
 
 
 def _is_candidate(fm: dict | None) -> bool:
-    return bool(fm) and "concept" not in _types(fm) and any(k in fm for k in CONCEPT_KEYS)
+    """Note legacy có khóa khái niệm nhưng thiếu `type: concept`.
+
+    Note đã có `@type` (native) tự xác định vai trò của nó; một tài liệu TechArticle/HowTo có khóa `related`
+    kiểu cũ KHÔNG phải khái niệm thiếu type (trước đây bị gắn nhầm và còn nhận bản vá `type: concept`).
+    """
+    return bool(fm) and "@type" not in fm and "concept" not in _types(fm) and any(k in fm for k in CONCEPT_KEYS)
 
 
 def _strip_schema(v: str) -> str:
@@ -640,18 +645,29 @@ def check_vault(scan: Scan, cfg: CheckConfig, graph: dict | None = None, graph_t
                 add("V-29", "Error", rel, f"Trùng identifier `{ident}` trong loại {kind}", "Đổi identifier cho duy nhất")
     if cfg.registry is not None:
         tops = defaultdict(int)
+        members = defaultdict(int)
         for rel in sorted(notes):
             fm = notes[rel].fm
             if fm and _is_concept(fm) and _at_types(fm):
                 status = str(fm.get("creativeWorkStatus", "")).strip().casefold()
                 s = cfg.registry.resolve(str(fm.get("skos:inScheme", "")).strip())
-                if status != "archived" and not fm.get("skos:broader"):
-                    tops[s.id if s else cfg.registry.inbox_id] += 1
+                if status != "archived":
+                    sid_ = s.id if s else cfg.registry.inbox_id
+                    members[sid_] += 1
+                    if not fm.get("skos:broader"):
+                        tops[sid_] += 1
         for sid in cfg.registry.ids():
-            c = tops.get(sid, 0)
-            if c == 0 or c > cfg.top_max:
-                add("V-30", "Warning", f"(scheme){sid}", f"Scheme `{sid}` có {c} top concept",
-                    "Kiểm tra phân cấp `broader`")
+            c, m = tops.get(sid, 0), members.get(sid, 0)
+            if m == 0:
+                # Scheme chưa có khái niệm nào: không phải lỗi phân cấp, chỉ là chưa dùng (Info, có lý do).
+                add("V-30", "Info", f"(scheme){sid}", f"Scheme `{sid}` chưa có khái niệm nào (0 top concept vì trống)",
+                    "Gán `skos:inScheme` cho khái niệm thuộc lĩnh vực này, hoặc bỏ lĩnh vực khỏi registry nếu không dùng")
+            elif c == 0:
+                add("V-30", "Warning", f"(scheme){sid}", f"Scheme `{sid}` có {m} khái niệm nhưng 0 top concept (mọi khái niệm đều có `broader`)",
+                    "Kiểm tra phân cấp `broader`: cần ít nhất một khái niệm gốc, hoặc `broader` đang trỏ ra ngoài scheme")
+            elif c > cfg.top_max:
+                add("V-30", "Warning", f"(scheme){sid}", f"Scheme `{sid}` có {c} top concept (> {cfg.top_max}) trong {m} khái niệm",
+                    "Kiểm tra phân cấp `broader`: phân cấp quá phẳng")
 
     res.findings.sort(key=lambda f: (SEV_ORDER[f.severity], f.note, f.rule, f.message))
     return res
