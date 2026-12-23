@@ -58,11 +58,12 @@ hasPart:
 - '[[Digital Twin]]'
 - '[[Data Assimilation]]'
 - '[[Genetic Algorithms]]'
+- '[[Shapiro–Wilk]]'
 - '[[Emergence]]'
 - '[[Đồ thị khai báo và đồ thị đột sinh]]'
 - '[[Data Analytics & Thinking Tools]]'
 dateCreated: '2026-12-15T14:05:51+07:00'
-dateModified: '2026-12-23T15:11:00+07:00'
+dateModified: '2026-12-23T16:30:00+07:00'
 inLanguage: vi
 keywords:
 - moc
@@ -108,6 +109,12 @@ creativeWorkStatus: growing
 | [[PKM]] | Quản lý tri thức cá nhân: capture → organize → distill → express | growing |
 | [[Zettelkasten]] | Ghi chú nguyên tử, định danh và liên kết — mạng thay vì thư mục | growing |
 | [[Bộ não thứ hai]] | Hệ thống lưu trữ bên ngoài; tổ chức PARA theo hành động | growing |
+
+### 1c. Thống kê và kiểm tra giả định dữ liệu (Lớp 1)
+
+| Khái niệm | Vai trò | Trạng thái |
+|---|---|---|
+| [[Shapiro–Wilk]] | Kiểm định tính chuẩn của mẫu: thống kê W, p-value, giới hạn theo cỡ mẫu | growing |
 
 ## 2. Tài liệu (Lớp 2) và công cụ
 

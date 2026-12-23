@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T16:50:20+07:00",
+  "generated_at": "2026-12-23T18:48:59+07:00",
   "vault": "/mnt/d/Vault/hoang's vault",
   "counts": {
-    "root_md": 342,
-    "concepts": 294,
-    "documents": 33,
+    "root_md": 344,
+    "concepts": 295,
+    "documents": 34,
     "mocs": 12,
     "dashboard": 1,
     "meta": 2,
@@ -759,7 +759,7 @@
     ],
     "export": {
       "ran": true,
-      "concepts": 294,
+      "concepts": 295,
       "schemes": 26,
       "unresolved": 500
     }

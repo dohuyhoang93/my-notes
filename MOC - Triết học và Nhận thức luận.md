@@ -30,6 +30,7 @@ hasPart:
 - '[[Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn
   định lý bất toàn Gödel]]'
 - '[[Sự sáng tạo]]'
+- '[[AGI là vấn đề triết học - Phân tích Deutsch theo steelman]]'
 - '[[Phản biện lập luận AGI của David Deutsch]]'
 dateCreated: '2026-12-15T14:05:52+07:00'
 dateModified: '2026-12-23T14:29:12+07:00'

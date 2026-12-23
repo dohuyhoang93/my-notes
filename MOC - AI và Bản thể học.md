@@ -59,6 +59,7 @@ hasPart:
 - '[[Cách khai thác bộ từ vựng Schema.org hiệu quả]]'
 - '[[Đánh giá rủi ro khi ứng dụng LLM vào quy trình tự động hóa]]'
 - '[[AGI là vấn đề triết học - Phân tích David Deutsch]]'
+- '[[AGI là vấn đề triết học - Phân tích Deutsch theo steelman]]'
 - '[[Phản biện lập luận AGI của David Deutsch]]'
 - '[[spec_skos_schema_pipeline]]'
 - '[[Transformer]]'

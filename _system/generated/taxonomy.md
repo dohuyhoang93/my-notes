@@ -1,6 +1,6 @@
 # Cây phân cấp SKOS (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T16:50:00+07:00`
+- Sinh lúc: `2026-12-23T18:48:20+07:00`
 - Nguồn: frontmatter `skos:broader`/`skos:narrower` + `skos:inScheme`.
 
 ## Software Design (software-design)
@@ -736,6 +736,7 @@
 - PKM `[growing]`
   - Bộ não thứ hai `[growing]`
   - Zettelkasten `[growing]`
+- Shapiro–Wilk `[growing]`
 - Tư duy hệ thống `[growing]`
   - Complex Systems `[growing]`
     - Agent-Based Modeling `[growing]`

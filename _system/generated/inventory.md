@@ -1,6 +1,6 @@
 # Danh mục note (tự động sinh — KHÔNG sửa tay)
 
-- Sinh lúc: `2026-12-23T16:50:00+07:00`
+- Sinh lúc: `2026-12-23T18:48:20+07:00`
 
 ## Tài liệu Lớp 2
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---:|
 | 12 điểm đòn bẩy của Donella Meadows | schema:TechArticle | Data Analytics & Thinking Tools | growing | 2441 |
 | AGI là vấn đề triết học - Phân tích David Deutsch | schema:ScholarlyArticle | Artificial Intelligence & LLM | growing | 5153 |
+| AGI là vấn đề triết học - Phân tích Deutsch theo steelman | schema:ScholarlyArticle | Artificial Intelligence & LLM | growing | 4744 |
 | Brandon Sanderson - Luật Phép thuật dưới góc nhìn Gödel | schema:TechArticle | Art & Aesthetics | archived | 1484 |
 | Brandon Sanderson và giới hạn nhận thức của hệ thống phép thuật dưới góc nhìn định lý bất toàn Gödel | schema:TechArticle | Philosophy | growing | 3291 |
 | Cách ghi chú bằng Obsidian | schema:HowTo | Cognitive Science & Thinking | growing | 2868 |
@@ -44,7 +45,7 @@
 
 | MOC | hasPart | creativeWorkStatus |
 |---|---:|---|
-| MOC - AI và Bản thể học | 39 | evergreen |
+| MOC - AI và Bản thể học | 40 | evergreen |
 | MOC - Cơ sở dữ liệu và Hệ phân tán | 43 | growing |
 | MOC - Hệ điều hành và Hiệu năng hệ thống | 24 | growing |
 | MOC - Lập trình đồng thời và Mô hình Actor | 56 | growing |
@@ -52,8 +53,8 @@
 | MOC - Nền tảng hình thức và Phân tích chương trình | 34 | growing |
 | MOC - SDD và Điều phối tác nhân | 11 | evergreen |
 | MOC - Thiết kế phần mềm và Lập trình hướng đối tượng | 54 | growing |
-| MOC - Triết học và Nhận thức luận | 11 | growing |
-| MOC - Tư duy hệ thống và Công cụ tư duy | 27 | growing |
+| MOC - Triết học và Nhận thức luận | 12 | growing |
+| MOC - Tư duy hệ thống và Công cụ tư duy | 28 | growing |
 | MOC - Tự động hóa và Lean | 11 | evergreen |
 | MOC - Điều khiển học và Tự động hoá | 22 | growing |
 
@@ -301,6 +302,7 @@
 | Sealed Class | Programming & Software Engineering | Class, Inheritance | seed | 176 |
 | Select Statement | Programming & Software Engineering | CSP (Communicating Sequential Processes), Goroutine, Concurrency | growing | 943 |
 | Separation of Concerns | Programming & Software Engineering | Programming, Abstraction | growing | 1041 |
+| Shapiro–Wilk | Data Analytics & Thinking Tools | — | growing | 2245 |
 | Share-nothing Architecture | Computer Science | Concurrency, Distributed Systems, Actor Model | growing | 1358 |
 | Shared Memory | Computer Science | Concurrency, Operating System | seed | 182 |
 | Single Responsibility Principle | Programming & Software Engineering | Software Design, SOLID | seed | 194 |
